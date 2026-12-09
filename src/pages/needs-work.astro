@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles, missingFields, brokenLinks } from '../lib/data';
+import { TYPES, fieldLabel } from '../lib/types.mjs';
+const all = await articles();
+const rows = await Promise.all(all.map(async (a) => ({ a, missing: missingFields(a), broken: await brokenLinks(a) })));
+const broken = new Map<string, string[]>();
+for (const r of rows) for (const n of r.broken) broken.set(n, [...(broken.get(n) || []), r.a.data.title]);
+const drafts = all.filter((a) => a.data.canon !== 'Canon');
+const gaps = rows.filter((r) => r.missing.length);
+---
+<Base title="Needs work">
+  <h1>Needs work</h1>
+  <p class="dim">Built fresh on every change: {broken.size} missing articles, {drafts.length} not yet canon, {gaps.length} with empty fields.</p>
+  <h2>Linked but not written ({broken.size})</h2>
+  {broken.size ? <ul>{[...broken].sort((x, y) => y[1].length - x[1].length).map(([n, from]) => <li><span class="wl broken">{n}</span> <span class="dim">from {from.join(', ')}</span></li>)}</ul> : <p class="dim">None.</p>}
+  <h2>Draft and proposed ({drafts.length})</h2>
+  <ul>{drafts.map((a) => <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a> <span class={`canon c-${a.data.canon.toLowerCase()}`}>{a.data.canon}</span></li>)}</ul>
+  <h2>Empty infobox fields ({gaps.length})</h2>
+  <table class="grid"><thead><tr><th>Article</th><th>Type</th><th>Missing</th></tr></thead><tbody>
+    {gaps.map((r) => <tr><td><a href={`/wiki/${r.a.id}/`}>{r.a.data.title}</a></td><td>{TYPES[r.a.data.type].label}</td><td>{r.missing.map(fieldLabel).join(', ')}</td></tr>)}
+  </tbody></table>
+</Base>

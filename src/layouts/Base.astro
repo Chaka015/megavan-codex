@@ -1,0 +1,47 @@
+---
+import { TYPES } from '../lib/types.mjs';
+import { articles } from '../lib/data';
+interface Props { title: string; description?: string }
+const { title, description = 'Megavan Codex' } = Astro.props;
+const all = await articles();
+const counts = Object.fromEntries(Object.keys(TYPES).map((t) => [t, all.filter((a) => a.data.type === t).length]));
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content={description} />
+  <title>{title} · Megavan Codex</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/"><span class="mark">MV</span> Megavan Codex</a>
+    <form class="qs" action="/search/" method="get" role="search">
+      <input name="q" type="search" placeholder="Search the Codex" aria-label="Search the Codex" />
+    </form>
+  </header>
+  <div class="shell">
+    <nav class="side" aria-label="Article types">
+      <a href="/" class:list={[{ on: path === '/' }]}>Home</a>
+      <p class="side-h">Browse</p>
+      {Object.entries(TYPES).map(([k, t]) => (
+        <a href={`/types/${k}/`} class:list={[{ on: path.startsWith(`/types/${k}/`) }]}>
+          {t.plural}<span class="n">{counts[k]}</span>
+        </a>
+      ))}
+      <p class="side-h">Tools</p>
+      <a href="/tags/" class:list={[{ on: path.startsWith('/tags/') }]}>Tags</a>
+      <a href="/needs-work/" class:list={[{ on: path.startsWith('/needs-work/') }]}>Needs work</a>
+      <a href="/search/" class:list={[{ on: path.startsWith('/search/') }]}>Search</a>
+    </nav>
+    <main class="main"><slot /></main>
+  </div>
+  <div id="hovercard" class="hovercard" hidden></div>
+  <script is:inline src="/hover.js" defer></script>
+</body>
+</html>

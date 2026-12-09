@@ -1,0 +1,63 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { articles, backlinks, missingFields, index } from '../../lib/data';
+import { TYPES, fieldLabel } from '../../lib/types.mjs';
+import { linkifyText } from '../../lib/wiki.mjs';
+
+export async function getStaticPaths() {
+  return (await articles()).map((a) => ({ params: { slug: a.id }, props: { a } }));
+}
+const { a } = Astro.props;
+const { Content } = await render(a);
+const idx = index();
+const back = await backlinks(a.id);
+const missing = missingFields(a);
+const t = TYPES[a.data.type];
+const fieldOrder = [...t.fields, ...Object.keys(a.data.fields).filter((k) => !t.fields.includes(k))];
+const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
+---
+<Base title={a.data.title} description={a.data.summary}>
+  <article class="art" data-pagefind-body>
+    <p class="crumb"><a href={`/types/${a.data.type}/`}>{t.plural}</a></p>
+    <h1>{a.data.title}</h1>
+    <p class="meta" data-pagefind-ignore>
+      <span class={`canon c-${a.data.canon.toLowerCase()}`} data-pagefind-filter="Status">{a.data.canon}</span>
+      <span class="type" data-pagefind-filter="Type">{t.label}</span>
+      {a.data.aliases.length > 0 && <span class="aka">Also: {a.data.aliases.join(', ')}</span>}
+    </p>
+    {a.data.summary && <p class="lede">{a.data.summary}</p>}
+    <aside class="infobox" data-pagefind-ignore>
+      {a.data.image && <img src={a.data.image} alt={a.data.title} />}
+      <dl>
+        {fieldOrder.map((k) => (
+          <>
+            <dt>{fieldLabel(k)}</dt>
+            {k in a.data.fields && String(a.data.fields[k]).trim() !== ''
+              ? <dd set:html={linkifyText(idx, a.data.fields[k])} />
+              : <dd class="gap">Not set</dd>}
+          </>
+        ))}
+      </dl>
+      {a.data.tags.length > 0 && (
+        <p class="tags">{a.data.tags.map((g) => <a href={`/tags/${g}/`} data-pagefind-filter="Tag">{g}</a>)}</p>
+      )}
+    </aside>
+    <div class="body"><Content /></div>
+    {a.data.related.length > 0 && (
+      <section class="rel" data-pagefind-ignore>
+        <h2>Related</h2>
+        <ul>{a.data.related.map((r) => <li set:html={linkifyText(idx, rel(r))} />)}</ul>
+      </section>
+    )}
+    <section class="rel" data-pagefind-ignore>
+      <h2>Referenced in</h2>
+      {back.length ? <ul>{back.map((b) => <li><a class="wl" href={`/wiki/${b.id}/`} data-slug={b.id}>{b.data.title}</a> <span class="dim">{TYPES[b.data.type].label}</span></li>)}</ul>
+        : <p class="dim">No other article links here yet.</p>}
+    </section>
+    <footer class="artfoot" data-pagefind-ignore>
+      {a.data.source && <p>Source: {a.data.source.startsWith('https://') ? <a href={a.data.source}>reference doc</a> : a.data.source}</p>}
+      {missing.length > 0 && <p class="dim">Missing fields: {missing.map(fieldLabel).join(', ')}</p>}
+    </footer>
+  </article>
+</Base>

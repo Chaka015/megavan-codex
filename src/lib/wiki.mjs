@@ -1,0 +1,95 @@
+// Wiki-link handling shared by the Astro config (remark plugin) and pages.
+import fs from 'node:fs';
+import path from 'node:path';
+import matter from 'gray-matter';
+import { visit } from 'unist-util-visit';
+
+export const ARTICLES_DIR = path.resolve('src/content/articles');
+export const LINK_RE = /\[\[([^\]|#]+)(?:#([^\]|]+))?(?:\|([^\]]+))?\]\]/g;
+export const norm = (s) => String(s).trim().toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ');
+export const slugOf = (file) => path.basename(file).replace(/\.md$/, '');
+export const headingId = (s) => norm(s).replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
+
+function walk(dir) {
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
+    const p = path.join(dir, d.name);
+    return d.isDirectory() ? walk(p) : d.name.endsWith('.md') ? [p] : [];
+  });
+}
+
+// name/alias -> slug, read straight from disk so it works inside remark.
+export function buildIndex() {
+  const index = new Map();
+  for (const file of walk(ARTICLES_DIR)) {
+    const { data } = matter(fs.readFileSync(file, 'utf8'));
+    const slug = slugOf(file);
+    index.set(norm(slug), slug);
+    for (const n of [data.title, ...(data.aliases || [])].filter(Boolean)) index.set(norm(n), slug);
+  }
+  return index;
+}
+
+export function resolve(index, name) {
+  return index.get(norm(name)) || null;
+}
+
+export function linksIn(text) {
+  return [...String(text || '').matchAll(LINK_RE)].map((m) => m[1].trim());
+}
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+// Plain text with [[links]] -> safe HTML (used for infobox values).
+export function linkifyText(index, text) {
+  let out = '', last = 0;
+  const s = String(text ?? '');
+  for (const m of s.matchAll(LINK_RE)) {
+    out += esc(s.slice(last, m.index));
+    out += anchor(index, m[1], m[2], m[3]);
+    last = m.index + m[0].length;
+  }
+  return out + esc(s.slice(last));
+}
+
+function anchor(index, name, section, label) {
+  const slug = resolve(index, name);
+  const text = esc((label || name).trim());
+  if (!slug) return `<a class="wl broken" title="No article yet: ${esc(name.trim())}">${text}</a>`;
+  const hash = section ? `#${headingId(section)}` : '';
+  return `<a class="wl" href="/wiki/${slug}/${hash}" data-slug="${slug}">${text}</a>`;
+}
+
+// Remark plugin: turns [[Name]], [[Name|label]], [[Name#Section]] into links,
+// and blockquotes starting with [!secret] into styled secret blocks.
+export function remarkWiki() {
+  return (tree) => {
+    const index = buildIndex();
+    visit(tree, 'text', (node, i, parent) => {
+      if (!parent || !node.value.includes('[[')) return;
+      const parts = [];
+      let last = 0;
+      for (const m of node.value.matchAll(LINK_RE)) {
+        if (m.index > last) parts.push({ type: 'text', value: node.value.slice(last, m.index) });
+        parts.push({ type: 'html', value: anchor(index, m[1], m[2], m[3]) });
+        last = m.index + m[0].length;
+      }
+      if (!parts.length) return;
+      if (last < node.value.length) parts.push({ type: 'text', value: node.value.slice(last) });
+      parent.children.splice(i, 1, ...parts);
+      return i + parts.length;
+    });
+    visit(tree, 'blockquote', (node) => {
+      const p = node.children[0];
+      const t = p?.children?.[0];
+      if (p?.type === 'paragraph' && t?.type === 'text' && /^\[!secret\]/i.test(t.value)) {
+        t.value = t.value.replace(/^\[!secret\]\s*/i, '');
+        node.data = { hName: 'aside', hProperties: { className: ['secret'] } };
+      }
+    });
+    visit(tree, 'heading', (node) => {
+      const text = node.children.map((c) => c.value || '').join('');
+      node.data = { ...(node.data || {}), hProperties: { id: headingId(text) } };
+    });
+  };
+}

@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { articles } from '../../lib/data';
+import { TYPES } from '../../lib/types.mjs';
+export function getStaticPaths() {
+  return Object.keys(TYPES).map((type) => ({ params: { type } }));
+}
+const { type } = Astro.params;
+const t = TYPES[type!];
+const list = (await articles()).filter((a) => a.data.type === type);
+---
+<Base title={t.plural}>
+  <h1>{t.plural}</h1>
+  <p class="dim">{list.length} {list.length === 1 ? 'article' : 'articles'}</p>
+  {list.length === 0 ? <p class="dim">Nothing here yet.</p> : (
+    <ul class="cards">
+      {list.map((a) => (
+        <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a>
+          <span class={`canon c-${a.data.canon.toLowerCase()}`}>{a.data.canon}</span>
+          {a.data.summary && <p>{a.data.summary}</p>}</li>
+      ))}
+    </ul>
+  )}
+</Base>

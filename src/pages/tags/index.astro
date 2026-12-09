@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import { articles } from '../../lib/data';
+const all = await articles();
+const tags = [...new Set(all.flatMap((a) => a.data.tags))].sort();
+---
+<Base title="Tags">
+  <h1>Tags</h1>
+  <p class="tagcloud">{tags.map((g) => <a href={`/tags/${g}/`}>{g} <span class="n">{all.filter((a) => a.data.tags.includes(g)).length}</span></a>)}</p>
+</Base>
