@@ -1,0 +1,22 @@
+---
+title: "Harbour Line"
+type: "place"
+canon: "Canon"
+summary: "Victoria's skytrain, run by Pacific Crown Transit: Rock Bay, Central, Block 7, Fairfield, Ogden, Laurel Gate."
+aliases: ["The skytrain", "Pacific Crown Transit"]
+tags: ["victoria", "pac", "transit"]
+fields: {"kind": "Skytrain line", "district": "", "parent": "[[Victoria]]", "controlled_by": "[[Pacific Crown]]"}
+related: ["Pacific Crown"]
+source: "Brand Bible, Changes (Dec 9)"
+source_url: "https://docs.google.com/document/d/1QHlHCjRbOSCH54vRCj-wzq21ikvVQHDcZM2PEQgsA1A"
+---
+PACIFIC CROWN TRANSIT, HARBOUR LINE. Stations, in order:
+
+1. Rock Bay
+2. Central ([[The Dunsmore Exchange]])
+3. Block 7 ([[Pacific Crown Residences, Block 7]])
+4. Fairfield ([[The Fairfield]])
+5. Ogden ([[Ogden Towers]])
+6. Laurel Gate ([[The Laurel Gate]])
+
+Coloured line glyphs appear only on timetable boards.

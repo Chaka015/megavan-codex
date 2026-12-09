@@ -1,0 +1,15 @@
+---
+title: "The fall of orc rule"
+type: "event"
+canon: "Draft"
+summary: "Orcs ruled broadly through might until humans outmaneuvered them. The specific event that ended orc rule is still open."
+tags: ["history", "open"]
+fields: {"date": "", "era": "Before the labour camps", "location": "The Fraser valley and the harbour coast", "participants": "[[Orcs]], [[Humans]]", "outcome": "Human rule; the start of [[The labour camps]]"}
+related: ["The labour camps", "Orcs", "Humans"]
+source: "World Bible, section 4"
+source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+---
+The peoples originally lived in separate territories and mixed in waves. [[Orcs]] ruled broadly through might until [[Humans]] outmaneuvered them, from the natural port of the harbour coast.
+
+## Open
+The specific event that ended orc rule is a next move for the world.

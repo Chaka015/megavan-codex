@@ -1,0 +1,17 @@
+---
+title: "The concession"
+type: "concept"
+canon: "Draft"
+summary: "The long contracts that handed transit, housing, medical care and policing to the Pac. The contract territory is its jurisdiction, and renewal happens in Victoria."
+aliases: ["Concession contracts", "Corpostate"]
+tags: ["pac", "politics"]
+fields: {"kind": "Political arrangement (working)"}
+related: ["Pacific Crown", "The government", "Victoria Legislature"]
+source: "World Bible, section 6"
+source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+---
+The working logic is that [[The government]] signed long concession contracts handing over transit, housing, medical care and policing to [[Pacific Crown]], so the contract territory is the jurisdiction. The government is still legally sovereign but can't afford to evict its tenant.
+
+The real lawless edge is wherever the concession doesn't pay: the small islands and the thin rural fringe, exactly where the raw ore is and the black market lives.
+
+The concession has to be renewed in [[Victoria]], which makes the elves' long game of privatizing magic a charter rewrite, and [[Brannock]]'s sabotage a lobbying campaign. Indigenous unceded title is leverage in the concession fight.

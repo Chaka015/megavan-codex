@@ -1,0 +1,13 @@
+---
+title: "Victoria Legislature"
+type: "place"
+canon: "Canon"
+summary: "The seat of the thin republic's legislature, in Victorian heritage stone; where the Pac concession must be renewed."
+aliases: ["The Legislature"]
+tags: ["victoria", "landmarks"]
+fields: {"kind": "Legislature", "district": "", "parent": "[[Victoria]]", "controlled_by": "[[The government]]"}
+related: ["The government", "Pacific Crown Residences, Block 7"]
+source: "World Bible, section 6"
+source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+---
+[[Victoria]]'s legislature stays Victorian heritage stone. The concession has to be renewed in Victoria, which makes the elves' long game of privatizing magic a charter rewrite, and [[Brannock]]'s sabotage a lobbying campaign. The screen on [[Pacific Crown Residences, Block 7]] lobbies for the renewal in sight of the Legislature.

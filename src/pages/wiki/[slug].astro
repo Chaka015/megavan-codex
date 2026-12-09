@@ -56,7 +56,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
         : <p class="dim">No other article links here yet.</p>}
     </section>
     <footer class="artfoot" data-pagefind-ignore>
-      {a.data.source && <p>Source: {a.data.source.startsWith('https://') ? <a href={a.data.source}>reference doc</a> : a.data.source}</p>}
+      {a.data.source && <p>Source: {a.data.source_url?.startsWith('https://') ? <a href={a.data.source_url}>{a.data.source}</a> : a.data.source}</p>}
       {missing.length > 0 && <p class="dim">Missing fields: {missing.map(fieldLabel).join(', ')}</p>}
     </footer>
   </article>

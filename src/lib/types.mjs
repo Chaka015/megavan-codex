@@ -2,7 +2,7 @@
 // article of that type is expected to fill. Missing ones show on Needs work.
 export const TYPES = {
   character:   { label: 'Character',            plural: 'Characters',            fields: ['people', 'house', 'faction', 'role', 'born', 'location', 'status'] },
-  house:       { label: 'Elven House & Family', plural: 'Houses & Families',     fields: ['people', 'seat', 'head', 'founded', 'motto'] },
+  house:       { label: 'House, Clan & Family', plural: 'Houses, Clans & Families',     fields: ['people', 'seat', 'head', 'founded', 'motto'] },
   faction:     { label: 'Faction & Megacorp',   plural: 'Factions & Megacorps',  fields: ['kind', 'leader', 'base', 'founded', 'allies', 'rivals'] },
   institution: { label: 'Institution',          plural: 'Institutions',          fields: ['kind', 'leader', 'base', 'jurisdiction'] },
   people:      { label: 'People & Species',     plural: 'Peoples & Species',     fields: ['homeland', 'population', 'languages', 'lifespan'] },

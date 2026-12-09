@@ -22,6 +22,7 @@ const articles = defineCollection({
     image: z.string().optional(),
     visibility: z.enum(['team', 'public', 'draft']).default('team'),
     source: z.string().optional(),
+    source_url: z.string().url().optional(),
     featured: z.boolean().default(false),
   }),
 });

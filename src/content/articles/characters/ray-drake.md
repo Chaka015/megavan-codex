@@ -1,0 +1,17 @@
+---
+title: "Ray Drake"
+type: "character"
+canon: "Draft"
+summary: "A tall, heavy orc and a rejecter of the dragon faith, so he carries no dragon-faith marks."
+tags: ["cast", "orcs"]
+fields: {"people": "[[Orcs]] (rejecter)", "house": "", "faction": "", "role": "Crew", "born": "", "location": "", "status": ""}
+related: ["Orcs", "The dragon syndicate"]
+source: "Art Bible, section 4"
+source_url: "https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760"
+---
+Ray is an orc and a rejecter, so he carries no dragon-faith marks (see [[Orcs]]). He is the tallest of the cast.
+
+## Look
+From the Art Bible, section 4 (production reference):
+
+Tall, heavy, broad shoulders, thick neck, heavy forearms, human proportions so a MetaHuman body can get close; not a hulk, since the dosed hulk-out is a separate bigger state. Human-shaped skull, massive shelf brow, deep-set weary heavy-lidded eyes, very wide flat nose with flared nostrils, huge square jaw, normal closed lips so the face rig works. Two thick ivory lower tusks rising past the upper lip, built as a separate attachment. Deep olive-green skin, scarring across cheek and brow, short coarse dark hair, pointed torn-looking ears (the notch only half showed on the sheet). He is a rejecter, so no dragon-faith marks. Default outfit: worn charcoal collared work shirt with sleeves rolled, faded patched canvas work vest carrying a workwear brand patch, heavy dark work trousers with a utility belt and a hip tool pouch, scuffed black lace-up steel-toe boots with a pronounced toe cap and chunky sole.

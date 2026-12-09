@@ -1,0 +1,13 @@
+---
+title: "The Standard Building"
+type: "place"
+canon: "Canon"
+summary: "The Wedge: home of The Victoria Standard, a human media family's paper, facing HARBOUR 11 across James Bay."
+aliases: ["The Wedge"]
+tags: ["victoria", "skyline", "media"]
+fields: {"kind": "Office tower", "district": "James Bay", "parent": "[[Victoria]]", "controlled_by": "[[Human media families|A human media family]]"}
+related: ["The Victoria Standard", "Ogden Towers"]
+source: "World Bible, Changes (Dec 9)"
+source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+---
+The Wedge is The Standard Building, home of a human media family's paper, [[The Victoria Standard]], which faces [[HARBOUR 11]] in [[Ogden Towers]] across James Bay: the narrative fight over the truth made visible.
