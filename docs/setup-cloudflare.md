@@ -1,4 +1,16 @@
-# One-time setup: Cloudflare Pages + Google sign-in
+# Putting the Codex online (Cloudflare Pages, free)
+
+Jordan, Dec 9: skip the Google sign-in for now; the site can be public at an unshared address. Only section A is needed today. Section B adds Google sign-in later.
+
+## A. Put it online (about 3 minutes)
+
+1. Sign up free at dash.cloudflare.com.
+2. **Workers & Pages > Create > Pages > Connect to Git**, and pick `Chaka015/megavan-codex`.
+3. Build settings: production branch `main`, framework preset **Astro**, build command `npm run build`, output directory `dist`, project name `megavan-codex`. Save and deploy.
+4. The site is live at `https://megavan-codex.pages.dev`, and every push to `main` rebuilds it in about a minute. Search engines are told not to index it.
+
+## B. Later: lock it behind Google sign-in
+
 
 About 15 minutes, all free. Do the steps in order. Nothing is public at any point: the site goes live only after step 3 locks it.
 
