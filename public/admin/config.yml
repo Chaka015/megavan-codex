@@ -274,6 +274,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -641,6 +744,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -1014,6 +1220,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -1375,6 +1684,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -1736,6 +2148,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -2097,6 +2612,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -2452,6 +3070,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -2807,6 +3528,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -3156,6 +3980,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -3499,6 +4426,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -3886,6 +4916,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -4229,6 +5362,109 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },
@@ -4584,6 +5820,152 @@
               "widget": "string",
               "required": false,
               "hint": "Leave empty to use the article title."
+            },
+            {
+              "name": "from",
+              "label": "On the map from year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            },
+            {
+              "name": "to",
+              "label": "On the map until year",
+              "widget": "number",
+              "value_type": "int",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "label": "Calendar days",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.date}} {{fields.label}}",
+          "hint": "Date as 1989-11-14, or 03-21 with Yearly on for a holiday.",
+          "fields": [
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "yearly",
+              "label": "Yearly",
+              "widget": "boolean",
+              "default": false,
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "words",
+          "label": "Dictionary",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.word}}: {{fields.meaning}}",
+          "fields": [
+            {
+              "name": "word",
+              "label": "Word",
+              "widget": "string"
+            },
+            {
+              "name": "meaning",
+              "label": "Meaning",
+              "widget": "string"
+            },
+            {
+              "name": "root",
+              "label": "Real root",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "canon",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Canon",
+                "Draft",
+                "Proposed"
+              ],
+              "default": "Draft",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "unreal",
+          "label": "In Unreal",
+          "widget": "object",
+          "required": false,
+          "collapsed": true,
+          "fields": [
+            {
+              "name": "level",
+              "label": "Level",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "assets",
+              "label": "Asset paths",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "actors",
+              "label": "Actor labels (wildcards ok)",
+              "widget": "list",
+              "required": false
+            },
+            {
+              "name": "location",
+              "label": "Location (cm)",
+              "widget": "object",
+              "required": false,
+              "fields": [
+                {
+                  "name": "x",
+                  "label": "X",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "y",
+                  "label": "Y",
+                  "widget": "number",
+                  "value_type": "float"
+                },
+                {
+                  "name": "z",
+                  "label": "Z",
+                  "widget": "number",
+                  "value_type": "float",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "notes",
+              "label": "Notes",
+              "widget": "text",
+              "required": false
             }
           ]
         },

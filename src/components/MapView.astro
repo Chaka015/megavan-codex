@@ -12,6 +12,9 @@ const pins = all.flatMap((a) => a.data.map.filter((e) => e.id === mapId).map((e)
 const unplaced = all.filter((a) => a.data.type === 'place' && !a.data.map.length);
 const isPac = (a: any) => a.id === 'pacific-crown' || (a.data.tags || []).includes('pac');
 const layers = m.layers || [];
+// Era maps: pins can carry from/to years; a year slider shows when any pin on this map does.
+const years = pins.flatMap((p) => [p.pin.from, p.pin.to]).filter((y): y is number => typeof y === 'number');
+const yMin = years.length ? Math.min(...years) : 0, yMax = 1989;
 const subOf = (slug: string) => Object.entries(MAPS).find(([, x]) => x.article === slug && x !== m)?.[0];
 const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
 ---
@@ -26,6 +29,7 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
     <datalist id="mapnames">{pins.map((p) => <option value={p.pin.label || p.data.title} />)}</datalist>
     <button id="zin" type="button" title="Zoom in">+</button><button id="zout" type="button" title="Zoom out">−</button>
     <button id="reset" type="button">Reset view</button>
+    {years.length > 0 && <label class="yearctl">Year <input id="year" type="range" min={yMin} max={yMax} value={yMax} step="1" /> <b id="yearv">{yMax}</b></label>}
     <span id="coord" class="dim"></span>
   </div>
   <div id="map" class:list={['mapbox', { haspac: layers.some((l) => l.type === 'pac') }, ...layers.filter((l) => !l.on).map((l) => `hide-${l.id}`)]} data-map={mapId} style={`aspect-ratio:${m.width}/${m.height}`}>
@@ -46,7 +50,7 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
         <span class={`layer layer-${l.id} area`} style={`left:${it.x}%;top:${it.y}%`}>{it.name}</span>
       )))}
       {pins.map((p) => (
-        <a class:list={['pin', `side-${p.pin.side}`, { pac: isPac(p) }]} href={`/wiki/${p.id}/`} data-slug={p.id} data-title={(p.pin.label || p.data.title).toLowerCase()}
+        <a class:list={['pin', `side-${p.pin.side}`, { pac: isPac(p) }]} href={`/wiki/${p.id}/`} data-from={p.pin.from} data-to={p.pin.to} data-slug={p.id} data-title={(p.pin.label || p.data.title).toLowerCase()}
            style={`left:${p.pin.x}%;top:${p.pin.y}%;--c:${TYPE_COLORS[p.data.type]}`}>
           <i></i><span>{p.pin.label || p.data.title}</span>
         </a>
@@ -146,6 +150,11 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
     document.getElementById('reset').addEventListener('click', () => { v = { x: 0, y: 0, k: 1 }; apply(); inner.querySelectorAll('.pin.hi').forEach((q) => q.classList.remove('hi')); });
     document.getElementById('mapq').addEventListener('change', (e) => {
       const q = e.target.value.trim().toLowerCase(); const p = [...inner.querySelectorAll('.pin')].find((x) => x.dataset.title.includes(q)); if (q && p) focus(p.dataset.slug);
+    });
+    const yr = document.getElementById('year');
+    if (yr) yr.addEventListener('input', () => {
+      const y = +yr.value; document.getElementById('yearv').textContent = y;
+      inner.querySelectorAll('.pin').forEach((p) => { const f = p.dataset.from ? +p.dataset.from : -1e9, t = p.dataset.to ? +p.dataset.to : 1e9; p.classList.toggle('era-off', y < f || y > t); });
     });
     addEventListener('resize', apply);
     const f = new URLSearchParams(location.search).get('focus'); if (f) requestAnimationFrame(() => focus(f));

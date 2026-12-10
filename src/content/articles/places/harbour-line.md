@@ -11,6 +11,7 @@ source: "Brand Bible, Changes (Dec 9)"
 source_url: "https://docs.google.com/document/d/1QHlHCjRbOSCH54vRCj-wzq21ikvVQHDcZM2PEQgsA1A"
 gallery: [{"src": "/images/harbour-line/round-1.jpg", "caption": "Round 1 hanging skytrain options (Jordan: steel box beam, bogie hangers)", "kind": "concept", "status": "Exploration", "date": "2026-12-09", "source": "Project files: skyline-plan/centrepieces/skytrain/"}]
 map: [{"x": 23.0, "y": 26.8, "id": "victoria", "side": "bottom"}]
+unreal: {"level": "/Game/Megavan/Levels/LVL_MV_Prologue_Pier", "actors": ["HB_VSK_Sky_*"], "notes": "Skytrain guideway and stations, Outliner folder Harbour_Skyline/Blockout/Skytrain. The Laurel Gate leg was retired Dec 9."}
 ---
 PACIFIC CROWN TRANSIT, HARBOUR LINE. Stations, in order:
 
