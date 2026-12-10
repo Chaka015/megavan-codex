@@ -4,7 +4,7 @@ import { MAPS } from '../src/lib/maps.mjs';
 import { writeFileSync } from 'node:fs';
 import { TYPES, CANON, RELATIONS, fieldLabel, GALLERY_KINDS, GALLERY_KIND_LABELS, GALLERY_STATUS } from '../src/lib/types.mjs';
 
-const FOLDERS = { character: 'characters', house: 'houses', faction: 'factions', institution: 'institutions', people: 'peoples', place: 'places', vehicle: 'vehicles', item: 'items', brand: 'brands', concept: 'concepts', event: 'events', term: 'glossary' };
+const FOLDERS = { character: 'characters', house: 'houses', faction: 'factions', institution: 'institutions', people: 'peoples', place: 'places', vehicle: 'vehicles', item: 'items', brand: 'brands', concept: 'concepts', event: 'events', term: 'glossary', language: 'languages' };
 const EXTRA = { character: ['height'] }; // keys already used in seeds beyond the type's list
 const opt = { required: false };
 

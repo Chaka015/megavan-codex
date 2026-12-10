@@ -1,26 +1,55 @@
 ---
-import Base from '../layouts/Base.astro';
+// Landing page: the Terminal City splash, full screen, then the ways in.
 import { articles } from '../lib/data';
 import { TYPES } from '../lib/types.mjs';
 const all = await articles();
-const featured = all.filter((a) => a.data.featured);
 const canon = all.filter((a) => a.data.canon === 'Canon').length;
+const pics = all.reduce((n, a) => n + a.data.gallery.length, 0);
+const featured = all.filter((a) => a.data.featured).slice(0, 6);
+const doors = [
+  { href: '/codex/', t: 'Browse the Codex', d: `${all.length} articles on the peoples, houses, factions and places` },
+  { href: '/map/', t: 'Maps', d: 'The region, Victoria and the Otter pier' },
+  { href: '/timeline/', t: 'Timeline', d: 'From the age of magic to 1989' },
+  { href: '/gallery/', t: 'Gallery', d: `${pics} logos, signs and concepts, with their status` },
+  { href: '/orgs/', t: 'Org charts', d: 'Who belongs to, controls or owns whom' },
+  { href: '/web/', t: 'Relationship web', d: 'Allies, rivals and debts, as a graph' },
+];
 ---
-<Base title="Home">
-  <section class="hero">
-    <p class="kicker">Mega Van, 1989</p>
-    <h1>Megavan Codex</h1>
-    <p class="lede">The deep reference for Project Megavan's world: its peoples, houses, factions, places and history. The Google Docs hold the short versions and link here for the detail.</p>
-    <p class="dim">{all.length} articles, {canon} canon.</p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Terminal City · Megavan Codex</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body class="landing">
+  <section class="splash" id="splash">
+    <img src="/images/landing/terminal-city.jpg" alt="Terminal City: the Mega Van skyline at night in the rain, the Pacific Crown spire struck by lightning" />
+    <div class="splash-shade"></div>
+    <div class="splash-ui">
+      <p class="splash-kicker">The Megavan Codex · Mega Van, 1989</p>
+      <a class="splash-enter" href="/codex/">Press Enter</a>
+      <form class="splash-q" action="/search/" method="get" role="search">
+        <input name="q" type="search" placeholder="Search the world" aria-label="Search the Codex" />
+      </form>
+    </div>
+    <a class="splash-down" href="#doors" aria-label="Scroll to the ways in">▾</a>
   </section>
-  {featured.length > 0 && (
-    <section>
+  <main class="doors" id="doors">
+    <p class="dim">{all.length} articles, {canon} canon. The Google Docs hold the short versions and link here for the detail.</p>
+    <ul class="doorgrid">{doors.map((d) => <li><a href={d.href}><b>{d.t}</b><span>{d.d}</span></a></li>)}</ul>
+    {featured.length > 0 && (<>
       <h2>Start here</h2>
       <ul class="cards">{featured.map((a) => <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a> <span class="dim">{TYPES[a.data.type].label}</span>{a.data.summary && <p>{a.data.summary}</p>}</li>)}</ul>
-    </section>
-  )}
-  <section>
-    <h2>Browse</h2>
-    <ul class="types">{Object.entries(TYPES).map(([k, t]) => <li><a href={`/types/${k}/`}>{t.plural}</a><span class="n">{all.filter((a) => a.data.type === k).length}</span></li>)}</ul>
-  </section>
-</Base>
+    </>)}
+    <p class="small dim">Splash: the Terminal City landing image (Gemini paintover of the Docks skyline, Nov 30; title candidate, not locked).</p>
+  </main>
+  <script is:inline>
+    // Enter opens the Codex, like a title screen. Typing in the search box is left alone.
+    addEventListener('keydown', (e) => { if (e.key === 'Enter' && !(e.target instanceof HTMLInputElement)) location.href = '/codex/'; });
+  </script>
+</body>
+</html>

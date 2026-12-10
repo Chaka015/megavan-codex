@@ -6,7 +6,7 @@ import { TYPE_KEYS, CANON, RELATION_KINDS, GALLERY_KINDS, GALLERY_STATUS } from 
 // The /admin editor can write "" or null for fields left empty; treat those as not set.
 const blank = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v instanceof Date ? v.toISOString().slice(0, 10) : v), t);
 
-const pinSchema = z.object({ id: z.string().default('region'), x: z.number(), y: z.number(), side: blank(z.enum(['right', 'left', 'top', 'bottom']).default('right')), label: blank(z.string().optional()) });
+const pinSchema = z.object({ id: z.string().default('region'), x: z.number(), y: z.number(), side: blank(z.enum(['right', 'left', 'top', 'bottom']).default('right')), label: blank(z.string().optional()), from: blank(z.number().optional()), to: blank(z.number().optional()) });
 
 const articles = defineCollection({
   // Id = file name, so /wiki/<file-name>/ stays stable if a file changes folder.
@@ -38,7 +38,6 @@ const articles = defineCollection({
     })).default([])),
     // Timeline placement for events: order sorts, when is the label shown.
     timeline: blank(z.object({ order: z.number(), when: z.string().default('') }).optional()),
-    // Pin on a map: map id from src/lib/maps.mjs, x and y in percent of the image.
     // Pins on maps: a list of {id, x, y, side, label}; id from src/lib/maps.mjs, x and y in percent of the image.
     // A single object is accepted too. label overrides the pin text (e.g. a faction pinned at its checkpoint).
     map: blank(z.union([pinSchema, z.array(pinSchema)]).optional()).transform((v) => (v == null ? [] : Array.isArray(v) ? v : [v])),
@@ -52,6 +51,18 @@ const articles = defineCollection({
       source: blank(z.string().optional()),
       source_url: blank(z.string().optional()),
     })).default([])),
+    // Calendar days: date is YYYY-MM-DD, or MM-DD with yearly: true for holidays.
+    calendar: blank(z.array(z.object({ date: z.string(), label: blank(z.string().optional()), yearly: blank(z.boolean().default(false)) })).default([])),
+    // Dictionary entries, for Language & Names articles.
+    words: blank(z.array(z.object({ word: z.string(), meaning: z.string(), root: blank(z.string().optional()), notes: blank(z.string().optional()), canon: blank(z.enum(CANON as [string, ...string[]]).default('Draft')) })).default([])),
+    // Where this lives in Unreal: level, asset folders or paths, actor labels (wildcards ok), a location in cm.
+    unreal: blank(z.object({
+      level: blank(z.string().optional()),
+      assets: blank(z.array(z.string()).default([])),
+      actors: blank(z.array(z.string()).default([])),
+      location: blank(z.object({ x: z.number(), y: z.number(), z: z.number().default(0) }).optional()),
+      notes: blank(z.string().optional()),
+    }).optional()),
   }),
 });
 

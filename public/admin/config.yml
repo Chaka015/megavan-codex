@@ -4360,6 +4360,361 @@
           "hint": "Use [[Name]] to link. A secret is a quote that starts with [!secret]."
         }
       ]
+    },
+    {
+      "name": "languages",
+      "label": "Languages & Names",
+      "label_singular": "Language & Names",
+      "folder": "src/content/articles/languages",
+      "format": "frontmatter",
+      "create": true,
+      "slug": "{{slug}}",
+      "identifier_field": "title",
+      "summary": "{{title}} · {{canon}}",
+      "sortable_fields": [
+        "title",
+        "canon"
+      ],
+      "preview_path": "wiki/{{slug}}/",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Title",
+          "widget": "string"
+        },
+        {
+          "name": "type",
+          "widget": "hidden",
+          "default": "language"
+        },
+        {
+          "name": "canon",
+          "label": "Canon status",
+          "widget": "select",
+          "options": [
+            "Canon",
+            "Draft",
+            "Proposed"
+          ],
+          "default": "Draft",
+          "hint": "Canon = locked by Jordan. Draft = working. Proposed = a suggestion."
+        },
+        {
+          "name": "summary",
+          "label": "Summary",
+          "widget": "text",
+          "hint": "One or two sentences. Shows on cards, hover previews and the map.",
+          "required": false
+        },
+        {
+          "name": "aliases",
+          "label": "Other names",
+          "widget": "list",
+          "required": false,
+          "hint": "Other names that [[wiki links]] should find."
+        },
+        {
+          "name": "tags",
+          "label": "Tags",
+          "widget": "list",
+          "required": false
+        },
+        {
+          "name": "fields",
+          "label": "Infobox",
+          "widget": "object",
+          "required": false,
+          "collapsed": false,
+          "hint": "You can use [[wiki links]] in these.",
+          "fields": [
+            {
+              "name": "people",
+              "label": "People",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "script",
+              "label": "Script",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "related",
+          "label": "Related articles",
+          "widget": "list",
+          "required": false,
+          "hint": "Article titles, one per item."
+        },
+        {
+          "name": "relations",
+          "label": "Relations (web and trees)",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.kind}} → {{fields.to}}",
+          "fields": [
+            {
+              "name": "to",
+              "label": "To (article title)",
+              "widget": "string"
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Member of (member)",
+                  "value": "member"
+                },
+                {
+                  "label": "Leads (leads)",
+                  "value": "leads"
+                },
+                {
+                  "label": "Parent of (parent)",
+                  "value": "parent"
+                },
+                {
+                  "label": "Partner of (spouse)",
+                  "value": "spouse"
+                },
+                {
+                  "label": "Sibling of (sibling)",
+                  "value": "sibling"
+                },
+                {
+                  "label": "Allied with (ally)",
+                  "value": "ally"
+                },
+                {
+                  "label": "Rival of (rival)",
+                  "value": "rival"
+                },
+                {
+                  "label": "Enemy of (enemy)",
+                  "value": "enemy"
+                },
+                {
+                  "label": "Trusts (friend)",
+                  "value": "friend"
+                },
+                {
+                  "label": "In debt to (owes)",
+                  "value": "owes"
+                },
+                {
+                  "label": "Controls (controls)",
+                  "value": "controls"
+                },
+                {
+                  "label": "Owns (owns)",
+                  "value": "owns"
+                }
+              ]
+            },
+            {
+              "name": "note",
+              "label": "Note",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "map",
+          "label": "Map pins",
+          "widget": "list",
+          "required": false,
+          "collapsed": true,
+          "summary": "{{fields.id}} ({{fields.x}}, {{fields.y}})",
+          "hint": "One pin per map. x and y are percent of the map image. Shift-click the map page to get them.",
+          "fields": [
+            {
+              "name": "id",
+              "label": "Map",
+              "widget": "select",
+              "options": [
+                "region",
+                "victoria",
+                "pier"
+              ],
+              "default": "region"
+            },
+            {
+              "name": "x",
+              "label": "x (%)",
+              "widget": "number",
+              "value_type": "float",
+              "min": 0,
+              "max": 100
+            },
+            {
+              "name": "y",
+              "label": "y (%)",
+              "widget": "number",
+              "value_type": "float",
+              "min": 0,
+              "max": 100
+            },
+            {
+              "name": "side",
+              "label": "Label side",
+              "widget": "select",
+              "options": [
+                "right",
+                "left",
+                "top",
+                "bottom"
+              ],
+              "default": "right",
+              "required": false
+            },
+            {
+              "name": "label",
+              "label": "Pin text (optional)",
+              "widget": "string",
+              "required": false,
+              "hint": "Leave empty to use the article title."
+            }
+          ]
+        },
+        {
+          "name": "image",
+          "label": "Main image (optional)",
+          "widget": "image",
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "featured",
+          "label": "Show on the home page",
+          "widget": "boolean",
+          "default": false,
+          "required": false
+        },
+        {
+          "name": "source",
+          "label": "Source",
+          "widget": "string",
+          "required": false,
+          "hint": "Where this comes from, e.g. World Bible, section 2."
+        },
+        {
+          "name": "source_url",
+          "label": "Source link",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "body",
+          "label": "Article",
+          "widget": "markdown",
+          "required": false,
+          "hint": "Use [[Name]] to link. A secret is a quote that starts with [!secret]."
+        }
+      ]
     }
   ]
 }

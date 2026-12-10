@@ -13,6 +13,7 @@ export const TYPES = {
   concept:     { label: 'Concept',              plural: 'Concepts',              fields: ['kind'] },
   event:       { label: 'Event',                plural: 'Events',                fields: ['date', 'era', 'location', 'participants', 'outcome'] },
   term:        { label: 'Term',                 plural: 'Glossary',              fields: ['meaning'] },
+  language:    { label: 'Language & Names',     plural: 'Languages & Names',     fields: ['people', 'script', 'status'] },
 };
 export const TYPE_KEYS = Object.keys(TYPES);
 export const CANON = ['Canon', 'Draft', 'Proposed'];
@@ -37,7 +38,7 @@ export const RELATIONS = {
 export const RELATION_KINDS = Object.keys(RELATIONS);
 export const TYPE_COLORS = {
   character: '#e0b45c', house: '#b98fd6', faction: '#c46a5a', institution: '#9a8f7a', people: '#6fa9a4', place: '#7f9fc4',
-  vehicle: '#8a9a5b', item: '#a7a39a', brand: '#d68a5c', concept: '#c9c2b4', event: '#d9d4cb', term: '#6d757c',
+  vehicle: '#8a9a5b', item: '#a7a39a', brand: '#d68a5c', concept: '#c9c2b4', event: '#d9d4cb', term: '#6d757c', language: '#a3b88c',
 };
 
 // Reference pictures (gallery). Kind says what the picture is; status says how far it got.

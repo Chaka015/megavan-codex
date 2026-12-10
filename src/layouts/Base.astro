@@ -27,7 +27,7 @@ const path = Astro.url.pathname;
   </header>
   <div class="shell">
     <nav class="side" aria-label="Article types">
-      <a href="/" class:list={[{ on: path === '/' }]}>Home</a>
+      <a href="/codex/" class:list={[{ on: path === '/codex/' }]}>Home</a>
       <p class="side-h">Browse</p>
       {Object.entries(TYPES).map(([k, t]) => (
         <a href={`/types/${k}/`} class:list={[{ on: path.startsWith(`/types/${k}/`) }]}>
