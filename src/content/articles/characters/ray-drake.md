@@ -9,6 +9,7 @@ related: ["Orcs", "The dragon syndicate"]
 source: "Art Bible, section 4"
 source_url: "https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760"
 relations: [{"to": "Orcs", "kind": "member", "note": "rejecter"}]
+gallery: [{"src": "/images/the-prologue-night/container-v2.jpg", "caption": "The crew at the container: Wren, Gabe, Lu and Ray over the glowing case (prologue key frame pro.08)", "kind": "concept", "status": "Locked", "date": "2026-12-01", "source": "Drive, Concept Pass 01", "source_url": "https://drive.google.com/file/d/1Gwi8-xaJirsFyqirQzNIw3HafEUbfDko/view"}]
 ---
 Ray is an orc and a rejecter, so he carries no dragon-faith marks (see [[Orcs]]). He is the tallest of the cast.
 
