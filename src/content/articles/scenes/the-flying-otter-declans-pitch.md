@@ -2,47 +2,106 @@
 title: "The Flying Otter: Declan's pitch"
 type: scene
 canon: Proposed
-summary: "Format example for dialogue trees: Declan pitches Gabe in the bar. Two lines are Jordan's; the rest are placeholders for the Lead Writer to replace."
-tags: ["prologue", "example"]
+summary: "Writer pass 1 (Dec 10): Declan pulls Gabe off the stout and pitches a rushed job at the Pac docks. Built on the Nov 26 lock and the Dec 5 Otter beats; waiting on Jordan."
+tags: ["prologue"]
 fields:
   mission: "[[Prologue: the pier]]"
   kind: dialogue tree
   location: "[[The Flying Otter]]"
-  cast: "[[Gabe]], [[Declan]]"
-  status: Idea
+  cast: "[[Gabe]], [[Declan]], Carrick"
+  status: Written
 ---
 ## Overview
 
-Declan turns up at [[The Flying Otter]] after a long silence and pitches Gabe a rushed job. He tells Gabe the decker they had lined up fell out of a window, and that Wren saw it. The story is a cover. Wren and Lu wait outside, so Declan is alone with Gabe.
+Gabe is at the bar of [[The Flying Otter]] at his low point, the late news on the TV above him. [[Declan]] comes in, takes the stool beside him, cuts him off and pitches a job that has to happen tonight. Declan is exactly himself the whole time: warm, calls Gabe "kid", picks up the tab. Nothing in his manner gives away the lie. His answers are just slightly too clean, which Gabe misses and a player might catch on a second watch.
 
-This page is a **format example** for Ink. Gabe's wary line and Declan's "Fair enough, listen up" come from Jordan's prologue notes. Every other line, and the choices, are placeholders.
+Gabe pulls the job out of Declan with questions, in any order. He says yes for the money, because he needs it.
 
 ## Dialogue tree
 
 ```ink
-VAR wary = 0
--> bar
+VAR asked_job = false
+VAR asked_tonight = false
+VAR asked_why_me = false
+VAR asked_who = false
+-> otter
 
-== bar ==
-Declan slides into the booth like he never left.
-DECLAN: Gabe. You look good. # vo: DEC_PRO_001
-* [Warm] GABE: Declan. Good to see you. # vo: GAB_PRO_001
-* [Wary] GABE: It's great to see you, Declan, but it's been a long time. This is a little weird. # vo: GAB_PRO_002
-  ~ wary = 1
-- Declan leans in closer.
-DECLAN: Fair enough. Listen up. # vo: DEC_PRO_002
--> pitch
+== otter ==
+The TV over the bar runs the late news. Something is glowing on the seafloor, far out in the strait. # shot: OTR_010
+Gabe sits alone at the bar with the last inch of a Gravik stout.
+Declan comes in out of the rain and takes the stool beside him.
+DECLAN: How many are you into, kid? # vo: DEC_OTR_001
+GABE: Oh, I'm just getting started. # vo: GAB_OTR_001
+Gabe drains the glass and sets it down.
+GABE: Another Gravik, Carrick. # vo: GAB_OTR_002
+DECLAN: Nope. I need him sober tonight. # vo: DEC_OTR_002
+Carrick takes the empty glass and leaves the tap alone.
+DECLAN: Buddy, I need your help. # vo: DEC_OTR_003
+GABE: You haven't needed my help in a while. # vo: GAB_OTR_003
+DECLAN: You haven't exactly been reliable lately. But regardless, I need you. # vo: DEC_OTR_004
+GABE: It's great to see you, Declan, but it's been a long time. This is a little weird. # vo: GAB_OTR_004
+DECLAN: Fair enough. I should have been around more, and I wasn't. That's on me. # vo: DEC_OTR_005
+Declan leans in. Carrick drifts down to the far end of the bar.
+DECLAN: Listen up. It has to be tonight. # vo: DEC_OTR_006
+-> questions
 
-== pitch ==
-DECLAN: Placeholder: we had a decker lined up. He went out a window an hour ago.
-* [Ask how] GABE: Placeholder: went out, or got put out?
-  DECLAN: Placeholder: Wren saw it. Ask her.
-* [Ask about the job] GABE: Placeholder: what's the job?
-- {wary: GABE: Placeholder: I'm listening. Not promising.}
-DECLAN: Placeholder: a plane leaves tonight.
+== questions ==
++ {not asked_job} [What's the job?]
+  ~ asked_job = true
+  GABE: What's the job? # vo: GAB_OTR_010
+  DECLAN: A container on the Pac docks, over in Mega Van. Prototype cyberware. Next-generation neural jacks. # vo: DEC_OTR_010
+  GABE: Oh, more of that shit, eh. # vo: GAB_OTR_011
+  DECLAN: It sits on the quay tonight and ships in the morning. You open it, you take the cases, you leave. # vo: DEC_OTR_011
++ {not asked_tonight} [Why tonight?]
+  ~ asked_tonight = true
+  GABE: Why tonight? Why the rush? # vo: GAB_OTR_020
+  DECLAN: I had a decker lined up. He died a couple of hours ago. Went out a window. # vo: DEC_OTR_020
+  GABE: Went out, or got put out? # vo: GAB_OTR_021
+  DECLAN: Fell. My shooter saw it happen. # vo: DEC_OTR_021
+  DECLAN: You weren't my first pick. But you're my number one pick for living candidates. # vo: DEC_OTR_022
++ {not asked_why_me} [Why me?]
+  ~ asked_why_me = true
+  GABE: Why me? You know people. # vo: GAB_OTR_030
+  DECLAN: I know people who can open a door. I need one who knows when to walk away from it. # vo: DEC_OTR_030
+  GABE: That used to be me. # vo: GAB_OTR_031
+  DECLAN: It still is. Sober. # vo: DEC_OTR_031
++ {not asked_who} [Who's paying?]
+  ~ asked_who = true
+  GABE: Who's paying? # vo: GAB_OTR_040
+  DECLAN: You know I can't tell you that. # vo: DEC_OTR_040
+  DECLAN: The money's real. That part I can tell you. # vo: DEC_OTR_041
+* {asked_job and asked_tonight} [Take the job] -> yes
+- -> questions
+
+== yes ==
+GABE: How much? # vo: GAB_OTR_050
+DECLAN: Enough to sort out whatever this is. # vo: DEC_OTR_050
+Declan nods at the empty glass. Gabe looks at it for a long moment.
+GABE: Fine. For the money. Nothing else. # vo: GAB_OTR_051
+DECLAN: For the money. That's all I'm asking. # vo: DEC_OTR_051
+DECLAN: Your crew's outside. The plane's waiting at the dock. # vo: DEC_OTR_052
+Declan puts a few bills on the bar.
+DECLAN: Put his tab on mine, Carrick. # vo: DEC_OTR_053
 -> END
 ```
 
+## Writer notes
+
+Sources, newest first: Jordan's Dec 5 writers session (Otter beats), Prologue Story section 1 (locked Nov 26), Declan's voice notes (Dec 5), Gravik stout as the house beer (Dec 1).
+
+- **Jordan's lines, used as he said them:** "How many are you into", "Oh, I'm just getting started", "Nope, I need him sober tonight", "Buddy, I need your help", "You haven't needed my help in a while", the reliable dig, "it's great to see you, Declan, but it's been a long time, this is a little weird", "fair enough, listen up", "it has to be tonight", the neural jacks and "oh, more of that shit, eh", the decker who died a couple of hours ago, "my shooter saw it happen", "you weren't my first pick...", "You know I can't tell you that".
+- **One change to a locked line:** "Fair enough, listen up" is split around Declan owning the long gap ("I should have been around more"), because the Dec 5 note says he owns it straight away rather than joking it off. Say if you want the line kept whole.
+- **The too-clean tells:** "You open it, you take the cases, you leave", the instant "Fell" with a witness ready, and "The money's real". Gabe lets all three go.
+- **Wren isn't named inside.** Declan only says "my shooter". Gabe works out it was Wren outside, per Dec 5.
+- **Nothing invented about the pay.** No figure, and nothing about half up front. "Enough to sort out whatever this is" points at his state instead.
+- **New lines that need your yes:** "Went out, or got put out?", the whole "Why me?" exchange, and "Put his tab on mine, Carrick". The last one is Declan's warm habit of buying the round, turned around because he has just cut Gabe off.
+- **Interactive or cutscene?** Not decided. As a cutscene, play the questions in this order: job, tonight, who's paying. "Why me?" is optional. As a tree, "Take the job" unlocks once the job and the reason for tonight have been asked.
+
+## Open questions
+
+- Gabe's Art Bible look says "healthy and sober", but this scene has him drinking at rock bottom. Is it a bad night rather than a habit?
+- The Nov 28 meeting proposed shrinking the bar scene, with Jordan writing the opening and the dialogue himself. Treat this pass as material for that, not a replacement.
+
 ## Production
 
-Status: Idea. Placeholder lines need the Lead Writer. The `# vo:` tags show how each line would map to a voice file.
+Status: Written (pass 1). Lines have VO ids DEC_OTR_### and GAB_OTR_###. Carrick has no lines. Next: Jordan's notes, then the Cinematics Lead stages it and the Audio Lead takes the line list.

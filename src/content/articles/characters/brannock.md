@@ -1,16 +1,36 @@
 ---
-title: "Brannock"
-type: "character"
-canon: "Draft"
-summary: "The dwarf villain and oathbreaker. His sabotage framed Open Source and works as a lobbying campaign for the Pac concession."
-tags: ["cast", "dwarves", "villains"]
-fields: {"people": "[[Dwarves]]", "house": "", "faction": "", "role": "Villain; the oathbreaker", "born": "", "location": "", "status": ""}
-related: ["The dragon syndicate", "Open Source", "The concession"]
-source: "World Bible, sections 5 and 6"
-source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
-relations: [{"to": "The dragon syndicate", "kind": "ally", "note": "a deal since before the old betrayal"}, {"to": "Open Source", "kind": "enemy", "note": "framed them as terrorists"}]
+title: Brannock
+type: character
+canon: Draft
+summary: The dwarf villain and oathbreaker. His sabotage framed Open Source and works as a lobbying campaign for the Pac concession.
+tags:
+  - cast
+  - dwarves
+  - villains
+fields:
+  people: "[[Dwarves]]"
+  house: ""
+  faction: ""
+  role: Villain; the oathbreaker
+  born: ""
+  location: ""
+  status: ""
+related:
+  - The dragon syndicate
+  - Open Source
+  - The concession
+source: World Bible, sections 5 and 6
+source_url: https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA
+relations:
+  - to: The dragon syndicate
+    kind: ally
+    note: a deal since before the old betrayal
+  - to: Open Source
+    kind: enemy
+    note: framed them as terrorists
+gallery: [{"src": "/images/brannock/outfit-megacorp.jpg", "caption": "Default outfit: MEGACORP soft-armour carrier, duty belt, knee pads, front and back", "kind": "sheet", "status": "Working", "date": "2026-12-10", "source": "Gemini", "source_url": "https://gemini.google.com/app/cbf93dfbed623c4a"}, {"src": "/images/brannock/beard-sheet.jpg", "caption": "Beard reference: thick grey full beard in three braids with small ties", "kind": "sheet", "status": "Working", "date": "2026-12-10", "source": "Gemini", "source_url": "https://gemini.google.com/app/cbf93dfbed623c4a"}, {"src": "/images/brannock/head-sheet.jpg", "caption": "Head sheet: three-quarter, front, profile, clean-shaven with cropped grey hair (beard is a separate groom)", "kind": "sheet", "status": "Working", "date": "2026-12-10", "source": "Gemini", "source_url": "https://gemini.google.com/app/bf8d76efe8d6cb05"}, {"src": "/images/brannock/metahuman-capture.jpg", "caption": "Brannock's MetaHuman in Unreal, A-pose review build (work in progress)", "kind": "capture", "status": "Working", "date": "2026-12-10", "source": "Unreal, LVL_MV_Prologue_Pier Cast_Review row"}]
 ---
-Dwarf magic runs on oaths, and breaking one costs a dwarf their magic. That is Brannock, the oathbreaker. He fell out of the faith. The spelling is Brannock everywhere (Dec 1).
+Dwarf magic runs on oaths, and breaking one costs a dwarf their magic. That is Brannock, the oathbreaker. He fell out of the faith.
 
 His sabotage framed [[Open Source]] as domestic terrorists so the government looks like it's failing and handing magic to the megacorp looks sensible. Because the concession is renewed in Victoria, the sabotage is a lobbying campaign.
 

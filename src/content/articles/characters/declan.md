@@ -8,7 +8,7 @@ fields: {"people": "[[Humans]]", "house": "", "faction": "", "role": "Retired fi
 related: ["Victoria harbourfront", "Gabe"]
 source: "Art Bible, section 4"
 source_url: "https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760"
-gallery: [{"src": "/images/declan/outfit-locked.jpg", "caption": "Default outfit: harbour windbreaker, front and back", "kind": "sheet", "status": "Locked", "date": "2026-12-02", "source": "Drive", "source_url": "https://drive.google.com/file/d/1MSbpCaM5yhzUNFy_1WzWrMx6QxEIZsim/view"}]
+gallery: [{"src": "/images/declan/outfit-locked.jpg", "caption": "Default outfit: harbour windbreaker, front and back", "kind": "sheet", "status": "Locked", "date": "2026-12-02", "source": "Drive", "source_url": "https://drive.google.com/file/d/1MSbpCaM5yhzUNFy_1WzWrMx6QxEIZsim/view"}, {"src": "/images/declan/metahuman-capture.jpg", "caption": "Declan's MetaHuman in Unreal, A-pose review build (work in progress: white shirt here, not his locked windbreaker)", "kind": "capture", "status": "Working", "date": "2026-12-10", "source": "Unreal, LVL_MV_Prologue_Pier Cast_Review row"}]
 ---
 Declan retired to the Victoria harbour and keeps an old boat at the pier. He is well liked and still holds a room.
 
