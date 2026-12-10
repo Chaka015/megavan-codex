@@ -9,6 +9,7 @@ fields: {"kind": "Black market syndicate", "leader": "", "base": "", "founded": 
 related: ["Orcs", "Refining machines", "Claw mark", "War of the marks", "Brannock", "Wren"]
 source: "World Bible, section 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "Open Source", "kind": "rival", "note": "the war of the marks"}]
 ---
 The dragon syndicate is the black market for refined magic, and that is its hold on the city. It controls equipment, not ore, through leaked [[Refining machines|refining machines]]. As an institution it earns its place by controlling something real.
 

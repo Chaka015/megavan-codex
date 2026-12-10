@@ -34,6 +34,10 @@ const path = Astro.url.pathname;
           {t.plural}<span class="n">{counts[k]}</span>
         </a>
       ))}
+      <p class="side-h">Views</p>
+      <a href="/timeline/" class:list={[{ on: path.startsWith('/timeline/') }]}>Timeline</a>
+      <a href="/web/" class:list={[{ on: path.startsWith('/web/') }]}>Relationship web</a>
+      <a href="/trees/" class:list={[{ on: path.startsWith('/trees/') }]}>Trees</a>
       <p class="side-h">Tools</p>
       <a href="/tags/" class:list={[{ on: path.startsWith('/tags/') }]}>Tags</a>
       <a href="/needs-work/" class:list={[{ on: path.startsWith('/needs-work/') }]}>Needs work</a>

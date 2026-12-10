@@ -8,6 +8,7 @@ fields: {"people": "[[Dwarves]]", "house": "", "faction": "", "role": "Villain; 
 related: ["The dragon syndicate", "Open Source", "The concession"]
 source: "World Bible, sections 5 and 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "The dragon syndicate", "kind": "ally", "note": "a deal since before the old betrayal"}, {"to": "Open Source", "kind": "enemy", "note": "framed them as terrorists"}]
 ---
 Dwarf magic runs on oaths, and breaking one costs a dwarf their magic. That is Brannock, the oathbreaker. He fell out of the faith. The spelling is Brannock everywhere (Dec 1).
 

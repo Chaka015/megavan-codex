@@ -8,6 +8,7 @@ fields: {"people": "", "house": "", "faction": "", "role": "Crew", "born": "", "
 related: ["Lu", "The dragon syndicate"]
 source: "World Bible, sections 5 and 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "The dragon syndicate", "kind": "enemy", "note": "the dragons know his face"}]
 ---
 Gabe is the first person [[Lu]] trusted: on their first job together Lu botched it and Gabe took the blame and a beating from the dragon boss who hired them. The dragons have known Gabe's face ever since.
 

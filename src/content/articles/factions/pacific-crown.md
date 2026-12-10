@@ -10,6 +10,7 @@ related: ["Pacific Crown tower", "Pacific Crown Residences, Block 7", "Harbour L
 source: "World Bible, section 6; Brand Bible, section 2"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 featured: true
+relations: [{"to": "The dragon syndicate", "kind": "ally", "note": "dragon-marked doses through its docks (Nov 26)"}, {"to": "Open Source", "kind": "rival"}, {"to": "Harbour Line", "kind": "owns"}, {"to": "Pacific Crown Residences, Block 7", "kind": "owns"}, {"to": "Pacific Crown tower", "kind": "owns"}]
 ---
 Pacific Crown, "the Pac" (locked Nov 16: a multi-syllable name that clips to one syllable). Dec 1: renamed from Pacifica, because Pacifica is a Cyberpunk 2077 district.
 

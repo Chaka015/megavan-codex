@@ -8,6 +8,7 @@ fields: {"date": "2094", "era": "2094", "location": "[[The Flying Otter]], [[Vic
 related: ["The Flying Otter", "Pacific Crown", "The dragon syndicate", "The hero island"]
 source: "World Bible, Changes (Nov 26, Dec 9)"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+timeline: {"order": 6, "when": "2094"}
 ---
 The prologue opens at [[The Flying Otter]]. The bar TV shows a news report on the discovery of the ore; on the prologue night the city's media cover the seafloor find but never call it magic.
 

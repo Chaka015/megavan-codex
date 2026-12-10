@@ -5,10 +5,11 @@ canon: "Draft"
 summary: "Lucien Vael (provisional): an Unnamed elf of about 110 who sells secrets to all sides and wants to vanish into Cascadia."
 aliases: ["Lucien Vael"]
 tags: ["cast", "elves"]
-fields: {"people": "[[Elves]] ([[Coven]])", "house": "None; [[The Unnamed|Unnamed]]", "faction": "", "role": "Information broker", "born": "About 110 years old in 2094", "location": "[[Mega Van]]", "status": "Alive", "height": "186 cm (Dec 3)"}
+fields: {"people": "[[Elves]] ([[Coven]])", "house": "None; [[The Unnamed|Unnamed]]", "faction": "", "role": "Information broker", "born": "About 110 years old in 2094", "location": "[[Mega Van]]", "height": "186 cm (Dec 3)"}
 related: ["Gabe", "The Unnamed", "Cascadia"]
 source: "World Bible, section 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "Gabe", "kind": "friend", "note": "the first person he trusted"}, {"to": "Coven", "kind": "member"}]
 ---
 Nov 27: Lu (Lucien Vael, provisional) is an Unnamed elf of about 110, sixty years out of the homeland after a year out at 50 spent in [[Mega Van]]. He stands 186 cm (Dec 3).
 

@@ -4,10 +4,11 @@ type: "event"
 canon: "Canon"
 summary: "For a very long time humans ran soft labour camps for orcs. The camps ended long ago, but the class structure kept the same shape."
 tags: ["history"]
-fields: {"date": "", "era": "After the fall of orc rule; ended long ago", "location": "", "participants": "[[Humans]], [[Orcs]]", "outcome": "Humans' lasting technological lead; today's class structure"}
+fields: {"date": "", "era": "Human rule", "location": "", "participants": "[[Humans]], [[Orcs]]", "outcome": "Humans' lasting technological lead; today's class structure"}
 related: ["The fall of orc rule", "Orcs", "Humans", "The doctrine of waiting"]
 source: "World Bible, section 4"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+timeline: {"order": 3, "when": "A very long time"}
 ---
 Humans ran soft labour camps for orcs for a very long time. Orcs weren't owned, but it went on for ages, and the technology built in that period gave humans a lead that kept power from ever shifting back.
 

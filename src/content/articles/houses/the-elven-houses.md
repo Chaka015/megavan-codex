@@ -9,6 +9,7 @@ fields: {"people": "[[Elves]]", "seat": "[[The elven homeland]]", "head": "Elder
 related: ["Elves", "The fallen house", "Lineage keepers", "The Laurel Gate", "Coven"]
 source: "World Bible, section 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "The Laurel Gate", "kind": "owns", "note": "through a house trust"}]
 ---
 Nov 27: a house is the family an elf is born into. A coven is the adopted family that [[The Unnamed]] form for themselves after not returning. Ironwork patterns mark each house's land.
 

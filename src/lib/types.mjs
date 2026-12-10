@@ -17,3 +17,25 @@ export const TYPES = {
 export const TYPE_KEYS = Object.keys(TYPES);
 export const CANON = ['Canon', 'Draft', 'Proposed'];
 export const fieldLabel = (k) => k.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
+
+// Relation kinds. Each has a label as read from the article that owns it, and
+// the inverse label shown on the other article.
+export const RELATIONS = {
+  member:   { label: 'Member of',        inverse: 'Members',          color: '#6fa9a4' },
+  leads:    { label: 'Leads',            inverse: 'Led by',           color: '#6fa9a4' },
+  parent:   { label: 'Parent of',        inverse: 'Child of',         color: '#d9d4cb' },
+  spouse:   { label: 'Partner of',       inverse: 'Partner of',       color: '#d9d4cb' },
+  sibling:  { label: 'Sibling of',       inverse: 'Sibling of',       color: '#d9d4cb' },
+  ally:     { label: 'Allied with',      inverse: 'Allied with',      color: '#7fae6a' },
+  rival:    { label: 'Rival of',         inverse: 'Rival of',         color: '#c46a5a' },
+  enemy:    { label: 'Enemy of',         inverse: 'Enemy of',         color: '#c46a5a' },
+  friend:   { label: 'Trusts',           inverse: 'Trusted by',       color: '#7fae6a' },
+  owes:     { label: 'In debt to',       inverse: 'Holds debt of',    color: '#d6a24a' },
+  controls: { label: 'Controls',         inverse: 'Controlled by',    color: '#d6a24a' },
+  owns:     { label: 'Owns',             inverse: 'Owned by',         color: '#d6a24a' },
+};
+export const RELATION_KINDS = Object.keys(RELATIONS);
+export const TYPE_COLORS = {
+  character: '#e0b45c', house: '#b98fd6', faction: '#c46a5a', institution: '#9a8f7a', people: '#6fa9a4', place: '#7f9fc4',
+  vehicle: '#8a9a5b', item: '#a7a39a', brand: '#d68a5c', concept: '#c9c2b4', event: '#d9d4cb', term: '#6d757c',
+};

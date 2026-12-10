@@ -8,6 +8,7 @@ fields: {"date": "Around 2092 to 2094", "era": "2094", "location": "Seafloor aro
 related: ["The glow", "The prologue night"]
 source: "World Bible, section 5"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+timeline: {"order": 5, "when": "c. 2092 to 2094"}
 ---
 Small earthquakes follow a rhythm, the seafloor is cracking around the islands, and something glows down there. Humans find it first because dwarves and orcs can't swim well. For insiders it is already a year or two old: they spotted the first cracks and have been refining for a while. The elven elders found it even earlier and kept it quiet.
 

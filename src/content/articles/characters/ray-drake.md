@@ -8,6 +8,7 @@ fields: {"people": "[[Orcs]] (rejecter)", "house": "", "faction": "", "role": "C
 related: ["Orcs", "The dragon syndicate"]
 source: "Art Bible, section 4"
 source_url: "https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760"
+relations: [{"to": "Orcs", "kind": "member", "note": "rejecter"}]
 ---
 Ray is an orc and a rejecter, so he carries no dragon-faith marks (see [[Orcs]]). He is the tallest of the cast.
 

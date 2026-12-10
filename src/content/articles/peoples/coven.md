@@ -9,6 +9,7 @@ fields: {"homeland": "Mega Van (shut out of [[The elven homeland]])", "lifespan"
 related: ["The Unnamed", "Elves", "Lu"]
 source: "World Bible, section 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "Elves", "kind": "member", "note": "a branch"}]
 ---
 ## Overview
 Dec 1: the branch is called Coven (Jordan), replacing the old wording "vampire elf". Nov 27: the vampire elf name was dropped because the word carries too much baggage and they are not vampires; the branch now blends elves with the world of witches and warlocks. Formally its members are [[The Unnamed]].

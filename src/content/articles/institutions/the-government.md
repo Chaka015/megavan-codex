@@ -8,6 +8,7 @@ fields: {"kind": "Provincial republic", "leader": "", "base": "[[Victoria Legisl
 related: ["The concession", "Refining machines", "Victoria Legislature"]
 source: "World Bible, section 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "Refining machines", "kind": "controls"}]
 ---
 The government is the thin referee: a republic on paper with elections and a legislature in [[Victoria]], like the Roman Republic keeping its forms after the power moved. Private corporations have become more powerful than governments, which explains a government that regulates magic and is partly on the take.
 

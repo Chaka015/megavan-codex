@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles, index } from '../lib/data';
+import { linkifyText } from '../lib/wiki.mjs';
+const idx = index();
+const events = (await articles()).filter((a) => a.data.type === 'event');
+const placed = events.filter((a) => a.data.timeline).sort((a, b) => a.data.timeline!.order - b.data.timeline!.order);
+const unplaced = events.filter((a) => !a.data.timeline);
+const eras: { era: string; items: typeof placed }[] = [];
+for (const e of placed) {
+  const era = String(e.data.fields.era || 'Undated');
+  if (!eras.length || eras[eras.length - 1].era !== era) eras.push({ era, items: [] });
+  eras[eras.length - 1].items.push(e);
+}
+---
+<Base title="Timeline">
+  <h1>Timeline</h1>
+  <p class="dim">History up to 2094, built from Event articles. Order comes from each event's timeline setting; most dates are still open, so the order is relative.</p>
+  <ol class="tl">
+    {eras.map((g) => (
+      <li class="tl-era">
+        <h2>{g.era}</h2>
+        <ol>
+          {g.items.map((e) => (
+            <li class="tl-item">
+              <span class="tl-when">{e.data.timeline!.when || ' '}</span>
+              <div class="tl-card">
+                <a class="wl" href={`/wiki/${e.id}/`} data-slug={e.id}>{e.data.title}</a>
+                <span class={`canon c-${e.data.canon.toLowerCase()}`}>{e.data.canon}</span>
+                {e.data.summary && <p>{e.data.summary}</p>}
+                {e.data.fields.participants && <p class="dim">Who: <span set:html={linkifyText(idx, e.data.fields.participants)} /></p>}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </li>
+    ))}
+  </ol>
+  {unplaced.length > 0 && (<>
+    <h2>Not placed yet</h2>
+    <ul>{unplaced.map((e) => <li><a class="wl" href={`/wiki/${e.id}/`} data-slug={e.id}>{e.data.title}</a></li>)}</ul>
+  </>)}
+</Base>

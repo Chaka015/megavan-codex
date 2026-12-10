@@ -8,6 +8,7 @@ fields: {"people": "", "house": "", "faction": "", "role": "", "born": "", "loca
 related: ["The dragon syndicate"]
 source: "World Bible, section 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "The dragon syndicate", "kind": "owes", "note": "a loan"}]
 ---
 The syndicate has a hold on people through debt: Wren owes it a loan.
 

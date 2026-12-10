@@ -9,6 +9,7 @@ fields: {"kind": "Media dynasties", "leader": "", "base": "", "founded": "", "al
 related: ["The Victoria Standard", "The Standard Building", "Humans"]
 source: "World Bible, sections 3 and 4"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "The Victoria Standard", "kind": "owns"}]
 ---
 The old, broadly human business class owns the media and holds it through iron-fisted family ownership. With [[Pacific Crown|the megacorp]], they are the real power behind the human republic.
 

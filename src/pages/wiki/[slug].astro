@@ -1,8 +1,8 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { articles, backlinks, missingFields, index } from '../../lib/data';
-import { TYPES, fieldLabel } from '../../lib/types.mjs';
+import { articles, backlinks, missingFields, index, relationsOf } from '../../lib/data';
+import { TYPES, fieldLabel, RELATIONS } from '../../lib/types.mjs';
 import { linkifyText } from '../../lib/wiki.mjs';
 
 export async function getStaticPaths() {
@@ -12,6 +12,9 @@ const { a } = Astro.props;
 const { Content } = await render(a);
 const idx = index();
 const back = await backlinks(a.id);
+const rels = await relationsOf(a);
+const relGroups = new Map<string, typeof rels>();
+for (const r of rels) { const label = r.inverse ? RELATIONS[r.kind].inverse : RELATIONS[r.kind].label; relGroups.set(label, [...(relGroups.get(label) || []), r]); }
 const missing = missingFields(a);
 const t = TYPES[a.data.type];
 const fieldOrder = [...t.fields, ...Object.keys(a.data.fields).filter((k) => !t.fields.includes(k))];
@@ -44,6 +47,17 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
       )}
     </aside>
     <div class="body"><Content /></div>
+    {relGroups.size > 0 && (
+      <section class="rel" data-pagefind-ignore>
+        <h2>Relations</h2>
+        <dl class="rels">
+          {[...relGroups].map(([label, list]) => (<>
+            <dt>{label}</dt>
+            <dd>{list.map((r, i) => <>{i > 0 && ', '}<a class="wl" href={`/wiki/${r.other.id}/`} data-slug={r.other.id}>{r.other.data.title}</a>{r.note && <span class="dim"> ({r.note})</span>}</>)}</dd>
+          </>))}
+        </dl>
+      </section>
+    )}
     {a.data.related.length > 0 && (
       <section class="rel" data-pagefind-ignore>
         <h2>Related</h2>

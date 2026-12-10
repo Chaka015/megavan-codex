@@ -1,7 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { TYPE_KEYS, CANON } from './lib/types.mjs';
+import { TYPE_KEYS, CANON, RELATION_KINDS } from './lib/types.mjs';
 
 const articles = defineCollection({
   // Id = file name, so /wiki/<file-name>/ stays stable if a file changes folder.
@@ -24,6 +24,14 @@ const articles = defineCollection({
     source: z.string().optional(),
     source_url: z.string().url().optional(),
     featured: z.boolean().default(false),
+    // Typed links that power the relationship web and trees.
+    relations: z.array(z.object({
+      to: z.string(),
+      kind: z.enum(RELATION_KINDS as [string, ...string[]]),
+      note: z.string().optional(),
+    })).default([]),
+    // Timeline placement for events: order sorts, when is the label shown.
+    timeline: z.object({ order: z.number(), when: z.string().default('') }).optional(),
   }),
 });
 

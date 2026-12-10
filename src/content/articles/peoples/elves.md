@@ -9,6 +9,7 @@ related: ["The elven homeland", "The Unnamed", "Coven", "Lineage keepers", "The 
 source: "World Bible, sections 3, 4 and 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 featured: true
+relations: [{"to": "Pacific Crown", "kind": "controls", "note": "secretly, through human fronts (working)"}]
 ---
 ## Overview
 Elves come from Vancouver Island, whose mountain spine and old-growth rainforest are a natural border and which sits near the glow pockets. Elves kept the peace inside strong borders. They are put off by orc brutishness but empathize with orcs, despise [[Humans]] as crude, crass conquerors, and came to see [[Dwarves]] as better because they didn't enslave other races to the same degree.

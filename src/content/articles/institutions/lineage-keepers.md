@@ -8,6 +8,7 @@ fields: {"kind": "Keepers of testimony", "leader": "", "base": "The seat in [[Th
 related: ["The doctrine of waiting", "The elven houses", "The fallen house"]
 source: "World Bible, sections 7 and 9"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "The elven houses", "kind": "member"}]
 ---
 The lineage keepers carry the memory of every slight so the patience never fades (see [[The doctrine of waiting]]). They sit at the one seat in [[The elven homeland]].
 

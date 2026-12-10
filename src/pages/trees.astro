@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles, relationsOf, type Article } from '../lib/data';
+import { TYPES } from '../lib/types.mjs';
+const all = await articles();
+const groups = all.filter((a) => ['house', 'faction', 'institution', 'people'].includes(a.data.type));
+const rows = [];
+for (const g of groups) {
+  const rels = await relationsOf(g);
+  const members = rels.filter((r) => r.kind === 'member' && r.inverse).map((r) => r.other);
+  const leaders = rels.filter((r) => r.kind === 'leads' && r.inverse).map((r) => r.other);
+  if (members.length || leaders.length) rows.push({ g, members, leaders });
+}
+// Family trees: parent relations, rooted at people with no parent.
+const parentOf = new Map<string, Article[]>();
+const hasParent = new Set<string>();
+for (const a of all) for (const r of await relationsOf(a)) {
+  if (r.kind === 'parent' && !r.inverse) { parentOf.set(a.id, [...(parentOf.get(a.id) || []), r.other]); hasParent.add(r.other.id); }
+}
+const roots = [...parentOf.keys()].filter((id) => !hasParent.has(id)).map((id) => all.find((a) => a.id === id)!);
+function tree(a: Article, depth = 0): string {
+  const kids = parentOf.get(a.id) || [];
+  const link = `<a class="wl" href="/wiki/${a.id}/" data-slug="${a.id}">${a.data.title.replace(/</g, '&lt;')}</a>`;
+  return `<li>${link}${kids.length && depth < 12 ? `<ul>${kids.map((k) => tree(k, depth + 1)).join('')}</ul>` : ''}</li>`;
+}
+---
+<Base title="Trees">
+  <h1>Family and membership trees</h1>
+  <p class="dim">Built from the relations on each article: "parent" for family lines, "member" and "leads" for houses, clans and factions.</p>
+  <h2>Family lines</h2>
+  {roots.length ? <ul class="ftree" set:html={roots.map((r) => tree(r)).join('')} /> :
+    <p class="dim">No parent and child relations are written yet. Add one to a character, like <code>{'relations: [{"to": "Child Name", "kind": "parent"}]'}</code>, and the tree draws itself. The elven houses' lineages are still open in the World Bible.</p>}
+  <h2>Houses, clans and factions</h2>
+  <div class="cards">
+    {rows.map(({ g, members, leaders }) => (
+      <div class="tree-card">
+        <a class="wl" href={`/wiki/${g.id}/`} data-slug={g.id}>{g.data.title}</a> <span class="dim">{TYPES[g.data.type].label}</span>
+        {leaders.length > 0 && <p class="dim">Led by {leaders.map((l, i) => <>{i > 0 && ', '}<a href={`/wiki/${l.id}/`}>{l.data.title}</a></>)}</p>}
+        <ul>{members.map((m) => <li><a class="wl" href={`/wiki/${m.id}/`} data-slug={m.id}>{m.data.title}</a></li>)}</ul>
+      </div>
+    ))}
+  </div>
+</Base>

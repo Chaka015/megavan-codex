@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import { TYPES, TYPE_COLORS, RELATIONS } from '../lib/types.mjs';
+---
+<Base title="Relationship web">
+  <h1>Relationship web</h1>
+  <p class="dim">Every article and how they connect. Drag to move, scroll to zoom, click a dot to open it. Coloured lines are typed relations; faint lines are plain links.</p>
+  <div class="webctl">
+    <label><input type="radio" name="mode" value="all" checked /> All links</label>
+    <label><input type="radio" name="mode" value="rel" /> Relations only</label>
+    <input id="webq" type="search" placeholder="Highlight an article" />
+  </div>
+  <div class="weblegend">
+    {Object.entries(TYPES).map(([k, t]) => <span><i style={`background:${TYPE_COLORS[k]}`}></i>{t.label}</span>)}
+  </div>
+  <div class="weblegend">
+    {Object.entries(RELATIONS).map(([k, r]) => <span><b style={`background:${r.color}`}></b>{r.label}</span>)}
+  </div>
+  <div id="web" class="webbox" data-colors={JSON.stringify(TYPE_COLORS)} data-rel={JSON.stringify(Object.fromEntries(Object.entries(RELATIONS).map(([k, r]) => [k, r.color])))}></div>
+  <script>
+    import { forceSimulation, forceLink, forceManyBody, forceCenter, forceCollide } from 'd3-force';
+    const box = document.getElementById('web')!;
+    const colors = JSON.parse(box.dataset.colors!);
+    const relColors = JSON.parse(box.dataset.rel!);
+    const NS = 'http://www.w3.org/2000/svg';
+    const W = box.clientWidth, H = Math.max(560, innerHeight - 260);
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('width', '100%'); svg.setAttribute('height', String(H));
+    box.appendChild(svg);
+    const root = document.createElementNS(NS, 'g'); svg.appendChild(root);
+    let view = { x: 0, y: 0, k: 1 };
+    const apply = () => root.setAttribute('transform', `translate(${view.x},${view.y}) scale(${view.k})`);
+    svg.addEventListener('wheel', (e) => { e.preventDefault(); const f = e.deltaY < 0 ? 1.1 : 0.9; const r = svg.getBoundingClientRect(); const mx = (e.clientX - r.left) * W / r.width, my = (e.clientY - r.top) * H / r.height; view.x = mx - (mx - view.x) * f; view.y = my - (my - view.y) * f; view.k *= f; apply(); }, { passive: false });
+    let pan: { x: number; y: number } | null = null;
+    svg.addEventListener('pointerdown', (e) => { if (e.target === svg) pan = { x: e.clientX - view.x, y: e.clientY - view.y }; });
+    addEventListener('pointermove', (e) => { if (pan) { view.x = e.clientX - pan.x; view.y = e.clientY - pan.y; apply(); } });
+    addEventListener('pointerup', () => (pan = null));
+
+    const data = await (await fetch('/graph.json')).json();
+    let sim: any = null;
+    function draw(mode: string) {
+      sim?.stop(); root.replaceChildren();
+      const links = data.links.filter((l: any) => mode === 'all' || l.k !== 'link').map((l: any) => ({ ...l, source: l.s, target: l.d }));
+      const used = new Set(links.flatMap((l: any) => [l.s, l.d]));
+      const nodes = data.nodes.filter((n: any) => mode === 'all' || used.has(n.id)).map((n: any) => ({ ...n }));
+      const deg: Record<string, number> = {};
+      links.forEach((l: any) => { deg[l.s] = (deg[l.s] || 0) + 1; deg[l.d] = (deg[l.d] || 0) + 1; });
+      const lineEls = links.map((l: any) => { const e = document.createElementNS(NS, 'line'); e.setAttribute('stroke', l.k === 'link' ? '#3a444e' : relColors[l.k]); e.setAttribute('stroke-width', l.k === 'link' ? '0.8' : '1.8'); e.setAttribute('opacity', l.k === 'link' ? '0.6' : '0.9'); root.appendChild(e); return e; });
+      const nodeEls = nodes.map((n: any) => {
+        const g = document.createElementNS(NS, 'g'); g.style.cursor = 'pointer';
+        const c = document.createElementNS(NS, 'circle'); const r = 4 + Math.sqrt(deg[n.id] || 0) * 2; c.setAttribute('r', String(r)); c.setAttribute('fill', colors[n.k]); c.setAttribute('stroke', '#0d1013'); c.setAttribute('stroke-width', '1.5');
+        const t = document.createElementNS(NS, 'text'); t.textContent = n.t; t.setAttribute('x', String(r + 3)); t.setAttribute('y', '4'); t.setAttribute('class', 'wlab');
+        g.append(c, t); root.appendChild(g);
+        g.addEventListener('click', () => (location.href = `/wiki/${n.id}/`));
+        g.addEventListener('pointerenter', () => focus(n.id)); g.addEventListener('pointerleave', () => focus(null));
+        let drag = false;
+        g.addEventListener('pointerdown', (e) => { e.stopPropagation(); drag = true; sim.alphaTarget(0.2).restart(); g.setPointerCapture(e.pointerId); });
+        g.addEventListener('pointermove', (e) => { if (!drag) return; const r = svg.getBoundingClientRect(); n.fx = ((e.clientX - r.left) * W / r.width - view.x) / view.k; n.fy = ((e.clientY - r.top) * H / r.height - view.y) / view.k; });
+        g.addEventListener('pointerup', () => { drag = false; sim.alphaTarget(0); n.fx = null; n.fy = null; });
+        return g;
+      });
+      function focus(id: string | null) {
+        const near = new Set([id]); links.forEach((l: any) => { if (l.source.id === id) near.add(l.target.id); if (l.target.id === id) near.add(l.source.id); });
+        nodeEls.forEach((g, i) => (g.style.opacity = !id || near.has(nodes[i].id) ? '1' : '0.15'));
+        lineEls.forEach((e, i) => (e.style.opacity = !id || links[i].source.id === id || links[i].target.id === id ? '' : '0.05'));
+      }
+      (document.getElementById('webq') as HTMLInputElement).oninput = (e) => { const q = (e.target as HTMLInputElement).value.trim().toLowerCase(); const hit = q ? nodes.find((n: any) => n.t.toLowerCase().includes(q)) : null; focus(hit ? hit.id : null); };
+      sim = forceSimulation(nodes).force('link', forceLink(links).id((d: any) => d.id).distance((l: any) => (l.k === "link" ? 90 : 70)))
+        .force('charge', forceManyBody().strength(-320)).force('center', forceCenter(W / 2, H / 2)).force('collide', forceCollide(14))
+        .on('tick', () => {
+          links.forEach((l: any, i: number) => { const e = lineEls[i]; e.setAttribute('x1', l.source.x); e.setAttribute('y1', l.source.y); e.setAttribute('x2', l.target.x); e.setAttribute('y2', l.target.y); });
+          nodes.forEach((n: any, i: number) => nodeEls[i].setAttribute('transform', `translate(${n.x},${n.y})`));
+        });
+    }
+    document.querySelectorAll<HTMLInputElement>('input[name=mode]').forEach((r) => r.addEventListener('change', () => draw(r.value)));
+    draw('all');
+  </script>
+</Base>

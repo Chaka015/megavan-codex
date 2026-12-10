@@ -8,6 +8,7 @@ fields: {"people": "", "house": "[[Gravik]]", "faction": "", "role": "Cyber and 
 related: ["Cyber", "Magic", "Gravik"]
 source: "World Bible, section 5"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+relations: [{"to": "Gravik", "kind": "member"}]
 ---
 Cyber and magic interfere with each other messily, and the interference is a skill that varies by person, so some can train to handle both: rare and valuable, which is what the hybrid Odda Gravik is. Who teaches that skill is open.
 
