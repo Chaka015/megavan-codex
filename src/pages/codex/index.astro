@@ -20,7 +20,7 @@ const canon = all.filter((a) => a.data.canon === 'Canon').length;
     </section>
   )}
   <section>
-    <h2>Browse</h2>
+    <h2>Browse <a class="btn-new" href="/new/">+ New article</a></h2>
     <ul class="types">{Object.entries(TYPES).map(([k, t]) => <li><a href={`/types/${k}/`}>{t.plural}</a><span class="n">{all.filter((a) => a.data.type === k).length}</span></li>)}</ul>
   </section>
 </Base>

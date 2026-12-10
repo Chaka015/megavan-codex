@@ -345,3 +345,9 @@ body.ed-open { overflow: hidden; }
 .cm-form .primary, .cm-load { align-self: flex-start; background: var(--panel-2); color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: .35rem .9rem; font: inherit; cursor: pointer; }
 .cm-form .primary { background: var(--amber); color: #111; border: 0; font-weight: 600; }
 .cm-form[hidden] { display: none; }
+.typebar { display: flex; align-items: center; gap: 1rem; }
+.btn-new { display: inline-block; font-size: .85rem; font-weight: 600; padding: .3rem .8rem; border-radius: 4px; background: var(--amber); color: #111 !important; text-decoration: none; }
+h2 .btn-new { margin-left: .8rem; vertical-align: middle; }
+.cards li { position: relative; }
+.cardedit { position: absolute; top: .6rem; right: .7rem; font-size: .75rem; padding: .1rem .5rem; border: 1px solid var(--amber-dim); border-radius: 3px; color: var(--amber); text-decoration: none; }
+.cardedit:hover { background: var(--amber); color: #111; }

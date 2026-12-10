@@ -11,12 +11,13 @@ const list = (await articles()).filter((a) => a.data.type === type);
 ---
 <Base title={t.plural}>
   <h1>{t.plural}</h1>
-  <p class="dim">{list.length} {list.length === 1 ? 'article' : 'articles'}</p>
+  <p class="typebar"><span class="dim">{list.length} {list.length === 1 ? 'article' : 'articles'}</span> <a class="btn-new" href={`/new/?type=${type}`}>+ New {t.label.toLowerCase()}</a></p>
   {list.length === 0 ? <p class="dim">Nothing here yet.</p> : (
     <ul class="cards">
       {list.map((a) => (
         <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a>
           <span class={`canon c-${a.data.canon.toLowerCase()}`}>{a.data.canon}</span>
+          <a class="cardedit" href={`/wiki/${a.id}/#edit`} title={`Edit ${a.data.title}`}>Edit</a>
           {a.data.summary && <p>{a.data.summary}</p>}</li>
       ))}
     </ul>

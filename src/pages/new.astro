@@ -23,6 +23,7 @@ const FOLDERS: Record<string, string> = { character: 'characters', house: 'house
     const folders = JSON.parse(f.dataset.folders!); const fields = JSON.parse(f.dataset.fields!);
     const slugify = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     const show = () => ((f.querySelector('.slug') as HTMLElement).textContent = `/wiki/${slugify((f.title as any).value || '…')}/`);
+    const qt = new URLSearchParams(location.search).get('type'); if (qt && folders[qt]) (f.querySelector('[name=type]') as HTMLSelectElement).value = qt;
     f.addEventListener('input', show);
     f.addEventListener('submit', async (e) => {
       e.preventDefault();
