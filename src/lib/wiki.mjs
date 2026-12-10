@@ -34,8 +34,10 @@ export function resolve(index, name) {
   return index.get(norm(name)) || null;
 }
 
+// Editors sometimes escape brackets (\[\[Name\]\]); treat those as plain links.
+export const unescapeLinks = (text) => String(text || '').replace(/\\([\[\]|])/g, '$1');
 export function linksIn(text) {
-  return [...String(text || '').matchAll(LINK_RE)].map((m) => m[1].trim());
+  return [...unescapeLinks(text).matchAll(LINK_RE)].map((m) => m[1].trim());
 }
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

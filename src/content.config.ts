@@ -3,6 +3,9 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { TYPE_KEYS, CANON, RELATION_KINDS } from './lib/types.mjs';
 
+// The /admin editor can write "" or null for fields left empty; treat those as not set.
+const blank = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v), t);
+
 const articles = defineCollection({
   // Id = file name, so /wiki/<file-name>/ stays stable if a file changes folder.
   loader: glob({
@@ -13,27 +16,28 @@ const articles = defineCollection({
   schema: z.object({
     title: z.string(),
     type: z.enum(TYPE_KEYS as [string, ...string[]]),
-    canon: z.enum(CANON as [string, ...string[]]).default('Draft'),
-    summary: z.string().default(''),
-    aliases: z.array(z.string()).default([]),
-    tags: z.array(z.string()).default([]),
-    fields: z.record(z.string(), z.union([z.string(), z.number()])).default({}),
-    related: z.array(z.string()).default([]),
-    image: z.string().optional(),
-    visibility: z.enum(['team', 'public', 'draft']).default('team'),
-    source: z.string().optional(),
-    source_url: z.string().url().optional(),
-    featured: z.boolean().default(false),
+    canon: blank(z.enum(CANON as [string, ...string[]]).default('Draft')),
+    summary: blank(z.string().default('')),
+    aliases: blank(z.array(z.string()).default([])),
+    tags: blank(z.array(z.string()).default([])),
+    fields: z.preprocess((v) => (v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([, x]) => x !== null && x !== undefined)) : v ?? undefined),
+      z.record(z.string(), z.union([z.string(), z.number()])).default({})),
+    related: blank(z.array(z.string()).default([])),
+    image: blank(z.string().optional()),
+    visibility: blank(z.enum(['team', 'public', 'draft']).default('team')),
+    source: blank(z.string().optional()),
+    source_url: blank(z.string().url().optional()),
+    featured: blank(z.boolean().default(false)),
     // Typed links that power the relationship web and trees.
-    relations: z.array(z.object({
+    relations: blank(z.array(z.object({
       to: z.string(),
       kind: z.enum(RELATION_KINDS as [string, ...string[]]),
-      note: z.string().optional(),
-    })).default([]),
+      note: blank(z.string().optional()),
+    })).default([])),
     // Timeline placement for events: order sorts, when is the label shown.
-    timeline: z.object({ order: z.number(), when: z.string().default('') }).optional(),
+    timeline: blank(z.object({ order: z.number(), when: z.string().default('') }).optional()),
     // Pin on a map: map id from src/lib/maps.mjs, x and y in percent of the image.
-    map: z.object({ id: z.string().default('region'), x: z.number(), y: z.number(), side: z.enum(['right', 'left', 'top', 'bottom']).default('right') }).optional(),
+    map: blank(z.object({ id: z.string().default('region'), x: z.number(), y: z.number(), side: z.enum(['right', 'left', 'top', 'bottom']).default('right') }).optional()),
   }),
 });
 
