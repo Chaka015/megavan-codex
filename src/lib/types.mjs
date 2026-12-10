@@ -39,3 +39,8 @@ export const TYPE_COLORS = {
   character: '#e0b45c', house: '#b98fd6', faction: '#c46a5a', institution: '#9a8f7a', people: '#6fa9a4', place: '#7f9fc4',
   vehicle: '#8a9a5b', item: '#a7a39a', brand: '#d68a5c', concept: '#c9c2b4', event: '#d9d4cb', term: '#6d757c',
 };
+
+// Reference pictures (gallery). Kind says what the picture is; status says how far it got.
+export const GALLERY_KINDS = ['logo', 'sign', 'concept', 'sheet', 'model', 'capture', 'map', 'reference'];
+export const GALLERY_KIND_LABELS = { logo: 'Logo', sign: 'Sign & screen', concept: 'Concept art', sheet: 'Design sheet', model: 'Grey model', capture: 'In-game capture', map: 'Map', reference: 'Reference' };
+export const GALLERY_STATUS = ['Locked', 'Approved', 'Working', 'Exploration', 'Superseded'];

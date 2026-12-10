@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import Gallery from '../components/Gallery.astro';
+import { articles } from '../lib/data';
+import { GALLERY_KINDS, GALLERY_KIND_LABELS, GALLERY_STATUS } from '../lib/types.mjs';
+
+const all = await articles();
+const items = all.flatMap((a) => a.data.gallery.map((g) => ({ ...g, article: { id: a.id, title: a.data.title } })));
+const order = Object.fromEntries(GALLERY_STATUS.map((s, i) => [s, i]));
+items.sort((x, y) => order[x.status] - order[y.status] || (y.date || '').localeCompare(x.date || '') || x.article.title.localeCompare(y.article.title));
+const count = (k: string) => items.filter((g) => g.kind === k).length;
+---
+<Base title="Gallery">
+  <h1>Gallery</h1>
+  <p class="dim">Every reference picture in the Codex: {items.length} so far. Each one belongs to an article, so add new pictures on the article (Edit, or the Pictures list in the editor). Locked pictures show first.</p>
+  <div class="galctl">
+    <input id="gq" type="search" placeholder="Filter by caption or article" />
+    <select id="gkind"><option value="">All kinds</option>{GALLERY_KINDS.filter(count).map((k) => <option value={k}>{GALLERY_KIND_LABELS[k]} ({count(k)})</option>)}</select>
+    <select id="gstat"><option value="">Any status</option>{GALLERY_STATUS.map((s) => <option value={s}>{s}</option>)}</select>
+    <span id="gn" class="dim"></span>
+  </div>
+  <Gallery items={items} showArticle />
+  <script is:inline>
+    (() => {
+      const q = document.getElementById('gq'), k = document.getElementById('gkind'), s = document.getElementById('gstat'), n = document.getElementById('gn');
+      const p = new URLSearchParams(location.search); if (p.get('kind')) k.value = p.get('kind'); if (p.get('status')) s.value = p.get('status');
+      const run = () => {
+        let c = 0;
+        document.querySelectorAll('.gallery li').forEach((li) => {
+          const ok = (!q.value || li.dataset.text.includes(q.value.toLowerCase())) && (!k.value || li.dataset.kind === k.value) && (!s.value || li.dataset.status === s.value);
+          li.style.display = ok ? '' : 'none'; if (ok) c++;
+        });
+        n.textContent = `${c} shown`;
+      };
+      [q, k, s].forEach((e) => e.addEventListener('input', run)); run();
+    })();
+  </script>
+</Base>

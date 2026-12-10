@@ -10,6 +10,7 @@ related: ["Magic", "Refining machines", "Lightning fusion", "Dosing", "The disco
 source: "World Bible, section 5"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 featured: true
+gallery: [{"src": "/images/the-glow/shallow-pocket.jpg", "caption": "Scavengers harvesting glowing cracks in a shallow cove", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}, {"src": "/images/the-glow/first-sighting-deep.jpg", "caption": "The glow far below a fishing boat (first sighting)", "kind": "concept", "status": "Approved", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}]
 ---
 The glow is why the story happens here. Small earthquakes follow a rhythm, the seafloor is cracking around the islands, and something glows down there, visible only from below. It causes hallucinations in human sailors and boats that go near it. Humans find it first because dwarves and orcs can't swim well and rarely go on the water.
 

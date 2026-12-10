@@ -168,3 +168,28 @@ ul.plain { list-style: none; padding: 0; } ul.plain li { margin: .25rem 0; }
 .pin.side-bottom { flex-direction: column; gap: .15rem; transform: translate(-50%, -8px) scale(calc(1 / var(--k))); transform-origin: 50% 8px; }
 .editlink { font-size: .8rem; font-weight: 400; vertical-align: middle; margin-left: .6rem; padding: .1rem .5rem; border: 1px solid #2a333b; border-radius: 4px; color: var(--amber); text-decoration: none; }
 .editlink:hover { border-color: var(--amber); }
+
+/* Gallery */
+.gallery { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.gallery li { background: var(--panel); border: 1px solid #2a333b; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+.gallery li.g-superseded { opacity: .6; }
+.gallery a.lb { display: block; aspect-ratio: 16/10; background: #090c0f; }
+.gallery img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.gcap { padding: .5rem .6rem .6rem; font-size: .82rem; }
+.gcap p { margin: .3rem 0; color: var(--text); line-height: 1.35; }
+.gstat { font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; padding: .05rem .35rem; border-radius: 3px; border: 1px solid #3a444d; color: #b9b3a9; margin-right: .4rem; }
+.gstat.s-locked, .gstat.s-approved { border-color: var(--teal); color: var(--teal); }
+.gstat.s-working { border-color: var(--amber); color: var(--amber); }
+.gkind { color: #8d877e; font-size: .75rem; }
+.galctl { display: flex; gap: .8rem; flex-wrap: wrap; align-items: center; margin: .8rem 0; }
+.galctl input, .galctl select { background: var(--panel); color: var(--text); border: 1px solid #2a333b; padding: .35rem .5rem; border-radius: 4px; }
+.pics { margin-top: 2rem; }
+.lbox { position: fixed; inset: 0; z-index: 50; background: rgba(5,7,9,.94); display: flex; align-items: center; justify-content: center; }
+.lbox[hidden] { display: none; }
+.lbox figure { margin: 0; max-width: 92vw; max-height: 92vh; display: flex; flex-direction: column; align-items: center; }
+.lbox img { max-width: 92vw; max-height: 82vh; object-fit: contain; }
+.lbox figcaption { color: #b9b3a9; font-size: .9rem; padding: .6rem; text-align: center; max-width: 900px; }
+.lbox figcaption b { color: var(--text); }
+.lbox button { position: absolute; background: none; border: 0; color: var(--text); font-size: 2.6rem; cursor: pointer; padding: .5rem 1rem; opacity: .7; }
+.lbox button:hover { opacity: 1; color: var(--amber); }
+.lb-x { top: .5rem; right: .8rem; } .lb-p { left: .5rem; top: 50%; transform: translateY(-50%); } .lb-n { right: .5rem; top: 50%; transform: translateY(-50%); }

@@ -9,6 +9,7 @@ related: ["The dragon syndicate"]
 source: "World Bible, section 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "The dragon syndicate", "kind": "owes", "note": "a loan"}]
+gallery: [{"src": "/images/wren/outfit-working.jpg", "caption": "Outfit, working: biker jacket", "kind": "sheet", "status": "Working", "date": "2026-12-01", "source": "Drive", "source_url": "https://drive.google.com/file/d/1Ic4Q-AWwz03YDHu9FP53rFWeS0sDSn8c/view"}]
 ---
 The syndicate has a hold on people through debt: Wren owes it a loan.
 

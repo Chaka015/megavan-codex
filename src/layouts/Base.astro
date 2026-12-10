@@ -35,6 +35,7 @@ const path = Astro.url.pathname;
         </a>
       ))}
       <p class="side-h">Views</p>
+      <a href="/gallery/" class:list={[{ on: path.startsWith('/gallery/') }]}>Gallery</a>
       <a href="/map/" class:list={[{ on: path.startsWith('/map/') }]}>Map</a>
       <a href="/timeline/" class:list={[{ on: path.startsWith('/timeline/') }]}>Timeline</a>
       <a href="/web/" class:list={[{ on: path.startsWith('/web/') }]}>Relationship web</a>
@@ -48,5 +49,6 @@ const path = Astro.url.pathname;
   </div>
   <div id="hovercard" class="hovercard" hidden></div>
   <script is:inline src="/hover.js" defer></script>
+  <script is:inline src="/lightbox.js" defer></script>
 </body>
 </html>

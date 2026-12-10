@@ -1,7 +1,7 @@
 // Writes public/admin/config.yml for the /admin editor (Sveltia CMS) from src/lib/types.mjs,
 // so the editor's forms always match the Codex's article types. Runs before every build.
 import { writeFileSync } from 'node:fs';
-import { TYPES, CANON, RELATIONS, fieldLabel } from '../src/lib/types.mjs';
+import { TYPES, CANON, RELATIONS, fieldLabel, GALLERY_KINDS, GALLERY_KIND_LABELS, GALLERY_STATUS } from '../src/lib/types.mjs';
 
 const FOLDERS = { character: 'characters', house: 'houses', faction: 'factions', institution: 'institutions', people: 'peoples', place: 'places', vehicle: 'vehicles', item: 'items', brand: 'brands', concept: 'concepts', event: 'events', term: 'glossary' };
 const EXTRA = { character: ['height'] }; // keys already used in seeds beyond the type's list
@@ -35,7 +35,17 @@ const common = (type) => [
       { name: 'y', label: 'y (%)', widget: 'number', value_type: 'float', min: 0, max: 100 },
       { name: 'side', label: 'Label side', widget: 'select', options: ['right', 'left', 'top', 'bottom'], default: 'right', ...opt },
     ] },
-  { name: 'image', label: 'Image', widget: 'image', ...opt },
+  { name: 'image', label: 'Main image (optional)', widget: 'image', ...opt, hint: 'Leave empty to use the first Locked picture below.' },
+  { name: 'gallery', label: 'Pictures', widget: 'list', ...opt, summary: '{{fields.status}} · {{fields.caption}}', hint: 'Reference pictures for this article. They also show on the Gallery page.',
+    fields: [
+      { name: 'src', label: 'Picture', widget: 'image' },
+      { name: 'caption', label: 'Caption', widget: 'string', ...opt },
+      { name: 'kind', label: 'Kind', widget: 'select', options: GALLERY_KINDS.map((k) => ({ label: GALLERY_KIND_LABELS[k], value: k })), default: 'concept' },
+      { name: 'status', label: 'Status', widget: 'select', options: GALLERY_STATUS, default: 'Working' },
+      { name: 'date', label: 'Date', widget: 'string', ...opt, hint: 'e.g. 2026-12-09' },
+      { name: 'source', label: 'Source', widget: 'string', ...opt },
+      { name: 'source_url', label: 'Source link', widget: 'string', ...opt },
+    ] },
   { name: 'featured', label: 'Show on the home page', widget: 'boolean', default: false, ...opt },
   { name: 'source', label: 'Source', widget: 'string', ...opt, hint: 'Where this comes from, e.g. World Bible, section 2.' },
   { name: 'source_url', label: 'Source link', widget: 'string', ...opt },
@@ -47,8 +57,8 @@ const config = {
   backend: { name: 'github', repo: 'Chaka015/megavan-codex', branch: 'main', commit_messages: { create: 'Codex: add {{slug}}', update: 'Codex: edit {{slug}}', delete: 'Codex: delete {{slug}}', uploadMedia: 'Codex: upload {{path}}', deleteMedia: 'Codex: delete {{path}}' } },
   site_url: 'https://megavan-codex.pages.dev',
   display_url: 'https://megavan-codex.pages.dev',
-  media_folder: 'public/images',
-  public_folder: '/images',
+  media_folder: 'public/images/uploads',
+  public_folder: '/images/uploads',
   output: { omit_empty_optional_fields: true },
   collections: Object.entries(TYPES).map(([type, t]) => ({
     name: FOLDERS[type],

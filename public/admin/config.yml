@@ -15,8 +15,8 @@
   },
   "site_url": "https://megavan-codex.pages.dev",
   "display_url": "https://megavan-codex.pages.dev",
-  "media_folder": "public/images",
-  "public_folder": "/images",
+  "media_folder": "public/images/uploads",
+  "public_folder": "/images/uploads",
   "output": {
     "omit_empty_optional_fields": true
   },
@@ -269,9 +269,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -532,9 +626,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -801,9 +989,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -1058,9 +1340,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -1315,9 +1691,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -1572,9 +2042,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -1823,9 +2387,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -2074,9 +2732,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -2319,9 +3071,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -2558,9 +3404,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -2841,9 +3781,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",
@@ -3080,9 +4114,103 @@
         },
         {
           "name": "image",
-          "label": "Image",
+          "label": "Main image (optional)",
           "widget": "image",
-          "required": false
+          "required": false,
+          "hint": "Leave empty to use the first Locked picture below."
+        },
+        {
+          "name": "gallery",
+          "label": "Pictures",
+          "widget": "list",
+          "required": false,
+          "summary": "{{fields.status}} · {{fields.caption}}",
+          "hint": "Reference pictures for this article. They also show on the Gallery page.",
+          "fields": [
+            {
+              "name": "src",
+              "label": "Picture",
+              "widget": "image"
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "Logo",
+                  "value": "logo"
+                },
+                {
+                  "label": "Sign & screen",
+                  "value": "sign"
+                },
+                {
+                  "label": "Concept art",
+                  "value": "concept"
+                },
+                {
+                  "label": "Design sheet",
+                  "value": "sheet"
+                },
+                {
+                  "label": "Grey model",
+                  "value": "model"
+                },
+                {
+                  "label": "In-game capture",
+                  "value": "capture"
+                },
+                {
+                  "label": "Map",
+                  "value": "map"
+                },
+                {
+                  "label": "Reference",
+                  "value": "reference"
+                }
+              ],
+              "default": "concept"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "widget": "select",
+              "options": [
+                "Locked",
+                "Approved",
+                "Working",
+                "Exploration",
+                "Superseded"
+              ],
+              "default": "Working"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "widget": "string",
+              "required": false,
+              "hint": "e.g. 2026-12-09"
+            },
+            {
+              "name": "source",
+              "label": "Source",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "source_url",
+              "label": "Source link",
+              "widget": "string",
+              "required": false
+            }
+          ]
         },
         {
           "name": "featured",

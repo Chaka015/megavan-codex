@@ -9,5 +9,6 @@ fields: {"kind": "Tower cluster with sky-bridge", "district": "Fairfield", "pare
 related: ["Harbour Line", "Lumarite", "Gravik", "Arbour Air"]
 source: "Brand Bible, Changes (Dec 9)"
 source_url: "https://docs.google.com/document/d/1QHlHCjRbOSCH54vRCj-wzq21ikvVQHDcZM2PEQgsA1A"
+gallery: [{"src": "/images/the-fairfield/screen-pair.jpg", "caption": "The screen pair below the bridge, mirrored on both inner towers", "kind": "concept", "status": "Approved", "date": "2026-12-09", "source": "Project files: skyline-plan/centrepieces/skybridge-r2/"}, {"src": "/images/the-fairfield/round-1.jpg", "caption": "Round 1 options A to D", "kind": "concept", "status": "Exploration", "date": "2026-12-09", "source": "Project files: skyline-plan/centrepieces/skybridge/"}]
 ---
 The sky-bridge cluster is The Fairfield, with the Glass Walk bridge. It carries one of Victoria's three big screens, showing [[Lumarite]], [[Gravik]], [[Arbour Air]] and the Victoria Cutter, in dark tungsten and bronze images. Fairfield is a stop on the [[Harbour Line]].

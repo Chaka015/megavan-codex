@@ -9,6 +9,7 @@ fields: {"kind": "Skytrain line", "district": "", "parent": "[[Victoria]]", "con
 related: ["Pacific Crown"]
 source: "Brand Bible, Changes (Dec 9)"
 source_url: "https://docs.google.com/document/d/1QHlHCjRbOSCH54vRCj-wzq21ikvVQHDcZM2PEQgsA1A"
+gallery: [{"src": "/images/harbour-line/round-1.jpg", "caption": "Round 1 hanging skytrain options (Jordan: steel box beam, bogie hangers)", "kind": "concept", "status": "Exploration", "date": "2026-12-09", "source": "Project files: skyline-plan/centrepieces/skytrain/"}]
 ---
 PACIFIC CROWN TRANSIT, HARBOUR LINE. Stations, in order:
 

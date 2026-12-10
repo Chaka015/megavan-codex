@@ -10,6 +10,7 @@ related: ["Orcs", "Refining machines", "Claw mark", "War of the marks", "Brannoc
 source: "World Bible, section 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "Open Source", "kind": "rival", "note": "the war of the marks"}]
+gallery: [{"src": "/images/the-dragon-syndicate/claw-mark-chosen.jpg", "caption": "The syndicate mark: crossed claw scratches (chosen; low-res)", "kind": "logo", "status": "Locked", "date": "2026-11-14", "source": "Drive", "source_url": "https://drive.google.com/file/d/1Ik2ZdOondy5c-j5R9AX0u6vIlo-zktWa/view"}, {"src": "/images/the-dragon-syndicate/refinery-neon.jpg", "caption": "The hidden syndicate refinery, neon", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}, {"src": "/images/the-dragon-syndicate/refinery-red.jpg", "caption": "The hidden syndicate refinery, dark red", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}]
 ---
 The dragon syndicate is the black market for refined magic, and that is its hold on the city. It controls equipment, not ore, through leaked [[Refining machines|refining machines]]. As an institution it earns its place by controlling something real.
 

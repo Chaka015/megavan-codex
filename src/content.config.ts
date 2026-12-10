@@ -1,7 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { TYPE_KEYS, CANON, RELATION_KINDS } from './lib/types.mjs';
+import { TYPE_KEYS, CANON, RELATION_KINDS, GALLERY_KINDS, GALLERY_STATUS } from './lib/types.mjs';
 
 // The /admin editor can write "" or null for fields left empty; treat those as not set.
 const blank = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v), t);
@@ -38,6 +38,16 @@ const articles = defineCollection({
     timeline: blank(z.object({ order: z.number(), when: z.string().default('') }).optional()),
     // Pin on a map: map id from src/lib/maps.mjs, x and y in percent of the image.
     map: blank(z.object({ id: z.string().default('region'), x: z.number(), y: z.number(), side: z.enum(['right', 'left', 'top', 'bottom']).default('right') }).optional()),
+    // Reference pictures. src is a path under public/, e.g. /images/pacific-crown/primary-logo.jpg.
+    gallery: blank(z.array(z.object({
+      src: z.string(),
+      caption: blank(z.string().default('')),
+      kind: blank(z.enum(GALLERY_KINDS as [string, ...string[]]).default('concept')),
+      status: blank(z.enum(GALLERY_STATUS as [string, ...string[]]).default('Working')),
+      date: blank(z.string().optional()),
+      source: blank(z.string().optional()),
+      source_url: blank(z.string().optional()),
+    })).default([])),
   }),
 });
 

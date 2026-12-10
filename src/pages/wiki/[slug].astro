@@ -1,5 +1,6 @@
 ---
 import { render } from 'astro:content';
+import Gallery from '../../components/Gallery.astro';
 import Base from '../../layouts/Base.astro';
 import { articles, backlinks, missingFields, index, relationsOf } from '../../lib/data';
 import { TYPES, fieldLabel, RELATIONS } from '../../lib/types.mjs';
@@ -19,6 +20,7 @@ const missing = missingFields(a);
 const t = TYPES[a.data.type];
 const fieldOrder = [...t.fields, ...Object.keys(a.data.fields).filter((k) => !t.fields.includes(k))];
 const editUrl = `https://github.com/Chaka015/megavan-codex/edit/main/${a.filePath}`;
+const hero = a.data.image || (a.data.gallery.find((g) => g.status === 'Locked') || a.data.gallery.find((g) => g.status === 'Approved'))?.src;
 const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
 ---
 <Base title={a.data.title} description={a.data.summary}>
@@ -32,7 +34,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
     </p>
     {a.data.summary && <p class="lede">{a.data.summary}</p>}
     <aside class="infobox" data-pagefind-ignore>
-      {a.data.image && <img src={a.data.image} alt={a.data.title} />}
+      {hero && <img src={hero} alt={a.data.title} />}
       <dl>
         {fieldOrder.map((k) => (
           <>
@@ -49,6 +51,12 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
       )}
     </aside>
     <div class="body"><Content /></div>
+    {a.data.gallery.length > 0 && (
+      <section class="pics" data-pagefind-ignore>
+        <h2>Pictures <span class="dim">({a.data.gallery.length})</span></h2>
+        <Gallery items={a.data.gallery} />
+      </section>
+    )}
     {relGroups.size > 0 && (
       <section class="rel" data-pagefind-ignore>
         <h2>Relations</h2>
