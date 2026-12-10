@@ -401,3 +401,23 @@ h2 .btn-new { margin-left: .8rem; vertical-align: middle; }
 .bcol { background: var(--panel); border: 1px solid var(--line); border-top: 3px solid #e07a4a; border-radius: 3px; padding: .5rem .7rem; min-height: 4rem; }
 .bcol-h { margin: 0 0 .3rem; color: var(--head); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; }
 .pstat { font-family: var(--mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: #e07a4a; border: 1px solid #6a3f2a; border-radius: 2px; padding: 0 .3rem; margin-left: .3rem; }
+
+/* Ink dialogue trees */
+.inkbox { background: #11151a; border: 1px solid var(--line); border-left: 3px solid #c98fb0; border-radius: 3px; padding: .8rem 1.1rem; margin: 1rem 0; max-width: 44rem; }
+.ink-head { display: flex; gap: .5rem; align-items: center; margin-bottom: .6rem; }
+.ink-label { font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: #c98fb0; margin-right: auto; }
+.ink-head button, .ink-choices button { background: var(--panel-2); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: .3rem .7rem; font: inherit; font-size: .82rem; cursor: pointer; }
+.ink-choices { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; margin-top: .6rem; }
+.ink-choices button { font-size: .92rem; text-align: left; border-color: #6a4a5c; }
+.ink-choices button:hover { border-color: #c98fb0; }
+.ink-line { display: grid; grid-template-columns: 7.5rem 1fr; gap: .8rem; margin: .35rem 0; }
+.ink-who { font-family: var(--mono); font-size: .82rem; letter-spacing: .05em; color: var(--head); padding-top: .12rem; }
+.ink-act { color: var(--dim); font-style: italic; margin: .35rem 0; }
+.ink-picked { color: #c98fb0; font-size: .88rem; margin: .5rem 0 .3rem; }
+.ink-tags span { white-space: nowrap; font-family: var(--mono); font-size: .68rem; color: var(--dim); border: 1px solid var(--line); border-radius: 2px; padding: 0 .3rem; margin-left: .3rem; }
+.ink-end { margin: .3rem 0; }
+.ink-vars { margin-top: .5rem; font-family: var(--mono); }
+.ink-src { background: var(--bg); border: 1px solid var(--line); padding: .6rem .8rem; font-size: .82rem; overflow-x: auto; margin: .6rem 0 0; }
+.ink-err { background: #2a1714; border: 1px solid #5a2a22; color: #e3b3a8; padding: .5rem .8rem; border-radius: 3px; font-size: .88rem; margin-bottom: .6rem; }
+.ink-err ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+@media (max-width: 640px) { .ink-line { grid-template-columns: 1fr; gap: 0; } }

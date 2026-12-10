@@ -4,6 +4,8 @@ import { render } from 'astro:content';
 import Gallery from '../../components/Gallery.astro';
 import ArticleEditor from '../../components/ArticleEditor.astro';
 import Comments from '../../components/Comments.astro';
+import InkPlayer from '../../components/InkPlayer.astro';
+import { inkBlocks } from '../../lib/ink.mjs';
 import Base from '../../layouts/Base.astro';
 import { articles, backlinks, missingFields, index, relationsOf, outgoing, appearsIn } from '../../lib/data';
 import { resolve as resolveName } from '../../lib/wiki.mjs';
@@ -23,6 +25,7 @@ for (const r of rels) { const label = r.inverse ? RELATIONS[r.kind].inverse : RE
 const missing = missingFields(a);
 const inGame = await appearsIn(a);
 const nc = a.data.canon !== 'Canon';
+const inks = inkBlocks(a.body);
 // Mini-timeline: placed events that involve this article (link to it or relate to it), in timeline order.
 const tlEvents = a.data.type === 'event' ? [] : (await articles())
   .filter((e) => e.data.type === 'event' && e.data.timeline && [...outgoing(e), ...e.data.relations.map((r) => r.to)].some((n) => resolveName(idx, n) === a.id))
@@ -133,5 +136,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
   <script is:inline>
     document.querySelectorAll('code.cp').forEach((c) => c.addEventListener('click', () => { navigator.clipboard?.writeText(c.textContent).then(() => { c.classList.add('copied'); setTimeout(() => c.classList.remove('copied'), 1200); }); }));
   </script>
+  {inks.length > 0 && <InkPlayer />}
+  {inks.length > 0 && <p class="dim small inkfiles" data-pagefind-ignore>Ink files for Unreal: {inks.map((_, i) => { const f = `${a.id}${inks.length > 1 ? `-${i + 1}` : ''}.ink`; return <><a href={`/ink/${f}`} download>{f}</a>{' '}</>; })}</p>}
   <ArticleEditor file={a.filePath!} slug={a.id} type={a.data.type} />
 </Base>

@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { TYPES } from './types.mjs';
 import { buildIndex, resolve, linksIn, scriptSpeakers } from './wiki.mjs';
+import { inkBlocks, inkSpeakers } from './ink.mjs';
 
 export type Article = CollectionEntry<'articles'>;
 
@@ -20,7 +21,7 @@ export function outgoing(a: Article): string[] {
     ...Object.values(a.data.fields).flatMap((v) => linksIn(String(v))),
     ...a.data.related.flatMap((r) => (r.includes('[[') ? linksIn(r) : [r])),
     // Speakers in script blocks count as links when they match an article.
-    ...scriptSpeakers(a.body).filter((n) => resolve(index(), n)),
+    ...[...scriptSpeakers(a.body), ...inkBlocks(a.body).flatMap(inkSpeakers)].filter((n) => resolve(index(), n)),
   ];
 }
 
