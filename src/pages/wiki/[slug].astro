@@ -18,12 +18,13 @@ for (const r of rels) { const label = r.inverse ? RELATIONS[r.kind].inverse : RE
 const missing = missingFields(a);
 const t = TYPES[a.data.type];
 const fieldOrder = [...t.fields, ...Object.keys(a.data.fields).filter((k) => !t.fields.includes(k))];
+const editUrl = `https://github.com/Chaka015/megavan-codex/edit/main/${a.filePath}`;
 const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
 ---
 <Base title={a.data.title} description={a.data.summary}>
   <article class="art" data-pagefind-body>
     <p class="crumb"><a href={`/types/${a.data.type}/`}>{t.plural}</a></p>
-    <h1>{a.data.title}</h1>
+    <h1>{a.data.title} <a class="editlink" href={editUrl} target="_blank" rel="noopener" data-pagefind-ignore>Edit</a></h1>
     <p class="meta" data-pagefind-ignore>
       <span class={`canon c-${a.data.canon.toLowerCase()}`} data-pagefind-filter="Status">{a.data.canon}</span>
       <span class="type" data-pagefind-filter="Type">{t.label}</span>
@@ -71,6 +72,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
         : <p class="dim">No other article links here yet.</p>}
     </section>
     <footer class="artfoot" data-pagefind-ignore>
+      <p><a href={editUrl} target="_blank" rel="noopener">Edit this page on GitHub</a> <span class="dim">(live about a minute after you commit)</span></p>
       {a.data.source && <p>Source: {a.data.source_url?.startsWith('https://') ? <a href={a.data.source_url}>{a.data.source}</a> : a.data.source}</p>}
       {missing.length > 0 && <p class="dim">Missing fields: {missing.map(fieldLabel).join(', ')}</p>}
     </footer>

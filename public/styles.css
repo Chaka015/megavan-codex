@@ -166,3 +166,5 @@ ul.plain { list-style: none; padding: 0; } ul.plain li { margin: .25rem 0; }
 .pin.side-right { transform: translate(-8px, -50%) scale(calc(1 / var(--k))); transform-origin: 8px 50%; }
 .pin.side-top { flex-direction: column-reverse; gap: .15rem; transform: translate(-50%, calc(-100% + 8px)) scale(calc(1 / var(--k))); transform-origin: 50% calc(100% - 8px); }
 .pin.side-bottom { flex-direction: column; gap: .15rem; transform: translate(-50%, -8px) scale(calc(1 / var(--k))); transform-origin: 50% 8px; }
+.editlink { font-size: .8rem; font-weight: 400; vertical-align: middle; margin-left: .6rem; padding: .1rem .5rem; border: 1px solid #2a333b; border-radius: 4px; color: var(--amber); text-decoration: none; }
+.editlink:hover { border-color: var(--amber); }
