@@ -1,0 +1,46 @@
+---
+// Plays the Ink dialogue trees on an article page (see src/lib/ink.mjs).
+---
+<script>
+  import { Story } from 'inkjs';
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
+  const LINE = /^([A-Z][A-Za-z .'’-]{0,30}?)(?:\s*\(([^)]*)\))?:\s+(.*)$/;
+  document.querySelectorAll<HTMLElement>('.inkbox').forEach((box) => {
+    const src = box.querySelector<HTMLElement>('.ink-src')!;
+    box.querySelector('.ink-showsrc')!.addEventListener('click', (e) => {
+      src.hidden = !src.hidden; (e.target as HTMLElement).textContent = src.hidden ? 'Show the Ink' : 'Hide the Ink';
+    });
+    const j = box.querySelector('.ink-json'); if (!j) { box.querySelector<HTMLElement>('.ink-restart')!.hidden = true; return; }
+    const who: Record<string, string> = JSON.parse(box.querySelector('.ink-who')!.textContent || '{}');
+    const out = box.querySelector<HTMLElement>('.ink-out')!, ch = box.querySelector<HTMLElement>('.ink-choices')!, vars = box.querySelector<HTMLElement>('.ink-vars')!;
+    let story: InstanceType<typeof Story>;
+    const line = (text: string, tags: string[]) => {
+      const m = text.match(LINE); const p = document.createElement('div');
+      const tagHtml = tags.length ? ` <span class="ink-tags">${tags.map((t) => `<span>${esc(t.trim())}</span>`).join('')}</span>` : '';
+      if (m) {
+        const slug = who[m[1].trim()]; const name = esc(m[1].trim().toUpperCase());
+        p.className = 'ink-line';
+        p.innerHTML = `<span class="ink-who">${slug ? `<a class="wl" href="/wiki/${slug}/" data-slug="${slug}">${name}</a>` : name}${m[2] ? ` <span class="sc-paren">(${esc(m[2])})</span>` : ''}</span><span class="ink-say">${esc(m[3])}${tagHtml}</span>`;
+      } else { p.className = 'ink-act'; p.innerHTML = esc(text) + tagHtml; }
+      out.appendChild(p);
+    };
+    const showVars = () => {
+      const names = [...(story.variablesState as any)._globalVariables.keys()] as string[];
+      vars.textContent = names.length ? 'Variables: ' + names.map((n) => `${n} = ${story.variablesState[n]}`).join(' · ') : '';
+    };
+    const step = () => {
+      while (story.canContinue) { const t = story.Continue()!.trim(); if (t) line(t, story.currentTags || []); }
+      ch.innerHTML = '';
+      if (!story.currentChoices.length) { const e = document.createElement('p'); e.className = 'ink-end dim'; e.textContent = 'End.'; ch.appendChild(e); }
+      story.currentChoices.forEach((c) => {
+        const b = document.createElement('button'); b.type = 'button'; b.textContent = c.text;
+        b.addEventListener('click', () => { const y = document.createElement('div'); y.className = 'ink-picked'; y.textContent = '▸ ' + c.text; out.appendChild(y); story.ChooseChoiceIndex(c.index); step(); });
+        ch.appendChild(b);
+      });
+      showVars();
+    };
+    const start = () => { story = new Story(j.textContent!); out.innerHTML = ''; step(); };
+    box.querySelector('.ink-restart')!.addEventListener('click', start);
+    try { start(); } catch (e: any) { out.textContent = `Couldn't play: ${e.message}`; }
+  });
+</script>

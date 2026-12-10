@@ -1,0 +1,20 @@
+---
+// Every people's naming rules and one dictionary across all of them.
+import Base from '../layouts/Base.astro';
+import { articles } from '../lib/data';
+const all = await articles();
+const langs = all.filter((a) => a.data.type === 'language');
+const words = langs.flatMap((l) => l.data.words.map((w) => ({ ...w, lang: l }))).sort((a, b) => a.word.localeCompare(b.word));
+---
+<Base title="Languages and names">
+  <h1>Languages and names</h1>
+  <p class="dim">Each people's naming sound is set top down, so names follow rules. Made-up words keep a real root. Add words with Edit on a language page (or the full editor's Dictionary list).</p>
+  <ul class="cards">{langs.map((l) => <li><a class="wl" href={`/wiki/${l.id}/`} data-slug={l.id}>{l.data.title}</a> <span class={`canon c-${l.data.canon.toLowerCase()}`}>{l.data.canon}</span>{l.data.summary && <p>{l.data.summary}</p>}</li>)}</ul>
+  <h2>Dictionary</h2>
+  <p class="mapctl"><input id="dq" type="search" placeholder="Find a word" /></p>
+  <table class="dict" id="dt"><thead><tr><th>Word</th><th>Meaning</th><th>Root</th><th>From</th></tr></thead>
+    <tbody>{words.map((w) => <tr data-q={`${w.word} ${w.meaning} ${w.root || ''}`.toLowerCase()}><td><b>{w.word}</b></td><td>{w.meaning}</td><td class="dim">{w.root || ''}</td><td><a class="wl" href={`/wiki/${w.lang.id}/`} data-slug={w.lang.id}>{w.lang.data.title}</a></td></tr>)}</tbody></table>
+  <script is:inline>
+    document.getElementById('dq').addEventListener('input', (e) => { const q = e.target.value.toLowerCase(); document.querySelectorAll('#dt tbody tr').forEach((r) => (r.hidden = q && !r.dataset.q.includes(q))); });
+  </script>
+</Base>

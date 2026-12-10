@@ -1,16 +1,58 @@
 ---
-title: "Elves"
-type: "people"
-canon: "Canon"
-summary: "Long-lived people of Vancouver Island's far side who run the tech and the economy, and secretly hold the strings of Pacific Crown."
-tags: ["peoples", "spoilers"]
-fields: {"homeland": "[[The elven homeland]], behind Vancouver Island's mountain spine", "lifespan": "About 350 to 375 years (Nov 27)", "languages": "", "population": ""}
-related: ["The elven homeland", "The Unnamed", "Coven", "Lineage keepers", "The year out", "The doctrine of waiting", "The fallen house", "Pacific Crown"]
-source: "World Bible, sections 3, 4 and 7"
-source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+title: Elves
+type: people
+canon: Canon
+summary: Long-lived people of Vancouver Island's far side who run the tech and the economy, and secretly hold the strings of Pacific Crown.
+tags:
+  - peoples
+  - spoilers
+fields:
+  homeland: "[[The elven homeland]], behind Vancouver Island's mountain spine"
+  population: ""
+  languages: ""
+  lifespan: About 350 to 375 years (Nov 27)
+related:
+  - The elven homeland
+  - The Unnamed
+  - Coven
+  - Lineage keepers
+  - The year out
+  - The doctrine of waiting
+  - The fallen house
+  - Pacific Crown
+source: World Bible, sections 3, 4 and 7
+source_url: https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA
 featured: true
-relations: [{"to": "Pacific Crown", "kind": "controls", "note": "secretly, through human fronts (working)"}]
-gallery: [{"src": "/images/elves/elven-docks.jpg", "caption": "The elven docks: elves frozen on their piers, staring into the glow", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}, {"src": "/images/elves/elven-tower-neon.jpg", "caption": "Elven corporate tower atrium, neon", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}, {"src": "/images/elves/elven-tower-red.jpg", "caption": "Elven corporate tower atrium, dark red", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}, {"src": "/images/elves/elf-pilot-sheet.jpg", "caption": "The elf pilot: studded ears, amber cat eyes, fur-collared flight coat, worn leather goggles", "kind": "sheet", "status": "Locked", "date": "2026-11-24", "source": "Drive", "source_url": "https://drive.google.com/file/d/1Zfp5bzJXbWv-WOGE0HfR72cQM5CAjJZi/view"}]
+relations:
+  - to: Pacific Crown
+    kind: controls
+    note: secretly, through human fronts (working)
+gallery:
+  - src: /images/elves/elven-docks.jpg
+    caption: "The elven docks: elves frozen on their piers, staring into the glow"
+    kind: concept
+    status: Exploration
+    source: Concept Art doc
+    source_url: https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg
+  - src: /images/elves/elven-tower-neon.jpg
+    caption: Elven corporate tower atrium, neon
+    kind: concept
+    status: Exploration
+    source: Concept Art doc
+    source_url: https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg
+  - src: /images/elves/elven-tower-red.jpg
+    caption: Elven corporate tower atrium, dark red
+    kind: concept
+    status: Exploration
+    source: Concept Art doc
+    source_url: https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg
+  - src: /images/elves/elf-pilot-sheet.jpg
+    caption: "The elf pilot: studded ears, amber cat eyes, fur-collared flight coat, worn leather goggles"
+    kind: sheet
+    status: Locked
+    date: 2026-11-24
+    source: Drive
+    source_url: https://drive.google.com/file/d/1Zfp5bzJXbWv-WOGE0HfR72cQM5CAjJZi/view
 ---
 ## Overview
 Elves come from Vancouver Island, whose mountain spine and old-growth rainforest are a natural border and which sits near the glow pockets. Elves kept the peace inside strong borders. They are put off by orc brutishness but empathize with orcs, despise [[Humans]] as crude, crass conquerors, and came to see [[Dwarves]] as better because they didn't enslave other races to the same degree.

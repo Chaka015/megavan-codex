@@ -14,7 +14,13 @@ export const TYPES = {
   event:       { label: 'Event',                plural: 'Events',                fields: ['date', 'era', 'location', 'participants', 'outcome'] },
   term:        { label: 'Term',                 plural: 'Glossary',              fields: ['meaning'] },
   language:    { label: 'Language & Names',     plural: 'Languages & Names',     fields: ['people', 'script', 'status'] },
+  mission:     { label: 'Mission',              plural: 'Missions',              fields: ['act', 'location', 'level', 'giver', 'cast', 'status'] },
+  scene:       { label: 'Scene & Script',       plural: 'Scenes & Scripts',      fields: ['mission', 'kind', 'location', 'cast', 'status'] },
 };
+// Folder under src/content/articles/ for each type.
+export const FOLDERS = { character: 'characters', house: 'houses', faction: 'factions', institution: 'institutions', people: 'peoples', place: 'places', vehicle: 'vehicles', item: 'items', brand: 'brands', concept: 'concepts', event: 'events', term: 'glossary', language: 'languages', mission: 'missions', scene: 'scenes' };
+// Production status for missions and scenes (free text is allowed; these sort first on the dashboard).
+export const PROD_STATUS = ['Idea', 'Written', 'Blockout', 'Playable', 'Final'];
 export const TYPE_KEYS = Object.keys(TYPES);
 export const CANON = ['Canon', 'Draft', 'Proposed'];
 export const fieldLabel = (k) => k.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
@@ -38,7 +44,7 @@ export const RELATIONS = {
 export const RELATION_KINDS = Object.keys(RELATIONS);
 export const TYPE_COLORS = {
   character: '#e0b45c', house: '#b98fd6', faction: '#c46a5a', institution: '#9a8f7a', people: '#6fa9a4', place: '#7f9fc4',
-  vehicle: '#8a9a5b', item: '#a7a39a', brand: '#d68a5c', concept: '#c9c2b4', event: '#d9d4cb', term: '#6d757c', language: '#a3b88c',
+  vehicle: '#8a9a5b', item: '#a7a39a', brand: '#d68a5c', concept: '#c9c2b4', event: '#d9d4cb', term: '#6d757c', language: '#a3b88c', mission: '#e07a4a', scene: '#c98fb0',
 };
 
 // Reference pictures (gallery). Kind says what the picture is; status says how far it got.

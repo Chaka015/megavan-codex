@@ -2,9 +2,8 @@
 // so the editor's forms always match the Codex's article types. Runs before every build.
 import { MAPS } from '../src/lib/maps.mjs';
 import { writeFileSync } from 'node:fs';
-import { TYPES, CANON, RELATIONS, fieldLabel, GALLERY_KINDS, GALLERY_KIND_LABELS, GALLERY_STATUS } from '../src/lib/types.mjs';
+import { TYPES, CANON, FOLDERS, RELATIONS, fieldLabel, GALLERY_KINDS, GALLERY_KIND_LABELS, GALLERY_STATUS } from '../src/lib/types.mjs';
 
-const FOLDERS = { character: 'characters', house: 'houses', faction: 'factions', institution: 'institutions', people: 'peoples', place: 'places', vehicle: 'vehicles', item: 'items', brand: 'brands', concept: 'concepts', event: 'events', term: 'glossary', language: 'languages' };
 const EXTRA = { character: ['height'] }; // keys already used in seeds beyond the type's list
 const opt = { required: false };
 
@@ -36,6 +35,31 @@ const common = (type) => [
       { name: 'y', label: 'y (%)', widget: 'number', value_type: 'float', min: 0, max: 100 },
       { name: 'side', label: 'Label side', widget: 'select', options: ['right', 'left', 'top', 'bottom'], default: 'right', ...opt },
       { name: 'label', label: 'Pin text (optional)', widget: 'string', ...opt, hint: 'Leave empty to use the article title.' },
+      { name: 'from', label: 'On the map from year', widget: 'number', value_type: 'int', ...opt },
+      { name: 'to', label: 'On the map until year', widget: 'number', value_type: 'int', ...opt },
+    ] },
+  { name: 'calendar', label: 'Calendar days', widget: 'list', ...opt, collapsed: true, summary: '{{fields.date}} {{fields.label}}', hint: 'Date as 1989-11-14, or 03-21 with Yearly on for a holiday.',
+    fields: [
+      { name: 'date', label: 'Date', widget: 'string' },
+      { name: 'label', label: 'Label', widget: 'string', ...opt },
+      { name: 'yearly', label: 'Yearly', widget: 'boolean', default: false, ...opt },
+    ] },
+  ...(type === 'language' ? [{ name: 'words', label: 'Dictionary', widget: 'list', ...opt, summary: '{{fields.word}}: {{fields.meaning}}',
+    fields: [
+      { name: 'word', label: 'Word', widget: 'string' },
+      { name: 'meaning', label: 'Meaning', widget: 'string' },
+      { name: 'root', label: 'Real root', widget: 'string', ...opt },
+      { name: 'notes', label: 'Notes', widget: 'string', ...opt },
+      { name: 'canon', label: 'Status', widget: 'select', options: CANON, default: 'Draft', ...opt },
+    ] }] : []),
+  { name: 'unreal', label: 'In Unreal', widget: 'object', ...opt, collapsed: true,
+    fields: [
+      { name: 'level', label: 'Level', widget: 'string', ...opt },
+      { name: 'assets', label: 'Asset paths', widget: 'list', ...opt },
+      { name: 'actors', label: 'Actor labels (wildcards ok)', widget: 'list', ...opt },
+      { name: 'location', label: 'Location (cm)', widget: 'object', ...opt, fields: [
+        { name: 'x', label: 'X', widget: 'number', value_type: 'float' }, { name: 'y', label: 'Y', widget: 'number', value_type: 'float' }, { name: 'z', label: 'Z', widget: 'number', value_type: 'float', ...opt } ] },
+      { name: 'notes', label: 'Notes', widget: 'text', ...opt },
     ] },
   { name: 'image', label: 'Main image (optional)', widget: 'image', ...opt, hint: 'Leave empty to use the first Locked picture below.' },
   { name: 'gallery', label: 'Pictures', widget: 'list', ...opt, summary: '{{fields.status}} · {{fields.caption}}', hint: 'Reference pictures for this article. They also show on the Gallery page.',

@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { TYPES } from './types.mjs';
-import { buildIndex, resolve, linksIn } from './wiki.mjs';
+import { buildIndex, resolve, linksIn, scriptSpeakers } from './wiki.mjs';
+import { inkBlocks, inkSpeakers } from './ink.mjs';
 
 export type Article = CollectionEntry<'articles'>;
 
@@ -10,7 +11,8 @@ export async function articles(): Promise<Article[]> {
   return cache;
 }
 
-export const index = () => buildIndex();
+let idxCache: Map<string, string> | null = null;
+export const index = () => (idxCache ||= buildIndex());
 
 // All [[links]] an article makes: body, infobox values and related list.
 export function outgoing(a: Article): string[] {
@@ -18,6 +20,8 @@ export function outgoing(a: Article): string[] {
     ...linksIn(a.body),
     ...Object.values(a.data.fields).flatMap((v) => linksIn(String(v))),
     ...a.data.related.flatMap((r) => (r.includes('[[') ? linksIn(r) : [r])),
+    // Speakers in script blocks count as links when they match an article.
+    ...[...scriptSpeakers(a.body), ...inkBlocks(a.body).flatMap(inkSpeakers)].filter((n) => resolve(index(), n)),
   ];
 }
 
@@ -76,4 +80,16 @@ export async function graph() {
     }
   }
   return { nodes, links };
+}
+
+// Missions and scenes that involve an article: they link to it, list it, or it speaks in their script.
+export async function appearsIn(a: Article): Promise<Article[]> {
+  const idx = index();
+  return (await articles()).filter((x) => x.id !== a.id && (x.data.type === 'mission' || x.data.type === 'scene') && outgoing(x).some((n) => resolve(idx, n) === a.id));
+}
+
+// A rough "is this still a stub" test: little text once headings and hidden prompts are removed.
+export function isStub(a: Article): boolean {
+  const t = (a.body || '').replace(/<!--[\s\S]*?-->/g, '').replace(/^#+.*$/gm, '').replace(/Not written yet\.?/g, '').trim();
+  return t.length < 280;
 }

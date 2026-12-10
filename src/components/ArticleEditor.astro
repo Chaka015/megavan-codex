@@ -2,11 +2,13 @@
 // In-page editor for one article: text, details and a live preview. Saves straight to the repo.
 // Pictures, relations and map pins keep their own tools (status picker, /admin); they are left as they are.
 import { CANON, TYPES, fieldLabel } from '../lib/types.mjs';
+import { PROMPTS } from '../lib/prompts.mjs';
 interface Props { file: string; slug: string; type: string }
 const { file, slug, type } = Astro.props;
 const fields: string[] = TYPES[type].fields;
+const prompts: [string, string[]][] = PROMPTS[type] || [];
 ---
-<div id="ed" class="ed" hidden data-file={file} data-slug={slug} data-fields={JSON.stringify(fields)} data-labels={JSON.stringify(Object.fromEntries(fields.map((f) => [f, fieldLabel(f)])))}>
+<div id="ed" class="ed" hidden data-file={file} data-slug={slug} data-fields={JSON.stringify(fields)} data-prompts={JSON.stringify(prompts)} data-labels={JSON.stringify(Object.fromEntries(fields.map((f) => [f, fieldLabel(f)])))}>
   <div class="ed-panel" role="dialog" aria-label="Edit article">
     <header class="ed-head">
       <b>Editing <span class="ed-title"></span></b>
@@ -15,6 +17,13 @@ const fields: string[] = TYPES[type].fields;
     </header>
     <div class="ed-body">
       <section data-pane="text">
+        {prompts.length > 0 && (
+          <details class="ed-prompts">
+            <summary>Writing prompts for a {TYPES[type].label.toLowerCase()}</summary>
+            <dl>{prompts.map(([h, qs]) => <><dt>{h}</dt><dd>{qs.join(' ')}</dd></>)}</dl>
+            <button type="button" class="ed-outline">Add the sections this article is missing</button>
+          </details>
+        )}
         <textarea class="ed-text" spellcheck="true" placeholder="Write the article here."></textarea>
         <p class="dim small">Markdown. Link other articles with [[Name]] or [[Name|shown text]]. Headings start with ##. A secret block starts with "&gt; [!secret]".</p>
       </section>
@@ -134,6 +143,14 @@ const fields: string[] = TYPES[type].fields;
   document.querySelectorAll('[data-edit-article]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open(); }));
   ed.querySelectorAll('.ed-tabs button').forEach((b) => b.addEventListener('click', () => tab((b as HTMLElement).dataset.tab!)));
   ed.addEventListener('input', () => (dirty = true));
+  ed.querySelector('.ed-outline')?.addEventListener('click', () => {
+    const ta = $<HTMLTextAreaElement>('.ed-text'); const have = new Set([...ta.value.matchAll(/^##\s+(.+?)\s*$/gm)].map((m) => m[1].toLowerCase()));
+    const add = (JSON.parse(ed.dataset.prompts!) as [string, string[]][]).filter(([h]) => !have.has(h.toLowerCase()))
+      .map(([h, qs]) => `## ${h}\n\n<!-- ${qs.join(' · ').replace(/--/g, '-')} -->\n`);
+    if (!add.length) { toast('All the sections are already there.'); return; }
+    ta.value = ta.value.replace(/\s*$/, '') + '\n\n' + add.join('\n'); dirty = true; ta.focus();
+    toast(`Added ${add.length} section${add.length > 1 ? 's' : ''} at the end.`);
+  });
   $('.ed-addfield').addEventListener('click', () => { fieldRow('', '', false); dirty = true; });
   $('.ed-x').addEventListener('click', () => close()); $('.ed-cancel').addEventListener('click', () => close());
   $('.ed-save').addEventListener('click', save);
