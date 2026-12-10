@@ -1,0 +1,42 @@
+---
+// Change log: every change to the articles, newest first, read live from GitHub.
+// Marks the point the Google Docs were last synced to (docs/docs-sync.md), so Claude knows what to carry over.
+import Base from '../layouts/Base.astro';
+---
+<Base title="Change log">
+  <h1>Change log</h1>
+  <p class="dim">Every saved change to the articles, newest first. Claude reads this (and <code>docs/docs-sync.md</code> in the repo) to keep the Google Docs up to date; changes above the "Docs synced" line haven't been carried over yet.</p>
+  <p class="mapctl"><label><input type="checkbox" id="onlyart" checked /> Articles only</label> <button id="more" type="button">Load more</button></p>
+  <ol id="log" class="changelog"><li class="dim">Loading…</li></ol>
+  <script>
+    import { api, withToken } from '../lib/gh';
+    const log = document.getElementById('log')!; let page = 1; let synced = ''; const seen = new Set<string>();
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+    const art = (p: string) => { const m = p.match(/^src\/content\/articles\/[^/]+\/(.+)\.md$/); return m ? `<a class="wl" href="/wiki/${m[1]}/" data-slug="${m[1]}">${m[1]}</a>` : `<code>${esc(p)}</code>`; };
+    async function load(first = false) {
+      const only = (document.getElementById('onlyart') as HTMLInputElement).checked;
+      await withToken('read the change log', async (tok) => {
+        if (first) {
+          try { const d = await api('contents/docs/docs-sync.md?ref=main', tok); synced = (atob(d.content.replace(/\n/g, '')).match(/Last synced to the Google Docs: ([0-9a-f]{7,40})/) || [])[1] || ''; } catch {}
+          log.innerHTML = '';
+        }
+        const list = await api(`commits?sha=main&per_page=30&page=${page}${only ? '&path=src/content' : ''}`, tok);
+        for (const c of list) {
+          if (seen.has(c.sha)) continue; seen.add(c.sha);
+          const d = await api(`commits/${c.sha}`, tok);
+          const files = (d.files || []).filter((f: any) => !only || f.filename.startsWith('src/content'));
+          const when = new Date(c.commit.author.date).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' });
+          const li = document.createElement('li');
+          li.innerHTML = `<div class="cl-when">${when}<br><span class="dim">${esc(c.commit.author.name)}</span></div><div><b>${esc(c.commit.message.split('\n')[0])}</b><div class="cl-files">${files.slice(0, 12).map((f: any) => `${art(f.filename)} <span class="dim">+${f.additions} −${f.deletions}</span>`).join(' · ')}${files.length > 12 ? ` · and ${files.length - 12} more` : ''}</div><a class="small" href="${c.html_url}" target="_blank" rel="noopener">See the exact change</a></div>`;
+          log.appendChild(li);
+          if (synced && c.sha.startsWith(synced)) { const m = document.createElement('li'); m.className = 'cl-sync'; m.textContent = 'Google Docs synced up to here'; log.insertBefore(m, li); }
+        }
+        if (!list.length) (document.getElementById('more') as HTMLButtonElement).disabled = true;
+        page++;
+      });
+    }
+    document.getElementById('more')!.addEventListener('click', () => load());
+    document.getElementById('onlyart')!.addEventListener('change', () => { page = 1; seen.clear(); load(true); });
+    load(true).catch((e) => (log.innerHTML = `<li>Couldn't load: ${esc(e.message)}</li>`));
+  </script>
+</Base>

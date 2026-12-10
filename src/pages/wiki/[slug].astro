@@ -2,6 +2,7 @@
 import { MAPS } from '../../lib/maps.mjs';
 import { render } from 'astro:content';
 import Gallery from '../../components/Gallery.astro';
+import ArticleEditor from '../../components/ArticleEditor.astro';
 import Base from '../../layouts/Base.astro';
 import { articles, backlinks, missingFields, index, relationsOf, outgoing } from '../../lib/data';
 import { resolve as resolveName } from '../../lib/wiki.mjs';
@@ -32,7 +33,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
 <Base title={a.data.title} description={a.data.summary}>
   <article class="art" data-pagefind-body>
     <p class="crumb"><a href={`/types/${a.data.type}/`}>{t.plural}</a></p>
-    <h1>{a.data.title} <a class="editlink" href={editUrl} target="_blank" rel="noopener" data-pagefind-ignore>Edit</a></h1>
+    <h1>{a.data.title} <a class="editlink" href="#edit" data-edit-article data-pagefind-ignore>Edit</a></h1>
     <p class="meta" data-pagefind-ignore>
       <span class={`canon c-${a.data.canon.toLowerCase()}`} data-pagefind-filter="Status">{a.data.canon}</span>
       <span class="type" data-pagefind-filter="Type">{t.label}</span>
@@ -93,9 +94,10 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
         : <p class="dim">No other article links here yet.</p>}
     </section>
     <footer class="artfoot" data-pagefind-ignore>
-      <p><a href={editUrl} target="_blank" rel="noopener">Edit this page on GitHub</a> <span class="dim">(live about a minute after you commit)</span></p>
+      <p><a href="#edit" data-edit-article>Edit this page</a> · <a href={editUrl} target="_blank" rel="noopener">edit the raw file on GitHub</a> <span class="dim">(changes go live about a minute after saving)</span></p>
       {a.data.source && <p>Source: {a.data.source_url?.startsWith('https://') ? <a href={a.data.source_url}>{a.data.source}</a> : a.data.source}</p>}
       {missing.length > 0 && <p class="dim">Missing fields: {missing.map(fieldLabel).join(', ')}</p>}
     </footer>
   </article>
+  <ArticleEditor file={a.filePath!} slug={a.id} type={a.data.type} />
 </Base>

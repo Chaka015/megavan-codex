@@ -43,6 +43,8 @@ const path = Astro.url.pathname;
       <a href="/orgs/" class:list={[{ on: path.startsWith("/orgs/") }]}>Org charts</a>
       <p class="side-h">Tools</p>
       <a href="/tags/" class:list={[{ on: path.startsWith('/tags/') }]}>Tags</a>
+      <a href="/new/" class:list={[{ on: path.startsWith('/new/') }]}>New article</a>
+      <a href="/changes/" class:list={[{ on: path.startsWith('/changes/') }]}>Change log</a>
       <a href="/needs-work/" class:list={[{ on: path.startsWith('/needs-work/') }]}>Needs work</a>
       <a href="/search/" class:list={[{ on: path.startsWith('/search/') }]}>Search</a>
     </nav>

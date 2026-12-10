@@ -1,0 +1,143 @@
+---
+// In-page editor for one article: text, details and a live preview. Saves straight to the repo.
+// Pictures, relations and map pins keep their own tools (status picker, /admin); they are left as they are.
+import { CANON, TYPES, fieldLabel } from '../lib/types.mjs';
+interface Props { file: string; slug: string; type: string }
+const { file, slug, type } = Astro.props;
+const fields: string[] = TYPES[type].fields;
+---
+<div id="ed" class="ed" hidden data-file={file} data-slug={slug} data-fields={JSON.stringify(fields)} data-labels={JSON.stringify(Object.fromEntries(fields.map((f) => [f, fieldLabel(f)])))}>
+  <div class="ed-panel" role="dialog" aria-label="Edit article">
+    <header class="ed-head">
+      <b>Editing <span class="ed-title"></span></b>
+      <nav class="ed-tabs"><button type="button" data-tab="text" class="on">Text</button><button type="button" data-tab="details">Details</button><button type="button" data-tab="preview">Preview</button></nav>
+      <button type="button" class="ed-x" aria-label="Close">✕</button>
+    </header>
+    <div class="ed-body">
+      <section data-pane="text">
+        <textarea class="ed-text" spellcheck="true" placeholder="Write the article here."></textarea>
+        <p class="dim small">Markdown. Link other articles with [[Name]] or [[Name|shown text]]. Headings start with ##. A secret block starts with "&gt; [!secret]".</p>
+      </section>
+      <section data-pane="details" hidden>
+        <div class="ed-grid">
+          <label>Title <input name="title" /></label>
+          <label>Status <select name="canon">{CANON.map((c) => <option>{c}</option>)}</select></label>
+          <label class="wide">Summary <textarea name="summary" rows="2"></textarea></label>
+          <label>Also known as <input name="aliases" placeholder="comma separated" /></label>
+          <label>Tags <input name="tags" placeholder="comma separated" /></label>
+          <label class="wide">Related articles <input name="related" placeholder="comma separated article names" /></label>
+        </div>
+        <h3>Infobox</h3>
+        <div class="ed-fields"></div>
+        <button type="button" class="ed-addfield">Add a field</button>
+        <p class="dim small">Pictures, relations and map pins aren't changed here: use the status buttons on pictures, or <a href="/admin/">the full editor</a>.</p>
+      </section>
+      <section data-pane="preview" hidden><div class="ed-preview body"></div></section>
+    </div>
+    <footer class="ed-foot">
+      <input class="ed-note" placeholder="What changed? (goes in the change log)" />
+      <span class="ed-state dim"></span>
+      <button type="button" class="ed-cancel">Cancel</button>
+      <button type="button" class="ed-save primary">Save</button>
+    </footer>
+  </div>
+</div>
+<script>
+  import { marked } from 'marked';
+  import { readDoc, writeDoc, withToken, toast, GhError, type Doc } from '../lib/gh';
+  const ed = document.getElementById('ed') as HTMLElement;
+  const $ = <T extends Element>(s: string) => ed.querySelector(s) as T;
+  const file = ed.dataset.file!, slug = ed.dataset.slug!;
+  const typeFields: string[] = JSON.parse(ed.dataset.fields!); const labels = JSON.parse(ed.dataset.labels!);
+  let doc: Doc | null = null; let dirty = false;
+  const list = (v: any) => (Array.isArray(v) ? v.join(', ') : v || '');
+  const unlist = (s: string) => s.split(',').map((x) => x.trim()).filter(Boolean);
+
+  function fieldRow(k: string, v: string, fixed: boolean) {
+    const row = document.createElement('div'); row.className = 'ed-frow';
+    row.innerHTML = `<input class="fk" ${fixed ? 'readonly' : ''} /><input class="fv" placeholder="Not set" />${fixed ? '' : '<button type="button" class="fdel" title="Remove">✕</button>'}`;
+    (row.querySelector('.fk') as HTMLInputElement).value = fixed ? labels[k] || k : k; (row.querySelector('.fk') as HTMLInputElement).dataset.key = k;
+    (row.querySelector('.fv') as HTMLInputElement).value = v;
+    row.querySelector('.fdel')?.addEventListener('click', () => { row.remove(); dirty = true; });
+    $('.ed-fields').appendChild(row);
+  }
+  function fill(d: Doc) {
+    const x = d.data;
+    $<HTMLElement>('.ed-title').textContent = x.title || slug;
+    $<HTMLTextAreaElement>('.ed-text').value = d.body.replace(/^\n+/, '');
+    for (const n of ['title', 'canon', 'summary']) ($(`[name=${n}]`) as HTMLInputElement).value = x[n] || (n === 'canon' ? 'Draft' : '');
+    ($('[name=aliases]') as HTMLInputElement).value = list(x.aliases);
+    ($('[name=tags]') as HTMLInputElement).value = list(x.tags);
+    ($('[name=related]') as HTMLInputElement).value = list(x.related);
+    $('.ed-fields').innerHTML = '';
+    const f = x.fields || {};
+    for (const k of typeFields) fieldRow(k, f[k] == null ? '' : String(f[k]), true);
+    for (const k of Object.keys(f)) if (!typeFields.includes(k)) fieldRow(k, String(f[k] ?? ''), false);
+  }
+  function collect() {
+    const x = { ...doc!.data };
+    const set = (k: string, v: any) => { if (v === '' || (Array.isArray(v) && !v.length)) delete x[k]; else x[k] = v; };
+    set('title', ($('[name=title]') as HTMLInputElement).value.trim() || x.title);
+    x.canon = ($('[name=canon]') as HTMLSelectElement).value;
+    set('summary', ($('[name=summary]') as HTMLTextAreaElement).value.trim());
+    set('aliases', unlist(($('[name=aliases]') as HTMLInputElement).value));
+    set('tags', unlist(($('[name=tags]') as HTMLInputElement).value));
+    set('related', unlist(($('[name=related]') as HTMLInputElement).value));
+    const f: Record<string, string> = {};
+    ed.querySelectorAll('.ed-frow').forEach((r) => {
+      const ki = r.querySelector('.fk') as HTMLInputElement; const k = (ki.dataset.key || ki.value).trim().toLowerCase().replace(/\s+/g, '_');
+      const v = (r.querySelector('.fv') as HTMLInputElement).value;
+      if (k && v.trim() !== '') f[k] = v; else if (k && typeFields.includes(k)) f[k] = '';
+    });
+    x.fields = f;
+    return { data: x, body: $<HTMLTextAreaElement>('.ed-text').value.replace(/\s+$/, '') + '\n' };
+  }
+  const wikiPreview = (md: string) => md.replace(/\\([\[\]|])/g, '$1').replace(/\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g, (_m, n, l) => `<a class="wl">${(l || n).trim()}</a>`)
+    .replace(/^>\s*\[!secret\]\s*/gim, '> 🔒 ');
+  function tab(name: string) {
+    ed.querySelectorAll('.ed-tabs button').forEach((b) => b.classList.toggle('on', (b as HTMLElement).dataset.tab === name));
+    ed.querySelectorAll('[data-pane]').forEach((p) => ((p as HTMLElement).hidden = (p as HTMLElement).dataset.pane !== name));
+    if (name === 'preview') $('.ed-preview').innerHTML = marked.parse(wikiPreview($<HTMLTextAreaElement>('.ed-text').value)) as string;
+  }
+  async function open() {
+    const state = $<HTMLElement>('.ed-state');
+    const d = await withToken('edit the Codex', (tok) => readDoc(file, tok)).catch((e) => { toast(`Couldn't open: ${e.message}`); return undefined; });
+    if (!d) return;
+    doc = d; fill(d); dirty = false; state.textContent = ''; $<HTMLInputElement>('.ed-note').value = '';
+    ed.hidden = false; document.body.classList.add('ed-open'); tab('text'); $<HTMLTextAreaElement>('.ed-text').focus();
+  }
+  function close(force = false) {
+    if (!force && dirty && !confirm('Discard your changes?')) return;
+    ed.hidden = true; document.body.classList.remove('ed-open');
+  }
+  async function save() {
+    if (!doc) return;
+    const btn = $<HTMLButtonElement>('.ed-save'); const state = $<HTMLElement>('.ed-state');
+    const { data, body } = collect();
+    const note = $<HTMLInputElement>('.ed-note').value.trim();
+    const msg = `Codex edit: ${slug}${note ? `: ${note}` : ''}`;
+    btn.disabled = true; state.textContent = 'Saving…';
+    try {
+      await withToken('edit the Codex', async (tok) => {
+        const fresh = await readDoc(file, tok);
+        if (fresh.sha !== doc!.sha) throw new GhError('conflict', 'Someone else saved this article while you were editing. Copy your text, reload and try again.');
+        await writeDoc(file, data, body, msg, tok, doc!.sha);
+      });
+      dirty = false; close(true);
+      document.querySelector('.art h1')!.firstChild!.textContent = (data.title || '') + ' ';
+      const b = document.querySelector('.art .body'); if (b) b.innerHTML = marked.parse(wikiPreview(body)) as string;
+      document.querySelector('.ed-banner')?.removeAttribute('hidden');
+      toast('Saved. The page rebuilds in about a minute; links and the infobox refresh then.');
+    } catch (e: any) { state.textContent = ''; toast(`Couldn't save: ${e.message}`, 9000); }
+    finally { btn.disabled = false; }
+  }
+  document.querySelectorAll('[data-edit-article]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open(); }));
+  ed.querySelectorAll('.ed-tabs button').forEach((b) => b.addEventListener('click', () => tab((b as HTMLElement).dataset.tab!)));
+  ed.addEventListener('input', () => (dirty = true));
+  $('.ed-addfield').addEventListener('click', () => { fieldRow('', '', false); dirty = true; });
+  $('.ed-x').addEventListener('click', () => close()); $('.ed-cancel').addEventListener('click', () => close());
+  $('.ed-save').addEventListener('click', save);
+  addEventListener('keydown', (e) => { if (ed.hidden) return; if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(); } if (e.key === 'Escape') close(); });
+  addEventListener('beforeunload', (e) => { if (!ed.hidden && dirty) e.preventDefault(); });
+  if (location.hash === '#edit') open();
+</script>
