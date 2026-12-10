@@ -9,6 +9,7 @@ fields: {"kind": "Megaregion", "district": "", "parent": "", "controlled_by": "L
 related: ["Victoria", "Pacific Crown tower", "The city under the city", "Cascadia"]
 source: "World Bible, section 2"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+map: {"id": "region", "x": 63, "y": 46}
 featured: true
 ---
 It is 2094 on an alternate Earth where the fantasy peoples have simply always existed. The city is a renamed Vancouver used as a template. Mega Van is the working name and covers the whole megaregion, larger than Vancouver proper, which is just "Van". It replaced Mega Bay.

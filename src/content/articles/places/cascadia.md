@@ -8,6 +8,7 @@ fields: {"kind": "Free zone", "district": "", "parent": "South of the border, ro
 related: ["Lu", "Mega Van"]
 source: "World Bible, section 2"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+map: {"id": "region", "x": 80, "y": 95}
 ---
 Cascadia (Nov 16) is a free zone south of [[Mega Van]], off the map but talked about constantly: a big swath of the real Cascadia region free of megacorps. It lies south of the border, roughly where the real Cascadia is, and deliberately does not include BC. It was fought for and is still a free democracy (Nov 27).
 

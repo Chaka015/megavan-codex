@@ -9,6 +9,7 @@ fields: {"kind": "Dwarf kingdom", "district": "North Van", "parent": "Coast Moun
 related: ["Dwarves", "Gravik", "Lumarite"]
 source: "World Bible, section 8 (Dec 3)"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+map: {"id": "region", "x": 70, "y": 17}
 ---
 Dec 3 voice session, Jordan's ideas, scoped to North Van for now; the deeper dwarf history is left for later. Dwarves are mountain folk who love being outside, and their homes and daily life are built around it.
 

@@ -8,6 +8,7 @@ fields: {"kind": "City, provincial capital", "district": "", "parent": "Southern
 related: ["Victoria Legislature", "Victoria harbourfront", "The Flying Otter", "Harbour Line", "Esquimalt naval base", "The elven homeland"]
 source: "World Bible, section 2 and Changes (Dec 9)"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+map: {"id": "region", "x": 25, "y": 71}
 featured: true
 ---
 Victoria is the B city, the second place the story goes: the provincial capital, where the thin and partly corrupt government sits and the fight over regulating magic happens. It should feel older, colonial and quiet-moneyed, the gothic counterpoint to [[Mega Van]]'s neon. It sits next to the real [[Esquimalt naval base]] and at the southern doorstep of [[The elven homeland]].

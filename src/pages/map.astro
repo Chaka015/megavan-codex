@@ -1,0 +1,123 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles } from '../lib/data';
+import { TYPES, TYPE_COLORS } from '../lib/types.mjs';
+import { MAPS } from '../lib/maps.mjs';
+
+const m = MAPS.region;
+const all = await articles();
+const pins = all.filter((a) => a.data.map && a.data.map.id === 'region');
+const unplaced = all.filter((a) => a.data.type === 'place' && !a.data.map);
+---
+<Base title="Map">
+  <h1>Map</h1>
+  <p class="dim">{m.caption} Scroll or pinch to zoom, drag to pan, click a pin to open its article. Shift-click anywhere to read the x and y for a new pin.</p>
+  <div class="mapctl">
+    <label><input type="checkbox" id="labels" checked /> Labels</label>
+    <input id="mapq" type="search" placeholder="Find a place" list="mapnames" />
+    <datalist id="mapnames">{pins.map((p) => <option value={p.data.title} />)}</datalist>
+    <button id="reset" type="button">Reset view</button>
+    <span id="coord" class="dim"></span>
+  </div>
+  <div id="map" class="mapbox" style={`aspect-ratio:${m.width}/${m.height}`}>
+    <div id="mapinner" class="mapinner">
+      <img src={m.image} alt={m.caption} draggable="false" />
+      {pins.map((p) => (
+        <a class={`pin side-${p.data.map!.side}`} href={`/wiki/${p.id}/`} data-slug={p.id} data-title={p.data.title.toLowerCase()}
+           style={`left:${p.data.map!.x}%;top:${p.data.map!.y}%;--c:${TYPE_COLORS[p.data.type]}`}>
+          <i></i><span>{p.data.title}</span>
+        </a>
+      ))}
+    </div>
+    <div id="pop" class="mappop" hidden></div>
+  </div>
+  <p class="dim small">Source: <a href={m.source_url}>{m.source}</a>. Pin spots are Claude's placements on a concept painting; move them by editing the <code>map</code> line on each article.</p>
+
+  <section class="cols2">
+    <div>
+      <h2>On the map</h2>
+      <ul class="plain">{pins.map((p) => <li><a href={`/map/?focus=${p.id}`} data-focus={p.id}>{p.data.title}</a> <span class="dim">{TYPES[p.data.type].label}</span></li>)}</ul>
+    </div>
+    <div>
+      <h2>Not placed yet</h2>
+      <p class="dim">City-scale spots (Victoria's harbour, towers and skytrain) need a Victoria city map. Others have no agreed location yet.</p>
+      <ul class="plain">{unplaced.map((p) => <li><a class="wl" href={`/wiki/${p.id}/`} data-slug={p.id}>{p.data.title}</a></li>)}</ul>
+    </div>
+  </section>
+
+  <script define:vars={{ summaries: Object.fromEntries(pins.map((p) => [p.id, { t: p.data.title, s: p.data.summary, c: p.data.canon }])) }}>
+    const box = document.getElementById('map');
+    const inner = document.getElementById('mapinner');
+    const pop = document.getElementById('pop');
+    const coord = document.getElementById('coord');
+    let v = { x: 0, y: 0, k: 1 };
+    const clamp = () => {
+      v.k = Math.min(8, Math.max(1, v.k));
+      const W = box.clientWidth, H = box.clientHeight;
+      v.x = Math.min(0, Math.max(W - W * v.k, v.x));
+      v.y = Math.min(0, Math.max(H - H * v.k, v.y));
+    };
+    const apply = () => { clamp(); inner.style.transform = `translate(${v.x}px,${v.y}px) scale(${v.k})`; inner.style.setProperty('--k', v.k); };
+    const zoomAt = (mx, my, f) => { const k = Math.min(8, Math.max(1, v.k * f)); f = k / v.k; v.x = mx - (mx - v.x) * f; v.y = my - (my - v.y) * f; v.k = k; apply(); };
+    box.addEventListener('wheel', (e) => { e.preventDefault(); const r = box.getBoundingClientRect(); zoomAt(e.clientX - r.left, e.clientY - r.top, e.deltaY < 0 ? 1.2 : 1 / 1.2); }, { passive: false });
+
+    // Drag to pan, two fingers to pinch.
+    const pts = new Map(); let last = null, moved = 0, pinch = null;
+    box.addEventListener('pointerdown', (e) => { pts.set(e.pointerId, e); moved = 0; last = { x: e.clientX, y: e.clientY }; if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); } });
+    addEventListener('pointermove', (e) => {
+      if (!pts.has(e.pointerId)) return;
+      pts.set(e.pointerId, e);
+      if (pts.size === 2 && pinch) {
+        const [a, b] = [...pts.values()]; const d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+        const r = box.getBoundingClientRect(); zoomAt((a.clientX + b.clientX) / 2 - r.left, (a.clientY + b.clientY) / 2 - r.top, d / pinch); pinch = d; moved = 99; return;
+      }
+      const dx = e.clientX - last.x, dy = e.clientY - last.y; moved += Math.abs(dx) + Math.abs(dy);
+      if (moved > 4) { v.x += dx; v.y += dy; apply(); box.classList.add('dragging'); }
+      last = { x: e.clientX, y: e.clientY };
+    });
+    const up = (e) => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; box.classList.remove('dragging'); };
+    addEventListener('pointerup', up); addEventListener('pointercancel', up);
+    box.addEventListener('click', (e) => {
+      if (moved > 4) { e.preventDefault(); return; }
+      if (e.shiftKey) {
+        e.preventDefault();
+        const r = inner.getBoundingClientRect();
+        const x = ((e.clientX - r.left) / r.width * 100).toFixed(1), y = ((e.clientY - r.top) / r.height * 100).toFixed(1);
+        const line = `map: {"id": "region", "x": ${x}, "y": ${y}}`;
+        coord.textContent = line; navigator.clipboard?.writeText(line).then(() => (coord.textContent = line + '  (copied)'));
+      }
+    }, true);
+
+    // Hover card.
+    inner.querySelectorAll('.pin').forEach((p) => {
+      p.addEventListener('mouseenter', () => {
+        const d = summaries[p.dataset.slug];
+        pop.innerHTML = `<b></b><span class="badge"></span><p></p>`;
+        pop.querySelector('b').textContent = d.t; pop.querySelector('.badge').textContent = d.c; pop.querySelector('p').textContent = d.s;
+        const br = box.getBoundingClientRect(), pr = p.getBoundingClientRect();
+        pop.hidden = false;
+        const left = Math.min(br.width - pop.offsetWidth - 8, Math.max(8, pr.left - br.left + 14));
+        const top = pr.top - br.top > br.height / 2 ? pr.top - br.top - pop.offsetHeight - 10 : pr.bottom - br.top + 10;
+        pop.style.left = left + 'px'; pop.style.top = top + 'px';
+      });
+      p.addEventListener('mouseleave', () => (pop.hidden = true));
+    });
+
+    const focus = (slug) => {
+      const p = inner.querySelector(`.pin[data-slug="${slug}"]`); if (!p) return;
+      inner.querySelectorAll('.pin.hi').forEach((q) => q.classList.remove('hi'));
+      p.classList.add('hi');
+      const W = box.clientWidth, H = box.clientHeight;
+      v.k = 3; v.x = W / 2 - parseFloat(p.style.left) / 100 * W * v.k; v.y = H / 2 - parseFloat(p.style.top) / 100 * H * v.k; apply();
+      box.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    };
+    document.querySelectorAll('[data-focus]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', a.href); focus(a.dataset.focus); }));
+    document.getElementById('labels').addEventListener('change', (e) => box.classList.toggle('nolabels', !e.target.checked));
+    document.getElementById('reset').addEventListener('click', () => { v = { x: 0, y: 0, k: 1 }; apply(); inner.querySelectorAll('.pin.hi').forEach((q) => q.classList.remove('hi')); });
+    document.getElementById('mapq').addEventListener('change', (e) => {
+      const q = e.target.value.trim().toLowerCase(); const p = [...inner.querySelectorAll('.pin')].find((x) => x.dataset.title.includes(q)); if (q && p) focus(p.dataset.slug);
+    });
+    addEventListener('resize', apply);
+    const f = new URLSearchParams(location.search).get('focus'); if (f) requestAnimationFrame(() => focus(f));
+  </script>
+</Base>

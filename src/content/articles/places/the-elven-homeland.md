@@ -8,6 +8,7 @@ fields: {"kind": "Sovereign country", "district": "", "parent": "Vancouver Islan
 related: ["Elves", "The elven houses", "Lineage keepers", "The year out", "Victoria"]
 source: "World Bible, section 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+map: {"id": "region", "x": 9, "y": 38}
 ---
 The homeland (locked Nov 15) is a sovereign country in the valleys and fjords behind Vancouver Island's mountain spine, held by houses, with one seat where the [[Lineage keepers|lineage keepers]] sit. [[Pacific Crown|The megacorp]]'s reach stops at its border, and the border is terrain, elven tech and treaty, not magic, which is too new. The look is art nouveau grown into the forest, with ironwork patterns marking each house's land.
 

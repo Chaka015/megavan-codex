@@ -9,6 +9,7 @@ fields: {"kind": "Headquarters tower", "district": "", "parent": "[[Mega Van]]",
 related: ["Pacific Crown", "Lightning fusion"]
 source: "World Bible, sections 5 and 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+map: {"id": "region", "x": 61.5, "y": 44, "side": "top"}
 ---
 The tower is the megacorp's headquarters and the tallest building in the land, overseeing everything.
 

@@ -35,6 +35,7 @@ const path = Astro.url.pathname;
         </a>
       ))}
       <p class="side-h">Views</p>
+      <a href="/map/" class:list={[{ on: path.startsWith('/map/') }]}>Map</a>
       <a href="/timeline/" class:list={[{ on: path.startsWith('/timeline/') }]}>Timeline</a>
       <a href="/web/" class:list={[{ on: path.startsWith('/web/') }]}>Relationship web</a>
       <a href="/trees/" class:list={[{ on: path.startsWith('/trees/') }]}>Trees</a>

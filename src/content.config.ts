@@ -32,6 +32,8 @@ const articles = defineCollection({
     })).default([]),
     // Timeline placement for events: order sorts, when is the label shown.
     timeline: z.object({ order: z.number(), when: z.string().default('') }).optional(),
+    // Pin on a map: map id from src/lib/maps.mjs, x and y in percent of the image.
+    map: z.object({ id: z.string().default('region'), x: z.number(), y: z.number(), side: z.enum(['right', 'left', 'top', 'bottom']).default('right') }).optional(),
   }),
 });
 
