@@ -193,3 +193,19 @@ ul.plain { list-style: none; padding: 0; } ul.plain li { margin: .25rem 0; }
 .lbox button { position: absolute; background: none; border: 0; color: var(--text); font-size: 2.6rem; cursor: pointer; padding: .5rem 1rem; opacity: .7; }
 .lbox button:hover { opacity: 1; color: var(--amber); }
 .lb-x { top: .5rem; right: .8rem; } .lb-p { left: .5rem; top: 50%; transform: translateY(-50%); } .lb-n { right: .5rem; top: 50%; transform: translateY(-50%); }
+button.gstat { cursor: pointer; background: none; font: inherit; font-size: .7rem; }
+button.gstat:hover { border-color: var(--amber); color: var(--amber); }
+.gcap { position: relative; }
+.smenu { position: absolute; z-index: 20; top: 1.9rem; left: .5rem; background: #0d1013; border: 1px solid #3a444d; border-radius: 5px; padding: .25rem; display: flex; flex-direction: column; min-width: 9rem; box-shadow: 0 6px 18px rgba(0,0,0,.5); }
+.smenu button { background: none; border: 0; color: var(--text); text-align: left; padding: .35rem .55rem; border-radius: 3px; cursor: pointer; font: inherit; font-size: .82rem; }
+.smenu button:hover { background: var(--panel); color: var(--amber); }
+.smenu button.cur { color: var(--teal); }
+.gsaved { color: var(--teal); font-size: .75rem; margin-right: .4rem; }
+.tokbox { position: fixed; inset: 0; z-index: 60; background: rgba(5,7,9,.8); display: flex; align-items: center; justify-content: center; }
+.tokbox > div { background: var(--panel); border: 1px solid #3a444d; border-radius: 8px; padding: 1.2rem; max-width: 440px; }
+.tokbox p { font-size: .88rem; color: #b9b3a9; }
+.tokbox input { width: 100%; box-sizing: border-box; background: #0d1013; color: var(--text); border: 1px solid #3a444d; padding: .45rem; border-radius: 4px; }
+.tokbtns { display: flex; gap: .6rem; margin-top: .8rem; }
+.tokbtns button { background: #0d1013; color: var(--text); border: 1px solid #3a444d; padding: .35rem .9rem; border-radius: 4px; cursor: pointer; }
+.tokbtns .ok { border-color: var(--amber); color: var(--amber); }
+.toast { position: fixed; bottom: 1.2rem; left: 50%; transform: translateX(-50%); z-index: 70; background: var(--panel); border: 1px solid var(--red); color: var(--text); padding: .6rem 1rem; border-radius: 6px; }

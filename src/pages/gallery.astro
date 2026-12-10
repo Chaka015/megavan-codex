@@ -5,7 +5,7 @@ import { articles } from '../lib/data';
 import { GALLERY_KINDS, GALLERY_KIND_LABELS, GALLERY_STATUS } from '../lib/types.mjs';
 
 const all = await articles();
-const items = all.flatMap((a) => a.data.gallery.map((g) => ({ ...g, article: { id: a.id, title: a.data.title } })));
+const items = all.flatMap((a) => a.data.gallery.map((g) => ({ ...g, article: { id: a.id, title: a.data.title, file: a.filePath } })));
 const order = Object.fromEntries(GALLERY_STATUS.map((s, i) => [s, i]));
 items.sort((x, y) => order[x.status] - order[y.status] || (y.date || '').localeCompare(x.date || '') || x.article.title.localeCompare(y.article.title));
 const count = (k: string) => items.filter((g) => g.kind === k).length;

@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 import { TYPE_KEYS, CANON, RELATION_KINDS, GALLERY_KINDS, GALLERY_STATUS } from './lib/types.mjs';
 
 // The /admin editor can write "" or null for fields left empty; treat those as not set.
-const blank = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v), t);
+const blank = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v instanceof Date ? v.toISOString().slice(0, 10) : v), t);
 
 const articles = defineCollection({
   // Id = file name, so /wiki/<file-name>/ stays stable if a file changes folder.
@@ -20,7 +20,7 @@ const articles = defineCollection({
     summary: blank(z.string().default('')),
     aliases: blank(z.array(z.string()).default([])),
     tags: blank(z.array(z.string()).default([])),
-    fields: z.preprocess((v) => (v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([, x]) => x !== null && x !== undefined)) : v ?? undefined),
+    fields: z.preprocess((v) => (v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([, x]) => x !== null && x !== undefined).map(([k, x]) => [k, x instanceof Date ? x.toISOString().slice(0, 10) : typeof x === 'boolean' ? String(x) : x])) : v ?? undefined),
       z.record(z.string(), z.union([z.string(), z.number()])).default({})),
     related: blank(z.array(z.string()).default([])),
     image: blank(z.string().optional()),

@@ -1,17 +1,17 @@
 ---
 // A grid of reference pictures. Click one to open it large (lightbox in public/lightbox.js).
-import { GALLERY_KIND_LABELS } from '../lib/types.mjs';
-interface Item { src: string; caption: string; kind: string; status: string; date?: string; source?: string; source_url?: string; article?: { id: string; title: string } }
-const { items, showArticle = false } = Astro.props as { items: Item[]; showArticle?: boolean };
+import { GALLERY_KIND_LABELS, GALLERY_STATUS } from '../lib/types.mjs';
+interface Item { src: string; caption: string; kind: string; status: string; date?: string; source?: string; source_url?: string; article?: { id: string; title: string; file?: string } }
+const { items, showArticle = false, file } = Astro.props as { items: Item[]; showArticle?: boolean; file?: string };
 ---
-<ul class="gallery">
+<ul class="gallery" data-statuses={JSON.stringify(GALLERY_STATUS)}>
   {items.map((g) => (
-    <li class={`g-${g.status.toLowerCase()}`} data-kind={g.kind} data-status={g.status} data-article={g.article?.id ?? ''} data-text={`${g.caption} ${g.article?.title ?? ''}`.toLowerCase()}>
+    <li class={`g-${g.status.toLowerCase()}`} data-kind={g.kind} data-status={g.status} data-article={g.article?.id ?? ''} data-text={`${g.caption} ${g.article?.title ?? ''}`.toLowerCase()} data-file={g.article?.file ?? file} data-src={g.src}>
       <a href={g.src} class="lb" data-caption={g.caption} data-meta={[GALLERY_KIND_LABELS[g.kind], g.status, g.date].filter(Boolean).join(' · ')} data-source={g.source ?? ''} data-source-url={g.source_url ?? ''} data-article-title={g.article?.title ?? ''} data-article-url={g.article ? `/wiki/${g.article.id}/` : ''}>
         <img src={g.src} alt={g.caption} loading="lazy" decoding="async" />
       </a>
       <div class="gcap">
-        <span class={`gstat s-${g.status.toLowerCase()}`}>{g.status}</span>
+        <button type="button" class={`gstat s-${g.status.toLowerCase()}`} title="Change status">{g.status} ▾</button>
         <span class="gkind">{GALLERY_KIND_LABELS[g.kind]}</span>
         <p>{g.caption}</p>
         {showArticle && g.article && <a class="wl" href={`/wiki/${g.article.id}/`} data-slug={g.article.id}>{g.article.title}</a>}
@@ -19,3 +19,8 @@ const { items, showArticle = false } = Astro.props as { items: Item[]; showArtic
     </li>
   ))}
 </ul>
+
+<script>
+  import { setStatus } from '../lib/status-edit';
+  setStatus();
+</script>

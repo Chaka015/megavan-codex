@@ -54,7 +54,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
     {a.data.gallery.length > 0 && (
       <section class="pics" data-pagefind-ignore>
         <h2>Pictures <span class="dim">({a.data.gallery.length})</span></h2>
-        <Gallery items={a.data.gallery} />
+        <Gallery items={a.data.gallery} file={a.filePath} />
       </section>
     )}
     {relGroups.size > 0 && (
