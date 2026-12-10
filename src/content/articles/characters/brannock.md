@@ -28,7 +28,7 @@ relations:
   - to: Open Source
     kind: enemy
     note: framed them as terrorists
-gallery: [{"src": "/images/brannock/metahuman-capture.jpg", "caption": "Brannock's MetaHuman in Unreal, A-pose review build (work in progress)", "kind": "capture", "status": "Working", "date": "2026-12-10", "source": "Unreal, LVL_MV_Prologue_Pier Cast_Review row"}]
+gallery: [{"src": "/images/brannock/outfit-megacorp.jpg", "caption": "Default outfit: MEGACORP soft-armour carrier, duty belt, knee pads, front and back", "kind": "sheet", "status": "Working", "date": "2026-12-10", "source": "Gemini", "source_url": "https://gemini.google.com/app/cbf93dfbed623c4a"}, {"src": "/images/brannock/beard-sheet.jpg", "caption": "Beard reference: thick grey full beard in three braids with small ties", "kind": "sheet", "status": "Working", "date": "2026-12-10", "source": "Gemini", "source_url": "https://gemini.google.com/app/cbf93dfbed623c4a"}, {"src": "/images/brannock/head-sheet.jpg", "caption": "Head sheet: three-quarter, front, profile, clean-shaven with cropped grey hair (beard is a separate groom)", "kind": "sheet", "status": "Working", "date": "2026-12-10", "source": "Gemini", "source_url": "https://gemini.google.com/app/bf8d76efe8d6cb05"}, {"src": "/images/brannock/metahuman-capture.jpg", "caption": "Brannock's MetaHuman in Unreal, A-pose review build (work in progress)", "kind": "capture", "status": "Working", "date": "2026-12-10", "source": "Unreal, LVL_MV_Prologue_Pier Cast_Review row"}]
 ---
 Dwarf magic runs on oaths, and breaking one costs a dwarf their magic. That is Brannock, the oathbreaker. He fell out of the faith.
 
