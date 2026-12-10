@@ -23,6 +23,31 @@ related:
 source: Jordan, Dec 10 2026 (park-greenspace thread); Lead Writer draft gorfnab-v1, approved by Jordan
 source_url: ""
 relations: []
+gallery:
+  - src: /images/gorfnab/statue-sheet-r2.jpg
+    caption: "Gorfnab statue + park green concept sheet r2: locked target with the written statue spec (spec wins over the images)"
+    kind: sheet
+    status: Locked
+    date: 2026-12-10
+    source: "Project files: park-greenspace/concept-r1/"
+  - src: /images/gorfnab/statue-hero-r2.jpg
+    caption: "Gorfnab statue, hero view: weathered granite, laughing, guitar, case and coins, squat granite plinth with plaque and Legislature-steps relief"
+    kind: concept
+    status: Locked
+    date: 2026-12-10
+    source: "Project files: park-greenspace/concept-r1/"
+  - src: /images/gorfnab/statue-front-r2.jpg
+    caption: "Gorfnab statue, front: plaque and plinth die (not a true front elevation)"
+    kind: concept
+    status: Locked
+    date: 2026-12-10
+    source: "Project files: park-greenspace/concept-r1/"
+  - src: /images/gorfnab/statue-side-r2.jpg
+    caption: "Gorfnab statue, profile: cap, closed coat, both feet planted (ignore guitar angle and the book relief)"
+    kind: concept
+    status: Locked
+    date: 2026-12-10
+    source: "Project files: park-greenspace/concept-r1/"
 ---
 Jordan, Dec 10 2026: "Gorfnab. A Beloved Jester. He was a great Human. He played guitar, told jokes, made good trouble. He was a good hero."
 
@@ -46,7 +71,9 @@ He is mid-strum, weight on one hip, head tipped back laughing, the guitar slung 
 
 Plaque (bronze, serif capitals): GORFNAB · 1902-1958 · JESTER · HE PLAYED FOR US, LAUGHED AT THE MIGHTY, AND MADE GOOD TROUBLE · RAISED BY THE PEOPLE OF VICTORIA, 1961
 
-The plinth carries three shallow reliefs, one per story: the Legislature steps with a small guitarist, a broadsheet of blank ruled columns, and hotel doors held open on a crowd.
+The plinth carries three shallow reliefs, one per story: the Legislature steps with a small guitarist, a broadsheet of blank ruled columns, and hotel doors held open on a crowd: the steps on the west face, the broadsheet on the north, the doors on the east. The plaque faces the south gate, and one small brass uplight sits flush in the paving at the plinth's south foot.
+
+The design was locked by Jordan on Dec 10 (concept sheet r2 in the pictures). It is weathered grey granite, not bronze; the luck spots are stone rubbed smooth and dark. Both feet are planted, the open guitar case with a few coins sits beside his left boot, and he winks with his left eye.
 
 ## Open
 - Whether Gorfnab was his real name or a stage name.
