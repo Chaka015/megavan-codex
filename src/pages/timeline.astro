@@ -24,7 +24,7 @@ for (const e of placed) {
 ---
 <Base title="Timeline">
   <h1>Timeline</h1>
-  <p class="dim">History up to 2094, built from Event articles. Order comes from each event's timeline setting; most dates are still open, so the order is relative.</p>
+  <p class="dim">History up to 1989, built from Event articles. Order comes from each event's timeline setting; most dates are still open, so the order is relative.</p>
   <p class="mapctl"><label>Involving <select id="who"><option value="">Everyone</option>{whoGroups.map((g) => <optgroup label={TYPES[g.t].plural || TYPES[g.t].label}>{g.items.map((a) => <option value={a.id}>{a.data.title} ({who.get(a.id)})</option>)}</optgroup>)}</select></label> <span id="whocount" class="dim"></span></p>
   <ol class="tl">
     {eras.map((g) => (

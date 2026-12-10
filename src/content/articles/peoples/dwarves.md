@@ -12,7 +12,7 @@ source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOt
 ## Overview
 Dwarves come from the Coast Mountains behind the city, found by [[Humans]] prospecting, in the manner of the Fraser Canyon and Cariboo gold rushes. Dwarves weren't believed real until halfway through recorded history, and humans found them a few hundred years after orcs lost power. There was a lot of distrust, then a strong human-dwarf financial alliance (see [[The human-dwarf alliance]]).
 
-## In 2094
+## In 1989
 Dwarves handle materials: mining and processing. They have a big stake and aren't afraid to say so. They are crass and blunt, greedy like humans, walled off like elves and as smart as orcs (maybe a little smarter). They leverage their wealth, happily let everyone else fight because it keeps attention off them, and carry a growing resentment of humans because cities don't accommodate their stature. Under [[Mega Van]] runs a dwarf tunnel network, [[The city under the city]]. Dwarves also work as fixers and suit mechanics (working).
 
 ## At a glance

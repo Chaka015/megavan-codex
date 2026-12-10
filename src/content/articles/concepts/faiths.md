@@ -10,7 +10,7 @@ related: ["Humans", "Orcs", "Dwarves", "Elves", "The glow"]
 source: "World Bible, sections 3 and 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 ---
-Every people has its own scripture recording miracles that were read as myth. When the ore returns in 2094 the devout in every race read it as God revealing themselves or the old ways returning, and the old miracles were the same magic, earlier surfacings of it.
+Every people has its own scripture recording miracles that were read as myth. When the ore returns in 1989 the devout in every race read it as God revealing themselves or the old ways returning, and the old miracles were the same magic, earlier surfacings of it.
 
 For now each race has exactly one religion, and inside it people fall into followers, non-followers and an in-between mix.
 

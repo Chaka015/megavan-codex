@@ -13,7 +13,7 @@ gallery: [{"src": "/images/humans/old-human-lead.jpg", "caption": "The old human
 ## Overview
 Humans come from the sheltered harbour coast around Burrard Inlet and the Strait of Georgia, the natural port from which they outmaneuvered the [[Orcs]]. They then ran soft labour camps for orcs for a very long time (see [[The labour camps]]), and the technology built in that period gave them a lead that kept power from ever shifting back.
 
-## In 2094
+## In 1989
 Humans own the media, front the megacorp and buy and sell [[Cyber|cyber]]. The old, broadly human business class holds the media through iron-fisted family ownership (see [[Human media families]]). Humans stay broadly the owners of war machines.
 
 ## At a glance

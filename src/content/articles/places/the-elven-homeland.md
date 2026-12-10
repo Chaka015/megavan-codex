@@ -14,7 +14,7 @@ The homeland (locked Nov 15) is a sovereign country in the valleys and fjords be
 
 The elders knew about the [[The glow|glow]] early: the seaward valleys sit near the shallow pockets, so they found it first and kept it quiet.
 
-## The homeland in 2094
+## The homeland in 1989
 Nov 27: the homeland is not untouched. Its main natural resource is forest, and one camp wants to sell timber and join the modern economy to build an elven economy and grow its wealth. Many other elves are appalled, so it is fiercely debated at every level, with regular blow-ups and arguments. Timber money gave the elves their first leg up and largely funded the megacorp play.
 
 The homeland splits into two broad factions in conflict: old money, the houses built on timber, and new money, elf CEOs and owners in newer industries, with tech and weapons the biggest. See [[The elven houses]].
