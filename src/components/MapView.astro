@@ -24,6 +24,7 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
     {layers.map((l) => <label><input type="checkbox" class="layertog" data-layer={l.id} checked={l.on} /> {l.label}</label>)}
     <input id="mapq" type="search" placeholder="Find a place" list="mapnames" />
     <datalist id="mapnames">{pins.map((p) => <option value={p.pin.label || p.data.title} />)}</datalist>
+    <button id="zin" type="button" title="Zoom in">+</button><button id="zout" type="button" title="Zoom out">−</button>
     <button id="reset" type="button">Reset view</button>
     <span id="coord" class="dim"></span>
   </div>
@@ -84,7 +85,8 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
     };
     const apply = () => { clamp(); inner.style.transform = `translate(${v.x}px,${v.y}px) scale(${v.k})`; inner.style.setProperty('--k', v.k); };
     const zoomAt = (mx, my, f) => { const k = Math.min(8, Math.max(1, v.k * f)); f = k / v.k; v.x = mx - (mx - v.x) * f; v.y = my - (my - v.y) * f; v.k = k; apply(); };
-    box.addEventListener('wheel', (e) => { e.preventDefault(); const r = box.getBoundingClientRect(); zoomAt(e.clientX - r.left, e.clientY - r.top, e.deltaY < 0 ? 1.2 : 1 / 1.2); }, { passive: false });
+    // Gentle zoom: about 2% per wheel notch (was 20% per event, too twitchy on trackpads). Scales with the scroll amount.
+    box.addEventListener('wheel', (e) => { e.preventDefault(); const r = box.getBoundingClientRect(); const dy = e.deltaY * (e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? 400 : 1); zoomAt(e.clientX - r.left, e.clientY - r.top, Math.pow(1.02, -Math.max(-300, Math.min(300, dy)) / 100)); }, { passive: false });
 
     // Drag to pan, two fingers to pinch.
     const pts = new Map(); let last = null, moved = 0, pinch = null;
@@ -139,6 +141,8 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
     document.querySelectorAll('[data-focus]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', a.href); focus(a.dataset.focus); }));
     document.querySelectorAll('.layertog').forEach((c) => c.addEventListener('change', () => box.classList.toggle('hide-' + c.dataset.layer, !c.checked)));
     document.getElementById('labels').addEventListener('change', (e) => box.classList.toggle('nolabels', !e.target.checked));
+    document.getElementById('zin').addEventListener('click', () => zoomAt(box.clientWidth / 2, box.clientHeight / 2, 1.5));
+    document.getElementById('zout').addEventListener('click', () => zoomAt(box.clientWidth / 2, box.clientHeight / 2, 1 / 1.5));
     document.getElementById('reset').addEventListener('click', () => { v = { x: 0, y: 0, k: 1 }; apply(); inner.querySelectorAll('.pin.hi').forEach((q) => q.classList.remove('hi')); });
     document.getElementById('mapq').addEventListener('change', (e) => {
       const q = e.target.value.trim().toLowerCase(); const p = [...inner.querySelectorAll('.pin')].find((x) => x.dataset.title.includes(q)); if (q && p) focus(p.dataset.slug);
