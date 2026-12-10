@@ -1,26 +1,99 @@
 ---
+// Codex home and dashboard: what's waiting on you, missions by production status, recent edits.
 import Base from '../../layouts/Base.astro';
-import { articles } from '../../lib/data';
-import { TYPES } from '../../lib/types.mjs';
+import { articles, brokenLinks, isStub } from '../../lib/data';
+import { TYPES, PROD_STATUS } from '../../lib/types.mjs';
 const all = await articles();
 const featured = all.filter((a) => a.data.featured);
 const canon = all.filter((a) => a.data.canon === 'Canon').length;
+const drafts = all.filter((a) => a.data.canon !== 'Canon');
+const stubs = all.filter((a) => a.data.type !== 'term' && isStub(a));
+const PICTURED = ['character', 'place', 'faction', 'vehicle', 'brand', 'item'];
+const noPic = all.filter((a) => PICTURED.includes(a.data.type) && !a.data.image && a.data.gallery.length === 0);
+const broken = new Set((await Promise.all(all.map((a) => brokenLinks(a)))).flat());
+const work = all.filter((a) => a.data.type === 'mission' || a.data.type === 'scene');
+const cols = [...PROD_STATUS, 'Not set'].map((st) => ({ st, items: work.filter((a) => {
+  const s = String(a.data.fields.status || '').trim().toLowerCase();
+  return st === 'Not set' ? !PROD_STATUS.some((p) => p.toLowerCase() === s) : s === st.toLowerCase();
+}) }));
+const few = <T,>(xs: T[], n = 6) => xs.slice(0, n);
 ---
 <Base title="Home">
   <section class="hero">
     <p class="kicker">Mega Van, 1989</p>
     <h1>Megavan Codex</h1>
-    <p class="lede">The deep reference for Project Megavan's world: its peoples, houses, factions, places and history. The Google Docs hold the short versions and link here for the detail.</p>
+    <p class="lede">The deep reference for Project Megavan's world: its peoples, houses, factions, places, missions and history. The Google Docs hold the short versions and link here for the detail.</p>
     <p class="dim">{all.length} articles, {canon} canon.</p>
   </section>
+
+  <section class="dash" data-wo>
+    <h2>Waiting on you</h2>
+    <div class="dash-grid">
+      <div class="tile">
+        <p class="tile-n">{drafts.length}</p><p class="tile-h">Drafts to approve</p>
+        <ul>{few(drafts).map((a) => <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a></li>)}</ul>
+        {drafts.length > 6 && <a class="small" href="/needs-work/">All {drafts.length}</a>}
+      </div>
+      <div class="tile">
+        <p class="tile-n">{stubs.length}</p><p class="tile-h">Stubs to write</p>
+        <ul>{few(stubs).map((a) => <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a></li>)}</ul>
+        {stubs.length > 6 && <span class="small dim">and {stubs.length - 6} more</span>}
+      </div>
+      <div class="tile">
+        <p class="tile-n">{noPic.length}</p><p class="tile-h">No picture yet</p>
+        <ul>{few(noPic).map((a) => <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a> <span class="dim">{TYPES[a.data.type].label}</span></li>)}</ul>
+        {noPic.length > 6 && <span class="small dim">and {noPic.length - 6} more</span>}
+      </div>
+      <div class="tile">
+        <p class="tile-n">{broken.size}</p><p class="tile-h">Linked but not written</p>
+        <ul>{few([...broken]).map((n) => <li><span class="wl broken">{n}</span></li>)}</ul>
+        <a class="small" href="/needs-work/">Needs work</a>
+      </div>
+    </div>
+
+    <h2>Recent edits <span class="dim" id="dsync"></span></h2>
+    <ol id="recent" class="recent"><li class="dim">Recent edits show here once this browser has your GitHub token (Edit any page once to add it).</li></ol>
+  </section>
+
+  <section class="dash">
+    <h2>Missions and scenes <a class="btn-new" href="/new/?type=mission">+ New mission</a> <a class="btn-new" href="/new/?type=scene">+ New scene</a></h2>
+    {work.length === 0 ? <p class="dim">None yet. Missions hold the beats, cast and level for a job; scenes hold the script for a cutscene or exchange, and every character in it gets a link back.</p> : (
+      <div class="board">{cols.filter((c) => c.items.length || c.st !== 'Not set').map((c) => (
+        <div class="bcol"><p class="bcol-h">{c.st} <span class="dim">{c.items.length}</span></p>
+          <ul>{c.items.map((a) => <li data-nc={a.data.canon !== 'Canon' ? '' : undefined}><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a> <span class="dim">{TYPES[a.data.type].label}</span></li>)}</ul>
+        </div>))}
+      </div>
+    )}
+  </section>
+
   {featured.length > 0 && (
     <section>
       <h2>Start here</h2>
-      <ul class="cards">{featured.map((a) => <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a> <span class="dim">{TYPES[a.data.type].label}</span>{a.data.summary && <p>{a.data.summary}</p>}</li>)}</ul>
+      <ul class="cards">{featured.map((a) => <li data-nc={a.data.canon !== 'Canon' ? '' : undefined}><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a> <span class="dim">{TYPES[a.data.type].label}</span>{a.data.summary && <p>{a.data.summary}</p>}</li>)}</ul>
     </section>
   )}
   <section>
     <h2>Browse <a class="btn-new" href="/new/">+ New article</a></h2>
     <ul class="types">{Object.entries(TYPES).map(([k, t]) => <li><a href={`/types/${k}/`}>{t.plural}</a><span class="n">{all.filter((a) => a.data.type === k).length}</span></li>)}</ul>
   </section>
+  <script>
+    import { api, token } from '../../lib/gh';
+    const tok = token(); const ol = document.getElementById('recent')!;
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+    if (tok) (async () => {
+      const list = await api('commits?sha=main&per_page=40&path=src/content', tok);
+      ol.innerHTML = list.slice(0, 8).map((c: any) => {
+        const m = c.commit.message.split('\n')[0]; const slug = (m.match(/^Codex (?:edit|new): ([a-z0-9-]+)/) || [])[1];
+        const when = new Date(c.commit.author.date).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' });
+        return `<li><span class="dim">${when}</span> ${slug ? `<a class="wl" href="/wiki/${slug}/" data-slug="${slug}">${esc(m)}</a>` : esc(m)}</li>`;
+      }).join('') || '<li class="dim">No edits yet.</li>';
+      try {
+        const d = await api('contents/docs/docs-sync.md?ref=main', tok);
+        const sha = (atob(d.content.replace(/\n/g, '')).match(/Last synced to the Google Docs: ([0-9a-f]{7,40})/) || [])[1];
+        const i = sha ? list.findIndex((c: any) => c.sha.startsWith(sha)) : -1;
+        const n = i < 0 ? `${list.length}+` : String(i);
+        document.getElementById('dsync')!.innerHTML = i === 0 ? '· the Google Docs are up to date' : `· <a href="/changes/">${n} article change${n === '1' ? '' : 's'} not yet in the Google Docs</a>`;
+      } catch {}
+    })().catch((e) => (ol.innerHTML = `<li class="dim">Couldn't load recent edits (${esc(e.message)}).</li>`));
+  </script>
 </Base>

@@ -15,7 +15,8 @@ const list = (await articles()).filter((a) => a.data.type === type);
   {list.length === 0 ? <p class="dim">Nothing here yet.</p> : (
     <ul class="cards">
       {list.map((a) => (
-        <li><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a>
+        <li data-nc={a.data.canon !== 'Canon' ? '' : undefined}><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a>
+          {a.data.fields.status && (a.data.type === 'mission' || a.data.type === 'scene') && <span class="pstat">{a.data.fields.status}</span>}
           <span class={`canon c-${a.data.canon.toLowerCase()}`}>{a.data.canon}</span>
           <a class="cardedit" href={`/wiki/${a.id}/#edit`} title={`Edit ${a.data.title}`}>Edit</a>
           {a.data.summary && <p>{a.data.summary}</p>}</li>

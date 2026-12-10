@@ -16,6 +16,7 @@ const path = Astro.url.pathname;
   <meta name="description" content={description} />
   <title>{title} · Megavan Codex</title>
   <link rel="stylesheet" href="/styles.css" />
+  <script is:inline>try { if (localStorage.getItem('mv-view') === 'reader') document.documentElement.classList.add('reader'); } catch (e) {}</script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 </head>
 <body>
@@ -24,6 +25,9 @@ const path = Astro.url.pathname;
     <form class="qs" action="/search/" method="get" role="search">
       <input name="q" type="search" placeholder="Search the Codex" aria-label="Search the Codex" />
     </form>
+    <button type="button" class="viewtoggle" id="viewtoggle" title="Reader view hides secrets, drafts and editing tools, for reading without spoilers">
+      <span class="vt-w">View: Writer</span><span class="vt-r">View: Reader</span>
+    </button>
   </header>
   <div class="shell">
     <nav class="side" aria-label="Article types">
@@ -45,15 +49,22 @@ const path = Astro.url.pathname;
       <a href="/languages/" class:list={[{ on: path.startsWith("/languages/") }]}>Languages</a>
       <p class="side-h">Tools</p>
       <a href="/tags/" class:list={[{ on: path.startsWith('/tags/') }]}>Tags</a>
-      <a href="/new/" class:list={[{ on: path.startsWith('/new/') }]}>New article</a>
-      <a href="/changes/" class:list={[{ on: path.startsWith('/changes/') }]}>Change log</a>
-      <a href="/needs-work/" class:list={[{ on: path.startsWith('/needs-work/') }]}>Needs work</a>
+      <a href="/new/" class:list={[{ on: path.startsWith('/new/') }]} data-wo>New article</a>
+      <a href="/changes/" class:list={[{ on: path.startsWith('/changes/') }]} data-wo>Change log</a>
+      <a href="/needs-work/" class:list={[{ on: path.startsWith('/needs-work/') }]} data-wo>Needs work</a>
       <a href="/search/" class:list={[{ on: path.startsWith('/search/') }]}>Search</a>
     </nav>
     <main class="main"><slot /></main>
   </div>
   <div id="hovercard" class="hovercard" hidden></div>
   <script is:inline src="/hover.js" defer></script>
+  <script is:inline>
+    document.getElementById('viewtoggle').addEventListener('click', () => {
+      const on = document.documentElement.classList.toggle('reader');
+      try { localStorage.setItem('mv-view', on ? 'reader' : 'writer'); } catch (e) {}
+    });
+    document.querySelector('.showanyway')?.addEventListener('click', () => document.documentElement.classList.add('peek'));
+  </script>
   <script is:inline src="/lightbox.js" defer></script>
 </body>
 </html>

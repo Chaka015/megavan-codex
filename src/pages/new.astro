@@ -1,18 +1,19 @@
 ---
 // Start a new article: pick a type, give it a title, and it is created in the repo.
 import Base from '../layouts/Base.astro';
-import { TYPES, CANON } from '../lib/types.mjs';
-const FOLDERS: Record<string, string> = { character: 'characters', house: 'houses', faction: 'factions', institution: 'institutions', people: 'peoples', place: 'places', vehicle: 'vehicles', item: 'items', brand: 'brands', concept: 'concepts', event: 'events', term: 'glossary', language: 'languages' };
+import { TYPES, CANON, FOLDERS } from '../lib/types.mjs';
+import { outline } from '../lib/prompts.mjs';
+const OUTLINES = Object.fromEntries(Object.keys(TYPES).map((k) => [k, outline(k)]));
 ---
 <Base title="New article">
   <h1>New article</h1>
   <p class="dim">Pick a type and a title. The article is created as a Draft and its page appears in about a minute; then use Edit on that page to write it.</p>
-  <form id="newf" class="newf" data-folders={JSON.stringify(FOLDERS)} data-fields={JSON.stringify(Object.fromEntries(Object.entries(TYPES).map(([k, t]: any) => [k, t.fields])))}>
+  <form id="newf" class="newf" data-folders={JSON.stringify(FOLDERS)} data-outlines={JSON.stringify(OUTLINES)} data-fields={JSON.stringify(Object.fromEntries(Object.entries(TYPES).map(([k, t]: any) => [k, t.fields])))}>
     <label>Type <select name="type">{Object.entries(TYPES).map(([k, t]: any) => <option value={k}>{t.label}</option>)}</select></label>
     <label>Title <input name="title" required placeholder="e.g. The Strait Runner" /></label>
     <label>Status <select name="canon">{CANON.map((c) => <option selected={c === 'Draft'}>{c}</option>)}</select></label>
     <label class="wide">One-line summary <input name="summary" placeholder="Shown on cards, hover previews and search" /></label>
-    <label class="wide">Text (optional) <textarea name="body" rows="8" placeholder="You can also write it later with Edit."></textarea></label>
+    <label class="wide">Text <span class="dim">(starts with the sections worth writing; the questions in &lt;!-- --&gt; don't show on the page)</span> <textarea name="body" rows="14"></textarea></label>
     <p class="slugline dim">Address: <code class="slug">/wiki/…/</code></p>
     <button class="primary" type="submit">Create article</button>
     <p class="result"></p>
@@ -20,10 +21,14 @@ const FOLDERS: Record<string, string> = { character: 'characters', house: 'house
   <script>
     import { writeDoc, withToken, toast } from '../lib/gh';
     const f = document.getElementById('newf') as HTMLFormElement;
-    const folders = JSON.parse(f.dataset.folders!); const fields = JSON.parse(f.dataset.fields!);
+    const folders = JSON.parse(f.dataset.folders!); const fields = JSON.parse(f.dataset.fields!); const outlines = JSON.parse(f.dataset.outlines!);
+    const bodyEl = f.querySelector('[name=body]') as HTMLTextAreaElement; const typeEl = f.querySelector('[name=type]') as HTMLSelectElement;
+    const useOutline = () => { if (!bodyEl.value.trim() || Object.values(outlines).includes(bodyEl.value)) bodyEl.value = outlines[typeEl.value]; };
+    typeEl.addEventListener('change', useOutline);
     const slugify = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     const show = () => ((f.querySelector('.slug') as HTMLElement).textContent = `/wiki/${slugify((f.title as any).value || '…')}/`);
-    const qt = new URLSearchParams(location.search).get('type'); if (qt && folders[qt]) (f.querySelector('[name=type]') as HTMLSelectElement).value = qt;
+    const qt = new URLSearchParams(location.search).get('type'); if (qt && folders[qt]) typeEl.value = qt;
+    useOutline();
     f.addEventListener('input', show);
     f.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -40,7 +45,7 @@ const FOLDERS: Record<string, string> = { character: 'characters', house: 'house
         const r = await withToken('create articles', (tok) => writeDoc(file, data, body, `Codex new: ${slug} (${v.type})`, tok));
         if (!r) { out.textContent = ''; return; }
         out.innerHTML = `Created. <a href="/wiki/${slug}/">/wiki/${slug}/</a> goes live in about a minute (until then that link shows "not found").`;
-        f.reset(); show();
+        f.reset(); useOutline(); show();
       } catch (err: any) { out.textContent = ''; toast(`Couldn't create: ${err.message}`, 9000); }
       finally { btn.disabled = false; }
     });

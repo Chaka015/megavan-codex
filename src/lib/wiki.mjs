@@ -146,3 +146,47 @@ export function remarkAutolink() {
     });
   };
 }
+
+// Script blocks: a fenced block marked ```script is laid out like a screenplay.
+//   INT. FLYING OTTER - NIGHT     scene heading
+//   GABE: Line of dialogue.       speaker + line (speaker links to their article if one matches)
+//   GABE (quietly): Line.         parenthetical after the name
+//   (She pockets the chip.)       direction
+//   anything else                 action
+const SPEAKER_RE = /^([A-Z][A-Za-z0-9 .'’-]{0,40}?)(?:\s*\(([^)]*)\))?:\s+(.+)$/;
+export function scriptLines(text) {
+  return String(text).split('\n').map((raw) => {
+    const l = raw.trim();
+    if (!l) return { k: 'gap' };
+    if (/^(INT|EXT|INT\/EXT)[. ]/i.test(l)) return { k: 'head', t: l };
+    if (/^\(.*\)$/.test(l)) return { k: 'dir', t: l };
+    const m = l.match(SPEAKER_RE);
+    if (m) return { k: 'line', who: m[1].trim(), paren: m[2], t: m[3] };
+    return { k: 'action', t: l };
+  });
+}
+// Names that speak in an article's script blocks.
+export function scriptSpeakers(body) {
+  const out = new Set();
+  for (const m of String(body || '').matchAll(/```script\n([\s\S]*?)```/g)) for (const l of scriptLines(m[1])) if (l.k === 'line') out.add(l.who);
+  return [...out];
+}
+export function remarkScript() {
+  return (tree) => {
+    let index = null;
+    visit(tree, 'code', (node, i, parent) => {
+      if (node.lang !== 'script' || !parent) return;
+      index ||= buildIndex();
+      const html = scriptLines(node.value).map((l) => {
+        if (l.k === 'gap') return '';
+        if (l.k === 'head') return `<p class="sc-head">${esc(l.t.toUpperCase())}</p>`;
+        if (l.k === 'dir') return `<p class="sc-dir">${linkifyText(index, l.t)}</p>`;
+        if (l.k === 'action') return `<p class="sc-act">${linkifyText(index, l.t)}</p>`;
+        const slug = resolve(index, l.who) || resolve(index, l.who.toLowerCase().replace(/^./, (c) => c.toUpperCase()));
+        const who = slug ? `<a class="wl" href="/wiki/${slug}/" data-slug="${slug}">${esc(l.who.toUpperCase())}</a>` : esc(l.who.toUpperCase());
+        return `<div class="sc-line"><p class="sc-who">${who}${l.paren ? ` <span class="sc-paren">(${esc(l.paren)})</span>` : ''}</p><p class="sc-say">${linkifyText(index, l.t)}</p></div>`;
+      }).join('');
+      parent.children.splice(i, 1, { type: 'html', value: `<div class="script">${html}</div>` });
+    });
+  };
+}

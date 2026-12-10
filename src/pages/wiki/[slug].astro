@@ -5,7 +5,7 @@ import Gallery from '../../components/Gallery.astro';
 import ArticleEditor from '../../components/ArticleEditor.astro';
 import Comments from '../../components/Comments.astro';
 import Base from '../../layouts/Base.astro';
-import { articles, backlinks, missingFields, index, relationsOf, outgoing } from '../../lib/data';
+import { articles, backlinks, missingFields, index, relationsOf, outgoing, appearsIn } from '../../lib/data';
 import { resolve as resolveName } from '../../lib/wiki.mjs';
 import { TYPES, fieldLabel, RELATIONS } from '../../lib/types.mjs';
 import { linkifyText } from '../../lib/wiki.mjs';
@@ -21,6 +21,8 @@ const rels = await relationsOf(a);
 const relGroups = new Map<string, typeof rels>();
 for (const r of rels) { const label = r.inverse ? RELATIONS[r.kind].inverse : RELATIONS[r.kind].label; relGroups.set(label, [...(relGroups.get(label) || []), r]); }
 const missing = missingFields(a);
+const inGame = await appearsIn(a);
+const nc = a.data.canon !== 'Canon';
 // Mini-timeline: placed events that involve this article (link to it or relate to it), in timeline order.
 const tlEvents = a.data.type === 'event' ? [] : (await articles())
   .filter((e) => e.data.type === 'event' && e.data.timeline && [...outgoing(e), ...e.data.relations.map((r) => r.to)].some((n) => resolveName(idx, n) === a.id))
@@ -32,7 +34,8 @@ const hero = a.data.image || (a.data.gallery.find((g) => g.status === 'Locked') 
 const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
 ---
 <Base title={a.data.title} description={a.data.summary}>
-  <article class="art" data-pagefind-body>
+  <article class="art" data-pagefind-body data-nc={nc ? a.data.canon : undefined}>
+    {nc && <div class="draftnote" data-pagefind-ignore><p>This article is still <b>{a.data.canon}</b>, so Reader view keeps it hidden.</p><button type="button" class="showanyway">Show it anyway</button></div>}
     <p class="crumb"><a href={`/types/${a.data.type}/`}>{t.plural}</a></p>
     <h1>{a.data.title} <a class="editlink" href="#edit" data-edit-article data-pagefind-ignore>Edit</a></h1>
     <p class="meta" data-pagefind-ignore>
@@ -63,7 +66,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
       <section class="dict">
         <h2>Dictionary <span class="dim">({a.data.words.length})</span></h2>
         <table><thead><tr><th>Word</th><th>Meaning</th><th>Root</th><th>Status</th></tr></thead>
-          <tbody>{a.data.words.map((w) => <tr><td><b>{w.word}</b></td><td>{w.meaning}{w.notes && <span class="dim"> {w.notes}</span>}</td><td class="dim">{w.root || ''}</td><td><span class={`canon c-${w.canon.toLowerCase()}`}>{w.canon}</span></td></tr>)}</tbody></table>
+          <tbody>{a.data.words.map((w) => <tr data-nc={w.canon !== 'Canon' ? '' : undefined}><td><b>{w.word}</b></td><td>{w.meaning}{w.notes && <span class="dim"> {w.notes}</span>}</td><td class="dim">{w.root || ''}</td><td><span class={`canon c-${w.canon.toLowerCase()}`}>{w.canon}</span></td></tr>)}</tbody></table>
       </section>
     )}
     {a.data.gallery.length > 0 && (
@@ -83,6 +86,12 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
         </dl>
         {a.data.unreal.notes && <p class="dim small">{a.data.unreal.notes}</p>}
         <p class="dim small">Click a value to copy it. Paste a location into the editor's viewport bookmark or an actor's Location field; paste an actor name into the Outliner search.</p>
+      </section>
+    )}
+    {inGame.length > 0 && (
+      <section class="ingame" data-pagefind-ignore>
+        <h2>{a.data.type === 'mission' ? 'Scenes and linked missions' : 'Missions and scenes'}</h2>
+        <ul>{inGame.map((x) => <li><a class="wl" href={`/wiki/${x.id}/`} data-slug={x.id}>{x.data.title}</a> <span class="dim">{TYPES[x.data.type].label}{x.data.fields.status ? ` · ${x.data.fields.status}` : ''}</span></li>)}</ul>
       </section>
     )}
     {tlEvents.length > 0 && (
