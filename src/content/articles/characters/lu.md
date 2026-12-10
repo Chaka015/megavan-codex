@@ -10,7 +10,7 @@ related: ["Gabe", "The Unnamed", "Cascadia"]
 source: "World Bible, section 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "Gabe", "kind": "friend", "note": "the first person he trusted"}, {"to": "Coven", "kind": "member"}]
-gallery: [{"src": "/images/lu/design-locked.jpg", "caption": "The first vampire elf: red cyber jaw, front and back", "kind": "sheet", "status": "Locked", "date": "2026-11-14", "source": "Drive", "source_url": "https://drive.google.com/file/d/1UAYJK5qaD1E9bmZc4SQQ35hrmD1NZ0aU/view"}]
+gallery: [{"src": "/images/lu/design-locked.jpg", "caption": "The first vampire elf: red cyber jaw, front and back", "kind": "sheet", "status": "Locked", "date": "2026-11-14", "source": "Drive", "source_url": "https://drive.google.com/file/d/1UAYJK5qaD1E9bmZc4SQQ35hrmD1NZ0aU/view"}, {"src": "/images/lu/design-sheet-cables.jpg", "caption": "Character sheet with back cables (cables since dropped)", "kind": "sheet", "status": "Superseded", "date": "2026-11-14", "source": "Drive", "source_url": "https://drive.google.com/file/d/1URjS3D6n-p_Kc_mdVFklELrTNCdXS4U2/view"}]
 ---
 Nov 27: Lu (Lucien Vael, provisional) is an Unnamed elf of about 110, sixty years out of the homeland after a year out at 50 spent in [[Mega Van]]. He stands 186 cm (Dec 3).
 

@@ -8,6 +8,7 @@ fields: {"homeland": "Harbour coast around Burrard Inlet and the Strait of Georg
 related: ["Orcs", "Dwarves", "Elves", "Pacific Crown", "Human media families"]
 source: "World Bible, sections 3 and 4"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+gallery: [{"src": "/images/humans/old-human-lead.jpg", "caption": "The old human lead at the pier: haggard, grey beard, cyber hand (superseded)", "kind": "sheet", "status": "Superseded", "date": "2026-11-14", "source": "Drive", "source_url": "https://drive.google.com/file/d/1Fhr9Ie_s4uUeR9g4BE4GBTknuecmJDAJ/view"}]
 ---
 ## Overview
 Humans come from the sheltered harbour coast around Burrard Inlet and the Strait of Georgia, the natural port from which they outmaneuvered the [[Orcs]]. They then ran soft labour camps for orcs for a very long time (see [[The labour camps]]), and the technology built in that period gave them a lead that kept power from ever shifting back.
