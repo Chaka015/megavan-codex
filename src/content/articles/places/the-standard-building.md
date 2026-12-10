@@ -10,5 +10,6 @@ related: ["The Victoria Standard", "Ogden Towers"]
 source: "World Bible, Changes (Dec 9)"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 gallery: [{"src": "/images/the-standard-building/round-1.jpg", "caption": "Round 1 options A to D (Jordan: C brick co-op body + B glasshouses)", "kind": "concept", "status": "Exploration", "date": "2026-12-09", "source": "Project files: skyline-plan/centrepieces/wedge/"}]
+map: {"id":"victoria","x":79.1,"y":95.4,"side":"top"}
 ---
 The Wedge is The Standard Building, home of a human media family's paper, [[The Victoria Standard]], which faces [[HARBOUR 11]] in [[Ogden Towers]] across James Bay: the narrative fight over the truth made visible.

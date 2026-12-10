@@ -30,7 +30,7 @@ const common = (type) => [
     ] }] : []),
   { name: 'map', label: 'Map pin', widget: 'object', ...opt, collapsed: true, hint: 'x and y are percent of the map image. Shift-click the map page to get them.',
     fields: [
-      { name: 'id', label: 'Map', widget: 'select', options: ['region'], default: 'region' },
+      { name: 'id', label: 'Map', widget: 'select', options: ['region', 'victoria'], default: 'region' },
       { name: 'x', label: 'x (%)', widget: 'number', value_type: 'float', min: 0, max: 100 },
       { name: 'y', label: 'y (%)', widget: 'number', value_type: 'float', min: 0, max: 100 },
       { name: 'side', label: 'Label side', widget: 'select', options: ['right', 'left', 'top', 'bottom'], default: 'right', ...opt },

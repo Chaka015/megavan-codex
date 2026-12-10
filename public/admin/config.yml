@@ -232,7 +232,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -589,7 +590,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -952,7 +954,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -1303,7 +1306,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -1654,7 +1658,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -2005,7 +2010,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -2350,7 +2356,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -2695,7 +2702,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -3034,7 +3042,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -3367,7 +3376,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -3744,7 +3754,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },
@@ -4077,7 +4088,8 @@
               "label": "Map",
               "widget": "select",
               "options": [
-                "region"
+                "region",
+                "victoria"
               ],
               "default": "region"
             },

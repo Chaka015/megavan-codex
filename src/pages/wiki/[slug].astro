@@ -45,7 +45,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
           </>
         ))}
       </dl>
-      {a.data.map && <p class="onmap"><a href={`/map/?focus=${a.id}`}>Show on the map</a></p>}
+      {a.data.map && <p class="onmap"><a href={`${a.data.map.id === 'region' ? '/map/' : `/map/${a.data.map.id}/`}?focus=${a.id}`}>Show on the map</a></p>}
       {a.data.tags.length > 0 && (
         <p class="tags">{a.data.tags.map((g) => <a href={`/tags/${g}/`} data-pagefind-filter="Tag">{g}</a>)}</p>
       )}
