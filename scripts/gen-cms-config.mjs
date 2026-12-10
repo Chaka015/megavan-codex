@@ -1,5 +1,6 @@
 // Writes public/admin/config.yml for the /admin editor (Sveltia CMS) from src/lib/types.mjs,
 // so the editor's forms always match the Codex's article types. Runs before every build.
+import { MAPS } from '../src/lib/maps.mjs';
 import { writeFileSync } from 'node:fs';
 import { TYPES, CANON, RELATIONS, fieldLabel, GALLERY_KINDS, GALLERY_KIND_LABELS, GALLERY_STATUS } from '../src/lib/types.mjs';
 
@@ -28,12 +29,13 @@ const common = (type) => [
       { name: 'order', label: 'Order (sorts the timeline)', widget: 'number', value_type: 'float' },
       { name: 'when', label: 'When (label shown)', widget: 'string', ...opt },
     ] }] : []),
-  { name: 'map', label: 'Map pin', widget: 'object', ...opt, collapsed: true, hint: 'x and y are percent of the map image. Shift-click the map page to get them.',
+  { name: 'map', label: 'Map pins', widget: 'list', ...opt, collapsed: true, summary: '{{fields.id}} ({{fields.x}}, {{fields.y}})', hint: 'One pin per map. x and y are percent of the map image. Shift-click the map page to get them.',
     fields: [
-      { name: 'id', label: 'Map', widget: 'select', options: ['region', 'victoria'], default: 'region' },
+      { name: 'id', label: 'Map', widget: 'select', options: Object.keys(MAPS), default: 'region' },
       { name: 'x', label: 'x (%)', widget: 'number', value_type: 'float', min: 0, max: 100 },
       { name: 'y', label: 'y (%)', widget: 'number', value_type: 'float', min: 0, max: 100 },
       { name: 'side', label: 'Label side', widget: 'select', options: ['right', 'left', 'top', 'bottom'], default: 'right', ...opt },
+      { name: 'label', label: 'Pin text (optional)', widget: 'string', ...opt, hint: 'Leave empty to use the article title.' },
     ] },
   { name: 'image', label: 'Main image (optional)', widget: 'image', ...opt, hint: 'Leave empty to use the first Locked picture below.' },
   { name: 'gallery', label: 'Pictures', widget: 'list', ...opt, summary: '{{fields.status}} · {{fields.caption}}', hint: 'Reference pictures for this article. They also show on the Gallery page.',

@@ -1,0 +1,49 @@
+---
+// Org charts: who belongs to, leads, controls or owns whom, drawn as top-down charts.
+// Built from relations: X member-of Y and X leads Y put X under Y; X controls/owns Y puts Y under X.
+import Base from '../layouts/Base.astro';
+import { articles, relationsOf, type Article } from '../lib/data';
+import { TYPES, TYPE_COLORS } from '../lib/types.mjs';
+const all = await articles();
+const byId = new Map(all.map((a) => [a.id, a]));
+type Edge = { child: string; kind: string; note?: string };
+const kids = new Map<string, Edge[]>();
+const leaders = new Map<string, Article[]>();
+const hasParent = new Set<string>();
+const add = (p: string, e: Edge) => { if (p === e.child) return; const l = kids.get(p) || []; if (!l.some((x) => x.child === e.child)) l.push(e); kids.set(p, l); hasParent.add(e.child); };
+for (const a of all) for (const r of await relationsOf(a)) {
+  if (r.inverse) continue;
+  if (r.kind === 'member') add(r.other.id, { child: a.id, kind: 'member', note: r.note });
+  if (r.kind === 'controls' || r.kind === 'owns') add(a.id, { child: r.other.id, kind: r.kind, note: r.note });
+  if (r.kind === 'leads') leaders.set(r.other.id, [...(leaders.get(r.other.id) || []), a]);
+}
+const roots = [...new Set([...kids.keys(), ...leaders.keys()])].filter((id) => !hasParent.has(id)).map((id) => byId.get(id)!).filter(Boolean)
+  .sort((a, b) => (kids.get(b.id)?.length || 0) - (kids.get(a.id)?.length || 0));
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+const KIND: Record<string, string> = { member: 'member', controls: 'controlled', owns: 'owned' };
+function node(id: string, edge: Edge | null, seen: Set<string>): string {
+  const a = byId.get(id); if (!a) return '';
+  const lead = leaders.get(id) || [];
+  const card = `<div class="ocard" style="--c:${TYPE_COLORS[a.data.type]}">
+    ${edge ? `<span class="okind">${KIND[edge.kind] || edge.kind}</span>` : ''}
+    <a class="wl" href="/wiki/${a.id}/" data-slug="${a.id}">${esc(a.data.title)}</a>
+    <span class="otype">${esc(TYPES[a.data.type].label)}</span>
+    ${lead.length ? `<span class="olead">Led by ${lead.map((l) => `<a class="wl" href="/wiki/${l.id}/" data-slug="${l.id}">${esc(l.data.title)}</a>`).join(', ')}</span>` : ''}
+    ${edge?.note ? `<span class="onote">${esc(edge.note)}</span>` : ''}
+  </div>`;
+  const ch = seen.has(id) ? [] : (kids.get(id) || []);
+  const next = new Set(seen).add(id);
+  return `<li>${card}${ch.length ? `<ul>${ch.map((e) => node(e.child, e, next)).join('')}</ul>` : ''}</li>`;
+}
+---
+<Base title="Org charts">
+  <h1>Org charts</h1>
+  <p class="dim">Who belongs to, leads, controls or owns whom. Built from the relations on each article: "member" and "leads" put someone under a group; "controls" and "owns" put the thing under its owner. Add a relation on an article and it shows up here on the next build.</p>
+  {roots.length === 0 && <p>No membership or ownership relations yet.</p>}
+  {roots.map((r) => (
+    <section class="orgchart">
+      <h2 id={r.id}>{r.data.title}</h2>
+      <div class="otree"><ul set:html={node(r.id, null, new Set())} /></div>
+    </section>
+  ))}
+</Base>

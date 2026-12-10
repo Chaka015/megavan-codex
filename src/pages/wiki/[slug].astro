@@ -1,8 +1,10 @@
 ---
+import { MAPS } from '../../lib/maps.mjs';
 import { render } from 'astro:content';
 import Gallery from '../../components/Gallery.astro';
 import Base from '../../layouts/Base.astro';
-import { articles, backlinks, missingFields, index, relationsOf } from '../../lib/data';
+import { articles, backlinks, missingFields, index, relationsOf, outgoing } from '../../lib/data';
+import { resolve as resolveName } from '../../lib/wiki.mjs';
 import { TYPES, fieldLabel, RELATIONS } from '../../lib/types.mjs';
 import { linkifyText } from '../../lib/wiki.mjs';
 
@@ -17,6 +19,10 @@ const rels = await relationsOf(a);
 const relGroups = new Map<string, typeof rels>();
 for (const r of rels) { const label = r.inverse ? RELATIONS[r.kind].inverse : RELATIONS[r.kind].label; relGroups.set(label, [...(relGroups.get(label) || []), r]); }
 const missing = missingFields(a);
+// Mini-timeline: placed events that involve this article (link to it or relate to it), in timeline order.
+const tlEvents = a.data.type === 'event' ? [] : (await articles())
+  .filter((e) => e.data.type === 'event' && e.data.timeline && [...outgoing(e), ...e.data.relations.map((r) => r.to)].some((n) => resolveName(idx, n) === a.id))
+  .sort((x, y) => x.data.timeline!.order - y.data.timeline!.order);
 const t = TYPES[a.data.type];
 const fieldOrder = [...t.fields, ...Object.keys(a.data.fields).filter((k) => !t.fields.includes(k))];
 const editUrl = `https://github.com/Chaka015/megavan-codex/edit/main/${a.filePath}`;
@@ -45,7 +51,7 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
           </>
         ))}
       </dl>
-      {a.data.map && <p class="onmap"><a href={`${a.data.map.id === 'region' ? '/map/' : `/map/${a.data.map.id}/`}?focus=${a.id}`}>Show on the map</a></p>}
+      {a.data.map.length > 0 && <p class="onmap">{a.data.map.map((e, i) => <>{i > 0 && ' · '}<a href={`${e.id === 'region' ? '/map/' : `/map/${e.id}/`}?focus=${a.id}`}>Show on the {(MAPS[e.id]?.title || 'map').replace(/^./, (c) => c.toLowerCase())}</a></>)}</p>}
       {a.data.tags.length > 0 && (
         <p class="tags">{a.data.tags.map((g) => <a href={`/tags/${g}/`} data-pagefind-filter="Tag">{g}</a>)}</p>
       )}
@@ -55,6 +61,13 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
       <section class="pics" data-pagefind-ignore>
         <h2>Pictures <span class="dim">({a.data.gallery.length})</span></h2>
         <Gallery items={a.data.gallery} file={a.filePath} />
+      </section>
+    )}
+    {tlEvents.length > 0 && (
+      <section class="minitl" data-pagefind-ignore>
+        <h2>In the timeline</h2>
+        <ol>{tlEvents.map((e) => <li><span class="dim">{e.data.timeline!.when || e.data.fields.era || ''}</span> <a class="wl" href={`/wiki/${e.id}/`} data-slug={e.id}>{e.data.title}</a></li>)}</ol>
+        <p class="small"><a href={`/timeline/?who=${a.id}`}>See these on the full timeline</a></p>
       </section>
     )}
     {relGroups.size > 0 && (

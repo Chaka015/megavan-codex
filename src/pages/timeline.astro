@@ -1,11 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
-import { articles, index } from '../lib/data';
+import { articles, index, outgoing } from '../lib/data';
+import { resolve } from '../lib/wiki.mjs';
+import { TYPES } from '../lib/types.mjs';
 import { linkifyText } from '../lib/wiki.mjs';
 const idx = index();
 const events = (await articles()).filter((a) => a.data.type === 'event');
 const placed = events.filter((a) => a.data.timeline).sort((a, b) => a.data.timeline!.order - b.data.timeline!.order);
 const unplaced = events.filter((a) => !a.data.timeline);
+// Who each event involves: everything it links to, plus its relations. Feeds the "Involving" filter.
+const all = await articles();
+const byId = new Map(all.map((a) => [a.id, a]));
+const involves = (e: (typeof events)[number]) => [...new Set([...outgoing(e), ...e.data.relations.map((r) => r.to)].map((n) => resolve(idx, n)).filter(Boolean))] as string[];
+const who = new Map<string, number>();
+for (const e of placed) for (const s of involves(e)) who.set(s, (who.get(s) || 0) + 1);
+const whoGroups = ['faction', 'house', 'institution', 'people', 'character', 'place'].map((t) => ({ t, items: [...who.keys()].map((s) => byId.get(s)!).filter((a) => a && a.data.type === t).sort((a, b) => a.data.title.localeCompare(b.data.title)) })).filter((g) => g.items.length);
 const eras: { era: string; items: typeof placed }[] = [];
 for (const e of placed) {
   const era = String(e.data.fields.era || 'Undated');
@@ -16,13 +25,14 @@ for (const e of placed) {
 <Base title="Timeline">
   <h1>Timeline</h1>
   <p class="dim">History up to 2094, built from Event articles. Order comes from each event's timeline setting; most dates are still open, so the order is relative.</p>
+  <p class="mapctl"><label>Involving <select id="who"><option value="">Everyone</option>{whoGroups.map((g) => <optgroup label={TYPES[g.t].plural || TYPES[g.t].label}>{g.items.map((a) => <option value={a.id}>{a.data.title} ({who.get(a.id)})</option>)}</optgroup>)}</select></label> <span id="whocount" class="dim"></span></p>
   <ol class="tl">
     {eras.map((g) => (
       <li class="tl-era">
         <h2>{g.era}</h2>
         <ol>
           {g.items.map((e) => (
-            <li class="tl-item">
+            <li class="tl-item" data-who={involves(e).join(' ')}>
               <span class="tl-when">{e.data.timeline!.when || ' '}</span>
               <div class="tl-card">
                 <a class="wl" href={`/wiki/${e.id}/`} data-slug={e.id}>{e.data.title}</a>
@@ -40,4 +50,16 @@ for (const e of placed) {
     <h2>Not placed yet</h2>
     <ul>{unplaced.map((e) => <li><a class="wl" href={`/wiki/${e.id}/`} data-slug={e.id}>{e.data.title}</a></li>)}</ul>
   </>)}
+  <script>
+    const sel = document.getElementById('who') as HTMLSelectElement;
+    const run = () => {
+      const v = sel.value; let n = 0;
+      document.querySelectorAll<HTMLElement>('.tl-item').forEach((li) => { const on = !v || li.dataset.who!.split(' ').includes(v); li.hidden = !on; if (on) n++; });
+      document.querySelectorAll<HTMLElement>('.tl-era').forEach((g) => (g.hidden = !g.querySelector('.tl-item:not([hidden])')));
+      document.getElementById('whocount')!.textContent = v ? `${n} event${n === 1 ? '' : 's'}` : '';
+      const u = new URL(location.href); v ? u.searchParams.set('who', v) : u.searchParams.delete('who'); history.replaceState(null, '', u);
+    };
+    sel.addEventListener('change', run);
+    const q = new URLSearchParams(location.search).get('who'); if (q) { sel.value = q; run(); }
+  </script>
 </Base>

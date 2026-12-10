@@ -9,6 +9,6 @@ related: ["HARBOUR 11", "The Standard Building", "Harbour Line"]
 source: "Brand Bible, Changes (Dec 9)"
 source_url: "https://docs.google.com/document/d/1QHlHCjRbOSCH54vRCj-wzq21ikvVQHDcZM2PEQgsA1A"
 gallery: [{"src": "/images/ogden-towers/grey-model-r2.jpg", "caption": "Grey model rev 2: bigger, prominent top pods (built in Unreal Dec 10)", "kind": "model", "status": "Approved", "date": "2026-12-10", "source": "Project files: skyline-plan/podtower-model/preview/"}, {"src": "/images/ogden-towers/in-level.jpg", "caption": "In the level from the viewport", "kind": "capture", "status": "Working", "date": "2026-12-10", "source": "Project files: skyline-plan/podtower-model/in-level/"}, {"src": "/images/ogden-towers/round-1.jpg", "caption": "Round 1 options A to D (pick: B with C's warm band)", "kind": "concept", "status": "Exploration", "date": "2026-12-09", "source": "Project files: skyline-plan/centrepieces/podtowers/"}]
-map: {"id":"victoria","x":29.6,"y":13.9}
+map: [{"id":"victoria","x":29.6,"y":13.9}]
 ---
 The pod towers are Ogden Towers, home of [[HARBOUR 11]] (call letters CVHB), the independent TV channel. The port side is a Pac concession, with the plate PACIFIC CROWN, PORT OF VICTORIA, OGDEN POINT, in line with the megacorp holding the docks. Ogden is a stop on the [[Harbour Line]].

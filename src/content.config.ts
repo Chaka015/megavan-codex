@@ -6,6 +6,8 @@ import { TYPE_KEYS, CANON, RELATION_KINDS, GALLERY_KINDS, GALLERY_STATUS } from 
 // The /admin editor can write "" or null for fields left empty; treat those as not set.
 const blank = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v instanceof Date ? v.toISOString().slice(0, 10) : v), t);
 
+const pinSchema = z.object({ id: z.string().default('region'), x: z.number(), y: z.number(), side: blank(z.enum(['right', 'left', 'top', 'bottom']).default('right')), label: blank(z.string().optional()) });
+
 const articles = defineCollection({
   // Id = file name, so /wiki/<file-name>/ stays stable if a file changes folder.
   loader: glob({
@@ -37,7 +39,9 @@ const articles = defineCollection({
     // Timeline placement for events: order sorts, when is the label shown.
     timeline: blank(z.object({ order: z.number(), when: z.string().default('') }).optional()),
     // Pin on a map: map id from src/lib/maps.mjs, x and y in percent of the image.
-    map: blank(z.object({ id: z.string().default('region'), x: z.number(), y: z.number(), side: z.enum(['right', 'left', 'top', 'bottom']).default('right') }).optional()),
+    // Pins on maps: a list of {id, x, y, side, label}; id from src/lib/maps.mjs, x and y in percent of the image.
+    // A single object is accepted too. label overrides the pin text (e.g. a faction pinned at its checkpoint).
+    map: blank(z.union([pinSchema, z.array(pinSchema)]).optional()).transform((v) => (v == null ? [] : Array.isArray(v) ? v : [v])),
     // Reference pictures. src is a path under public/, e.g. /images/pacific-crown/primary-logo.jpg.
     gallery: blank(z.array(z.object({
       src: z.string(),

@@ -9,7 +9,7 @@ fields: {"kind": "Headquarters tower", "district": "", "parent": "[[Mega Van]]",
 related: ["Pacific Crown", "Lightning fusion"]
 source: "World Bible, sections 5 and 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
-map: {"id": "region", "x": 61.5, "y": 44, "side": "top"}
+map: [{"id": "region", "x": 61.5, "y": 44, "side": "top"}]
 gallery: [{"src": "/images/pacific-crown-tower/key-art-v6.jpg", "caption": "The tower in the pro.00 key art (locked paintover v6)", "kind": "concept", "status": "Locked", "date": "2026-12-01", "source": "Drive", "source_url": "https://drive.google.com/file/d/141NUY52Qb2IYdyvthU3pHt2WmFoYdo-U/view"}]
 ---
 The tower is the megacorp's headquarters and the tallest building in the land, overseeing everything.

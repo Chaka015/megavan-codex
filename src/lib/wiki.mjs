@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import { visit } from 'unist-util-visit';
+import { visitParents, SKIP } from 'unist-util-visit-parents';
 
 export const ARTICLES_DIR = path.resolve('src/content/articles');
 export const LINK_RE = /\[\[([^\]|#]+)(?:#([^\]|]+))?(?:\|([^\]]+))?\]\]/g;
@@ -92,6 +93,56 @@ export function remarkWiki() {
     visit(tree, 'heading', (node) => {
       const text = node.children.map((c) => c.value || '').join('');
       node.data = { ...(node.data || {}), hProperties: { id: headingId(text) } };
+    });
+  };
+}
+
+// Autolinker: links the first plain mention of another article's title or alias in a page,
+// the way World Anvil's autolinker does. Skips the page itself, articles the page already links
+// with [[...]], headings, code and existing links. Titles match case-sensitively; a leading
+// "The" may also be lower case. Autolinks get class "auto" so they read lighter than [[links]].
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+export function remarkAutolink() {
+  return (tree, file) => {
+    const self = file?.path ? slugOf(file.path) : null;
+    const names = [];
+    for (const f of walk(ARTICLES_DIR)) {
+      const { data } = matter(fs.readFileSync(f, 'utf8'));
+      const slug = slugOf(f);
+      if (slug === self || data.autolink === false) continue;
+      for (const n of [data.title, ...(data.aliases || [])].filter(Boolean)) {
+        const t = String(n).trim();
+        if (t.length < 4) continue;
+        names.push([t, slug]);
+        if (/^The /.test(t)) names.push(['the ' + t.slice(4), slug]);
+      }
+    }
+    if (!names.length) return;
+    names.sort((a, b) => b[0].length - a[0].length);
+    const bySlug = new Map(names.map(([t, s]) => [t, s]));
+    const re = new RegExp(`(?<![\\w'’-])(${names.map(([t]) => reEsc(t)).join('|')})(?![\\w'’-])`, 'g');
+    // Articles already linked explicitly on this page are not autolinked again.
+    const done = new Set();
+    visit(tree, 'html', (n) => { for (const m of String(n.value).matchAll(/data-slug="([^"]+)"/g)) done.add(m[1]); });
+    if (self) done.add(self);
+    visitParents(tree, 'text', (node, ancestors) => {
+      if (ancestors.some((a) => ['heading', 'link', 'linkReference', 'inlineCode', 'code', 'tableCell'].includes(a.type))) return;
+      const parent = ancestors[ancestors.length - 1];
+      const parts = [];
+      let last = 0;
+      for (const m of node.value.matchAll(re)) {
+        const slug = bySlug.get(m[1]);
+        if (!slug || done.has(slug)) continue;
+        done.add(slug);
+        if (m.index > last) parts.push({ type: 'text', value: node.value.slice(last, m.index) });
+        parts.push({ type: 'html', value: `<a class="wl auto" href="/wiki/${slug}/" data-slug="${slug}">${esc(m[1])}</a>` });
+        last = m.index + m[0].length;
+      }
+      if (!parts.length) return;
+      if (last < node.value.length) parts.push({ type: 'text', value: node.value.slice(last) });
+      const i = parent.children.indexOf(node);
+      parent.children.splice(i, 1, ...parts);
+      return [SKIP, i + parts.length];
     });
   };
 }

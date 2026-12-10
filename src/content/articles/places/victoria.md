@@ -8,7 +8,7 @@ fields: {"kind": "City, provincial capital", "district": "", "parent": "Southern
 related: ["Victoria Legislature", "Victoria harbourfront", "The Flying Otter", "Harbour Line", "Esquimalt naval base", "The elven homeland"]
 source: "World Bible, section 2 and Changes (Dec 9)"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
-map: {"id": "region", "x": 25, "y": 71}
+map: [{"id": "region", "x": 25, "y": 71}]
 featured: true
 gallery: [{"src": "/images/victoria/victoria-at-night.jpg", "caption": "Victoria at night: the old harbour in warm amber", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}, {"src": "/images/victoria/skyline-plan-v2.jpg", "caption": "Skyline plan paintover v2 with the megabuildings labelled", "kind": "concept", "status": "Working", "date": "2026-12-08", "source": "Project files: skyline-plan/"}, {"src": "/images/victoria/skyline-r1-picks.jpg", "caption": "Skyline centrepieces: round 1 recommended picks", "kind": "concept", "status": "Exploration", "date": "2026-12-09", "source": "Project files: skyline-plan/centrepieces/"}]
 ---

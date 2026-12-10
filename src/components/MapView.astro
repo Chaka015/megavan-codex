@@ -7,8 +7,11 @@ import { MAPS } from '../lib/maps.mjs';
 const { mapId } = Astro.props as { mapId: string };
 const m = MAPS[mapId];
 const all = await articles();
-const pins = all.filter((a) => a.data.map && a.data.map.id === mapId);
-const unplaced = all.filter((a) => a.data.type === 'place' && !a.data.map);
+// One entry per pin: an article can sit on several maps (e.g. the Otter on the city and pier maps).
+const pins = all.flatMap((a) => a.data.map.filter((e) => e.id === mapId).map((e) => ({ ...a, pin: e })));
+const unplaced = all.filter((a) => a.data.type === 'place' && !a.data.map.length);
+const isPac = (a: any) => a.id === 'pacific-crown' || (a.data.tags || []).includes('pac');
+const layers = m.layers || [];
 const subOf = (slug: string) => Object.entries(MAPS).find(([, x]) => x.article === slug && x !== m)?.[0];
 const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
 ---
@@ -18,22 +21,37 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
   <p class="dim">{m.caption} Scroll or pinch to zoom, drag to pan, click a pin to open its article. Shift-click anywhere to read the x and y for a new pin.</p>
   <div class="mapctl">
     <label><input type="checkbox" id="labels" checked /> Labels</label>
+    {layers.map((l) => <label><input type="checkbox" class="layertog" data-layer={l.id} checked={l.on} /> {l.label}</label>)}
     <input id="mapq" type="search" placeholder="Find a place" list="mapnames" />
-    <datalist id="mapnames">{pins.map((p) => <option value={p.data.title} />)}</datalist>
+    <datalist id="mapnames">{pins.map((p) => <option value={p.pin.label || p.data.title} />)}</datalist>
     <button id="reset" type="button">Reset view</button>
     <span id="coord" class="dim"></span>
   </div>
-  <div id="map" class="mapbox" data-map={mapId} style={`aspect-ratio:${m.width}/${m.height}`}>
+  <div id="map" class:list={['mapbox', { haspac: layers.some((l) => l.type === 'pac') }, ...layers.filter((l) => !l.on).map((l) => `hide-${l.id}`)]} data-map={mapId} style={`aspect-ratio:${m.width}/${m.height}`}>
     <div id="mapinner" class="mapinner">
       <img src={m.image} alt={m.caption} draggable="false" />
+      {layers.filter((l) => l.type === 'line').map((l) => (
+        <svg class={`layer layer-${l.id} lline`} viewBox="0 0 100 100" preserveAspectRatio="none" aria-label={l.title}>
+          <a href={l.href}><title>{l.title}</title>
+            <polyline class="casing" points={l.points.map((q) => q.join(',')).join(' ')} vector-effect="non-scaling-stroke" />
+            <polyline points={l.points.map((q) => q.join(',')).join(' ')} vector-effect="non-scaling-stroke" />
+          </a>
+        </svg>
+      ))}
+      {layers.filter((l) => l.type === 'line').flatMap((l) => l.stations.map((st) => (
+        <a class={`layer layer-${l.id} station`} href={l.href} style={`left:${st.x}%;top:${st.y}%`}><i></i><span>{st.name}</span></a>
+      )))}
+      {layers.filter((l) => l.type === 'areas').flatMap((l) => l.items.map((it) => (
+        <span class={`layer layer-${l.id} area`} style={`left:${it.x}%;top:${it.y}%`}>{it.name}</span>
+      )))}
       {pins.map((p) => (
-        <a class={`pin side-${p.data.map!.side}`} href={`/wiki/${p.id}/`} data-slug={p.id} data-title={p.data.title.toLowerCase()}
-           style={`left:${p.data.map!.x}%;top:${p.data.map!.y}%;--c:${TYPE_COLORS[p.data.type]}`}>
-          <i></i><span>{p.data.title}</span>
+        <a class:list={['pin', `side-${p.pin.side}`, { pac: isPac(p) }]} href={`/wiki/${p.id}/`} data-slug={p.id} data-title={(p.pin.label || p.data.title).toLowerCase()}
+           style={`left:${p.pin.x}%;top:${p.pin.y}%;--c:${TYPE_COLORS[p.data.type]}`}>
+          <i></i><span>{p.pin.label || p.data.title}</span>
         </a>
       ))}
       {pins.filter((p) => subOf(p.id)).map((p) => (
-        <a class="submap" href={mapUrl(subOf(p.id)!)} style={`left:${p.data.map!.x}%;top:${p.data.map!.y}%`}>{MAPS[subOf(p.id)!].title} ▸</a>
+        <a class="submap" href={mapUrl(subOf(p.id)!)} style={`left:${p.pin.x}%;top:${p.pin.y}%`}>{MAPS[subOf(p.id)!].title} ▸</a>
       ))}
     </div>
     <div id="pop" class="mappop" hidden></div>
@@ -43,7 +61,7 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
   <section class="cols2">
     <div>
       <h2>On the map</h2>
-      <ul class="plain">{pins.map((p) => <li><a href={`${mapUrl(mapId)}?focus=${p.id}`} data-focus={p.id}>{p.data.title}</a> <span class="dim">{TYPES[p.data.type].label}</span></li>)}</ul>
+      <ul class="plain">{pins.map((p) => <li><a href={`${mapUrl(mapId)}?focus=${p.id}`} data-focus={p.id}>{p.pin.label || p.data.title}</a> <span class="dim">{TYPES[p.data.type].label}</span></li>)}</ul>
     </div>
     <div>
       <h2>Not placed on any map yet</h2>
@@ -52,7 +70,7 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
     </div>
   </section>
 
-  <script define:vars={{ summaries: Object.fromEntries(pins.map((p) => [p.id, { t: p.data.title, s: p.data.summary, c: p.data.canon }])) }}>
+  <script define:vars={{ summaries: Object.fromEntries(pins.map((p) => [p.id, { t: p.pin.label || p.data.title, s: p.data.summary, c: p.data.canon }])) }}>
     const box = document.getElementById('map');
     const inner = document.getElementById('mapinner');
     const pop = document.getElementById('pop');
@@ -90,7 +108,7 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
         e.preventDefault();
         const r = inner.getBoundingClientRect();
         const x = ((e.clientX - r.left) / r.width * 100).toFixed(1), y = ((e.clientY - r.top) / r.height * 100).toFixed(1);
-        const MAPID = box.dataset.map; const line = `map: {"id": "${MAPID}", "x": ${x}, "y": ${y}}`;
+        const MAPID = box.dataset.map; const line = `map: [{"id": "${MAPID}", "x": ${x}, "y": ${y}}]`;
         coord.textContent = line; navigator.clipboard?.writeText(line).then(() => (coord.textContent = line + '  (copied)'));
       }
     }, true);
@@ -119,6 +137,7 @@ const mapUrl = (id: string) => (id === 'region' ? '/map/' : `/map/${id}/`);
       box.scrollIntoView({ block: 'center', behavior: 'smooth' });
     };
     document.querySelectorAll('[data-focus]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', a.href); focus(a.dataset.focus); }));
+    document.querySelectorAll('.layertog').forEach((c) => c.addEventListener('change', () => box.classList.toggle('hide-' + c.dataset.layer, !c.checked)));
     document.getElementById('labels').addEventListener('change', (e) => box.classList.toggle('nolabels', !e.target.checked));
     document.getElementById('reset').addEventListener('click', () => { v = { x: 0, y: 0, k: 1 }; apply(); inner.querySelectorAll('.pin.hi').forEach((q) => q.classList.remove('hi')); });
     document.getElementById('mapq').addEventListener('change', (e) => {
