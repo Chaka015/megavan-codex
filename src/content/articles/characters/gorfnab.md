@@ -48,6 +48,24 @@ gallery:
     status: Locked
     date: 2026-12-10
     source: "Project files: park-greenspace/concept-r1/"
+  - src: /images/gorfnab/statue-model-ue-path.jpg
+    caption: "Gorfnab statue model in the park at night, from the path: carved granite with north moss, cool plinth uplight"
+    kind: model
+    status: Approved
+    date: 2026-12-10
+    source: "Unreal LVL_MV_Prologue_Pier, actors HB_WF_PG_B_GorfnabStatue_A/B/C"
+  - src: /images/gorfnab/statue-model-ue-back.jpg
+    caption: "Gorfnab statue model from behind: strap across the back, open case with neck at his left boot"
+    kind: model
+    status: Approved
+    date: 2026-12-10
+    source: "Unreal LVL_MV_Prologue_Pier"
+  - src: /images/gorfnab/statue-model-q34.jpg
+    caption: "Gorfnab statue model, Blender clay render (2M tris, built from an uncast MetaHuman sculpt base)"
+    kind: model
+    status: Approved
+    date: 2026-12-10
+    source: "Project files: park-greenspace/statue/blender/gorfnab_figure_v4.py"
 ---
 Jordan, Dec 10 2026: "Gorfnab. A Beloved Jester. He was a great Human. He played guitar, told jokes, made good trouble. He was a good hero."
 
