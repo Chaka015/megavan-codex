@@ -23,7 +23,7 @@ In Mega Van that becomes how decks are made. See [[Hacking]] for why the gear is
 - **Leads and clips.** Coloured leads of [[Kelvane]] wire ending in alligator clips and needle probes. Decking a panel is physical: pop the cover, clip onto the board, then work the deck. It reads well as an animation.
 - **Coupler cups.** Rubber cups that strap over a phone handset or a Pac intercom, so a deck can talk down a phone line, like the acoustic modems of the 1980s.
 - **Body contacts.** Brass or copper thumb plates on the deck. The decker's skin is part of the circuit, which is where the feel of the craft lives. With magic in the world it is also where interference gets in: a dosed decker gets a shock.
-- **Hyperjack glasses.** See [[Hyperjacking]].
+- **Hyperjack glasses.** The one blue light on the kit: Jordan picked a blue wireframe view (Dec 13). See [[Hyperjacking]].
 
 ## Proposed: two crew rigs
 - **Gabe** (canon: no implants, an external rig and cabling, worn leather and tape). An old bent deck carried in a battered leather camera-style case, with the leads run through his coat. It is older than Lu's and he has had it for years.
@@ -31,7 +31,7 @@ In Mega Van that becomes how decks are made. See [[Hacking]] for why the gear is
 
 ## Look rules (Art Director, proposed)
 - **Every light has a source.** LEDs poked through the case, small LED or phosphor readouts, a needle meter, a neon indicator bulb, a lamp on a lead. No glowing seams, light strips or glowing cables.
-- **The colours of 1989 diodes.** Red is the common LED, then green and amber. Blue barely exists. Proposal: bent gear glows red, green and amber because that is what parts exist, and a blue LED on a deck means money (elven or rich). Conflict to settle: the Pac's signal colours are also red, amber and green. Bent gear can still read as not-Pac if its lights are tiny, many, mixed and set into scavenged plastic, while the Pac's are big, uniform and set in gunmetal. Jordan or the Art Director should confirm this.
+- **The colours of 1989 diodes.** Red is the common LED, then green and amber. Blue barely exists. Proposal: the deck's own indicator lights glow red, green and amber because those are the parts that exist, and blue means money. That sets the hyperjack glasses apart: their blue picture (Jordan, Dec 13) is the dear part of the kit. Conflict to settle: the Pac's signal colours are also red, amber and green. Bent gear can still read as not-Pac if its lights are tiny, many, mixed and set into scavenged plastic, while the Pac's are big, uniform and set in gunmetal. Jordan or the Art Director should confirm this.
 - **Materials.** Beige and off-white 1980s consumer plastic, black plastic, smoked acrylic, brushed aluminium faceplates, coloured hook-up wire, electrical tape, hot glue, marker labels, Kelvane wire. What colour Kelvane wire is has not been decided.
 - **Wear.** Scuffed, taped, repaired, with stickers half peeled off. Used for years.
 - **Scale.** From handheld up to a briefcase. No backpacks covered in glowing cable.

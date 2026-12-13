@@ -54,7 +54,7 @@ Cyber and magic interfere messily (canon). A bent deck picks the interference up
 Nothing here is built or decided. It sits on top of what exists: Tony's hack interaction (a 4 s placeholder), security terminals with linked door lists, and Lu's hack targets.
 - **Decking** stays the quick, physical hack: Lu opens a panel, clips his leads on and works the deck while the crew covers him. Interrupted by damage, as now.
 - **A minigame idea to react to** (Jordan has his own ideas, and these don't replace them): "find the voice". The panel plays a tone and the deck plays one back. The player turns one or two knobs until the two lock together, and the warble settles into a clean note. Harder locks add a second tone or drift. It is short, readable without words, and built from the circuit-bent idea.
-- **Hyperjacking** is the deeper mode. See [[Hyperjacking]].
+- **Hyperjacking** is the deeper mode: riding the cameras in blue wireframe, with an overlay the rest of the time (Jordan picked this, Dec 13). See [[Hyperjacking]].
 - New mechanics go through Jordan's six stages (Fab options, discussion, alignment, planning, execution, review) before anything is built. No numbers are set here.
 
 ## Real-world references (1987 to 1991)
