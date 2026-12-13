@@ -2,13 +2,42 @@
 title: "Hyperjacking"
 type: "concept"
 canon: "Draft"
-summary: "Hacking through LED or VR-like glasses (Jordan, Dec 13). Jordan picked riding the city's cameras plus a see-through overlay, with the view drawn as blue wireframe, more Tron than the Cyberpunk game."
+summary: "Hacking through LED or VR-like glasses (Jordan, Dec 13). Jordan picked riding the city's cameras plus a see-through overlay, drawn as blue wireframe. Display glasses are common, and their colour shows what the wearer is doing; blue means hyperjacking."
 aliases: ["Hyperjack", "Hyperjacker", "Hyperjacked", "Hyperjack glasses"]
 tags: ["tech", "hacking"]
 fields: {"kind": "Hacking technique and gear"}
 related: ["Hacking", "Decking", "Bent decks", "Cyber", "Lu", "Pacific Crown"]
 source: "Jordan, Dec 13 2026 (hacking thread). The directions and everything under Proposed are the Lead Writer's, Gameplay Lead's and Art Director's suggestions, not canon."
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
+gallery:
+  - src: /images/hyperjacking/glims-hacker-goggles.jpg
+    caption: "Hacker goggles, the hyperjacker's pair: home-made from welding goggles with prism lenses, a project box, ribbon cable, tape and hot glue. Blue wireframe means hyperjacking."
+    kind: sheet
+    status: Approved
+    date: 2026-12-13
+    source: "Gemini, Dec 13 (Jordan approved the 1989 direction). Original: /mnt/project-files/hacking/glims-r4/glims-4-hacker-goggles-r4.png (monitor badge retouched by hand)"
+    source_url: https://gemini.google.com/app/337481ef74a15a1e
+  - src: /images/hyperjacking/glims-chrome-shield.jpg
+    caption: "Chrome shield glims with a belt pack and coiled cord. Amber means calls and pagers."
+    kind: sheet
+    status: Approved
+    date: 2026-12-13
+    source: "Gemini, Dec 13 (Jordan approved the 1989 direction). Original: /mnt/project-files/hacking/glims-r4/glims-1-chrome-shield-r4.png"
+    source_url: https://gemini.google.com/app/d28323fc56eb1db8
+  - src: /images/hyperjacking/glims-black-wrap.jpg
+    caption: "Black wrap glims with a side module and antenna. Green means data and text."
+    kind: sheet
+    status: Approved
+    date: 2026-12-13
+    source: "Gemini, Dec 13 (Jordan approved the 1989 direction). Original: /mnt/project-files/hacking/glims-r4/glims-2-black-wrap-r4.png"
+    source_url: https://gemini.google.com/app/f24fa649595a468c
+  - src: /images/hyperjacking/glims-cyclops-visor.jpg
+    caption: "Cyclops visor glims with a pocket TV tuner. Washed-out full colour means entertainment."
+    kind: sheet
+    status: Approved
+    date: 2026-12-13
+    source: "Gemini, Dec 13 (Jordan approved the 1989 direction). Original: /mnt/project-files/hacking/glims-r4/glims-3-cyclops-visor-r4.png"
+    source_url: https://gemini.google.com/app/38acd22d5210c97a
 ---
 ## What Jordan said (Dec 13)
 > "I'd like to design what hyperjacking is: when you use LED/VR-like glasses."
@@ -23,6 +52,32 @@ What that settles:
 - What the decker sees is drawn as **wireframe, in blue**, not red. The look leans to Tron, not the Cyberpunk game.
 
 Everything else on this page (the cost, snapback, where the glasses come from, the gameplay bar, the slang) is still proposed.
+
+## Jordan's pick: glims and their colours (Dec 13)
+Display glasses are not only a decker's tool. Jordan's words: "I don't like the idea of the only colour that glasses give off are blue. There should be a language... depending on what people are doing, there's a different colour spectrum. Wireframes are blue. Data is green. If people are watching entertainment on their glasses, it's colourful." He then accepted these rules ("perfect"):
+
+- **They're everywhere.** Display glasses (working name "glims", not yet confirmed) are a common 1989 consumer gadget, like a Walkman or a pager.
+- **Colour means activity**, and other people can see it at conversation distance, on the front of the lens and as light spilled on the wearer's face:
+
+| Colour | What the wearer is doing |
+|---|---|
+| Blue wireframe | Hyperjacking. Only hyperjacking. |
+| Soft phosphor green | Data and text. A softer green than the Pac's signal green. |
+| Washed-out full colour | Entertainment: TV, like a 1989 pocket LCD set. |
+| Amber | Calls and pagers. |
+| Red | Glims issued by the Pac. |
+
+- **Blue stays suspicious.** It's the one colour that draws attention: a blue face means someone is riding a camera.
+
+## Jordan's pick: the four models (Dec 13)
+The game's glasses are four styles from Jordan's own reference pictures, drawn up as 1989 hardware and approved by Jordan on Dec 13 ("approved"). Each sheet shows one colour of the language. The sheets are in the gallery on this page.
+
+- **Chrome shield.** A mirrored wraparound sport shield in chrome-plated plastic with an upswept butterfly shape and neon pink rubber tips, a coiled cord to a belt pack, and an amber dot-matrix strip for calls and pages.
+- **Black wrap.** A tall matte black one-piece shield like a ski visor, with a boxy side module (slider switches, a volume wheel and a telescopic antenna), a coiled cord to a belt pack, and green data.
+- **Cyclops visor.** One wide gradient-tinted lens on a plastic headband with foam ear pads, and a coiled cord to a pocket TV tuner. It shows washed-out full-colour TV.
+- **Hacker goggles.** Home-made from black rubber welding goggles with kaleidoscope prism lenses, plus a beige project box with toggle switches, ribbon cable, tape and hot glue. They show the blue wireframe: this is the hyperjacker's pair.
+
+What makes them 1989 (Jordan rejected a cleaner, modern-looking round, and brass steampunk goggles that "look like Harry Potter"): chunky injection-moulded plastic, visible screws and seams, belt packs, coiled cords, antennas, and coarse dot-matrix or LCD pictures where you can see the dots.
 
 ## The 1989 roots
 Head-mounted displays were real and brand new in 1989. One commercial VR headset of that year was a heavy rubber-strapped box with a cable to a big computer. Another was a pocket-sized monocular display that drew its picture with a single column of red LEDs and a vibrating mirror, so the wearer saw a sharp red image floating in front of one eye. That second one is the closest real model for "LED glasses": red, coarse, built from a small number of real lights, and cheap enough to imagine stolen and rewired. Blue LEDs barely existed (the first ones on sale in 1989 were dim and expensive), so an ordinary 1989 display glows red, green or amber. That makes Jordan's blue the rare, costly kind of light, which suits the glasses being the prize of a decker's kit.
@@ -53,8 +108,8 @@ The glasses are see-through. A thin LED readout sits over the real world and sho
 - **Where they come from.** The display is the one part you can't bend out of a junk drawer, and in 1989 blue light is the rare, expensive kind. Two proposals, one to pick:
   - **Lumarite optics.** [[Lumarite]] is canon as the crystal that focuses energy for optics. A thin Lumarite lens is what throws the cold blue picture. Dwarves cut the lenses, and every hyperjacker either pays a lot for one or steals one. That ties the colour to a canon material and gives the dwarves a stake.
   - **Pac test goggles, re-lensed.** Pac line technicians wear test goggles to line up the cameras. Deckers steal them or buy them hot, then swap the stock lens for a blue one. The Pac built the tool that is used against it.
-- **How they look** (Art Director notes, not drawn yet). Welding or safety goggles, or plain heavy plastic glasses, with a small LED display unit glued and screwed into one or both lenses. Tape, a ribbon cable from the temple down to the deck, a flip-up front so the wearer can look out. The blue light spills onto the cheekbones and brow; that spill is the real light source the Art Bible asks for and the tell that someone is jacked in. One clash to settle: human [[Imbued eyes]] glow screen-blue, so a blue face could read as a dosed human. Proposed fix: the eyes stay hidden behind the lenses, so the spill lights the skin and never the iris, and the hyperjack blue is a colder, whiter blue than the screen-blue of imbued eyes. The Art Director checks it on the first sheets. No visors, no glowing trim, nothing sleek.
-- **On the street.** Wearing them in public marks you as a decker. Pac guards stop anyone with blue light on their face.
+- **How they look** (first Art Director notes, now replaced by Jordan's four models above). Welding or safety goggles, or plain heavy plastic glasses, with a small LED display unit glued and screwed into one or both lenses. Tape, a ribbon cable from the temple down to the deck, a flip-up front so the wearer can look out. The blue light spills onto the cheekbones and brow; that spill is the real light source the Art Bible asks for and the tell that someone is jacked in. One clash to settle: human [[Imbued eyes]] glow screen-blue, so a blue face could read as a dosed human. Proposed fix: the eyes stay hidden behind the lenses, so the spill lights the skin and never the iris, and the hyperjack blue is a colder, whiter blue than the screen-blue of imbued eyes. The Art Director checks it on the first sheets. No visors, no glowing trim, nothing sleek.
+- **On the street.** Glasses alone mark nobody, since everyone has glims. Blue light on a face is what gives a hyperjacker away, and Pac guards stop anyone showing it.
 
 ## Proposed: who hyperjacks
 - **Lu** is the crew's hyperjacker, in line with his role as the best decker of the old crew.

@@ -23,7 +23,7 @@ In Mega Van that becomes how decks are made. See [[Hacking]] for why the gear is
 - **Leads and clips.** Coloured leads of [[Kelvane]] wire ending in alligator clips and needle probes. Decking a panel is physical: pop the cover, clip onto the board, then work the deck. It reads well as an animation.
 - **Coupler cups.** Rubber cups that strap over a phone handset or a Pac intercom, so a deck can talk down a phone line, like the acoustic modems of the 1980s.
 - **Body contacts.** Brass or copper thumb plates on the deck. The decker's skin is part of the circuit, which is where the feel of the craft lives. With magic in the world it is also where interference gets in: a dosed decker gets a shock.
-- **Hyperjack glasses.** The one blue light on the kit: Jordan picked a blue wireframe view (Dec 13). See [[Hyperjacking]].
+- **Hyperjack glasses.** The one blue light on the kit: Jordan picked a blue wireframe view (Dec 13). The hyperjacker's pair is home-made goggles: welding goggles with prism lenses, a beige project box, ribbon cable, tape and hot glue (sheet approved by Jordan, Dec 13). Everyday glims show other colours; see [[Hyperjacking]].
 
 ## Proposed: two crew rigs
 - **Gabe** (canon: no implants, an external rig and cabling, worn leather and tape). An old bent deck carried in a battered leather camera-style case, with the leads run through his coat. It is older than Lu's and he has had it for years.
