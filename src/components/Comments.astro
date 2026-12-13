@@ -40,7 +40,7 @@ const { slug, title } = Astro.props;
     try {
       await withToken('post comments', async (tok) => {
         if (num == null) await find(tok);
-        if (num == null) { const i = await api('issues', tok, { method: 'POST', body: JSON.stringify({ title: ISSUE, body: `Comments on [${title}](https://megavan-codex.pages.dev/wiki/${slug}/).`, labels: ['codex-comments'] }) }); num = i.number; }
+        if (num == null) { const i = await api('issues', tok, { method: 'POST', body: JSON.stringify({ title: ISSUE, body: `Comments on [${title}](https://codex.yachtmoneygames.com/wiki/${slug}/).`, labels: ['codex-comments'] }) }); num = i.number; }
         await api(`issues/${num}/comments`, tok, { method: 'POST', body: JSON.stringify({ body }) });
       });
       ta.value = ''; await load();

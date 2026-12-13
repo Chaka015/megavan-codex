@@ -81,8 +81,8 @@ const common = (type) => [
 const config = {
   app_title: 'Megavan Codex editor',
   backend: { name: 'github', repo: 'Chaka015/megavan-codex', branch: 'main', commit_messages: { create: 'Codex: add {{slug}}', update: 'Codex: edit {{slug}}', delete: 'Codex: delete {{slug}}', uploadMedia: 'Codex: upload {{path}}', deleteMedia: 'Codex: delete {{path}}' } },
-  site_url: 'https://megavan-codex.pages.dev',
-  display_url: 'https://megavan-codex.pages.dev',
+  site_url: 'https://codex.yachtmoneygames.com',
+  display_url: 'https://codex.yachtmoneygames.com',
   media_folder: 'public/images/uploads',
   public_folder: '/images/uploads',
   output: { omit_empty_optional_fields: true },

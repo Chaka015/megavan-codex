@@ -1,6 +1,6 @@
 # Megavan Codex
 
-Private worldbuilding wiki for Project Megavan. Built with Astro, searched with Pagefind, hosted on Cloudflare Pages behind Cloudflare Access (Google sign-in).
+Private worldbuilding wiki for Project Megavan. Built with Astro, searched with Pagefind, hosted on Cloudflare Pages at https://codex.yachtmoneygames.com behind a shared code (default `666`, set by the `CODEX_PASSWORD` environment variable; the gate is `functions/_middleware.js`).
 
 - Articles: `src/content/articles/<type folder>/<slug>.md`. The file name is the page address: `/wiki/<slug>/`.
 - Link other articles with `[[Article Name]]`, `[[Article Name|label]]` or `[[Article Name#Section]]`. Names and aliases both work.
