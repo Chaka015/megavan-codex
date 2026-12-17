@@ -69,7 +69,7 @@ WREN: I'll watch the camera. Move when I say. # vo: WRN_GT1_020
 - **Gate guards are written as goblins**, the same as the Victoria checkpoint. That is a default until Jordan confirms who guards the docks.
 - **Loud and quiet both end here** and hand over to gameplay. The barks for the run are in [[The docks run: barks]].
 
-- **Goblins:** Jordan asked for goblin guards at the checkpoint (Dec 9), and they are built, but goblins are not in the World Bible yet. Treat them as provisional until it has a line on them.
+- **Goblins:** confirmed by Jordan on Dec 17: Pacific Crown guards are goblins, with human and dwarf guards as other types (see [[The docks run: barks]]).
 
 ## Production
 

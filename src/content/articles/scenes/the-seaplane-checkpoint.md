@@ -47,7 +47,7 @@ LU: Keep walking.
 - **Proposed, needs Jordan's yes:** every line. The guard's stare at Lu is the tension beat. It leans on Lu being an Unnamed elf with red eyes, and nobody explains it.
 - **Open:** whether the player walks this (playable) or it is a cutscene. The TDD says the player only has control in the bar, so it is written as a cutscene.
 
-- **Goblins:** Jordan asked for goblin guards at the checkpoint (Dec 9), and they are built, but goblins are not in the World Bible yet. Treat them as provisional until it has a line on them.
+- **Goblins:** confirmed by Jordan on Dec 17: Pacific Crown guards are goblins, with human and dwarf guards as other types (see [[The docks run: barks]]).
 
 ## Production
 

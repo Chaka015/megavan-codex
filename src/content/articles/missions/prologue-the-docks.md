@@ -2,7 +2,7 @@
 title: "Prologue: the docks"
 type: mission
 canon: Draft
-summary: "The Mega Van half of the prologue: land dark beside the Pac docks, get through two gates, open the container of dragon-marked injectors, and get out in the boss's car."
+summary: "The Mega Van half of the prologue: land dark beside the Pac docks, get through two gates, open the container of dragon-marked injectors, and get out on the boss's work launch, down a canal into the city."
 tags: ["prologue"]
 fields:
   act: Prologue
@@ -18,7 +18,7 @@ unreal:
 ---
 ## Overview
 
-The job: get into the Pacific Crown docks, open one container and take the cases Declan says are prototype neural jacks. The crew lands dark, walks in, and gets past the first gate loud or quiet. A second gate they didn't know about stops them, until a dock orc named [[Ray Drake]] knocks out his boss and kicks it in. The container holds glowing injectors marked with the dragon syndicate's claw, and the manifest points to a nearby island. They take a case and escape in the boss's car.
+The job: get into the Pacific Crown docks, open one container and take the cases Declan says are prototype neural jacks. The crew lands dark, walks in, and gets past the first gate loud or quiet. A second gate they didn't know about stops them, until a dock orc named [[Ray Drake]] knocks out his boss and kicks it in. The container holds glowing injectors marked with the dragon syndicate's claw, and the manifest points to a nearby island. They take a case and escape on the boss's work launch, across the inlet and down a canal into the city, where nobody can follow.
 
 This is the playable heart of the demo (Gameplay Design, section 6).
 
@@ -31,8 +31,8 @@ This is the playable heart of the demo (Gameplay Design, section 6).
 10. **The secondary gate** (cutscene). Ray's call, Lu's offer, the boss, the punch, the kick. Security is alerted. Script: [[The secondary gate]].
 11. **The dash** (gameplay). Across the north quay to the container under alarm, with Ray.
 12. **The container** (cutscene). Injectors, the claw mark, Ray's line, the island manifest. Script: [[The container]].
-13. **The getaway** (cutscene). The boss's car, the yard gate, Mega Van traffic under the spire. Script: [[The getaway]].
-14. **Trailer shots** (cutscene). The crew, the city, the dragon and Open Source marks, a flash of a troll.
+13. **The getaway** (cutscene). The boss's work launch off the end of the quay, the police too late, a canal into the city, the camera rising to the megabuildings and the spire. Script: [[The getaway]].
+14. **Scenes from Megavan** (cutscene). Fade from the skyline to a quick-cut montage: the crew, the city, the dragon and Open Source marks, a flash of a troll. Then the end card, and the demo wraps.
 
 ## Crew
 
@@ -40,12 +40,12 @@ Gabe, Wren and Lu, all playable by swapping. Ray joins at the secondary gate as 
 
 ## Opposition
 
-Pacific Crown security (written as goblin guards, provisional until Jordan rules), searchlights and cameras. Dosed orc dock workers are bystanders who flee and report. Ray's boss.
+Pacific Crown security: goblin guards on patrol, with human and dwarf guards as the other types (Jordan, Dec 17). Searchlights and cameras. Dosed orc dock workers are bystanders who flee and report, and the yard gets a few more of them. Ray's boss. The guards run on Tony's NPC brain (Jordan, Dec 17).
 
 ## Locations
 
-The landing float, the service road, the first gate and its overlook, the container yard, the secondary gate and guard shack, the north quay, the staff lot and the yard gate.
+The landing float, the service road, the first gate and its overlook, the container yard, the secondary gate and guard shack, the north quay and the work launch at the end of it, and one canal mouth in the city for the final camera move.
 
 ## Production
 
-Status: Written (script pass 1, Dec 17), waiting on Jordan. The level passed the art bar as a backdrop on Nov 29; the playable route through it still needs a gameplay blockout. The plan is in the Drive doc "Megavan GDD: Prologue Demo Plan".
+Status: Written (script pass 1, Dec 17; the getaway rewritten for the boat the same day), waiting on Jordan. The level passed the art bar as a backdrop on Nov 29; the playable route through it still needs a gameplay blockout. The plan is in the Drive doc "Megavan GDD: Prologue Demo Plan".

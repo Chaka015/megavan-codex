@@ -58,7 +58,7 @@ They reach the edge of the yard. A stack of crates looks down on the first gate.
 - **Echo:** "All right. Listen up." is Gabe borrowing Declan's line from the bar. That is the moment he becomes the leader again.
 - **Proposed, needs Jordan's yes:** every line.
 - **A logic question for Jordan:** Declan's story is that the job lost its decker, but Lu is a decker, and the best one. "Best decker on the coast" puts that in front of the player. Either it is a tell nobody picks up on yet, or the dead man needs to be something other than a decker.
-- **Open:** what the planned way out was. Declan's plan had to have one, and the car escape replaces it. Right now Gabe says "get gone" and the script never says how.
+- **Open:** what the planned way out was. Declan's plan had to have one, and the boat escape (Ray's boss's work launch) replaces it. Right now Gabe says "get gone" and the script never says how.
 
 ## Production
 
