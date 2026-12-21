@@ -65,6 +65,22 @@ const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);
       )}
     </aside>
     <div class="body"><Content /></div>
+    {a.data.decisions.length > 0 && (
+      <section class="decisions">
+        <h2>Decisions <span class="dim">({a.data.decisions.length})</span></h2>
+        <ul class="declist">
+          {[...a.data.decisions].sort((x, y) => String(y.date || '').localeCompare(String(x.date || ''))).map((d) => (
+            <li data-old={d.superseded ? '' : undefined}>
+              <span class="ddate">{d.date || '?'}</span>{d.by && d.by !== 'Jordan' && <span class="dim small">{d.by} </span>}
+              {d.superseded && <span class="canon c-proposed">Superseded</span>}
+              <span>{d.text}</span>
+              {d.quote && <blockquote class="dquote">“{d.quote}”</blockquote>}
+            </li>
+          ))}
+        </ul>
+        <p class="small"><a href="/decisions/">All decisions</a></p>
+      </section>
+    )}
     {a.data.words.length > 0 && (
       <section class="dict">
         <h2>Dictionary <span class="dim">({a.data.words.length})</span></h2>

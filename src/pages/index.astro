@@ -39,7 +39,7 @@ const doors = [
     <a class="splash-down" href="#doors" aria-label="Scroll to the ways in">▾</a>
   </section>
   <main class="doors" id="doors">
-    <p class="dim">{all.length} articles, {canon} canon. The Google Docs hold the short versions and link here for the detail.</p>
+    <p class="dim">{all.length} articles, {canon} canon. The source of truth for everything outside the GDD and TDD.</p>
     <ul class="doorgrid">{doors.map((d) => <li><a href={d.href}><b>{d.t}</b><span>{d.d}</span></a></li>)}</ul>
     {featured.length > 0 && (<>
       <h2>Start here</h2>

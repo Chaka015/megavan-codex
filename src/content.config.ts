@@ -55,6 +55,16 @@ const articles = defineCollection({
     calendar: blank(z.array(z.object({ date: z.string(), label: blank(z.string().optional()), yearly: blank(z.boolean().default(false)) })).default([])),
     // Dictionary entries, for Language & Names articles.
     words: blank(z.array(z.object({ word: z.string(), meaning: z.string(), root: blank(z.string().optional()), notes: blank(z.string().optional()), canon: blank(z.enum(CANON as [string, ...string[]]).default('Draft')) })).default([])),
+    // Dated decisions about this article's subject. They also show on /decisions/, newest first.
+    // by defaults to Jordan. quote is his own words where we have them. superseded marks one a later call replaced.
+    decisions: blank(z.array(z.object({
+      date: blank(z.string()),
+      text: z.string(),
+      by: blank(z.string().default('Jordan')),
+      quote: blank(z.string().optional()),
+      source: blank(z.string().optional()),
+      superseded: blank(z.boolean().default(false)),
+    })).default([])),
     // Where this lives in Unreal: level, asset folders or paths, actor labels (wildcards ok), a location in cm.
     unreal: blank(z.object({
       level: blank(z.string().optional()),
