@@ -6,6 +6,7 @@ summary: "The Victoria half of the prologue: the cold open, the bar and Declan's
 tags: ["prologue"]
 fields:
   act: Prologue
+  order: 1
   location: "[[The Flying Otter]], [[Victoria harbourfront]]"
   level: LVL_MV_Prologue_Pier
   giver: "[[Declan]]"

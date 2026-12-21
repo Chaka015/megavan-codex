@@ -6,6 +6,7 @@ summary: "The Mega Van half of the prologue: land dark beside the Pac docks, get
 tags: ["prologue"]
 fields:
   act: Prologue
+  order: 2
   location: "The Pac docks, [[Mega Van]]"
   level: LVL_MV_Prologue_Docks
   giver: "[[Declan]]"

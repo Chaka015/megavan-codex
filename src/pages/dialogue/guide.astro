@@ -1,0 +1,87 @@
+---
+// How to write a branching conversation, with a live example to play with (nothing here saves).
+import Base from '../../layouts/Base.astro';
+import { index } from '../../lib/data';
+import { resolve } from '../../lib/wiki.mjs';
+const example = `// EXAMPLE ONLY, not canon. Edit it: the map, Play it and Checks update as you type.
+VAR pushed_declan = false // Gabe pushed Declan on who's paying. Checked later, at the docks.
+-> bar
+
+== bar ==
+DECLAN: I need you tonight. # vo: EX_001
+-> questions
+
+// The hub. "+" choices stay on offer, so the player can come back and ask the rest.
+== questions ==
++ {not job} [What's the job?] -> job
++ {not paying} [Who's paying?] -> paying
+* {job} [Take the job] -> yes
++ [Walk out] -> walk_out
+
+== job ==
+DECLAN: A container on the Pac docks. # vo: EX_010
+-> questions
+
+// Nested choices: the two answers fan out, then "-" rejoins them and the talk carries on.
+== paying ==
+GABE: Who's paying? # vo: EX_020
+DECLAN: You know I can't tell you that. # vo: EX_021
+* [Push him]
+  ~ pushed_declan = true
+  GABE: Then I can't help you. # vo: EX_022
+  DECLAN: ...A friend of a friend. That's all you get. # vo: EX_023
+* [Let it go]
+  GABE: Fine. Keep your secrets. # vo: EX_024
+- DECLAN: The money's real. That part I can tell you. # vo: EX_025
+-> questions
+
+== walk_out ==
+Gabe gets up. Declan doesn't move.
+DECLAN: Sit down, kid. # vo: EX_030
+-> questions
+
+== yes ==
+GABE: Fine. For the money. # vo: EX_040
+-> docks_later
+
+// In the real game this would be a later scene with its own article. The flag set
+// in the bar decides which line plays here: that's a consequence.
+== docks_later ==
+At the docks, hours later.
+{pushed_declan:
+  WREN: Declan says you gave him a hard time. # vo: EX_050
+  GABE: Somebody has to. # vo: EX_051
+- else:
+  WREN: Declan says you were easy. That's new. # vo: EX_052
+}
+-> END
+`;
+const data = { slug: '', title: 'Example', file: '', n: 0, src: example, who: Object.fromEntries(['DECLAN', 'GABE', 'WREN'].map((n) => [n, resolve(index(), n)]).filter(([, v]) => v)), flags: {}, flagHome: {}, canSave: false };
+---
+<Base title="How to write a conversation">
+  <p class="crumbs"><a href="/dialogue/">Conversations</a></p>
+  <h1>How to write a conversation</h1>
+  <p>Conversations are written in <a href="https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md" target="_blank" rel="noopener">Ink</a>, inside a <code>```ink</code> block in the scene's article. It reads like a script with a few marks for choices. The same text runs in the game.</p>
+  <table class="lt">
+    <tbody>
+      <tr><td><code>GABE: Line. # vo: GAB_OTR_001</code></td><td>A spoken line, with its VO id. A line with no <code>NAME:</code> is action or direction.</td></tr>
+      <tr><td><code>* [What's the job?]</code></td><td>A choice the player can pick once. The lines under it are the reply.</td></tr>
+      <tr><td><code>+ [Who's paying?]</code></td><td>A choice that stays on offer (for hubs the player keeps coming back to).</td></tr>
+      <tr><td><code>** [Push him]</code></td><td>A choice inside a choice.</td></tr>
+      <tr><td><code>- </code></td><td>On its own: the branches above rejoin here and the main conversation carries on.</td></tr>
+      <tr><td><code>== questions ==</code> and <code>-&gt; questions</code></td><td>A named part, and a jump to it. Jumping back to a hub of choices is how a conversation loops.</td></tr>
+      <tr><td><code>{'{'}not job{'}'}</code> before a choice</td><td>Only offer it if the player hasn't been to <code>job</code> yet (any part's name counts its visits).</td></tr>
+      <tr><td><code>VAR pushed_declan = false // note</code></td><td>A story flag, with a note on why it matters. Declare it in the scene where the player decides.</td></tr>
+      <tr><td><code>~ pushed_declan = true</code></td><td>Sets the flag (put it under the choice that causes it).</td></tr>
+      <tr><td><code>{'{'}pushed_declan: line if true|line if false{'}'}</code></td><td>Changes a line by the flag, in this scene or any later one. That's a consequence: it shows on the <a href="/dialogue/consequences/">Consequences</a> page.</td></tr>
+    </tbody>
+  </table>
+  <p class="small dim">Part names (knots) and flag names must be unique across the whole game, because Unreal loads every conversation as one story. Checks warns you if two scenes clash.</p>
+  <h2>Try it</h2>
+  <p class="small dim">An example, not canon, and nothing here saves. Pick "Push him" in Play it and the docks line changes. Break something in the Ink and Checks shows where.</p>
+  <div class="convo" data-convo={JSON.stringify(data).replace(/</g, '\\u003c')}></div>
+</Base>
+<script>
+  import { mountConversation } from '../../lib/convo-view';
+  document.querySelectorAll<HTMLElement>('.convo').forEach((el) => mountConversation(el, JSON.parse(el.dataset.convo!)));
+</script>
