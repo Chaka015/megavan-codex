@@ -35,7 +35,7 @@ ANCHOR (on TV): Fishing crews in the strait have talked about it for weeks. Toni
 ANCHOR (on TV): Something on the seafloor, far down, is giving off light. Nobody can yet say what it is.
 ANCHOR (on TV): Crews who passed over it report headaches, lost time, and things they would not describe on camera.
 ANCHOR (on TV): Pacific Crown calls it a mineral deposit, and says there is no danger to the public.
-Under the TV, GABE sits alone at the bar with the last inch of a Gravik stout. He isn't watching.
+Under the TV, GABE sits alone at the bar with the last inch of a Brunhold stout. He isn't watching.
 (Hand to "The Flying Otter: Declan's pitch". The anchor keeps talking under Declan's arrival.)
 ```
 

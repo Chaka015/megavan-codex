@@ -29,12 +29,12 @@ VAR asked_crew = false
 
 == otter ==
 The TV over the bar runs the late news. Something is glowing on the seafloor, far out in the strait. # shot: OTR_010
-Gabe sits alone at the bar with the last inch of a Gravik stout.
+Gabe sits alone at the bar with the last inch of a Brunhold stout.
 Declan comes in out of the rain and takes the stool beside him.
 DECLAN: How many are you into, kid? # vo: DEC_OTR_001
 GABE: Oh, I'm just getting started. # vo: GAB_OTR_001
 Gabe drains the glass and sets it down.
-GABE: Another Gravik, Carrick. # vo: GAB_OTR_002
+GABE: Another Brunhold, Carrick. # vo: GAB_OTR_002
 DECLAN: Nope. I need him sober tonight. # vo: DEC_OTR_002
 Carrick takes the empty glass and leaves the tap alone.
 DECLAN: Buddy, I need your help. # vo: DEC_OTR_003
@@ -102,7 +102,7 @@ DECLAN: I always do. # vo: DEC_OTR_055
 
 ## Writer notes
 
-Sources, newest first: Jordan's Dec 5 writers session (Otter beats), Prologue Story section 1 (locked Nov 26), Declan's voice notes (Dec 5), Gravik stout as the house beer (Dec 1).
+Sources, newest first: Jordan's Dec 5 writers session (Otter beats), Prologue Story section 1 (locked Nov 26), Declan's voice notes (Dec 5), the house stout (Dec 1; Brunhold since Dec 21).
 
 - **Jordan's lines, used as he said them:** "How many are you into", "Oh, I'm just getting started", "Nope, I need him sober tonight", "Buddy, I need your help", "You haven't needed my help in a while", the reliable dig, "it's great to see you, Declan, but it's been a long time, this is a little weird", "fair enough, listen up", "it has to be tonight", the neural jacks and "oh, more of that shit, eh", the decker who died a couple of hours ago, "my shooter saw it happen", "you weren't my first pick...", "You know I can't tell you that".
 - **One change to a locked line:** "Fair enough, listen up" is split around Declan owning the long gap ("I should have been around more"), because the Dec 5 note says he owns it straight away rather than joking it off. Say if you want the line kept whole.

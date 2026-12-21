@@ -42,7 +42,7 @@ CARRICK: That's four, Gabe. # vo: CAR_OTR_101
 GABE: I can count. Mostly. # vo: GAB_OTR_102
 CARRICK: Tab's getting long. # vo: CAR_OTR_102
 GABE: Put it with the rest. # vo: GAB_OTR_103
-Carrick looks at him a while. Then he pulls the Gravik anyway.
+Carrick looks at him a while. Then he pulls the Brunhold anyway.
 CARRICK: Last one. I mean it this time. # vo: CAR_OTR_103
 GABE: You always mean it. # vo: GAB_OTR_104
 -> around
@@ -81,7 +81,7 @@ The door bangs open on the rain. # shot: OTR_009
 
 ## Writer notes
 
-- **Built on:** Jordan's Dec 17 note (the bar scene needs padding out; the order is bar, outside, meet the crew, walk and talk, security gates, seaplane), TDD Environment section 6 (the player is in control in the bar), the locked bar interior of Dec 10 (counter on the water wall, harbour windows past the bottles, the card table by the cast-iron stove, a few more TVs hung from the beams, Gabe's stool second from the balcony end), [[Gravik stout]] as the house beer, and the cold open's HARBOUR 11 report.
+- **Built on:** Jordan's Dec 17 note (the bar scene needs padding out; the order is bar, outside, meet the crew, walk and talk, security gates, seaplane), TDD Environment section 6 (the player is in control in the bar), the locked bar interior of Dec 10 (counter on the water wall, harbour windows past the bottles, the card table by the cast-iron stove, a few more TVs hung from the beams, Gabe's stool second from the balcony end), [[Brunhold]] stout as the house beer (Gravik stout until Dec 21), and the cold open's HARBOUR 11 report.
 - **Proposed, needs Jordan's yes:** every line, the two regulars (a dwarf called Harl and an old pilot), the jukebox, and Carrick getting lines. Carrick had none in the Dec 10 pass.
 - **Gabe's tab** shows he owes money all over town without saying how much or to whom. It also sets up Declan's "Put his tab on mine, Carrick" at the end of the pitch.
 - **"Ore":** the regulars guess, which the media won't do (World Bible, Dec 9: the news never calls it magic). The Pacific Crown line on the TV calls it a mineral deposit, and Harl's guess goes along with that.
