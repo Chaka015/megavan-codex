@@ -1,0 +1,67 @@
+---
+// Decisions and their consequences: every story flag, the scene and choice that changes it,
+// and every later place that checks it. The grid shows the whole game at once.
+import Base from '../../layouts/Base.astro';
+import { dialogue } from '../../lib/dialogue-data';
+const d = await dialogue();
+const order = new Map(d.scenes.map((s: any, i: number) => [s.slug, i]));
+const title = (slug: string) => d.scenes.find((s: any) => s.slug === slug)?.title || slug;
+const isCarried = (f: any) => f.reads.some((r: any) => r.scene !== f.scene) || f.sets.some((r: any) => r.scene !== f.scene);
+const carried = d.flags.filter(isCarried);
+const local = d.flags.filter((f: any) => !isCarried(f));
+// Scenes that touch a carried flag, plus every dialogue scene in between, in play order.
+const touched = new Set(carried.flatMap((f: any) => [f.scene, ...f.sets.map((x: any) => x.scene), ...f.reads.map((x: any) => x.scene)]));
+const rows = d.scenes.filter((s: any) => touched.has(s.slug) || s.inks.length);
+const cell = (f: any, slug: string) => {
+  const sets = f.sets.some((x: any) => x.scene === slug), reads = f.reads.some((x: any) => x.scene === slug);
+  const idxs = [f.scene, ...f.sets.map((x: any) => x.scene), ...f.reads.map((x: any) => x.scene)].map((s) => order.get(s) ?? 0);
+  const me = order.get(slug) ?? 0;
+  const span = me > Math.min(...idxs) && me < Math.max(...idxs);
+  return sets && reads ? 'both' : sets ? 'set' : reads ? 'read' : f.scene === slug ? 'decl' : span ? 'span' : '';
+};
+const verdict = (f: any) => {
+  if (!f.sets.length) return { cls: 'warn', text: `Never changed, so it is always ${f.value}.` };
+  if (!f.reads.length) return { cls: 'warn', text: 'Changed but never checked: this choice has no consequence yet.' };
+  const later = [...new Set(f.reads.filter((r: any) => r.scene !== f.scene).map((r: any) => r.scene))];
+  return later.length ? { cls: 'ok', text: `Pays off in ${later.length} later scene${later.length > 1 ? 's' : ''}.` } : { cls: 'dim', text: 'Used only inside its own scene.' };
+};
+---
+<Base title="Consequences">
+  <p class="crumbs"><a href="/dialogue/">Conversations</a></p>
+  <h1>Decisions and consequences</h1>
+  <p>Every story flag in the game: the choice that changes it, and every later scene that checks it. A flag declared in one scene and checked in a later one is a consequence that carries forward, BioWare style.</p>
+
+  <h2>Across the game</h2>
+  {carried.length ? (
+    <div class="cq-wrap"><table class="cq">
+      <thead><tr><th>Scene, in play order</th>{carried.map((f: any) => <th class="cq-f"><a href={`#flag-${f.name}`}><span>{f.name}</span></a></th>)}</tr></thead>
+      <tbody>{rows.map((s: any) => (
+        <tr><td><a href={`/dialogue/${s.slug}/`}>{s.title}</a></td>{carried.map((f: any) => { const c = cell(f, s.slug); return <td class={`cq-c ${c}`} title={c === 'set' ? 'Changed here' : c === 'read' ? 'Checked here' : c === 'both' ? 'Changed and checked here' : c === 'span' ? 'Carried through' : c === 'decl' ? 'Declared here' : ''}>{c === 'set' ? '●' : c === 'read' ? '◆' : c === 'both' ? '●◆' : c === 'decl' ? '○' : c === 'span' ? '│' : ''}</td>; })}</tr>
+      ))}</tbody>
+    </table>
+    <p class="dim small">● the choice that changes it · ◆ a later scene checks it · │ carried through · ○ declared</p></div>
+  ) : (
+    <div class="cq-empty">
+      <p><b>No choice carries into a later scene yet.</b> Today every flag in the script is used only inside its own conversation (for example, which questions Gabe has already asked Declan).</p>
+      <p class="small">To make one: declare it in the scene where the player decides (<code>VAR took_the_shot = false // loud or quiet at the first gate</code>), set it on the choice (<code>~ took_the_shot = true</code>), then check it in any later scene's Ink (<code>{'{'}took_the_shot: WREN: Told you I'd get him.|WREN: Quiet. I'm impressed.{'}'}</code>). It shows up here on the next build. <a href="/dialogue/guide/">Walkthrough with a live example.</a></p>
+    </div>
+  )}
+
+  <h2>Every flag</h2>
+  {[{ t: 'Carry into later scenes', list: carried }, { t: 'Used inside one scene', list: local }].filter((g) => g.list.length).map((g) => (
+    <>
+      <h3>{g.t} <span class="dim small">({g.list.length})</span></h3>
+      <table class="lt cq-list"><thead><tr><th>Flag</th><th>Starts as</th><th>Changed by</th><th>Checked in</th><th>Verdict</th></tr></thead><tbody>
+        {g.list.map((f: any) => { const v = verdict(f); return (
+          <tr id={`flag-${f.name}`}>
+            <td><code>{f.name}</code>{f.note && <div class="dim small">{f.note}</div>}<div class="small">in <a href={`/dialogue/${f.scene}/`}>{title(f.scene)}</a></div></td>
+            <td><code>{f.value}</code></td>
+            <td class="small">{f.sets.map((x: any) => <div><a href={`/dialogue/${x.scene}/`}>{title(x.scene)}</a>: {x.where} <code>{x.op === '=' ? '=' : x.op} {x.value}</code></div>)}</td>
+            <td class="small">{f.reads.map((x: any) => <div><a href={`/dialogue/${x.scene}/`}>{title(x.scene)}</a>: {x.where} <code>{x.cond.length > 50 ? x.cond.slice(0, 50) + '…' : x.cond}</code></div>)}</td>
+            <td class={`small ${v.cls}`}>{v.text}</td>
+          </tr>); })}
+      </tbody></table>
+    </>
+  ))}
+  {!d.flags.length && <p class="dim">No flags yet.</p>}
+</Base>

@@ -35,6 +35,8 @@ export function inkSpeakers(src) {
 export function remarkInk() {
   return (tree, file) => {
     let index = null; let n = 0;
+    const path = file?.path || file?.history?.[0] || '';
+    const slug = /\/articles\//.test(path) ? path.split('/').pop().replace(/\.md$/, '') : '';
     visit(tree, 'code', (node, i, parent) => {
       if (node.lang !== 'ink' || !parent) return;
       index ||= buildIndex(); n++;
@@ -42,7 +44,7 @@ export function remarkInk() {
       const who = Object.fromEntries(inkSpeakers(node.value).map((s) => [s, resolve(index, s)]).filter(([, v]) => v));
       const errs = errors.filter((e) => e.type !== 'note');
       const html = `<div class="inkbox" data-n="${n}">
-<div class="ink-head"><span class="ink-label">Dialogue tree</span><button type="button" class="ink-restart">Restart</button><button type="button" class="ink-showsrc">Show the Ink</button></div>
+<div class="ink-head"><span class="ink-label">Dialogue tree</span>${slug ? `<a class="ink-maplink" href="/dialogue/${slug}/">Branch map, flags and editor</a>` : ''}<button type="button" class="ink-restart">Restart</button><button type="button" class="ink-showsrc">Show the Ink</button></div>
 ${errs.length ? `<div class="ink-err"><b>${errs.some((e) => e.type === 'error') ? 'This Ink has errors, so it can\'t play yet' : 'Ink warnings'}:</b><ul>${errs.map((e) => `<li>${esc(e.msg)}</li>`).join('')}</ul></div>` : ''}
 <div class="ink-out"></div><div class="ink-choices"></div><div class="ink-vars dim small"></div>
 <pre class="ink-src"${errs.some((e) => e.type === 'error') ? '' : ' hidden'}>${esc(node.value)}</pre>

@@ -24,16 +24,17 @@ VAR asked_job = false
 VAR asked_tonight = false
 VAR asked_why_me = false
 VAR asked_who = false
+VAR asked_crew = false
 -> otter
 
 == otter ==
 The TV over the bar runs the late news. Something is glowing on the seafloor, far out in the strait. # shot: OTR_010
-Gabe sits alone at the bar with the last inch of a Gravik stout.
+Gabe sits alone at the bar with the last inch of a Brunhold stout.
 Declan comes in out of the rain and takes the stool beside him.
 DECLAN: How many are you into, kid? # vo: DEC_OTR_001
 GABE: Oh, I'm just getting started. # vo: GAB_OTR_001
 Gabe drains the glass and sets it down.
-GABE: Another Gravik, Carrick. # vo: GAB_OTR_002
+GABE: Another Brunhold, Carrick. # vo: GAB_OTR_002
 DECLAN: Nope. I need him sober tonight. # vo: DEC_OTR_002
 Carrick takes the empty glass and leaves the tap alone.
 DECLAN: Buddy, I need your help. # vo: DEC_OTR_003
@@ -70,6 +71,15 @@ DECLAN: Listen up. It has to be tonight. # vo: DEC_OTR_006
   GABE: Who's paying? # vo: GAB_OTR_040
   DECLAN: You know I can't tell you that. # vo: DEC_OTR_040
   DECLAN: The money's real. That part I can tell you. # vo: DEC_OTR_041
++ {not asked_crew} [Who's on it?]
+  ~ asked_crew = true
+  GABE: Who else is on it? # vo: GAB_OTR_060
+  DECLAN: Lu. # vo: DEC_OTR_060
+  GABE: Oh, for... Lu? # vo: GAB_OTR_061
+  DECLAN: He asked after you. # vo: DEC_OTR_061
+  GABE: Yeah? What'd he say? # vo: GAB_OTR_062
+  DECLAN: He asked if you were dead yet. # vo: DEC_OTR_062
+  DECLAN: Lu, and my shooter. That's your crew. # vo: DEC_OTR_063
 * {asked_job and asked_tonight} [Take the job] -> yes
 - -> questions
 
@@ -82,18 +92,24 @@ DECLAN: For the money. That's all I'm asking. # vo: DEC_OTR_051
 DECLAN: Your crew's outside. The plane's waiting at the dock. # vo: DEC_OTR_052
 Declan puts a few bills on the bar.
 DECLAN: Put his tab on mine, Carrick. # vo: DEC_OTR_053
+CARRICK: All of it? # vo: CAR_OTR_050
+DECLAN: All of it. # vo: DEC_OTR_054
+Carrick whistles low and reaches under the bar for a long strip of paper.
+CARRICK: Bring him back in one piece, Declan. # vo: CAR_OTR_051
+DECLAN: I always do. # vo: DEC_OTR_055
 -> END
 ```
 
 ## Writer notes
 
-Sources, newest first: Jordan's Dec 5 writers session (Otter beats), Prologue Story section 1 (locked Nov 26), Declan's voice notes (Dec 5), Gravik stout as the house beer (Dec 1).
+Sources, newest first: Jordan's Dec 5 writers session (Otter beats), Prologue Story section 1 (locked Nov 26), Declan's voice notes (Dec 5), the house stout (Dec 1; Brunhold since Dec 21).
 
 - **Jordan's lines, used as he said them:** "How many are you into", "Oh, I'm just getting started", "Nope, I need him sober tonight", "Buddy, I need your help", "You haven't needed my help in a while", the reliable dig, "it's great to see you, Declan, but it's been a long time, this is a little weird", "fair enough, listen up", "it has to be tonight", the neural jacks and "oh, more of that shit, eh", the decker who died a couple of hours ago, "my shooter saw it happen", "you weren't my first pick...", "You know I can't tell you that".
 - **One change to a locked line:** "Fair enough, listen up" is split around Declan owning the long gap ("I should have been around more"), because the Dec 5 note says he owns it straight away rather than joking it off. Say if you want the line kept whole.
 - **The too-clean tells:** "You open it, you take the cases, you leave", the instant "Fell" with a witness ready, and "The money's real". Gabe lets all three go.
 - **Wren isn't named inside.** Declan only says "my shooter". Gabe works out it was Wren outside, per Dec 5.
 - **Nothing invented about the pay.** No figure, and nothing about half up front. "Enough to sort out whatever this is" points at his state instead.
+- **Added Dec 17 to pad out the bar (Jordan's ask), need your yes:** the "Who's on it?" question (Lu "asked if you were dead yet", which sets up their first exchange outside; Declan still says only "my shooter", per Dec 5), and Carrick's three lines at the end. The new playable stretch before Declan walks in is [[The Flying Otter: before Declan]].
 - **New lines that need your yes:** "Went out, or got put out?", the whole "Why me?" exchange, and "Put his tab on mine, Carrick". The last one is Declan's warm habit of buying the round, turned around because he has just cut Gabe off.
 - **Interactive or cutscene?** Not decided. As a cutscene, play the questions in this order: job, tonight, who's paying. "Why me?" is optional. As a tree, "Take the job" unlocks once the job and the reason for tonight have been asked.
 
@@ -104,4 +120,4 @@ Sources, newest first: Jordan's Dec 5 writers session (Otter beats), Prologue St
 
 ## Production
 
-Status: Written (pass 1). Lines have VO ids DEC_OTR_### and GAB_OTR_###. Carrick has no lines. Next: Jordan's notes, then the Cinematics Lead stages it and the Audio Lead takes the line list.
+Status: Written (pass 1). Lines have VO ids DEC_OTR_### and GAB_OTR_###. Carrick now has lines (CAR_OTR_###). Next: Jordan's notes, then the Cinematics Lead stages it and the Audio Lead takes the line list.

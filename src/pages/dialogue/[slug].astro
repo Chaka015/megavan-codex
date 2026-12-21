@@ -1,0 +1,86 @@
+---
+// One scene's words: the branch map, playtest, lines, flags and checks for its Ink; its screenplay
+// lines; its barks. The scene article is the source, and the editor here saves back into it.
+import Base from '../../layouts/Base.astro';
+import { dialogue, stats } from '../../lib/dialogue-data';
+import { index } from '../../lib/data';
+import { resolve } from '../../lib/wiki.mjs';
+import { lineTable } from '../../lib/dialogue.mjs';
+
+export async function getStaticPaths() {
+  const d = await dialogue();
+  return d.scenes.map((s: any) => ({ params: { slug: s.slug }, props: { slug: s.slug } }));
+}
+const { slug } = Astro.props;
+const d = await dialogue();
+const i = d.scenes.findIndex((s: any) => s.slug === slug);
+const s = d.scenes[i];
+const prev = d.scenes[i - 1], next = d.scenes[i + 1];
+const st = stats(s);
+const idx = index();
+const speakers = [...new Set([...s.inks.flatMap((k: any) => lineTable(k.graph)), ...s.scripts.flatMap((x: any) => x.lines)].filter((l: any) => l.kind === 'say').map((l: any) => l.who))];
+const who = Object.fromEntries(speakers.map((n) => [n, resolve(idx, n)]).filter(([, v]) => v));
+const flags = Object.fromEntries(d.flags.map((f: any) => [f.name, f.value]));
+const flagHome = Object.fromEntries(d.flags.map((f: any) => [f.name, f.scene]));
+// Saving writes to main, so only the live site (built from main) can save; branch previews can't.
+const branch = process.env.CF_PAGES_BRANCH;
+const canSave = !branch || branch === 'main';
+const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
+---
+<Base title={`${s.title}: conversation`}>
+  <p class="crumbs"><a href="/dialogue/">Conversations</a>{s.missionTitle && <> › <a href={`/dialogue/#m-${s.mission}`}>{s.missionTitle}</a></>}</p>
+  <h1>{s.title}</h1>
+  <p class="cv-meta">
+    {s.kind && <span class="type">{s.kind}</span>} {s.status && <span class="type">{s.status}</span>} <span class={`canon c-${String(s.canon).toLowerCase()}`}>{s.canon}</span>
+    <span class="dim small">{st.spoken} spoken lines{st.barkLines ? `, ${st.barkLines} barks` : ''}{st.choices ? `, ${st.choices} choices` : ''}</span>
+    · <a href={`/wiki/${s.slug}/`}>Open the scene article</a>
+  </p>
+  {s.summary && <p class="dim">{s.summary}</p>}
+  {s.cast && <p class="small"><b>Cast:</b> <span class="dim">{s.cast.replace(/\[\[|\]\]/g, '')}</span></p>}
+
+  {s.inks.map((ink: any, n: number) => (
+    <section class="convo-sec">
+      <h2>Conversation{s.inks.length > 1 ? ` ${n + 1}` : ''} <span class="dim small">· the game starts it at <code>{ink.entry}</code></span></h2>
+      {s.compile[n].errors.length > 0 && <p class="ink-err small">{s.compile[n].errors.length} Ink problem{s.compile[n].errors.length > 1 ? 's' : ''} at the last build (see Checks).</p>}
+      <div class="convo" data-convo={json({ slug: s.slug, title: s.title, file: s.file, n, src: ink.src, who, flags, flagHome, canSave })}></div>
+    </section>
+  ))}
+
+  {s.scripts.map((sc: any, n: number) => (
+    <section class="convo-sec">
+      <h2>Script{s.scripts.length > 1 ? ` ${n + 1}` : ''} <span class="dim small">· screenplay, plays straight through</span> <a class="editlink" href={`/wiki/${s.slug}/#edit`} data-wo>Edit</a></h2>
+      <table class="lt"><thead><tr><th>Line</th><th>VO id</th><th>Speaker</th><th>Line</th></tr></thead><tbody>
+        {sc.lines.map((l: any) => l.kind === 'slug'
+          ? <tr class="slug"><td class="dim">{l.line}</td><td></td><td colspan="2"><b>{l.text}</b></td></tr>
+          : <tr class={l.kind}><td class="dim">{l.line}</td><td><code>{l.vo}</code></td><td><b>{l.kind === 'say' ? l.who.toUpperCase() : ''}</b>{l.paren && <i> ({l.paren})</i>}</td><td>{l.kind === 'act' ? <i class="dim">{l.text}</i> : l.text}</td></tr>)}
+      </tbody></table>
+      <p class="dim small">Cutscene scripts can't branch. If this scene should change with an earlier choice, rewrite it as Ink (a ```ink block) and check the flag there.</p>
+    </section>
+  ))}
+
+  {s.barks.length > 0 && (
+    <section class="convo-sec">
+      <h2>Barks <span class="dim small">· {s.barks.length} triggers, {st.barkLines} lines</span> <a class="editlink" href={`/wiki/${s.slug}/#edit`} data-wo>Edit</a></h2>
+      {[...new Set(s.barks.map((b: any) => b.group))].map((g: any) => (
+        <>
+          <h3>{g || 'Barks'}</h3>
+          <table class="lt barks"><thead><tr><th>Trigger</th><th>Variants (one plays at random)</th></tr></thead><tbody>
+            {s.barks.filter((b: any) => b.group === g).map((b: any) => <tr><td><b>{b.trigger}</b></td><td>{b.variants.map((v: string) => <div>“{v}”</div>)}</td></tr>)}
+          </tbody></table>
+        </>
+      ))}
+      <p class="dim small">All barks are in <a href="/dialogue/barks.csv">barks.csv</a>, one row per line, ready for an Unreal Data Table.</p>
+    </section>
+  )}
+
+  {!s.inks.length && !s.scripts.length && !s.barks.length && <p class="dim">No script yet. Add a ```script block (cutscene) or an ```ink block (conversation) in the <a href={`/wiki/${s.slug}/#edit`}>scene article</a>.</p>}
+
+  <nav class="cv-pn">
+    {prev ? <a href={`/dialogue/${prev.slug}/`}>← {prev.title}</a> : <span></span>}
+    {next ? <a href={`/dialogue/${next.slug}/`}>{next.title} →</a> : <span></span>}
+  </nav>
+</Base>
+<script>
+  import { mountConversation } from '../../lib/convo-view';
+  document.querySelectorAll<HTMLElement>('.convo').forEach((el) => mountConversation(el, JSON.parse(el.dataset.convo!)));
+</script>
