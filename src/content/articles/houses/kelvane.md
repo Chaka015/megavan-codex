@@ -10,6 +10,7 @@ related: ["Dwarves", "Gravik", "Gravik Metals Consolidated", "Lumarite", "Salish
 source: "Jordan, Dec 21 2026 (project chat; he approved the coordinator's simpler metal pitch and added the new-money family); World Bible, section 9; Brand Bible, sections 1 and 4"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "Dwarves", "kind": "member"}]
+gallery: [{"src": "/images/kelvane/container-logo.jpg", "caption": "Chrome capitals drawn for Kelvane: wide, sheared and striped, with one wire running from the last E to a cold glint", "kind": "logo", "status": "Approved", "date": "2026-12-21", "source": "/mnt/project-files/container-logos/ (scripts in tools/). Jordan picked the chrome caps (Dec 21, 3:15 PM PT) and black and silver (3:26 PM PT)."}, {"src": "/images/kelvane/container-livery.jpg", "caption": "Container livery. Gloss black #17181B with silver lettering: new, worn, and a second-hand straggler with KELVANE on a painted-out patch", "kind": "sign", "status": "Approved", "date": "2026-12-21", "source": "/mnt/project-files/container-logos/ (game textures in textures-*-approved/). Jordan picked the chrome caps (Dec 21, 3:15 PM PT) and black and silver (3:26 PM PT)."}]
 ---
 Kelvane is a dwarf family and the metal they mine: the rarer conductive metal used in cyber and elven tech, from the real root "kelvin" (World Bible, section 9). Kelvane is a wiring brand in its own right.
 
@@ -30,7 +31,7 @@ Kelvane is new money (Jordan, Dec 21). In his words: "social media brats. throwi
 Read with the dwarves' canon traits (crass, blunt, greedy, happy to let everyone else fight; World Bible, section 4), Kelvane is the loudest version of all of it.
 
 ## Look
-Ice, thin bright lines and lots of empty space (Jordan, Dec 21). Gravik is a block; Kelvane is a thread. Jordan plans an art round to establish the Gravik and Kelvane family styles (Dec 21). The logo is being designed; the containers on the docks carry a placeholder mark for now. The older clan-mark rule gave Kelvane "a conductive-metal look" (Brand Bible, section 4).
+Ice, thin bright lines and lots of empty space (Jordan, Dec 21). Gravik is a block; Kelvane is a thread. Jordan plans an art round to establish the Gravik and Kelvane family styles (Dec 21). The logo is approved (Jordan, Dec 21; see the gallery): chrome capitals drawn for Kelvane, wide, sheared and striped, with one wire running from the last E to a cold glint. Containers are gloss black (#17181B) with silver lettering; the stragglers are second-hand boxes with KELVANE on a painted-out patch. Kelvane stays out of deep blue. This replaces the older symmetrical chevron rule for Kelvane (Brand Bible, section 4).
 
 ## Open
 - Who heads the family, and the company's full trading name.

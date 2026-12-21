@@ -27,7 +27,7 @@ The family runs the company, and the company carries the name. How they mine, wh
 Dec 21: Jordan took beer away from Gravik. The Flying Otter's house stout, once Gravik stout, is now made by [[Brunhold]], independent dwarf brewers with no family clan.
 
 ## Look
-The family's style is still to be set. Jordan plans an art round to establish the Gravik and Kelvane looks (Dec 21). Until then, the older clan-mark rule still describes them: symmetrical, bronze, straight chevron inlay and no whiplash curves (Brand Bible, section 4). [[Brannock]]'s Art Bible notes give him the same Gravik look.
+The family's style is still to be set. Jordan plans an art round to establish the Gravik and Kelvane looks (Dec 21). Until then, the older clan-mark rule still describes them: symmetrical, bronze, straight chevron inlay and no whiplash curves (Brand Bible, section 4). [[Brannock]]'s Art Bible notes give him the same Gravik look. The company's approved logo and container paint (Dec 21) are on [[Gravik Metals Consolidated]].
 
 ## Open
 - Who heads the family, and where in the mountains they live.

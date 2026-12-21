@@ -10,6 +10,7 @@ related: ["Dwarves", "Gravik", "Gravik Metals Consolidated", "Kelvane", "Salish 
 source: "Jordan, Dec 21 2026 (project chat: five clans; who leads is to be decided); World Bible, section 9; Brand Bible, sections 1 and 4. The Ideas section is the coordinator's pitch, not canon."
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "Dwarves", "kind": "member", "note": "owned by five dwarf clans"}]
+gallery: [{"src": "/images/lumarite/container-logo.jpg", "caption": "The guild register: thin, spaced capitals over five hallmarks, one per clan (crystal, diamond, lens, beam, skylight)", "kind": "logo", "status": "Approved", "date": "2026-12-21", "source": "/mnt/project-files/container-logos/ (scripts in tools/). Jordan picked the guild register (Dec 21, 3:42 PM PT) and lilac-grey (3:45 PM PT)."}, {"src": "/images/lumarite/container-livery.jpg", "caption": "Container livery. Pale lilac-grey #BDB7C8 with ink lettering: new, worn, and a straggler from before the hallmark row (name only, dove grey #A39C9A)", "kind": "sign", "status": "Approved", "date": "2026-12-21", "source": "/mnt/project-files/container-logos/ (game textures in textures-*-approved/). Jordan picked the guild register (Dec 21, 3:42 PM PT) and lilac-grey (3:45 PM PT)."}]
 ---
 Lumarite is one of the three invented dwarf materials: the crystal that stores and focuses energy for power cells and optics, from the real root "lumen" (World Bible, section 9; spelling confirmed Dec 1). Lumarite makes crystal lamps, branded with crystal and glass (Brand Bible).
 
@@ -33,7 +34,9 @@ These come from the coordinator's Dec 21 pitch. Jordan answered the two question
 - **The mark.** One cut gem, with a facet for each clan.
 
 ## Look
-The older clan-mark rule gave Lumarite crystal and glass (Brand Bible, section 4). The logo is being designed after Kelvane's (Dec 21); the containers on the docks carry a placeholder mark for now.
+The logo is approved (Jordan, Dec 21; see the gallery): the guild register, thin spaced capitals over five hallmarks, one per clan (crystal, diamond, lens, beam and skylight). Containers are pale lilac-grey (#BDB7C8) with ink lettering, never bone white, because white means refrigerated. The stragglers come from before the hallmark row and carry the name only, in dove grey.
+
+The five hallmarks are a logo, not a ruling on what each clan does: the one-job-per-clan idea above is still a proposal.
 
 ## Open
 - The five clans' names, and whether one of them quietly leads.

@@ -8,6 +8,7 @@ fields: {"kind": "Shipping line", "leader": "", "base": "The harbour coast", "fo
 related: ["Pacific Crown", "Gravik Metals Consolidated", "Kelvane", "Lumarite", "Humans"]
 source: "Jordan, Dec 21 2026 (project chat): he broadly agrees with the coordinator's pitch; the Pac question and the crews are to be decided."
 source_url: ""
+gallery: [{"src": "/images/salish-star/container-logo.jpg", "caption": "The house flag: a swallowtail flag with a fat four-point star and stencilled SALISH STAR", "kind": "logo", "status": "Approved", "date": "2026-12-21", "source": "/mnt/project-files/container-logos/ (scripts in tools/). Jordan picked the house flag (Dec 21, 3:42 PM PT) and harbour green (3:51 PM PT)."}, {"src": "/images/salish-star/container-livery.jpg", "caption": "Container livery. Harbour green #2E4A3F with a cream flag: new, worn (salt, rust, touch-ups), and a straggler from before the flag with the bare yellow star", "kind": "sign", "status": "Approved", "date": "2026-12-21", "source": "/mnt/project-files/container-logos/ (game textures in textures-*-approved/). Jordan picked the house flag (Dec 21, 3:42 PM PT) and harbour green (3:51 PM PT)."}]
 ---
 Salish Star is the only one of the five container lines on the docks that doesn't make anything. It moves everyone else's goods. It is the shipping line that owns the boats, so it carries [[Gravik Metals Consolidated|Gravik]]'s metal, [[Kelvane]]'s wire and [[Lumarite]]'s glass.
 
@@ -26,7 +27,7 @@ Salt, rust and pride. Old hulls repainted a hundred times, and crews who have be
 Salish Star goes everywhere, so its people would know what's really in the containers. Someone there could help the crew, or sell them out.
 
 ## Mark
-A sailor's guiding star. It stays away from any Indigenous art style, as the World Bible asks while that layer is parked. The containers on the docks carry a plain star for now; the real logo is designed last, after Lumarite (Dec 21).
+The house flag is approved (Jordan, Dec 21; see the gallery): a swallowtail flag with a fat four-point star and stencilled SALISH STAR. Containers are harbour green (#2E4A3F) with a cream flag, worn with salt, rust and touch-ups. The stragglers come from before the flag and carry the bare yellow star. Cream letters never go straight onto the green, and the star stays fat and even-armed, with no red and no disc. It stays away from any Indigenous art style, as the World Bible asks while that layer is parked.
 
 ## Open
 - Independent, or in the Pac's pocket (Jordan, Dec 21: to be decided).

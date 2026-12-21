@@ -10,6 +10,7 @@ related: ["Gravik", "Dwarves", "Pacific Crown", "Kelvane", "Lumarite", "Salish S
 source: "Jordan, Dec 21 2026 (project chat). The gravity-mining pitch was the coordinator's; Jordan approved it (\"That works well\")."
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "Pacific Crown", "kind": "ally", "note": "keeps things flowing; content while the rich get richer"}]
+gallery: [{"src": "/images/gravik-metals-consolidated/container-logo.jpg", "caption": "The plumb-bob stamp between GRAVIK and METALS, with CONSOLIDATED below, in letters drawn for Gravik", "kind": "logo", "status": "Approved", "date": "2026-12-21", "source": "/mnt/project-files/container-logos/ (scripts in tools/). Jordan picked the freight layout (Dec 21, 3:09 PM PT) and ore gold (3:18 PM PT)."}, {"src": "/images/gravik-metals-consolidated/container-livery.jpg", "caption": "Container livery. Ore gold #A27C2A with black lettering, in the freight layout (big stamp at the door end): new, worn, and a pre-merger straggler reading only GRAVIK in sun-bleached ochre #C2A766", "kind": "sign", "status": "Approved", "date": "2026-12-21", "source": "/mnt/project-files/container-logos/ (game textures in textures-*-approved/). Jordan picked the freight layout (Dec 21, 3:09 PM PT) and ore gold (3:18 PM PT)."}]
 ---
 Gravik Metals Consolidated is the company the [[Gravik]] family runs. It is the biggest name in dwarf mining in the region, and the street knows it for its metals (Jordan, Dec 21).
 
@@ -36,7 +37,9 @@ The company is old and established. In the older industries the long-standing co
 It gets on with the Pac by keeping things flowing and keeping everybody happy. It is a capitalist enterprise: as long as the rich are getting richer, it is happy, and that is very much where the top tiers of Gravik Metals sit (Jordan, Dec 21).
 
 ## Mark
-The logo is being designed (Dec 21). The starting points Jordan approved are the stepped mill (a mountain and a dwarf art deco building in one shape), the falling weight (a heavy block or plumb line pulling straight down), and the stamp punched into every ingot. The finish should draw on late-1980s mining and rail company logos: bold, flat and few parts. The containers on the docks carry a placeholder mark for now.
+Approved by Jordan, Dec 21 (see the gallery): a plumb-bob stamp beside GRAVIK METALS, with CONSOLIDATED smaller underneath, in letters drawn for Gravik. Containers are ore gold (#A27C2A) with black lettering in the freight layout, with the big stamp at the door end. The older stragglers are pre-merger boxes reading only GRAVIK, in sun-bleached ochre. The docks yard mix is Pac 45, Salish Star 20, Gravik 15, Kelvane 12 and Lumarite 8 in every 100 boxes, with about 1 in 7 older stragglers.
+
+The starting points were the stepped mill, the falling weight and the ingot stamp, finished like a late-1980s mining or rail company logo: bold, flat and few parts.
 
 ## Open
 - How the street feels about Gravik, and where the company stands politically. Jordan hasn't decided either yet (Dec 21).
