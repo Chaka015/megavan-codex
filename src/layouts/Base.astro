@@ -38,6 +38,10 @@ const path = Astro.url.pathname;
           {t.plural}<span class="n">{counts[k]}</span>
         </a>
       ))}
+      <p class="side-h">Story</p>
+      <a href="/dialogue/" class:list={[{ on: path === '/dialogue/' || (path.startsWith('/dialogue/') && !path.startsWith('/dialogue/consequences') && !path.startsWith('/dialogue/guide')) }]}>Conversations</a>
+      <a href="/dialogue/consequences/" class:list={[{ on: path.startsWith('/dialogue/consequences') }]}>Consequences</a>
+      <a href="/dialogue/guide/" class:list={[{ on: path.startsWith('/dialogue/guide') }]} data-wo>Writing guide</a>
       <p class="side-h">Views</p>
       <a href="/gallery/" class:list={[{ on: path.startsWith('/gallery/') }]}>Gallery</a>
       <a href="/map/" class:list={[{ on: path.startsWith('/map/') }]}>Map</a>

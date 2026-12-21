@@ -18,6 +18,8 @@ It is 1989 on an alternate Earth where the fantasy peoples have simply always ex
 ## Getting around
 The city is not cut off: roads and bridges connect it, and ferries exist only to reach the many islands around it. Helicopters are for the wealthy only. There are no flying cars, only helicopters, and elves are nearly all the pilots; flying outside the city is dangerous because of [[Trolls]] (working). The megacorp's subways are double-wide and still packed with a very diverse crowd.
 
+Mega Van has canals (Jordan, Dec 17), with Venice's Grand Canal as the reference. The prologue escape runs from the Pac docks across the inlet and down one of them into the city. Where the canals run, who uses them and what they look like is still open; the prologue's [[The getaway]] proposes stone bridges, water taxis, houseboats and a noodle barge.
+
 ## Districts
 The orc slums sit in East Van, Surrey and Delta, on the old orc heartland. The dwarf kingdom work is scoped to North Van (see [[The open mountain]]). Under the city runs [[The city under the city]]. The government's own lab sits under security in Mega Van, not on an island.
 
