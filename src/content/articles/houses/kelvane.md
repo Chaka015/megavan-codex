@@ -2,14 +2,39 @@
 title: "Kelvane"
 type: "house"
 canon: "Canon"
-summary: "A dwarf clan named for the rarer conductive metal used in cyber and elven tech (from \"kelvin\")."
-tags: ["dwarves", "materials"]
-fields: {"people": "[[Dwarves]]", "seat": "", "head": "", "founded": "", "motto": ""}
-related: ["Dwarves", "Gravik", "Lumarite"]
-source: "World Bible, section 9; Brand Bible, sections 1 and 4"
+summary: "The new-money dwarf family that mines kelvane, the pale metal that never heats up and that cyber runs on. Loud, arrogant and crass, and the opposite of old-money Gravik."
+aliases: ["The Kelvane family", "Kelvane metal", "Kelvane wire"]
+tags: ["dwarves", "materials", "companies"]
+fields: {"people": "[[Dwarves]]", "seat": "High in the peaks, by the glaciers (where exactly is open)", "head": "", "founded": "", "motto": ""}
+related: ["Dwarves", "Gravik", "Gravik Metals Consolidated", "Lumarite", "Salish Star", "Cyber", "Bent decks", "Dwarven names"]
+source: "Jordan, Dec 21 2026 (project chat; he approved the coordinator's simpler metal pitch and added the new-money family); World Bible, section 9; Brand Bible, sections 1 and 4"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "Dwarves", "kind": "member"}]
 ---
-Kelvane is one of the three invented dwarf materials and the clan named for it: the rarer conductive metal used in cyber and elven tech, from the real root "kelvin". Kelvane is a wiring brand in its own right, with a conductive-metal look; its mark is not designed yet. It is not on the Otter bar TV (Dec 1).
+Kelvane is a dwarf family and the metal they mine: the rarer conductive metal used in cyber and elven tech, from the real root "kelvin" (World Bible, section 9). Kelvane is a wiring brand in its own right.
 
-Dwarf clan marks are product brands: symmetrical, straight chevron inlay, bronze for Gravik, a conductive-metal look for Kelvane, crystal and glass for Lumarite. The sheets are not started.
+## The metal
+Approved by Jordan, Dec 21:
+
+- **What it is.** Pale and silvery, and always cold to the touch, even in a warm room. Nobody has to chill it. It just never heats up, however much power runs through it, which is why cyber runs on it.
+- **Where it's from.** Thin veins high in the peaks, up by the glaciers. [[Gravik]] digs deep and heavy; Kelvane climbs high and takes small amounts.
+- **What they ship.** Ordinary containers full of wire and cable. Kelvane is one of the five container lines on the docks (Jordan, Dec 21).
+
+Cold is where the metal comes from and how the brand looks. It is not something anyone has to look after.
+
+## New money
+Kelvane is new money (Jordan, Dec 21). In his words: "social media brats. throwing money around. arrogant. offensive. crass." They are everything old-money, proper, traditional Gravik is not.
+
+> **Wording for 1989 (proposal).** "Social media" is Jordan's word, and the World Bible already says the first glow reports surface "on social media and the news" (section 5). What social media looks like in a 1989 world is open. Until it is set, write the Kelvanes as heirs who live in the gossip columns, on late-night TV and at the parties everyone hears about the next day, and who flash money so people will talk about it. Jordan's intent stands; only the 1989 surface is a proposal.
+
+Read with the dwarves' canon traits (crass, blunt, greedy, happy to let everyone else fight; World Bible, section 4), Kelvane is the loudest version of all of it.
+
+## Look
+Ice, thin bright lines and lots of empty space (Jordan, Dec 21). Gravik is a block; Kelvane is a thread. Jordan plans an art round to establish the Gravik and Kelvane family styles (Dec 21). The logo is being designed; the containers on the docks carry a placeholder mark for now. The older clan-mark rule gave Kelvane "a conductive-metal look" (Brand Bible, section 4).
+
+## Open
+- Who heads the family, and the company's full trading name.
+- Where they live: in the peaks near their veins, or in the city where the money is.
+- What colour kelvane wire is (also open in [[Bent decks]]).
+- What 1989 social media is, and how the Kelvanes use it.
+- How they get on with [[Pacific Crown]] and with the elves who make the core cyber tech.
