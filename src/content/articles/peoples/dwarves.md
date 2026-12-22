@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "Mountain folk of the Coast Mountains who supply the materials: blunt, rich, walled off and happy to let everyone else fight."
 tags: ["peoples"]
 fields: {"homeland": "Coast Mountains behind the city", "languages": "", "population": "", "lifespan": ""}
-related: ["Gravik", "Kelvane", "Lumarite", "The open mountain", "The city under the city", "Brannock"]
+related: ["Gravik", "Gravik Metals Consolidated", "Kelvane", "Lumarite", "Brunhold", "The open mountain", "The city under the city", "Brannock"]
 source: "World Bible, sections 3, 4 and 8"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 ---
@@ -26,8 +26,18 @@ Dwarves handle materials: mining and processing. They have a big stake and aren'
 | Names | Traditional, Tolkien-like: given name plus clan |
 | Eye glow | Emerald |
 
-## Clans and materials
-Dwarf clan names come from three invented materials, each with a real root: [[Gravik]], [[Kelvane]] and [[Lumarite]]. The glow ore is not a dwarf material and clan names never draw from it.
+## Materials, families and companies
+The dwarves' three invented materials each have a real root, and each has a company behind it (Jordan, Dec 21):
+
+| Material | Who runs it | Money | What they ship |
+| --- | --- | --- | --- |
+| [[Gravik]], the heavy structural metal (gravity) | The Gravik family, through [[Gravik Metals Consolidated]], the biggest name in dwarf mining in the region | Old money: proper, traditional, a stronghold | Gravik plus iron, copper and zinc, by rail to the docks |
+| [[Kelvane]], the cold conductive metal cyber runs on (kelvin) | The Kelvane family | New money: loud, arrogant, crass | Wire and cable |
+| [[Lumarite]], the crystal that stores and focuses energy (lumen) | Five clans who own it together, not one family | Undecided | Crystal lamps and optics |
+
+All three ship through the docks, beside [[Pacific Crown]] and [[Salish Star]], the human line that owns the boats.
+
+Not every dwarf belongs to a material family. [[Brunhold]], who brew the Flying Otter's stout, are independent dwarves with no family clan. The glow ore is not a dwarf material, and no name draws from it.
 
 ## The open mountain
 Dwarves are not the usual dark, inward-living dwarves. They love being outside, and light and view are the luxury. See [[The open mountain]].
