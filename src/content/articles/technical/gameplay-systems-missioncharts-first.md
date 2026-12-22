@@ -4,9 +4,13 @@ type: tdd
 canon: Proposed
 summary: "World scripting in Megavan is built as MissionCharts charts. Conversations, the existing docks triggers and background movement sit outside the rule. Gaps go into the plugin: Jordan's side asks, Tony's side builds."
 fields:
-  doc: ""
-  area: ""
-  updated: ""
+  doc: TDD
+  area: Gameplay code and Blueprints
+  updated: 2026-12-21
+tags:
+  - technical
+related:
+  - Gameplay systems
 ---
 *Proposed by Tony on Dec 21, 2026. Jordan's comments of the same day are folded in. It counts once Jordan marks it Canon.*
 
