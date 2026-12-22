@@ -5,12 +5,12 @@ canon: "Canon"
 summary: "The six outdoor digital ad formats any in-world company can use around the game (pier, docks, later Mega Van): sizes, picture shapes, textures, read distances and brightness caps. Approved by Jordan, Dec 21."
 tags: ["design", "art", "signs", "screens"]
 fields: {"doc": "GDD", "area": "Whole game", "part_of": "[[Game design (GDD)]]", "order": 260, "updated": "2026-12-21"}
-related: ["Game design (GDD)", "Signs and names register", "Art direction rules", "Brunhold"]
+related: ["Game design (GDD)", "Signs and names register", "Art direction rules", "Brunhold", "Second Shift"]
 source: "Thread \"Design Brunhold logo and screen ads\", Dec 21 2026; sheet in project files brunhold/screen-sizes/"
-decisions: [{"date": "2026-12-21", "text": "The six screen ad formats are approved as the set for in-world adverts, and go in the Codex and GDD.", "quote": "ad formats approved. mark for add in codex/gdd."}, {"date": "2026-12-21", "text": "The ad screens are outdoor signs (the CRT video wall included), not indoor ones.", "quote": "these are menat to be very much outdoors"}]
+decisions: [{"date": "2026-12-21", "text": "The billboards will be animated later. Not yet.", "quote": "approved. tho we'll want to animate our billboards later - this is great."}, {"date": "2026-12-21", "text": "The six screen ad formats are approved as the set for in-world adverts, and go in the Codex and GDD.", "quote": "ad formats approved. mark for add in codex/gdd."}, {"date": "2026-12-21", "text": "The ad screens are outdoor signs (the CRT video wall included), not indoor ones.", "quote": "these are menat to be very much outdoors"}]
 gallery: [{"src": "/images/gdd-screen-ad-formats/screen-ad-size-set-r3.jpg", "caption": "The approved size set: the three fixed skyline screens for scale, the six street formats beside a 1.8 m person, and the spec table", "kind": "sheet", "status": "Approved", "date": "2026-12-21", "source": "Project files: brunhold/screen-sizes/screen-size-set-r3.png (script brunhold/tools/sizeboard_r3.py)"}]
 ---
-A reusable set of digital advert formats for dispersal through the game. They belong to no brand: any in-world company can run a campaign on them. [[Brunhold]] is the first to use them; its adverts in all six formats were approved on Dec 21. Every format is a 1989 machine with a real light source, built for outdoors in the rain (Jordan, Dec 21). Full-colour LED walls did not exist yet.
+A reusable set of digital advert formats for dispersal through the game. They belong to no brand: any in-world company can run a campaign on them. [[Brunhold]] is the first to use them; its adverts in all six formats were approved on Dec 21, and [[Second Shift]]'s followed the same day. Every format is a 1989 machine with a real light source, built for outdoors in the rain (Jordan, Dec 21). Full-colour LED walls did not exist yet.
 
 ## The formats
 | Format | Size | Picture shape | Texture to author | Read distance and copy | Brightness cap (x Otter sign) | Where |
@@ -30,8 +30,10 @@ One campaign is two pictures (4:3 and 4:9), one line of copy and the logo.
 - The Flying Otter's TVs show news only, with no sponsors (Dec 1), so no ads there.
 - 1989 look: tubes have scanlines, curved glass, and may roll or flicker; video walls keep their black mullions and one weak tube; the lamp-cell board shows visible cells, low resolution and slow cuts; the LED strip is amber by choice for the palette (red was the 1989 norm; no blue or white LEDs).
 - Textures are authored at the face's shape and imported with power-of-two padding so they still mip. One emissive material covers all tube formats (scanlines, curvature, rain on the glass), one the lamp-cell board, and one the dot-matrix strip.
+- Save each picture ad in separate layers (background, face, food, lettering) as well as flat, so it can be animated later without redrawing. Second Shift's are done; Brunhold's are not layered yet.
 - Owners: the Lead Writer writes the copy, the Graphic Designer lays out each brand's art, the Art Director reviews, and Environment Art places. Placements are shown to Jordan before anything goes in Unreal.
 
 ## Open
-- Placements in the pier and docks levels (to be proposed).
+- Animating the billboards: what moves, and how many frames. Jordan wants this later.
+- Placements in the pier and docks levels: on hold until more brands exist, then all placed together for balance (Jordan, Dec 21).
 - The Gravik Metals ad for the Fairfield screen still needs artwork; it uses the 4:9 shape.
