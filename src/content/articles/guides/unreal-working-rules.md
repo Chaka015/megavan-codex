@@ -47,4 +47,4 @@ Save only what you touched, verify after a reload, never risk someone else's uns
 - Check whether Jordan, Tony or another Claude thread is using the editor before you start.
 - Captures: call SceneCaptureToolset Capture over MCP. After a merge, a Nanite mesh can render as shards for the first 2-3 captures (set the Nanite fallback to 100% triangles).
 - Blender in Claude's sandbox is bpy 5.3 and Jordan's is 5.2, so deliver FBX, not .blend. Build in metres.
-- Technical recipes (character dressing, grooms, gameplay systems, environment builds) live in the TDD docs, linked from the GDD and TDD page.
+- Technical recipes (character dressing, grooms, gameplay systems, environment builds) live in the [[Technical design (TDD)]] pages.

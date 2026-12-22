@@ -8,11 +8,38 @@ export function getStaticPaths() {
 const { type } = Astro.params;
 const t = TYPES[type!];
 const list = (await articles()).filter((a) => a.data.type === type);
+// GDD and TDD pages are one doc split into parts: show them as an outline, doc by doc, in reading order.
+const outlined = type === 'gdd' || type === 'tdd';
+const ord = (a) => Number(a.data.fields.order) || 0;
+const kidsOf = (title) => list.filter((a) => String(a.data.fields.part_of || '') === `[[${title}]]`).sort((a, b) => ord(a) - ord(b));
+const tops = list.filter((a) => !a.data.fields.part_of).sort((a, b) => ord(a) - ord(b) || a.data.title.localeCompare(b.data.title));
+const short = (a, parent) => a.data.title.replace(/^[^:]+:\s*/, '');
 ---
 <Base title={t.plural}>
   <h1>{t.plural}</h1>
   <p class="typebar"><span class="dim">{list.length} {list.length === 1 ? 'article' : 'articles'}</span> <a class="btn-new" href={`/new/?type=${type}`}>+ New {t.label.toLowerCase()}</a></p>
-  {list.length === 0 ? <p class="dim">Nothing here yet.</p> : (
+  {outlined && list.length > 0 && (
+    <div class="docoutline">
+      {tops.map((d) => (
+        <section>
+          <h2><a class="wl" href={`/wiki/${d.id}/`} data-slug={d.id}>{d.data.title}</a> <span class={`canon c-${d.data.canon.toLowerCase()}`}>{d.data.canon}</span></h2>
+          {d.data.summary && <p class="dim">{d.data.summary}</p>}
+          {kidsOf(d.data.title).length > 0 && (
+            <ol>
+              {kidsOf(d.data.title).map((k) => (
+                <li><a class="wl" href={`/wiki/${k.id}/`} data-slug={k.id}>{short(k)}</a>
+                  {kidsOf(k.data.title).length > 0 && (
+                    <ul>{kidsOf(k.data.title).map((g) => <li><a class="wl" href={`/wiki/${g.id}/`} data-slug={g.id}>{short(g)}</a></li>)}</ul>
+                  )}
+                </li>
+              ))}
+            </ol>
+          )}
+        </section>
+      ))}
+    </div>
+  )}
+  {!outlined && (list.length === 0 ? <p class="dim">Nothing here yet.</p> : (
     <ul class="cards">
       {list.map((a) => (
         <li data-nc={a.data.canon !== 'Canon' ? '' : undefined}><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a>
@@ -22,5 +49,5 @@ const list = (await articles()).filter((a) => a.data.type === type);
           {a.data.summary && <p>{a.data.summary}</p>}</li>
       ))}
     </ul>
-  )}
+  ))}
 </Base>

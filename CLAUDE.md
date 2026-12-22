@@ -1,8 +1,8 @@
 # Megavan Codex: notes for Claude
 
-This repo is Project Megavan's source of truth for everything outside the GDD and TDD (Jordan, Dec 21, 2026): lore, brands, characters, places, scripts and barks, art, the state of every build, and Jordan's decisions. Nothing should live only in Claude's memory or project files. If you learn a lasting fact, it goes here.
+This repo is Project Megavan's single source of truth (Jordan, Dec 21, 2026): game design (GDD), technical design (TDD), lore, brands, characters, places, scripts and barks, art, the state of every build, and Jordan's decisions. Nothing should live only in Claude's memory or project files. If you learn a lasting fact, it goes here.
 
-The GDD and TDD stay in Google Docs; their ids are in `src/lib/docs.mjs` (shown at /design-docs/).
+The GDD and TDD moved in from Google Docs on Dec 21: `design/` (type `gdd`) and `technical/` (type `tdd`), one page per section, each with `fields.part_of` pointing at its doc's overview page. The old Google Docs stay in Drive as frozen history; never edit them. `src/lib/docs.mjs` maps each Doc to its Codex page (shown at /design-docs/).
 
 ## Look things up without loading everything
 
@@ -21,6 +21,8 @@ Don't read the whole articles folder. Use the catalog:
 | World lore (peoples, houses, factions, places, items, concepts, terms, events, brands, characters) | the matching type folder under `src/content/articles/` |
 | Missions, scenes, scripts and barks | `missions/`, `scenes/` (see the Story section) |
 | The state of an area or asset build: status, files, Unreal paths, gotchas, open questions | `builds/` (type `build`) |
+| Game design: how the game plays, systems, the demo plan | `design/` (type `gdd`) |
+| Technical design: how it's built, recipes, engine gotchas, onboarding | `technical/` (type `tdd`) |
 | How we work: Jordan's standing rules, pipelines, Unreal gotchas | `guides/` (type `guide`) |
 | A dated call from Jordan | the `decisions` list in the front matter of the article it's about |
 

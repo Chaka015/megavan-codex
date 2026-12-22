@@ -1,0 +1,23 @@
+---
+title: "Dressing workflow: Gotchas and options merged Dec 5 (from the Nov 18 to 26 character logs)"
+type: "tdd"
+canon: "Canon"
+summary: "Assembly tab defaults to UE Cine (Complete); switch it to UE Optimized every time.    A duplicated Creator asset keeps the old assembly target Name. Change Name in the Assembly tab before Assemble, or it overwrites the..."
+tags: ["technical"]
+fields: {"doc": "TDD", "area": "Characters", "part_of": "[[Character dressing workflow]]", "order": 900, "updated": "2026-12-21"}
+related: ["Character dressing workflow"]
+source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
+source_url: "https://docs.google.com/document/d/1oSNq9R0k2YXRQxSaDD4Q83PvxFNgKnsgTjL_O-a9oZ8/edit"
+---
+* Assembly tab defaults to UE Cine (Complete); switch it to UE Optimized every time.  
+* A duplicated Creator asset keeps the old assembly target Name. Change Name in the Assembly tab before Assemble, or it overwrites the original BP.  
+* Hair & Clothing greyed out and empty means a PIE session is running: end it with unreal.EditorLevelLibrary.editor\_end\_play() and reopen the asset.  
+* A new bald MHC with no outfit shows the bare underlayer (tank and briefs): wear WI\_DefaultGarment and reassemble. Wear and Remove are separate buttons; Wear on the default re-wears it. Groom cards apply on double-click, not single click.  
+* Close Creator from Python with AssetEditorSubsystem.close\_all\_editors\_for\_asset. If an edited MI does not show in Creator, Remove then Wear the item again.  
+* Changing a Blueprint template does not update placed instances, and placed instances keep script-set overrides that mask Blueprint values: delete and re-place them. Known engine child-actor quirk: editor staleness after undo (UE-193231). Check get\_all\_level\_actors() labels for leftover \_TEMP\_ classes after a reassembly.  
+* Python-only dressing and build, no Creator clicks (proven on the PAC guards, Nov 24): try\_add\_object\_to\_edit; request\_auto\_rigging (JOINTS\_AND\_BLEND\_SHAPES, about 26 s, editor blocked 60 to 90 s); request\_texture\_sources (about 10 s); col \= ch.internal\_collection, key \= col.try\_add\_item\_from\_wardrobe\_item('Outfits', wi), col.get\_default\_instance().set\_single\_slot\_selection('Outfits', key); clear a slot with set\_single\_slot\_selection('Outfits', unreal.MetaHumanPaletteItemKey()); try\_add\_slot\_selection lets a character wear two outfits (guard 03: soldier plus helmet); build\_meta\_human (OPTIMIZED, MEDIUM, 'AnimBP', about 70 to 90 s; check LogMetaHumanCharacterEditor for 'assembly succeeded'). A blank absolute\_build\_path lands the build in /Game/Characters/Unpacked. Calls fail with "slow task" while the editor is busy: wait and retry. Placed actors can show as a collapsed heap until the level is reloaded.  
+* Survivor Outfit (polycornStudio, free, Fab "Survivor Outfit for MetaHuman"): OA\_SurvivorOutfit and WI\_OA\_SurvivorOutfit in /Game/Fab/MetaHuman, one outfit (short work jacket, white tee, cargo pants, brown boots), MIs MI\_Survivor\_Coat/Tshirt/Pant/Boot. It replaces the shirt, jeans and boots, so Remove those first. Worn Nov 23 to 24 by Brannock, Ray and the elf pilot stand-in.  
+* Coat search (Nov 23): no free parametric long coat exists. The free Frock Coat is a static mesh (rejected); Epic's Techwear Outfit is one unsplit outfit. Paid sale coats (\$3 to \$18, e.g. Detective Coat parametric) are the next look if free-only is relaxed. Wren options seen Nov 26: CG StudioX "Female Leather Jacket" (free), Epic Crop Top and Tucked T Shirt Variants, Kurmanin Tailor female outfits; paid "Metahuman Female Cyber Outfit" not chosen.  
+* Memory: assembly also ran at 1.4 to 2.5 GiB free with everything saved and the prompt accepted. Doing Creator work on the light default level before loading a heavy level avoids the memory prompt.  
+* Computer use: Unreal is not listed by name in list\_apps, and open\_application on it launches a second editor. If clicks are refused because the desktop shell is frontmost, grant File Explorer and click the Unreal title bar. A dropped device bridge clears computer-use grants; re-request them. Creator left-toolbar buttons respond to Slate automation; sub-tool buttons (From Custom Mesh etc.) need real clicks. In the head mesh picker, SelectAssets then the "Use Selected Asset from Content Browser" arrow.  
+* device\_commit\_files to an existing device path silently did not overwrite: commit to a new file name and check the size. Never set properties on a freshly created GroomBindingAsset from Python: it crashed the editor.

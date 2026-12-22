@@ -9,8 +9,8 @@ Private worldbuilding wiki for Project Megavan. Built with Astro, searched with 
 - Build: `npm install`, then `npm run build` (output in `dist/`). Local preview: `npm run dev`.
 - The folder opens as an Obsidian vault too: point Obsidian at `src/content/articles`.
 
-- Sections: World (lore), Story (missions, scenes and scripts), Production (one Build page per area, plus /decisions/ and /design-docs/), Studio (Guides & Rules: how we work).
+- Sections: World (lore), Story (missions, scenes and scripts), Design (GDD and TDD), Production (one Build page per area, plus /decisions/), Studio (Guides & Rules: how we work).
 - Decisions: Jordan's dated calls go in an article's `decisions` front matter; /decisions/ lists them all, newest first.
 - Lookups without loading everything: `npm run codex -- find <words>`, `npm run codex -- show <slug>`, `npm run codex -- decisions`, or the built catalog at `/index.json`. See `CLAUDE.md`.
 
-Rules (Jordan, Dec 21, 2026): the Codex is the source of truth for everything outside the GDD and TDD: lore, brands, characters, places, scripts and barks, art, production state and decisions. The GDD and TDD stay in Google Docs and are linked from /design-docs/. The lore and art Google Docs (World Bible, Brand Bible, Art Bible and the rest) are kept as summaries; where they disagree with the Codex, the newest dated decision wins. Canon status on every article is Canon, Draft or Proposed.
+Rules (Jordan, Dec 21, 2026): the Codex is the single source of truth: game design (GDD), technical design (TDD), lore, brands, characters, places, scripts and barks, art, production state and decisions. The GDD and TDD moved in from Google Docs on Dec 21 (Design section); /design-docs/ maps every old Google Doc to its Codex page. The lore and art Google Docs (World Bible, Brand Bible, Art Bible and the rest) are kept as summaries; where they disagree with the Codex, the newest dated decision wins. Canon status on every article is Canon, Draft or Proposed.

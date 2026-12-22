@@ -2,15 +2,15 @@
 title: "Source of truth"
 type: "guide"
 canon: "Canon"
-summary: "Where each kind of Megavan information lives. The Codex is king for everything outside the GDD and TDD; nothing is kept only in Claude."
+summary: "Where each kind of Megavan information lives. The Codex holds everything, the GDD and TDD included; nothing is kept only in Claude."
 aliases: ["Single source", "Where things live"]
 tags: ["studio", "rules", "codex", "claude"]
 fields: {"topic": "Documentation", "applies_to": "Everyone, every Claude thread", "updated": "2026-12-21"}
 related: ["How we work", "About the Codex"]
-decisions: [{"date": "2026-12-21", "text": "The Codex is the source of truth and the reference for everything outside the GDD and TDD: lore, brands, characters, places, scripts and barks, art, production state and decisions. No information should live only in Claude.", "quote": "the codex is king for everything outside gdd and tdd"}, {"date": "2026-12-21", "text": "The GDD and TDD stay in Google Docs; the Codex links to them."}, {"date": "2026-12-17", "text": "\"Google is master\" means the whole Google suite: Sheets for tabular work.", "superseded": true}, {"date": "2026-12-10", "text": "The Codex is the picture bible: every locked or approved logo, sign and concept is filed in the matching article's gallery."}, {"date": "2026-12-09", "text": "Codex is master for detail, Google Docs master for summaries and locked facts.", "superseded": true}]
+decisions: [{"date": "2026-12-21", "text": "The Codex is where all information is kept going forward, the GDD and TDD included. The Google Docs stay as frozen history.", "quote": "i want the codex to be where all info is kept going forward. TDD and GDD as well"}, {"date": "2026-12-21", "text": "The Codex is the source of truth and the reference for everything outside the GDD and TDD: lore, brands, characters, places, scripts and barks, art, production state and decisions. No information should live only in Claude.", "quote": "the codex is king for everything outside gdd and tdd", "superseded": true}, {"date": "2026-12-21", "text": "The GDD and TDD stay in Google Docs; the Codex links to them.", "superseded": true}, {"date": "2026-12-17", "text": "\"Google is master\" means the whole Google suite: Sheets for tabular work.", "superseded": true}, {"date": "2026-12-10", "text": "The Codex is the picture bible: every locked or approved logo, sign and concept is filed in the matching article's gallery."}, {"date": "2026-12-09", "text": "Codex is master for detail, Google Docs master for summaries and locked facts.", "superseded": true}]
 ---
 ## The rule
-The Codex is the one place everyone references for anything outside game design and technical design. Claude's chats, memory and project files are never the only home of a fact: anything decided or learned goes into the Codex the same day.
+The Codex is the one place everyone references, for everything: game design and technical design included. Claude's chats, memory and project files are never the only home of a fact: anything decided or learned goes into the Codex the same day.
 
 ## What lives where
 | What | Lives in |
@@ -21,7 +21,7 @@ The Codex is the one place everyone references for anything outside game design 
 | Production state of each area or build: status, files, Unreal paths, open questions | Codex, Production section (Builds) |
 | Jordan's dated decisions | On the page they are about, gathered on the Decisions page |
 | How we work, pipelines, tool gotchas | Codex, Studio section (Guides) |
-| Game design (GDD) and technical design (TDD) | Google Docs, linked from the GDD and TDD page |
+| Game design (GDD) and technical design (TDD) | Codex, Design section: [[Game design (GDD)]] and [[Technical design (TDD)]]. The old Google Docs are frozen history (see the Google Docs page). |
 | Plans, beat maps, layouts, reviews in progress | Miro (the Megavan board); tabular work in Google Sheets |
 | Tasks | Trello |
 | Session logs and handoffs | Drive, docs > 04 Claude Logs, then 99 Archive once merged |

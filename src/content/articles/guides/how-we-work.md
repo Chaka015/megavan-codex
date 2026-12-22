@@ -28,7 +28,7 @@ These are the standing rules for how Megavan work gets done, collected from Jord
 - Housekeeping matters: bring Trello and the docs in line with what exists before resuming new work.
 
 ## Where things are written down
-- The Codex is the source of truth for everything outside the GDD and TDD. See [[Source of truth]].
+- The Codex is the single source of truth, the GDD and TDD included. See [[Source of truth]].
 - Plans, beat maps, layouts and reviews go on the Megavan Miro board, matching the existing boards' formatting. Tabular work goes in Google Sheets. Jordan doesn't want new Google Docs for plans.
 - Proven workflows are written up as step-by-step recipes (TDD for technical recipes, the Codex Studio section for how we work), so how-to knowledge is never lost. Record learnings as they happen, without being asked.
 - Gemini images that belong in a doc or the Codex are captured and filed, never left as a link to a Gemini chat (teammates can't open Jordan's Gemini).

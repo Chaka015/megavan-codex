@@ -104,6 +104,17 @@ export const PROMPTS = {
     ['Gotchas', ['What bit us, and how to avoid it next time.']],
     ['Open', ['Questions waiting on Jordan, and what is blocked.']],
   ],
+  gdd: [
+    ['Design', ['How it plays, in plain words. What the player does, sees and decides.']],
+    ['Decided', ['What Jordan has locked, with dates. Also add each call to Decisions.']],
+    ['Open', ['Questions still waiting on Jordan.']],
+  ],
+  tdd: [
+    ['How it works', ['How it is built: classes, Blueprints, assets, data flow.']],
+    ['Recipe', ['The steps that are proven, in order, with the official docs they follow.']],
+    ['Gotchas', ['What bit us, and how to avoid it next time.']],
+    ['Open', ['What is untried or blocked.']],
+  ],
   guide: [
     ['The rule', ['The rule or recipe in one or two sentences.']],
     ['Details', ['Steps in order, or the cases it covers.']],

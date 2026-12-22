@@ -1,0 +1,14 @@
+---
+title: "Gameplay design: Roles"
+type: "gdd"
+canon: "Canon"
+summary: "Gabe. The baseline and the only one who leads and talks. Pistol or SMG, cover, a takedown, sneaking past cameras and patrols. Not the best at anything; he is the one who rallies the others. Unique ability: Call the Play..."
+tags: ["design"]
+fields: {"doc": "GDD", "area": "Docks vertical slice", "part_of": "[[Gameplay design]]", "order": 200, "updated": "2026-12-21"}
+related: ["Gameplay design"]
+source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
+source_url: "https://docs.google.com/document/d/1poKQtM5Qkt5ZK4iVD_wVQqBM37GaspOzEFKaT_vdyYs/edit"
+---
+* **Gabe.** The baseline and the only one who leads and talks. Pistol or SMG, cover, a takedown, sneaking past cameras and patrols. Not the best at anything; he is the one who rallies the others. Unique ability: Call the Play (decided Nov 25, see section 9).  
+* **Wren.** Sharpshooter. Scope, silenced shot, marking targets. The only one who can take out a sentry from range, so she wants high ground.  
+* **Lu.** Decker. The only one who can use gate panels, cameras and terminals. Vulnerable while decking, so the others cover him ("Lu hacks, the lead covers"). Decking is a minigame (Jordan: a good enough minigame is fine). The design of the minigame is still to be worked out; see open questions.
