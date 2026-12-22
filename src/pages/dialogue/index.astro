@@ -8,6 +8,7 @@ const groups = [...d.missions.map((m: any) => ({ ...m, scenes: d.scenes.filter((
 const checks = storyChecks(d);
 const carried = d.flags.filter((f: any) => f.reads.some((r: any) => r.scene !== f.scene));
 const total = d.scenes.reduce((a: any, s: any) => { const t = stats(s); a.lines += t.spoken; a.barks += t.barkLines; a.choices += t.choices; return a; }, { lines: 0, barks: 0, choices: 0 });
+const reviewed = d.scenes.filter((s: any) => s.review.done).length;
 const flagsOf = (s: any) => {
   const set = d.flags.filter((f: any) => f.sets.some((x: any) => x.scene === s.slug)).map((f: any) => f.name);
   const read = d.flags.filter((f: any) => f.reads.some((x: any) => x.scene === s.slug) && f.scene !== s.slug).map((f: any) => f.name);
@@ -18,24 +19,25 @@ const flagsOf = (s: any) => {
   <h1>Conversations and scripts</h1>
   <p>Every script, conversation and bark in the game, in play order. Open one to see its <b>branch map</b> (choices fanning out and rejoining the main conversation), <b>play it</b> with any earlier choices set, read the <b>line table</b>, and <b>edit</b> it with the map updating as you type.</p>
   <p class="dim small">The scene articles on the Codex are the source of truth. The game reads the same words: every save rebuilds the game story file below.</p>
-  <p class="cv-stats"><span><b>{d.scenes.length}</b> scenes</span><span><b>{total.lines}</b> spoken lines</span><span><b>{total.choices}</b> player choices</span><span><b>{total.barks}</b> barks</span><span><b>{d.flags.length}</b> story flags, <a href="/dialogue/consequences/">{carried.length} carry into later scenes</a></span></p>
+  <p class="cv-stats"><span><b>{reviewed} of {d.scenes.length}</b> reviewed</span><span><b>{d.scenes.length}</b> scenes</span><span><b>{total.lines}</b> spoken lines</span><span><b>{total.choices}</b> player choices</span><span><b>{total.barks}</b> barks</span><span><b>{d.flags.length}</b> story flags, <a href="/dialogue/consequences/">{carried.length} carry into later scenes</a></span></p>
   <p class="cv-actions" data-wo><a class="btn" href="/new/">New scene</a> <a class="btn" href="/dialogue/consequences/">Consequences</a> <a class="btn" href="/dialogue/guide/">How to write a conversation</a></p>
 
   {groups.map((g) => (
     <section id={`m-${g.slug}`}>
       <h2>{g.slug !== 'other' ? <a href={`/wiki/${g.slug}/`}>{g.title}</a> : g.title}</h2>
       <table class="lt hub">
-        <thead><tr><th>#</th><th>Scene</th><th>Kind</th><th>Status</th><th>Lines</th><th>Choices</th><th>Story flags</th><th>Checks</th></tr></thead>
+        <thead><tr><th>#</th><th>Scene</th><th>Kind</th><th>Review</th><th>Status</th><th>Lines</th><th>Choices</th><th>Story flags</th><th>Checks</th></tr></thead>
         <tbody>
           {g.scenes.map((s: any, n: number) => { const t = stats(s); const f = flagsOf(s); return (
             <tr>
               <td class="dim">{n + 1}</td>
               <td><a href={`/dialogue/${s.slug}/`}><b>{s.title}</b></a> <span class={`canon c-${String(s.canon).toLowerCase()}`}>{s.canon}</span><div class="dim small">{t.speakers.slice(0, 6).join(', ')}</div></td>
               <td class="small">{s.kind}</td>
+              <td class="small"><span class={`rv rv-${s.review.cls}`}>{s.review.label}</span>{s.review.state === 'Reviewed' && <div class="dim">{s.review.by}{s.review.on && `, ${s.review.on}`}</div>}</td>
               <td class="small">{s.status}</td>
               <td>{t.spoken}{t.barkLines ? <span class="dim small"> + {t.barkLines} barks</span> : ''}</td>
               <td>{t.choices || ''}</td>
-              <td class="small">{f.set.length > 0 && <div>sets {f.set.map((x: string) => <a href={`/dialogue/consequences/#flag-${x}`}><code>{x}</code></a>)}</div>}{f.read.length > 0 && <div>pays off {f.read.map((x: string) => <a href={`/dialogue/consequences/#flag-${x}`}><code>{x}</code></a>)}</div>}</td>
+              <td class="small">{f.set.length > 0 && <div>sets {f.set.map((x: string) => <><a href={`/dialogue/consequences/#flag-${x}`}><code>{x}</code></a>{' '}</>)}</div>}{f.read.length > 0 && <div>pays off {f.read.map((x: string) => <><a href={`/dialogue/consequences/#flag-${x}`}><code>{x}</code></a>{' '}</>)}</div>}</td>
               <td class="small">{t.errors ? <span class="bad">✕ {t.errors} error{t.errors > 1 ? 's' : ''}</span> : t.warnings ? <span class="warn">{t.warnings} warning{t.warnings > 1 ? 's' : ''}</span> : <span class="ok">✓</span>}{t.noVo > 0 && <div class="dim" title="Spoken lines with no # vo: id">{t.noVo} no VO id</div>}</td>
             </tr>); })}
         </tbody>

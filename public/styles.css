@@ -528,7 +528,7 @@ table.cq th.cq-f span { display: inline-block; writing-mode: vertical-rl; transf
 @media (max-width: 900px) { .convo.editing .cv-body { grid-template-columns: 1fr; } .convo.editing .cv-edit { position: static; } .pl-cols { grid-template-columns: 1fr; } }
 table.lt.hub td:nth-child(2) { min-width: 15rem; }
 table.lt.hub td:nth-child(3), table.lt.hub td:nth-child(4) { white-space: nowrap; }
-table.lt.hub td:nth-child(7) { max-width: 18rem; }
+table.lt.hub td:nth-child(8) { max-width: 18rem; }
 table.lt.hub td:last-child { min-width: 7rem; }
 .cv-ebar button[hidden], .cv-tabs button[hidden] { display: none; }
 .ink-maplink { font-size: .8rem; margin-right: auto; margin-left: -.2rem; }
@@ -540,4 +540,15 @@ table.lt.hub td:last-child { min-width: 7rem; }
 .docoutline ol { margin: .4rem 0 0; padding-left: 1.4rem; columns: 2 22rem; column-gap: 2rem; }
 .docoutline li { break-inside: avoid; margin: .15rem 0; }
 .docoutline ul { margin: .1rem 0 .3rem; padding-left: 1rem; font-size: .9rem; list-style: circle; }
+
+/* Script review on /dialogue/ */
+.rv { display: inline-block; font-size: .78rem; font-weight: 600; padding: .1rem .45rem; border-radius: 3px; border: 1px solid var(--amber); color: var(--amber); }
+.rv.rv-reviewed { border-color: #7fae6a; color: #7fae6a; } .rv.rv-in-rewrite { border-color: #6fa9a4; color: #6fa9a4; } .rv.rv-changed { border-color: #d9826f; color: #d9826f; }
+.rv-bar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; border: 1px solid var(--amber); background: var(--panel); border-radius: 4px; padding: .55rem .8rem; margin: .8rem 0; font-size: .9rem; }
+.rv-bar.rv-reviewed { border-color: #7fae6a; } .rv-bar.rv-in-rewrite { border-color: #6fa9a4; } .rv-bar.rv-changed { border-color: #d9826f; }
+.rv-btns { display: flex; flex-wrap: wrap; gap: .4rem; }
+.rv-bar button { background: var(--panel-2); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: .3rem .75rem; font: inherit; font-size: .85rem; cursor: pointer; }
+.rv-bar button:hover { border-color: var(--amber); } .rv-bar button:disabled { opacity: .5; cursor: default; }
+.rv-who { flex-basis: 100%; } .rv-who input { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: .3rem .5rem; font: inherit; }
+
 .tokbox .err { color: var(--red); margin: .5rem 0 0; }

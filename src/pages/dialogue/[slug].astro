@@ -35,6 +35,17 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
     <span class="dim small">{st.spoken} spoken lines{st.barkLines ? `, ${st.barkLines} barks` : ''}{st.choices ? `, ${st.choices} choices` : ''}</span>
     · <a href={`/wiki/${s.slug}/`}>Open the scene article</a>
   </p>
+  <div class={`rv-bar rv-${s.review.cls}`} data-review={json({ slug: s.slug, file: s.file, hash: s.review.hash, canSave })} data-wo>
+    <span class="rv-msg"><b>{s.review.label}.</b> {s.review.done ? `Passed by ${s.review.by || 'someone'}${s.review.on ? ` on ${s.review.on}` : ''}.`
+      : s.review.changed ? `${s.review.by || 'Someone'} passed this${s.review.on ? ` on ${s.review.on}` : ''}, but the words have been edited since.`
+      : s.review.state === 'In rewrite' ? 'Someone is rewriting this scene. Don\'t record or stage it yet.'
+      : 'Nobody has read and passed these words yet. Don\'t record or stage them.'}</span>
+    <span class="rv-btns">
+      {!s.review.done && <button type="button" data-set="Reviewed">Mark reviewed</button>}
+      {s.review.state !== 'In rewrite' && <button type="button" data-set="In rewrite">Mark in rewrite</button>}
+      {s.review.state !== 'Draft' && <button type="button" data-set="Draft">Back to draft</button>}
+    </span>
+  </div>
   {s.summary && <p class="dim">{s.summary}</p>}
   {s.cast && <p class="small"><b>Cast:</b> <span class="dim">{s.cast.replace(/\[\[|\]\]/g, '')}</span></p>}
 
@@ -82,5 +93,7 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
 </Base>
 <script>
   import { mountConversation } from '../../lib/convo-view';
+  import { mountReview } from '../../lib/review-edit';
+  document.querySelectorAll<HTMLElement>('[data-review]').forEach((el) => mountReview(el, JSON.parse(el.dataset.review!)));
   document.querySelectorAll<HTMLElement>('.convo').forEach((el) => mountConversation(el, JSON.parse(el.dataset.convo!)));
 </script>
