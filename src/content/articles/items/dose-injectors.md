@@ -6,9 +6,9 @@ summary: "The glowing injectors the crew finds in the Pacific Crown container, e
 aliases: ["Dose injector", "Injector case"]
 tags: ["prologue", "props", "dragons"]
 fields: {"kind": "Drug injector and its shipping case", "size": "Injector 20 cm long; case 70 x 45 x 21 cm, 24 injectors"}
-related: ["The container", "Prologue: the docks", "Ray Drake"]
+related: ["The container", "The injector container", "Prologue: the docks", "Ray Drake"]
 source: "Prologue Story section 7 (what they are); Jordan, Dec 22 2026 (the design)."
-decisions: [{"date": "2026-12-22", "text": "Injector and injector case design approved from the mockup sheet. They can be modelled.", "quote": "love the containers. these are approved."}]
+decisions: [{"date": "2026-12-22", "text": "The injector case and injector model (Blender) approved. Ready for Unreal, not imported yet.", "quote": "case injectors are approved."}, {"date": "2026-12-22", "text": "Injector and injector case design approved from the mockup sheet. They can be modelled.", "quote": "love the containers. these are approved."}]
 gallery:
   - src: /images/dose-injectors/injector-case-sheet.jpg
     caption: "Design sheet: the open case at night, the injector close up, in a hand for scale, and the case from the front and side"
@@ -45,4 +45,6 @@ Cases of these fill the Pacific Crown container at the end of the prologue. Ray 
 - **Outside label:** plain cargo wording, MEDICAL SUPPLIES. The claw is only on the injectors inside, so opening the lid is the reveal.
 
 ## Files
+The approved model (FBX, 2K textures, Blender file and a README) is in the project files under prologue-props/injector-case/model/. It is not in Unreal yet.
+
 Full-size pictures are in the project files under prologue-props/injector-case/, and the drawing code is in prologue-props/tools/.
