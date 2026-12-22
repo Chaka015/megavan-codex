@@ -8,7 +8,7 @@ fields: {"homeland": "Coast Mountains behind the city", "languages": "", "popula
 related: ["Gravik", "Gravik Metals Consolidated", "Kelvane", "Lumarite", "Brunhold", "The open mountain", "The city under the city", "Brannock"]
 source: "World Bible, sections 3, 4 and 8"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
-decisions: [{"date": "2026-12-21", "text": "A dwarf clan is not blood only: outsiders can swear into a clan by taking its oath.", "quote": "outwides can swear in"}]
+decisions: [{"date": "2026-12-21", "text": "Dwarf homes always extend from the mountain and are never free standing. (11:18 PM PT)", "quote": "a dwarf in a free standing house like that would be odd. always extended from the mountains. never free standing."}, {"date": "2026-12-21", "text": "Dwarf women have no beards. Jordan picked this on a decision card. (10:11 PM PT)"}, {"date": "2026-12-21", "text": "A dwarf clan is not blood only: outsiders can swear into a clan by taking its oath.", "quote": "outwides can swear in"}]
 ---
 ## Overview
 Dwarves come from the Coast Mountains behind the city, found by [[Humans]] prospecting, in the manner of the Fraser Canyon and Cariboo gold rushes. Dwarves weren't believed real until halfway through recorded history, and humans found them a few hundred years after orcs lost power. There was a lot of distrust, then a strong human-dwarf financial alliance (see [[The human-dwarf alliance]]).
@@ -40,6 +40,11 @@ The dwarves' three invented materials each have a real root, and each has a comp
 All three ship through the docks, beside [[Pacific Crown]] and [[Salish Star]], the human line that owns the boats.
 
 Not every dwarf belongs to a material family. Clans take in outsiders who swear the clan's oath (Jordan, Dec 21), so a dwarf without a clan is one who has sworn to none. [[Brunhold]], who brew the Flying Otter's stout, are independent dwarves with no family clan. The glow ore is not a dwarf material, and no name draws from it.
+
+## Homes and looks
+Dwarf homes always extend from the mountain. They are never free standing (Jordan, Dec 21). The approved examples are the [[Gravik]] family home and the [[Kelvane]] glacier house.
+
+Dwarf women have no beards (Jordan, Dec 21).
 
 ## The open mountain
 Dwarves are not the usual dark, inward-living dwarves. They love being outside, and light and view are the luxury. See [[The open mountain]].
