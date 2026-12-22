@@ -1,49 +1,16 @@
 // Change a picture's status straight from the page: click the status pill, pick one,
 // and it commits the change to GitHub (the site redeploys in about a minute).
-// Uses the GitHub token the /admin editor already stored in this browser, or asks once.
-import { parse, stringify } from 'yaml';
-
-const REPO = 'Chaka015/megavan-codex';
-const API = `https://api.github.com/repos/${REPO}/contents/`;
-
-function token(): string | null {
-  try { const u = JSON.parse(localStorage.getItem('sveltia-cms.user') || 'null'); if (u?.token) return u.token; } catch {}
-  return localStorage.getItem('mv-gh-token');
-}
-
-const b64 = (s: string) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
-const unb64 = (s: string) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
+// Uses the same sign-in as the rest of the Codex (an edit code, or a GitHub token): see gh.ts.
+import { readDoc, writeDoc, token, askToken, forgetToken, GhError } from './gh';
 
 async function commit(file: string, src: string, status: string, tok: string) {
-  const h = { Authorization: `Bearer ${tok}`, Accept: 'application/vnd.github+json' };
-  const r = await fetch(API + file + '?ref=main', { headers: h, cache: 'no-store' });
-  if (!r.ok) throw new Error(r.status === 401 ? 'token' : `read ${r.status}`);
-  const j = await r.json();
-  const text = unb64(j.content);
-  const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
-  if (!m) throw new Error('no front matter');
-  const data = parse(m[1]);
-  const g = (data.gallery || []).find((x: any) => x.src === src);
+  const d = await readDoc(file, tok);
+  const g = (d.data.gallery || []).find((x: any) => x.src === src);
   if (!g) throw new Error('picture not found in the file');
   if (g.status === status) return;
   g.status = status;
-  const out = `---\n${stringify(data, { lineWidth: 0 })}---\n${m[2]}`;
   const name = file.split('/').pop()!.replace(/\.md$/, '');
-  const w = await fetch(API + file, { method: 'PUT', headers: h, body: JSON.stringify({ message: `Codex: ${name} picture ${src.split('/').pop()} -> ${status}`, content: b64(out), sha: j.sha, branch: 'main' }) });
-  if (!w.ok) throw new Error(w.status === 409 ? 'conflict, try again' : w.status === 401 || w.status === 403 ? 'token' : `save ${w.status}`);
-}
-
-function askToken(): Promise<string | null> {
-  return new Promise((res) => {
-    const d = document.createElement('div'); d.className = 'tokbox';
-    d.innerHTML = `<div><b>Sign in to change pictures</b><p>Paste a GitHub token for the megavan-codex repo (Contents: read and write). It is the same token the editor at <a href="/admin/">/admin</a> uses; signing in there also works. It stays in this browser only.</p><input type="password" placeholder="github_pat_..." /><div class="tokbtns"><button class="ok">Save</button><button class="no">Cancel</button></div></div>`;
-    document.body.appendChild(d);
-    const i = d.querySelector('input')!; i.focus();
-    const done = (v: string | null) => { d.remove(); if (v) localStorage.setItem('mv-gh-token', v); res(v); };
-    d.querySelector('.ok')!.addEventListener('click', () => done(i.value.trim() || null));
-    d.querySelector('.no')!.addEventListener('click', () => done(null));
-    i.addEventListener('keydown', (e) => { if (e.key === 'Enter') done(i.value.trim() || null); if (e.key === 'Escape') done(null); });
-  });
+  await writeDoc(file, d.data, d.body, `Codex: ${name} picture ${src.split('/').pop()} -> ${status}`, tok, d.sha);
 }
 
 let menu: HTMLDivElement | null = null;
@@ -57,7 +24,7 @@ export function setStatus() {
     if (pick && menu) {
       const li = (menu as any).li as HTMLLIElement; const status = pick.dataset.s!; closeMenu();
       const btn = li.querySelector('.gstat') as HTMLButtonElement; const old = li.dataset.status!;
-      let tok = token() || (await askToken()); if (!tok) return;
+      let tok = token() || (await askToken('change pictures')); if (!tok) return;
       btn.textContent = 'Saving…'; btn.disabled = true;
       try {
         await commit(li.dataset.file!, li.dataset.src!, status, tok);
@@ -67,7 +34,7 @@ export function setStatus() {
         const ok = document.createElement('span'); ok.className = 'gsaved'; ok.textContent = 'Saved'; btn.after(ok); setTimeout(() => ok.remove(), 4000);
       } catch (err: any) {
         btn.textContent = `${old} ▾`;
-        if (err.message === 'token') { localStorage.removeItem('mv-gh-token'); alertBox('That token was refused. Click the status again to paste a new one.'); }
+        if (err instanceof GhError && err.kind === 'token') { forgetToken(); alertBox('That sign-in was refused. Click the status again to sign in.'); }
         else alertBox(`Couldn't save: ${err.message}`);
       } finally { btn.disabled = false; }
       return;

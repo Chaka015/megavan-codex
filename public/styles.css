@@ -550,3 +550,5 @@ table.lt.hub td:last-child { min-width: 7rem; }
 .rv-bar button { background: var(--panel-2); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: .3rem .75rem; font: inherit; font-size: .85rem; cursor: pointer; }
 .rv-bar button:hover { border-color: var(--amber); } .rv-bar button:disabled { opacity: .5; cursor: default; }
 .rv-who { flex-basis: 100%; } .rv-who input { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: .3rem .5rem; font: inherit; }
+
+.tokbox .err { color: var(--red); margin: .5rem 0 0; }
