@@ -10,6 +10,23 @@ fields:
   location: "The end of the north quay, the Pac docks, then a canal into [[Mega Van]]"
   cast: "[[Gabe]], [[Wren]], [[Lu]], [[Ray Drake]]"
   status: Written
+decisions:
+  - date: 2026-12-22
+    text: "Likes the canal mockup. It is only needed for quick shots, so no playable canal gets built. Exactly where it sits is still to be decided."
+    quote: "I also very much like the canal. We're going to have to figure out exactly where that gets placed. Because we only need quick shots of these locations. We won't actually need playable space."
+gallery:
+  - src: /images/the-getaway/canal-from-the-boat.jpg
+    caption: "The canal from the boat as it comes in. Jordan likes this look; the bow in the foreground is a rejected speedboat and will change."
+    kind: concept
+    status: Approved
+    date: 2026-12-22
+    source: "project-files/escape-boat-canal/canal/canal-from-the-boat.png"
+  - src: /images/the-getaway/canal-cross-section.jpg
+    caption: "Canal cross-section with working sizes: 15 m between walls, about 4.5 m clear under the bridge. The boat shown will change."
+    kind: concept
+    status: Working
+    date: 2026-12-22
+    source: "project-files/escape-boat-canal/canal/canal-cross-section.png"
 ---
 ## Overview
 
@@ -67,3 +84,5 @@ SCENES FROM MEGAVAN
 ## Production
 
 Status: Written (pass 2). Planned as a cutscene, so no boat-driving system is needed. Needs: a 1989 harbour work launch (Props and Vehicles Lead), a quay ladder, police and Pac vehicles at the quay edge, one canal mouth with a bridge, and the rise to the skyline. The "scenes from" montage is its own sequence, built from concept art and existing shots (Cinematics Lead). The canal set only needs to exist for this one camera move in the demo.
+
+**Canal, parked Dec 22.** Jordan likes the look (pictures above) and wants it for quick shots only, so there is no playable canal kit. Open question: where it sits. Proposed (Claude): build only what this camera sees, as a small shot-only set in its own level, and cut to it from the docks. The canal mouth stays on the south shore across the inlet, west of the yard, as in the approved docks route, so the boat still leaves the docks in the right direction.
