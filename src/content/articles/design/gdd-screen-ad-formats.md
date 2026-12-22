@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "The six outdoor digital ad formats any in-world company can use around the game (pier, docks, later Mega Van): sizes, picture shapes, textures, read distances and brightness caps. Approved by Jordan, Dec 21."
 tags: ["design", "art", "signs", "screens"]
 fields: {"doc": "GDD", "area": "Whole game", "part_of": "[[Game design (GDD)]]", "order": 260, "updated": "2026-12-22"}
-related: ["Game design (GDD)", "Signs and names register", "Art direction rules", "Brunhold", "Second Shift", "HARBOUR 11"]
+related: ["Game design (GDD)", "Signs and names register", "Art direction rules", "Brunhold", "Second Shift", "HARBOUR 11", "Lookalong"]
 source: "Thread \"Design Brunhold logo and screen ads\", Dec 21 2026; sheet in project files brunhold/screen-sizes/"
 decisions: [{"date": "2026-12-21", "text": "The billboards will be animated later. Not yet.", "quote": "approved. tho we'll want to animate our billboards later - this is great."}, {"date": "2026-12-21", "text": "The six screen ad formats are approved as the set for in-world adverts, and go in the Codex and GDD.", "quote": "ad formats approved. mark for add in codex/gdd."}, {"date": "2026-12-21", "text": "The ad screens are outdoor signs (the CRT video wall included), not indoor ones.", "quote": "these are menat to be very much outdoors"}]
 gallery: [{"src": "/images/gdd-screen-ad-formats/screen-ad-size-set-r3.jpg", "caption": "The approved size set: the three fixed skyline screens for scale, the six street formats beside a 1.8 m person, and the spec table", "kind": "sheet", "status": "Approved", "date": "2026-12-21", "source": "Project files: brunhold/screen-sizes/screen-size-set-r3.png (script brunhold/tools/sizeboard_r3.py)"}]
