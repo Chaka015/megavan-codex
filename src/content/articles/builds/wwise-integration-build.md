@@ -6,7 +6,7 @@ summary: "Wwise 2026.1.5 installed by hand into MEGAVAN_5.9 (Dec 21): how it was
 aliases: ["Wwise", "Wwise install", "Audio middleware", "Wwise Unreal Integration"]
 tags: ["production", "audio", "wwise", "unreal", "tooling"]
 fields: {"area": "Audio (whole project)", "level": "None (project plugin)", "status": "Installed and posting events in Play; not committed", "lead": "Audio Lead", "updated": "2026-12-22"}
-related: ["Collaborator onboarding", "C++ setup for collaborators"]
+related: ["Sound shot list", "Collaborator onboarding", "C++ setup for collaborators"]
 source: "Audiokinetic documentation, read Dec 22, 2026; install logs on Jordan's PC"
 source_url: "https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=UE4&id=releasenotes_2026_1_5.html"
 unreal: {"assets": [], "notes": "Plugins/Wwise and Plugins/WwiseSoundEngine (with ThirdParty SDK); Wwise project at MEGAVAN_WwiseProject/MEGAVAN_WwiseProject.wproj in the project root. Install log, backups and SHA256 list in Saved/WwiseInstall/."}
