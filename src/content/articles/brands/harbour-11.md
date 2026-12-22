@@ -9,8 +9,8 @@ fields: {"owner": "Independent", "products": "TV news"}
 related: ["Ogden Towers", "The Victoria Standard", "GDD: Screen ad formats", "Swamp krakens"]
 source: "Brand Bible, Changes (Dec 9); Jordan, Dec 21 and 22 2026 (thread \"Design Brunhold logo and screen ads\")"
 source_url: "https://docs.google.com/document/d/1QHlHCjRbOSCH54vRCj-wzq21ikvVQHDcZM2PEQgsA1A"
-gallery: [{"src": "/images/harbour-11/look.jpg", "caption": "The approved look: the station clip over the harbour, KRAKEN ATE MY TRUCK, a hooded street screen, the news van and the mic", "kind": "sheet", "status": "Approved", "date": "2026-12-22", "source": "Project files: harbour-11/r2/harbour-11-r2.png (scripts in harbour-11/tools/). The swamp, van and mic photos started in Gemini, so they are concept art, not game assets. Jordan approved it Dec 22, 12:25 AM PT."}, {"src": "/images/harbour-11/logo.jpg", "caption": "The solid 11 with HARBOUR under it: glossy navy faces, thick white edges", "kind": "logo", "status": "Approved", "date": "2026-12-22", "source": "Project files: harbour-11/r2/mark.png, modelled in Blender (harbour-11/tools/solid11.py). Approved with the look."}, {"src": "/images/harbour-11/screens.jpg", "caption": "News graphics and the screen versions: video wall, column, single tube, message strip, video board, hologram and the Ogden Towers screen", "kind": "sheet", "status": "Working", "date": "2026-12-22", "source": "Project files: harbour-11/screens/, with separate layers in screens/layers/ (script harbour-11/tools/screens.py). Waiting on Jordan."}]
-decisions: [{"date": "2026-12-22", "text": "HARBOUR 11's look is approved: a solid navy and white 11, and real 1989 local news footage played straight.", "quote": "approved."}, {"date": "2026-12-21", "text": "The CHCH 11 logo is the lead reference for the kind of logo: big, solid and glossy. Ours is its own drawing.", "quote": "chch11 looks great..."}, {"date": "2026-12-21", "text": "The first round, drawn as flat outlined scenes, was rejected. Brand art has to look like it belongs in our world.", "quote": "suddenly it looks like we're making a cartoon video game, and it looks nothing like something that belongs in our world."}, {"date": "2026-12-21", "text": "HARBOUR 11's personality is \"Trashy, but often right\" (picked from three options).", "quote": "Trashy, but often right"}]
+gallery: [{"src": "/images/harbour-11/look.jpg", "caption": "The approved look: the station clip over the harbour, KRAKEN ATE MY TRUCK, a hooded street screen, the news van and the mic", "kind": "sheet", "status": "Approved", "date": "2026-12-22", "source": "Project files: harbour-11/r2/harbour-11-r2.png (scripts in harbour-11/tools/). The swamp, van and mic photos started in Gemini, so they are concept art, not game assets. Jordan approved it Dec 22, 12:25 AM PT."}, {"src": "/images/harbour-11/logo.jpg", "caption": "The solid 11 with HARBOUR under it: glossy navy faces, thick white edges", "kind": "logo", "status": "Approved", "date": "2026-12-22", "source": "Project files: harbour-11/r2/mark.png, modelled in Blender (harbour-11/tools/solid11.py). Approved with the look."}, {"src": "/images/harbour-11/screens.jpg", "caption": "News graphics and the screen versions: video wall, column, single tube, message strip, video board, hologram and the Ogden Towers screen", "kind": "sheet", "status": "Approved", "date": "2026-12-22", "source": "Project files: harbour-11/screens/, with separate layers in screens/layers/ (script harbour-11/tools/screens.py). Jordan approved it Dec 22, 12:44 AM PT."}]
+decisions: [{"date": "2026-12-22", "text": "HARBOUR 11's news graphics, screen versions and their wording are approved as shown on the sheet.", "quote": "yes"}, {"date": "2026-12-22", "text": "HARBOUR 11's look is approved: a solid navy and white 11, and real 1989 local news footage played straight.", "quote": "approved."}, {"date": "2026-12-21", "text": "The CHCH 11 logo is the lead reference for the kind of logo: big, solid and glossy. Ours is its own drawing.", "quote": "chch11 looks great..."}, {"date": "2026-12-21", "text": "The first round, drawn as flat outlined scenes, was rejected. Brand art has to look like it belongs in our world.", "quote": "suddenly it looks like we're making a cartoon video game, and it looks nothing like something that belongs in our world."}, {"date": "2026-12-21", "text": "HARBOUR 11's personality is \"Trashy, but often right\" (picked from three options).", "quote": "Trashy, but often right"}]
 ---
 HARBOUR 11, call letters CVHB, is the independent TV channel in [[Ogden Towers]]. Its big screen runs cool white on dark navy. It faces [[The Victoria Standard]] across James Bay: the narrative fight over the truth made visible.
 
@@ -33,8 +33,8 @@ Approved Dec 22.
 - The van and mic are worn working gear with painted lettering and a sticker.
 - Type on screen is Archivo (open licence). The 11 itself is our own drawing.
 
-## Proposed, waiting on Jordan
-The news graphics and screen versions on the third picture, and all of this wording:
+## On air and on the street
+Approved Dec 22: the news graphics and screen versions on the third picture, with this wording.
 
 | Where | Words |
 |---|---|
@@ -49,6 +49,5 @@ From the harbour, about 1.2 km away, the [[Ogden Towers]] screen is only about 1
 The screen art is saved in separate layers, ready to animate later. The sizes and rules are in [[GDD: Screen ad formats]].
 
 ## Open
-- Whether the wording above is right.
 - Who works there: the presenters and the owner have no names yet.
 - Where the street screens go. That waits until more brands exist.
