@@ -13,4 +13,4 @@ gallery: [{"src": "/images/the-laurel-gate/front-elevation-r3b.jpg", "caption": 
 map: [{"id":"victoria","x":50.1,"y":21.4}]
 unreal: {"level": "/Game/Megavan/Levels/LVL_MV_Prologue_Pier", "actors": ["HB_VSK_JB_HarbourGate*"], "location": {"x": 65200, "y": -30500, "z": 0}, "notes": "Harbour Gate, Dec 9 blockout labels. Check for a newer hero model."}
 ---
-Answered Dec 9 (Jordan): the elves' hand in the skyline shows only in The Laurel Gate, owned by an elven house trust, as art nouveau on architecture only, with no screens or slogans. The house's name is still open. Laurel Gate is the last stop on the [[Harbour Line]].
+Answered Dec 9 (Jordan): the elves' hand in the skyline shows only in The Laurel Gate, owned by an elven house trust, as art nouveau on architecture only, with no screens or slogans. The house's name is still open. It has no [[Harbour Line]] station: the elves wouldn't allow one, so the line ends at [[Ogden Towers]] (Jordan, Dec 9).
