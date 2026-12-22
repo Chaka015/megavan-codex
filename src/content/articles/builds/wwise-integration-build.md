@@ -2,18 +2,18 @@
 title: "Wwise integration build"
 type: "build"
 canon: "Canon"
-summary: "Wwise 2026.1.5 installed by hand into MEGAVAN_5.9 (Dec 21): how it was done, why the Launcher couldn't, the licence, what changes for Tony, gotchas and what's still open."
+summary: "Wwise 2026.1.5 installed by hand into MEGAVAN_5.9 (Dec 21): how it was done, what goes into Diversion and what stays out while Jordan runs it alone, notes for Tony later, gotchas and what's still open."
 aliases: ["Wwise", "Wwise install", "Audio middleware", "Wwise Unreal Integration"]
 tags: ["production", "audio", "wwise", "unreal", "tooling"]
-fields: {"area": "Audio (whole project)", "level": "None (project plugin)", "status": "Installed and posting events in Play; not committed", "lead": "Audio Lead", "updated": "2026-12-22"}
+fields: {"area": "Audio (whole project)", "level": "None (project plugin)", "status": "Installed on Jordan's PC only; Wwise project versioned in Diversion, plug-in kept out", "lead": "Audio Lead", "updated": "2026-12-22"}
 related: ["Sound shot list", "Collaborator onboarding", "C++ setup for collaborators"]
 source: "Audiokinetic documentation, read Dec 22, 2026; install logs on Jordan's PC"
 source_url: "https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=UE4&id=releasenotes_2026_1_5.html"
 unreal: {"assets": [], "notes": "Plugins/Wwise and Plugins/WwiseSoundEngine (with ThirdParty SDK); Wwise project at MEGAVAN_WwiseProject/MEGAVAN_WwiseProject.wproj in the project root. Install log, backups and SHA256 list in Saved/WwiseInstall/."}
-decisions: [{"date": "2026-12-21", "text": "Keep Unreal's own audio on beside Wwise while the project still uses Unreal sounds (7:49 PM PT).", "quote": "oh fair enough. leave it on then."}, {"date": "2026-12-21", "text": "No ReadSpeaker plug-in ($2,000 on Indie): voice is our own, ElevenLabs for temp lines (7:16 PM PT).", "quote": "okay don't want readspeaker then. we'll do it ourselves."}, {"date": "2026-12-21", "text": "Force-install the Wwise 5.8 integration package into the 5.9 project by hand, since the Launcher refuses 5.9 (7:08 PM PT, decision card)."}, {"date": "2026-12-21", "text": "Integrate Wwise into MEGAVAN_5.9 now rather than trial it in a blank project or wait for official 5.9 support (5:30 PM PT, decision card)."}, {"date": "2026-12-21", "text": "Add Wwise to the Unreal project now (5:24 PM PT). Replaces the Nov 26 plan to stay on Unreal placeholder audio until there was more game.", "quote": "now i'm lookig to add wwise to the project."}, {"date": "2026-11-26", "text": "Temp placeholder sounds in Unreal now; move to Wwise once there is more game.", "superseded": true}]
+decisions: [{"date": "2026-12-21", "text": "Version the Wwise work in Diversion: the Wwise project folder goes in; the plug-in and everything that depends on it stays out, so Tony's build isn't affected (9:51 PM PT; the split is ours).", "quote": "but the work needs to be backed up to diversion for versioning"}, {"date": "2026-12-21", "text": "Jordan runs Wwise alone for now; Tony's access waits (9:51 PM PT).", "quote": "i can be solo running wwise for now tho. we'll worry about tonys access later. we have a lot to share already."}, {"date": "2026-12-21", "text": "Keep Unreal's own audio on beside Wwise while the project still uses Unreal sounds (7:49 PM PT).", "quote": "oh fair enough. leave it on then."}, {"date": "2026-12-21", "text": "No ReadSpeaker plug-in ($2,000 on Indie): voice is our own, ElevenLabs for temp lines (7:16 PM PT).", "quote": "okay don't want readspeaker then. we'll do it ourselves."}, {"date": "2026-12-21", "text": "Force-install the Wwise 5.8 integration package into the 5.9 project by hand, since the Launcher refuses 5.9 (7:08 PM PT, decision card)."}, {"date": "2026-12-21", "text": "Integrate Wwise into MEGAVAN_5.9 now rather than trial it in a blank project or wait for official 5.9 support (5:30 PM PT, decision card)."}, {"date": "2026-12-21", "text": "Add Wwise to the Unreal project now (5:24 PM PT). Replaces the Nov 26 plan to stay on Unreal placeholder audio until there was more game.", "quote": "now i'm lookig to add wwise to the project."}, {"date": "2026-11-26", "text": "Temp placeholder sounds in Unreal now; move to Wwise once there is more game.", "superseded": true}]
 ---
 ## Now
-Wwise 2026.1.5 (build 9357) is installed in MEGAVAN_5.9 on Jordan's PC and builds on Unreal 5.9.0 with 0 errors. On Dec 21 (~7:48 PM PT) Jordan's test event Play_test posted in Play with non-zero playing IDs and no Wwise errors in the log. Jordan pressed Play and heard the tone (7:50 PM PT). Nothing is committed to Diversion (Jordan's call, with Tony's side sorted first). Licence: Indie (free, production budget under $250K); register the project on Audiokinetic's site before shipping.
+Wwise 2026.1.5 (build 9357) is installed in MEGAVAN_5.9 on Jordan's PC and builds on Unreal 5.9.0 with 0 errors. On Dec 21 (~7:48 PM PT) Jordan's test event Play_test posted in Play with non-zero playing IDs and no Wwise errors in the log. Jordan pressed Play and heard the tone (7:50 PM PT). **Jordan runs Wwise alone for now** (Dec 21, 9:51 PM PT). The Wwise project folder is versioned in Diversion; the plug-in and everything that needs it stays out. Tony's project has no Wwise and needs none. Licence: Indie (free, production budget under $250K); register the project on Audiokinetic's site before shipping.
 
 ## Settings and test assets
 - Project Settings > Wwise > Integration Settings, saved in `Config/DefaultGame.ini`: Wwise Project Path is `MEGAVAN_WwiseProject/MEGAVAN_WwiseProject.wproj`, Root Output Path is `../MEGAVAN_WwiseProject/GeneratedSoundBanks`, Init Bank is `/Game/WwiseAudio/InitBank`.
@@ -47,11 +47,43 @@ This isn't a documented Audiokinetic route for a game plug-in; it follows the do
 
 Size: Plugins/Wwise is 4.0 GB and Plugins/WwiseSoundEngine is 5.4 GB (5.1 GB of that is ThirdParty), mostly .lib, .pdb and build output.
 
-## What changes for Tony (open)
-- `.dvignore` already ignores `*.lib`, `*.pdb` and `Plugins/*/Intermediate/*`. A commit would carry the plug-in source, DLLs and headers, but **not the SDK's .lib files**. Tony could open the editor with our built DLLs, but a rebuild of the Wwise modules would fail without them.
-- Choose before committing: (a) add a `.dvignore` exception for `Plugins/WwiseSoundEngine/ThirdParty/**` (several GB in Diversion; could be trimmed to x64_vc180 only), or (b) Tony installs Wwise 2026.1.5 SDK himself and copies it into ThirdParty the same way.
-- The Wwise project folder: Audiokinetic's [source control advice](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=using_wwise_with_source_control_system) is to commit the .wproj, the .wwu Work Units and Originals; leave out .backup, .cache, .prof, .validationcache, .wsettings and IncrementalSoundBankData.xml. Wwise's own .gitignore there isn't read by Diversion, so those lines need adding to `.dvignore`. Teammates who don't run Wwise need the generated SoundBanks to hear sound.
-- Tony needs Visual Studio as now; nothing else changes in his setup if the DLLs and libs reach him.
+## What goes into Diversion
+Only the Wwise project folder, `MEGAVAN_WwiseProject/`. Unreal doesn't load it, so it can't affect Tony's build. Save the project in Wwise before committing.
+
+| In that folder | Commit? |
+|---|---|
+| `MEGAVAN_WwiseProject.wproj` and every `.wwu` file (27 on Dec 21) | Yes, always |
+| `Originals/` | Yes, every file: this is the source audio (empty on Dec 21) |
+| `.gitignore`, `.p4ignore` | Yes, harmless |
+| `.cache/`, `GeneratedSoundBanks/` | No, Wwise rebuilds them |
+| `*.wsettings`, `*.validationcache` | No, personal settings |
+| `.backup*`, `*.prof`, `*.akd`, `IncrementalSoundBankData.xml` | No, if they appear |
+
+`.dvignore` has no lines for the "No" rows yet, so leave them out by hand each time.
+
+## Keep out of Diversion for now
+Commits 54 and 55 (Dec 21) left all of this out. Check for it before every commit from Jordan's PC:
+
+| Leave out | Why, and how to get it back |
+|---|---|
+| `Plugins/Wwise/`, `Plugins/WwiseSoundEngine/` | `.dvignore` drops the `.lib` files but not the rest, so a commit would give Tony a plug-in that can't link. We made no hand edits to it: reinstall with the steps below |
+| The Wwise lines in `Config/DefaultGame.ini`: the Wwise settings, and `/Wwise/WwiseTree` and `/Wwise/WwiseTypes` in the always-cook list | If the file has other changes to share, commit it without these lines. The values are under Settings below |
+| The 7 empty platform folders under `Config/` | Made by the plug-in |
+| `Content/Megavan/Audio/Wwise_Test/` (LVL_WwiseTest) | Uses Wwise assets; `Content/Megavan` is tracked, so it shows up as a new file. Throwaway test |
+
+`Content/WwiseAudio/` is already ignored, because `.dvignore` skips Content folders that aren't on its allow list. The plug-in makes those assets from the Wwise project; recreating them from scratch hasn't been tested.
+
+**Shared levels, Blueprints and sequences must not use Wwise assets or nodes** (AkAudioEvent, AkComponent, AkAmbientSound, Post Event and so on) until Tony has the plug-in. On a PC without it, those references are missing and Blueprints that use its nodes won't compile. Shared work stays on Unreal audio; try Wwise sounds in Jordan-only test levels.
+
+## For later: giving Tony Wwise (on hold)
+Notes from Dec 21, read from the plug-in's build files and measured on Jordan's PC. No route has been chosen, and none of this has been tried.
+- **Only one slice of the SDK is needed for editor builds.** The plug-in picks its library folder by compiler: `x64_vc180` for Visual Studio 2026, `x64_vc170` for 2022. A Development build links `Profile(StaticCRT)/lib` (143 MB) and lists the DLLs in `Profile/bin` (59 MB) as runtime files. With `include`, that is about 205 MB per Visual Studio version, against 5.1 GB for all of ThirdParty.
+- DebugGame builds use the Debug folders and Shipping builds use Release, so add those only when someone needs them. `x64_vc160` and the `.pdb` files can stay out.
+- **A half-copied SDK is worse than none.** If the `x64_vc...` folder is missing, the plug-in builds with a silent stand-in engine. If the folder is there without its `.lib` files, it tries to link them and the build fails. Today's `.dvignore` would cause the second case.
+- **Two routes:** (a) check in both plug-ins with the slice above, using `.dvignore` exceptions for its `.lib` files; or (b) Tony installs the Wwise 2026.1.5 SDK and copies it in by hand, as above. Check first which Visual Studio Tony has, and whether Audiokinetic's licence allows keeping the SDK in a private depot (not checked yet).
+- `.dvignore` would also need allow lines for `Content/WwiseAudio/` and ignore lines for the Wwise project's personal files: `.backup`, `.cache`, `*.akd`, `*.prof`, `*.validationcache`, `*.wsettings` and `IncrementalSoundBankData.xml`. Wwise's own .gitignore isn't read by Diversion. Audiokinetic's [source control advice](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=using_wwise_with_source_control_system) is to commit the .wproj, the .wwu Work Units and Originals.
+- To generate SoundBanks, Tony would need the Wwise authoring app. To only hear sound, the generated SoundBanks are enough.
+- The plug-ins, DefaultGame.ini lines and Wwise content should all land in one commit.
 
 ## Undo
 Close the editor; move `Plugins/Wwise`, `Plugins/WwiseSoundEngine`, `MEGAVAN_WwiseProject`, `Content/WwiseAudio` and `Content/Megavan/Audio/Wwise_Test` to `C:\Unreal Projects\_Archive\`; restore `Config/DefaultGame.ini` and `Binaries/Win64` from `Saved/WwiseInstall/backup/` (if DefaultGame.ini has had other edits since, remove only the Wwise parts). The .uproject needs no restore (unchanged). A copy of the text files is also in the project share at `wwise/backup-pre-integration-20261221/` with UNDO.md.
@@ -64,5 +96,5 @@ Close the editor; move `Plugins/Wwise`, `Plugins/WwiseSoundEngine`, `MEGAVAN_Wwi
 
 ## Open
 - Move the Unreal sounds listed above to Wwise, then switch Audio Routing to Wwise only.
-- Tony's route (above) and the `.dvignore` lines, then a Diversion commit when Jordan says.
+- On hold: Tony's access (above), then the plug-in's own Diversion commit when Jordan says.
 - Then the migration plan in the Audio Lead's references (event names, buses, RTPCs).
