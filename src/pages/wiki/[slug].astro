@@ -31,7 +31,7 @@ const tlEvents = a.data.type === 'event' ? [] : (await articles())
   .filter((e) => e.data.type === 'event' && e.data.timeline && [...outgoing(e), ...e.data.relations.map((r) => r.to)].some((n) => resolveName(idx, n) === a.id))
   .sort((x, y) => x.data.timeline!.order - y.data.timeline!.order);
 const t = TYPES[a.data.type];
-const fieldOrder = [...t.fields, ...Object.keys(a.data.fields).filter((k) => !t.fields.includes(k))];
+const fieldOrder = [...t.fields, ...Object.keys(a.data.fields).filter((k) => !t.fields.includes(k) && k !== 'order')];
 const editUrl = `https://github.com/Chaka015/megavan-codex/edit/main/${a.filePath}`;
 const hero = a.data.image || (a.data.gallery.find((g) => g.status === 'Locked') || a.data.gallery.find((g) => g.status === 'Approved'))?.src;
 const rel = (r: string) => (r.includes('[[') ? r : `[[${r}]]`);

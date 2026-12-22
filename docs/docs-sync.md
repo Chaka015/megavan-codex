@@ -1,6 +1,6 @@
 # Codex → Google Docs sync
 
-The Codex is the source of truth for everything outside the GDD and TDD (Jordan, Dec 21, 2026). The lore and art Google Docs (World Bible, Brand Bible, Art Bible, GDD hub summaries) hold short versions that follow the Codex. When articles change here, the matching Docs may need a line updated. The GDD and TDD design docs stay master in Google Docs; they are listed at /design-docs/.
+The Codex is the single source of truth, the GDD and TDD included (Jordan, Dec 21, 2026; the GDD and TDD Docs are frozen history and need no sync). The lore and art Google Docs (World Bible, Brand Bible, Art Bible, GDD hub summaries) hold short versions that follow the Codex. When articles change here, the matching Docs may need a line updated.
 
 Last synced to the Google Docs: c3f32e9 (2026-12-10). Everything up to and including that commit is reflected in the Docs (the 1989 year change was applied to both sides on Dec 10).
 

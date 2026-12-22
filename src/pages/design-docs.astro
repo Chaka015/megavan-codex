@@ -1,17 +1,17 @@
 ---
-// The GDD and TDD stay in Google Docs (Jordan, Dec 21). This page is the Codex's door to them.
+// Every project Google Doc and where its content lives now (Jordan, Dec 21: the Codex holds everything).
 import Base from '../layouts/Base.astro';
 import { DOC_GROUPS } from '../lib/docs.mjs';
 ---
-<Base title="GDD and TDD">
-  <h1>GDD and TDD</h1>
-  <p class="lede">Game design and technical design stay in Google Docs (Jordan, Dec 21). Everything else, lore, brands, characters, places, scripts, art, production state and decisions, is mastered here in the Codex.</p>
+<Base title="Google Docs">
+  <h1>Google Docs</h1>
+  <p class="lede">The Codex holds everything now, the GDD and TDD included (Jordan, Dec 21). The design and technical docs were copied into the <a href="/types/gdd/">Game Design</a> and <a href="/types/tdd/">Technical Design</a> pages; the Google Docs stay in Drive as frozen history. Edit the Codex, not the Doc.</p>
   {DOC_GROUPS.map((g) => (
     <section>
       <h2>{g.title}</h2>
       {g.note && <p class="dim">{g.note}</p>}
       <ul class="cards">
-        {g.docs.map((d) => <li><a href={d.url} target="_blank" rel="noopener">{d.title}</a> <span class={`canon ${d.role === 'master' ? 'c-canon' : 'c-draft'}`}>{d.role === 'master' ? 'Master' : 'Summary'}</span><p>{d.what}</p></li>)}
+        {g.docs.map((d) => <li>{d.codex ? <a class="wl" href={`/wiki/${d.codex}/`} data-slug={d.codex}>{d.title}</a> : <a href={d.url} target="_blank" rel="noopener">{d.title}</a>} <span class={`canon ${d.role === 'master' ? 'c-canon' : 'c-draft'}`}>{d.role === 'moved' ? 'In the Codex' : d.role === 'master' ? 'Google Doc' : 'Summary'}</span><p>{d.what}{d.codex && <> <a class="dim" href={d.url} target="_blank" rel="noopener">Old Google Doc</a></>}</p></li>)}
       </ul>
     </section>
   ))}

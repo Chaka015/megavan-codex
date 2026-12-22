@@ -7,10 +7,10 @@ aliases: ["Codex", "Megavan Codex", "Worldbuilding app"]
 tags: ["studio", "codex"]
 fields: {"topic": "The Codex", "applies_to": "Everyone", "updated": "2026-12-21"}
 related: ["Source of truth"]
-decisions: [{"date": "2026-12-21", "text": "The Codex is the single source of truth outside the GDD and TDD, and must stay light to use for Jordan and for Claude."}, {"date": "2026-12-13", "text": "The whole site sits behind one shared code that anyone can be told, at codex.yachtmoneygames.com."}, {"date": "2026-12-10", "text": "In-page editing is critical; the year is 1989; Ink scripts live in the Codex and go to Unreal."}, {"date": "2026-12-09", "text": "Build it free: Markdown in a private GitHub repo, an Astro static site on Cloudflare Pages. Skip Google sign-in for now."}]
+decisions: [{"date": "2026-12-21", "text": "The Codex is where all information is kept going forward, the GDD and TDD included.", "quote": "i want the codex to be where all info is kept going forward. TDD and GDD as well"}, {"date": "2026-12-21", "text": "The Codex is the single source of truth outside the GDD and TDD, and must stay light to use for Jordan and for Claude.", "superseded": true}, {"date": "2026-12-13", "text": "The whole site sits behind one shared code that anyone can be told, at codex.yachtmoneygames.com."}, {"date": "2026-12-10", "text": "In-page editing is critical; the year is 1989; Ink scripts live in the Codex and go to Unreal."}, {"date": "2026-12-09", "text": "Build it free: Markdown in a private GitHub repo, an Astro static site on Cloudflare Pages. Skip Google sign-in for now."}]
 ---
 ## What it is
-A free, self-built worldbuilding wiki in the style of World Anvil, made for Megavan. It is the source of truth for everything outside the GDD and TDD (see [[Source of truth]]).
+A free, self-built worldbuilding wiki in the style of World Anvil, made for Megavan. It is the single source of truth for the project, the GDD and TDD included (see [[Source of truth]]).
 
 ## How it's built
 - Articles are Markdown files in the private GitHub repo Chaka015/megavan-codex, under src/content/articles/<type folder>/<slug>.md. The file name is the page address /wiki/<slug>/.
@@ -26,7 +26,7 @@ Every page, picture and file sits behind one shared code (functions/_middleware.
 - **Story:** missions and scenes. Scenes hold scripts (```script blocks) and branching dialogue (```ink blocks) that play on the page and export .ink files for Unreal.
 - **Production:** one Build page per area or asset in progress, plus the Decisions page.
 - **Studio:** guides like this one: how we work, rules, pipelines.
-- **GDD and TDD:** links out to the Google Docs that stay masters for game and technical design.
+- **Design:** the GDD and TDD, one page per section, moved in from Google Docs on Dec 21. The Google Docs page maps each old Doc to its Codex page.
 
 ## Views
 Gallery (the picture bible), maps (region, Victoria, pier), timeline, relationship web, family trees, org charts, calendar, languages, tags, change log, needs-work list and search. A Reader view hides secrets, drafts and editing tools.

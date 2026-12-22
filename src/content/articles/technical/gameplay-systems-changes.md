@@ -1,0 +1,18 @@
+---
+title: "Gameplay systems: Changes"
+type: "tdd"
+canon: "Canon"
+summary: "Nov 25: created. Stage workflow and Trello-only tracking recorded. Third-person over-the-shoulder, hitscan, single-player, no paid kits.    Nov 25 (late): reassessed. Supersedes the same day's \"full GAS with Lyra as the..."
+tags: ["technical"]
+fields: {"doc": "TDD", "area": "Gameplay code and Blueprints", "part_of": "[[Gameplay systems]]", "order": 900, "updated": "2026-12-21"}
+related: ["Gameplay systems"]
+source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
+source_url: "https://docs.google.com/document/d/1P0MS0CSFxvjVcw5yVJ_F79ME9T7jk5Gga3rTIaAZbnI/edit"
+---
+* Nov 25: created. Stage workflow and Trello-only tracking recorded. Third-person over-the-shoulder, hitscan, single-player, no paid kits.  
+* Nov 25 (late): reassessed. Supersedes the same day's "full GAS with Lyra as the reference, C++ conversion likely". Project stays Blueprint-only; attribute sets not used (Epic documents them as native-only); Lyra demoted to optional reference; build order revised to put the framework and a player foundation first and to add swap and crew commands. Rule clarified the same night: we follow proven workflows, which includes plugin documentation and is not limited to Epic's documents. Later the same night Jordan chose one small C++ module for the attribute sets, which supersedes Blueprint-only and the plain numbers component. Then the framework was built and tested the same night: the project is now a code project with one C++ class (MegavanVitalsSet), and the recipe is section 6\.  
+* Nov 26: section 7 added. Shooting prototype built: pawn-side shot behind a gate ability, hit zones, guard health and death, M1911 with aim pose, recoil, reload and hip snap, accuracy cone, ammo counter, Lyra effects and temporary sounds, dash-based dive, input actions with a PS5 layout. Later the same day: rolls from the Dynamic Falling & Rolling pack replaced the dash, and the gun was lined up with the reticle. Afternoon: section 8 added (HUD with a true reticle and an on-screen controller, hit flinch by body part, first version of cover). Evening: Lyra crouch clips on low cover; Wren and Lu added as swappable companions that follow, hold and assist. Later: command wheel, downed and revive, a sentry with a marked danger lane, a debug panel, and the DualSense through Steam Input.  
+* Nov 26 (late): gameplay lead review acted on. One shared path to zero health for guards and crew (downs or dies), a 15-second bleed-out, revive interruption and no friendly fire between crew (section 8). Build order revised to match what exists (section 4). Open list updated. Trello brought in line with the build. Then every raw key on the pawn was moved to an Input Action and the first controller schematic was written (section 8).  
+* Nov 26 (night): pawn split built, tickets 1 to 7 of 8\. Section 8 gains the "Pawn split" paragraphs; the HUD paragraph and build order are updated. Ticket 8 (Jordan's hands-on test, the pier and MetaHuman test levels) is open.  
+* Dec 1: Overclock (was Focus Mode) cut by Tony and Jordan; R3 stays IA\_ShoulderSwap. Build steps 9 and 13 and the open question are struck through; nothing was built for it.  
+* Dec 5: section 9 set as a proper section; section 10 (controller schematic, now the master button map) and section 11 (docks sandbox) added; open findings from the archived reviews added at the end of section 9; claude/ log references repointed. The gameplay logs are archived in Drive, 99 Archive \> Claude logs: gameplay.

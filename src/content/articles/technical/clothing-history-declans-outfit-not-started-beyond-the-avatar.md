@@ -1,0 +1,12 @@
+---
+title: "Clothing history: Declan's outfit (not started beyond the avatar)"
+type: "tdd"
+canon: "Canon"
+summary: "Signed off: long dark olive-brown waxed-cotton coat hanging open, grey-brown wool suit gone soft, off-white collared shirt open at the neck, matching trousers, scuffed brown brogues, no text or logos. Order: shirt,..."
+tags: ["technical"]
+fields: {"doc": "TDD", "area": "Characters", "part_of": "[[Clothing and gear (history)]]", "order": 1200, "updated": "2026-12-21"}
+related: ["Clothing and gear (history)"]
+source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
+source_url: "https://docs.google.com/document/d/1v4PWyX-v4toL8D_0RFcEa7hjQMxUcTPMeiaNiZTG-V4/edit"
+---
+Signed off: long dark olive-brown waxed-cotton coat hanging open, grey-brown wool suit gone soft, off-white collared shirt open at the neck, matching trousers, scuffed brown brogues, no text or logos. Order: shirt, trousers, suit jacket, coat, then rigid parts, each finished and exported before the next. His avatar in Z-Weave is height 165, chest 90, shoulder breadth 41.5, everything else stock; revisit waist and hip with the trousers. declan\_shirt.zls is saved from the shirt template with his avatar set and the bodice not yet graded (at 165 cm the hem drops to the crotch and the shoulders droop; the three-quarter sleeves land at about full length, which is what he wants). Templates: trousers from m\_wide-denim-pants.zls (not m\_technical-pants.zls, whose cargo detail would fight the suit); suit jacket from m\_wool-coat.zls shortened to hip length; coat from m\_trench-coat.zls hanging open (a drape setting, with "worn pale at the seams" a texture pass). The mended seam is a texture detail (an off-colour run of stitching), not geometry. Elbow patches are rounded quads lofted off the jacket sleeve 2 to 3 mm proud (measure the jacket, not the arm), and the brogues use the boots recipe; both use MI\_Megavan\_Leather and smart\_project. The brogues are blocked until his body is exported (he is a different, lower-res mesh, so measure his own ankle and knee). Check the fit with feet.py and refit.py, because Lu's boots needed the same pass. Get the colours right in Z-Weave before export, since tinting a shared atlas can't lift a baked colour. Components are named SkeletalMesh2 and SkeletalMesh3 and need renaming (see the hub gotchas); Gabe's rebuilt jeans and trench are SkeletalMesh1 and SkeletalMesh3 for the same reason.

@@ -533,3 +533,10 @@ table.lt.hub td:last-child { min-width: 7rem; }
 .cv-ebar button[hidden], .cv-tabs button[hidden] { display: none; }
 .ink-maplink { font-size: .8rem; margin-right: auto; margin-left: -.2rem; }
 .ink-head:has(.ink-maplink) .ink-label { margin-right: .4rem; }
+
+/* GDD and TDD outline on the type pages (Dec 21) */
+.docoutline section { margin: 0 0 1.6rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.docoutline h2 { font-size: 1.15rem; margin: 0 0 .3rem; }
+.docoutline ol { margin: .4rem 0 0; padding-left: 1.4rem; columns: 2 22rem; column-gap: 2rem; }
+.docoutline li { break-inside: avoid; margin: .15rem 0; }
+.docoutline ul { margin: .1rem 0 .3rem; padding-left: 1rem; font-size: .9rem; list-style: circle; }

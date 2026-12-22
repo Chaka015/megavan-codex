@@ -44,7 +44,7 @@ const decisionCount = all.reduce((n, a) => n + a.data.decisions.length, 0);
         {sk === 'story' && <a href="/dialogue/consequences/" class:list={[{ on: path.startsWith('/dialogue/consequences') }]}>Consequences</a>}
         {sk === 'story' && <a href="/dialogue/guide/" class:list={[{ on: path.startsWith('/dialogue/guide') }]} data-wo>Writing guide</a>}
         {sk === 'production' && <a href="/decisions/" class:list={[{ on: path.startsWith('/decisions/') }]}>Decisions<span class="n">{decisionCount}</span></a>}
-        {sk === 'production' && <a href="/design-docs/" class:list={[{ on: path.startsWith('/design-docs/') }]}>GDD and TDD</a>}
+        {sk === 'design' && <a href="/design-docs/" class:list={[{ on: path.startsWith('/design-docs/') }]}>Google Docs</a>}
       </>))}
       <p class="side-h">Views</p>
       <a href="/gallery/" class:list={[{ on: path.startsWith('/gallery/') }]}>Gallery</a>
