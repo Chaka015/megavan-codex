@@ -14,10 +14,10 @@ Locked Nov 15. Lightning is the only element that fuses with the ore, and for no
 ## Consequences
 - [[Pacific Crown tower|The Pacific Crown tower]] is effectively a lightning farm and the only place with steady natural strikes, giving the megacorp a monopoly on the strongest magic.
 - [[The dragon syndicate|The syndicate]] catches wild strikes on the islands, so a storm night is a production night.
-- [[The government]]'s synthetic attempts keep failing.
+- [[The Dominion]]'s synthetic attempts keep failing.
 - For orcs, lightning fusion deepens the crash.
 
 Real Vancouver almost never has thunderstorms, so this is a deliberate break from Earth. The working assumption is that the glow and quakes disturb the weather and the tower simply sits where the lightning lands, so the public blames the tower and is partly wrong.
 
 ## Who knows
-> [!secret] The megacorp knows lightning is the key, the syndicate suspects it, the government has no idea, and the lead learns it late.
+> [!secret] The megacorp knows lightning is the key, the syndicate suspects it, the Dominion has no idea, and the lead learns it late.

@@ -21,7 +21,7 @@ The city is not cut off: roads and bridges connect it, and ferries exist only to
 Mega Van has canals (Jordan, Dec 17), with Venice's Grand Canal as the reference. The prologue escape runs from the Pac docks across the inlet and down one of them into the city. Where the canals run, who uses them and what they look like is still open; the prologue's [[The getaway]] proposes stone bridges, water taxis, houseboats and a noodle barge.
 
 ## Districts
-The orc slums sit in East Van, Surrey and Delta, on the old orc heartland. The dwarf kingdom work is scoped to North Van (see [[The open mountain]]). Under the city runs [[The city under the city]]. The government's own lab sits under security in Mega Van, not on an island.
+The orc slums sit in East Van, Surrey and Delta, on the old orc heartland. The dwarf kingdom work is scoped to North Van (see [[The open mountain]]). Under the city runs [[The city under the city]]. The Dominion's own lab sits under security in Mega Van, not on an island.
 
 ## Power
 [[Pacific Crown]] controls large swaths of the city but not all of it. Vancouver goes heavy on tech, which is why the story exists here.
