@@ -12,7 +12,7 @@ fields:
   status: Written
 decisions:
   - date: 2026-12-22
-    text: "The getaway boat is a Pacific Crown Security patrol boat, in Pac colours with grey, not black. The look is still being drawn."
+    text: "The getaway boat is a Pacific Crown Security patrol boat, in Pac colours with grey, not black. Approved and modelled the same day as the SEA SEC boat: see [[SEA SEC boat build]]."
     quote: "This is Pac Crown Security, Pacific Crown Security boat. So it's like stealing a cop boat."
   - date: 2026-12-22
     text: "The canal reads as Gastown, an older part of Vancouver near the docks, which fits the shot. Make it a little wider. Keep the building at the end of the sight line."
