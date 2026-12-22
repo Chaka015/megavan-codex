@@ -32,8 +32,10 @@ Every page, picture and file sits behind one shared code (functions/_middleware.
 Gallery (the picture bible), maps (region, Victoria, pier), timeline, relationship web, family trees, org charts, calendar, languages, tags, change log, needs-work list and search. A Reader view hides secrets, drafts and editing tools.
 
 ## Editing
-- Every article has an Edit link (in-page editor with Text, Details and Preview tabs). It saves by committing to GitHub with a personal token pasted once per browser. /new/ makes a new article.
-- /admin is Sveltia CMS, generated from src/lib/types.mjs.
+- Every article has an Edit link (in-page editor with Text, Details and Preview tabs). /new/ makes a new article. Picture statuses, comments and the conversation editor use the same sign-in.
+- Signing in: each editor gets their own **edit code** from Jordan and types it once per browser. No GitHub account is needed: the site saves through its own key, and every commit carries the editor's name. A personal GitHub token still works in the same box.
+- Giving someone access (Jordan): in Cloudflare, Pages > megavan-codex > Settings > Variables and secrets, edit the secret `CODEX_EDITORS` (Name=code pairs separated by commas, e.g. `Jordan=amber-77, Tony=otter-12`) and redeploy. Remove a pair to take access away. The site key itself is the secret `CODEX_GH_TOKEN`.
+- /admin is Sveltia CMS, generated from src/lib/types.mjs. It still signs in with GitHub; the Edit links are the easy route.
 - Comments are GitHub issues labelled codex-comments.
 - Picture status pills (Locked, Approved, Working, Exploration, Superseded) change with a click.
 

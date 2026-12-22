@@ -6,6 +6,7 @@ Private worldbuilding wiki for Project Megavan. Built with Astro, searched with 
 - Link other articles with `[[Article Name]]`, `[[Article Name|label]]` or `[[Article Name#Section]]`. Names and aliases both work.
 - Secrets: a blockquote that starts with `> [!secret]`.
 - Types and their infobox fields: `src/lib/types.mjs`.
+- Editing from the site: Edit links save through `functions/api/gh/` with one shared key (`CODEX_GH_TOKEN`) for anyone holding an edit code listed in `CODEX_EDITORS` (both Cloudflare secrets). See the About the Codex guide.
 - Build: `npm install`, then `npm run build` (output in `dist/`). Local preview: `npm run dev`.
 - The folder opens as an Obsidian vault too: point Obsidian at `src/content/articles`.
 
