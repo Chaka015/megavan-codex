@@ -41,7 +41,6 @@ kept anywhere else: the /dialogue/ pages, the game story and the CSVs are all bu
 - `/ink/game.json`: the same, compiled by inkjs.
 - `/dialogue/barks.csv`: one row per bark line (Name, Scene, Group, Trigger, Variant, Line), for a Data Table.
 - `/dialogue/lines.csv`: every spoken line with VO id, speaker, direction, where and condition.
-- Unreal: Inkpot (MIT, The Chinese Room) is built and patched for UE 5.9 but not installed yet (see
-  the project to-do). The plan is one Inkpot story asset made from game.ink, a conversation component
-  that calls ChoosePathString(scene_...), and a UI that shows lines and choices; `# vo:` tags pick the
-  Dialogue Wave and `# shot:` tags drive cameras.
+- Unreal: Inkpot (MIT, The Chinese Room) is installed in the project and the story is imported as
+  `/Game/Megavan/Dialogue/game`. Reimport that asset from `SourceArt/Dialogue/game.ink`; never import a
+  second copy. Nothing plays it on screen yet. Plan: the "Conversation player build" article.
