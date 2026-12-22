@@ -13,6 +13,8 @@ decisions:
   - date: 2026-12-22
     text: "Approved the Pacific Crown Security boat for modelling in Blender. The cabin says SEA SEC, not SECURITY, and there must be room for characters inside for cinematics."
     quote: "I love this - it should be SEA SEC title - but i approve this model - build it in blender. there will need to be space for models inside for cinematics."
+  - date: 2026-12-22
+    text: "Build the bigger wheelhouse door, so Ray can walk in. The small starboard back window goes. (Picked on a decision card.)"
 gallery:
   - src: /images/sea-sec-boat/unreal-front.jpg
     caption: "In Unreal, spawned in the docks for the picture only."
@@ -56,12 +58,15 @@ Modelled, textured and in Unreal. The Art Director locked the model, paint and l
 
 Tried in Play: the player can drop from the quay to the back deck, stand on the roof, and walk through the open wheelhouse door to the helm. The ladder only works downwards, because no climbing is set up. The window reflection, lamp glow and warm wheelhouse light are in.
 
-Waiting to run: update 5, a second deck lamp on the port side, because the open door shades that half of the back deck.
+The back deck has two lamps, one each side of the door, so the open door no longer leaves the port half dark (update 5, Dec 22).
+
+Waiting to run: update 6, the bigger door. It is built in Blender, with its own 2048 texture set (`MI_SeaSec_Aft`) for the back wall and door.
 
 ## Sizes
 - 11.9 m long, 3.6 m wide, radar top 3.7 m above the water at rest.
 - Wheelhouse floor about 2.4 x 2.1 m, 2.3 m headroom, 2.17 m under the radio shelf. The floor is level with the back deck.
 - About 79,000 triangles in 12 meshes; three 4096 texture sets plus lettering, dials and the radar screen.
+- Wheelhouse door: 1.0 m wide, 2.27 m from deck to frame. Ray's capsule (86 cm wide, 221 cm tall) clears it in Blender; the first door was 76 cm by 2 m and did not fit him.
 
 ## Filming inside
 The roof and each of the four walls are separate meshes. Hide one to put a camera there; its glass and fittings go with it. The door opens, the wheel turns, the radar spins and the seat swivels. Four people inside is tight: 79 cm from seat to bench.
@@ -76,10 +81,10 @@ The roof and each of the four walls are separate meshes. Hide one to put a camer
 - The boat sits 210 cm off the quay. At 250 cm the player gets wedged between the ladder and the boat.
 - For Sequencer, turn the Door component's yaw: 0 is shut, -100 is open.
 - Glass reflections are painted into the boat's own glass material, because the project has reflections on see-through surfaces turned off.
+- When a script adds parts to a Blueprint, find the root with `is_root_component`. Unreal does not list the root first, and update 5's lamps first landed on the radar.
 - The side lettering reads correctly in Unreal on both sides.
 - Each lamp material needs a real light beside it. The Blueprint carries them, so they move with the boat.
 - Unreal reports about 2,200 triangles for the hull. That is the Nanite fallback; the full 20,776 went in.
 
 ## Open
-- **Ray does not fit the door.** It is 72 to 76 cm wide and 2 m high in Unreal; Ray's capsule is 86 cm wide and 221 cm tall. Gabe walks through, and Wren and Lu fit. [[The getaway]] has Ray at the wheel, inside. A 1 m by 2.24 m door is drawn and waiting on Jordan (proposed, Claude). Otherwise the scene cuts to Ray already at the wheel.
 - [[The getaway]] still calls it a work launch that Ray's boss makes them wash. A security boat needs a reason Ray's boss has the keys. The script has not been changed.
