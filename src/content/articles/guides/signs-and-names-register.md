@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "Locked names for Victoria's skyline buildings, the Harbour Line stations, big screens and vendor pockets (Dec 9), and the rules signs follow."
 aliases: ["Skyline names", "Vendor names", "Booth names"]
 tags: ["studio", "art", "signs", "victoria"]
-fields: {"topic": "Names and signs", "applies_to": "Victoria pier level", "updated": "2026-12-09"}
+fields: {"topic": "Names and signs", "applies_to": "Victoria pier level", "updated": "2026-12-21"}
 related: ["Art direction rules", "Victoria harbourfront", "Harbour Line"]
 source: "Megavan skyline signs, screens and vendor names (locked), Dec 9 2026 (now in 99 Archive)"
 source_url: "https://docs.google.com/document/d/1bIUtQrS11ii9m-64DM35P6M3qm3Gn64igW6HUkYgIrs/edit"
@@ -30,10 +30,11 @@ PACIFIC CROWN TRANSIT, HARBOUR LINE stations: Rock Bay, Central, Block 7, Fairfi
 ## Screens
 Three big screens at most: Block 7 (Pac), Fairfield and HARBOUR 11. For legibility each shows a picture plus one short word. No currency symbols.
 
+Two lines changed on Dec 21, so the archived doc is out of date for them: [[The Fairfield]]'s second spot is GRAVIK for [[Gravik Metals Consolidated]] (molten metal down the stepped mill, not a stout pint), and the GARRET'S BOTTLES kiosk line is BRUNHOLD ON ICE ([[Brunhold]]).
+
 ## Vendor pockets
 Renamed on Dec 9: P06 FISGARD DUMPLING HOUSE, P07 NANA ROSE'S, P08 THE GALLEY, P10 BRENTWOOD BLOOMS. The others kept their Dec 8 names. The ferry is the Strait Runner.
 
 ## Open
 - Confirm each real shop used as a source is still open before its sign is built.
 - The in-level TextRender signs still show the old Dec 8 names for P06, P07, P08 and P10 until an environment pass updates them.
-- The Fairfield's spot 2 (a GRAVIK pint) and GARRET'S BOTTLES ("GRAVIK ON ICE") need new copy now that Gravik is a metals house, not a brewer (Dec 21).
