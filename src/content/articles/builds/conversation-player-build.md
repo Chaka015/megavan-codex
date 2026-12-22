@@ -2,16 +2,26 @@
 title: "Conversation player build"
 type: "build"
 canon: "Proposed"
-summary: "How the game will play the Codex conversations: the choice wheel, cinematic cameras, voice and subtitles, how it fits with Tony's MissionCharts, and the build tickets. Planned, not built."
+summary: "How the game will play the Codex conversations: the choice wheel, cinematic cameras, voice and subtitles, how it fits with Tony's MissionCharts, and the build tickets. The wheel and subtitles work in a test level; cameras and voice are next."
 aliases: ["Conversation player", "Dialogue wheel", "Conversation system in Unreal"]
 tags: ["production", "dialogue", "ui", "cameras", "unreal"]
-fields: {"area": "Conversations (whole game)", "level": "First test: LVL_MV_Prologue_Pier, the Otter", "status": "Planned", "lead": "Gameplay Lead (Claude builds); Tony directs the cameras", "updated": "2026-12-21"}
+fields: {"area": "Conversations (whole game)", "level": "LVL_DialogueTest; next the Otter in LVL_MV_Prologue_Pier", "status": "First version in a test level, not tried by hand", "lead": "Gameplay Lead (Claude builds); Tony directs the cameras", "updated": "2026-12-21"}
 related: ["Gameplay design: Roles", "ElevenLabs voice setup", "Wwise integration build"]
-unreal: {"level": "LVL_MV_Prologue_Pier", "assets": ["/Game/Megavan/Dialogue/game"], "notes": "The story asset is imported from SourceArt/Dialogue/game.ink. Reimport it; never import a second copy."}
+unreal: {"level": "LVL_DialogueTest", "assets": ["/Game/Megavan/Dialogue/game", "/Game/Megavan/Dialogue/BP_DialogueDirector", "/Game/Megavan/Dialogue/WBP_Dialogue", "/Game/Megavan/Dialogue/IMC_Dialogue", "/Game/Megavan/Dialogue/LVL_DialogueTest"], "notes": "The story asset is imported from SourceArt/Dialogue/game.ink. Reimport it; never import a second copy."}
 decisions: [{"date": "2026-12-21", "text": "Choices are a dialogue wheel in the Mass Effect style, up to six spokes.", "quote": "a dialogue wheel like Mass Effect, a wheel with up to 6 spokes"}, {"date": "2026-12-21", "text": "Any character can speak a choice, not only Gabe.", "quote": "Everybody can speak choices. It's not only Gabe."}, {"date": "2026-12-21", "text": "Conversations are cinematic: camera work is a significant part of the game, and Tony, a cinematic director by trade, leads it.", "quote": "moving the camera around and being very cinematic is going to be a significant part of this game"}, {"date": "2026-12-21", "text": "The player can't move in a full conversation. They can in walk-and-talks."}, {"date": "2026-12-21", "text": "No timed choices right now."}, {"date": "2026-12-21", "text": "The January 1 version has voices, good enough to shape the cinematics.", "quote": "we definitely need real good dialogue in there for us to be able to shape our cinematics"}, {"date": "2026-12-21", "text": "Voices come from ElevenLabs for now and real actors one day. ReadSpeaker is out. Free open models are being considered as another option.", "quote": "real actors one day. eleven labs for now. or other options."}, {"date": "2026-12-21", "text": "Subtitles are always on, with the speaker's name in bold."}, {"date": "2026-12-21", "text": "Claude builds it.", "quote": "yes, it'll be you"}, {"date": "2026-12-21", "text": "Build only on top of what Tony has in the project, mostly by reference, with no conflicts. His work isn't finished.", "quote": "make sure you're only building off what tony has in there and not introducing conflicts. and referencing mostly - he's not entirely done his work yet. so be safe."}, {"date": "2026-12-21", "text": "Tony agrees with the split: Tony's charts run the mission, the Codex scripts hold the words, Tony builds the camera shots in Sequencer, and lines without a shot get a simple automatic camera.", "quote": "tonys down with that - we spoke earlier."}]
 ---
 ## Now
-Planned. The Ink plugin (Inkpot) and the story are in the project; nothing plays on screen yet. The [plan is on Miro](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694070023371). Everything below that isn't in the decisions list is Claude's proposal.
+The wheel and subtitles work (Dec 21). Declan's pitch plays from the first line to the ending in `LVL_DialogueTest`, and every branch passed with simulated input and direct calls. Nobody has played it by hand yet. Nothing is committed to Diversion.
+
+**To try it:** open `/Game/Megavan/Dialogue/LVL_DialogueTest` and press Play. Hold E or L1, point with the mouse or right stick, release to pick. Space or the bottom face button skips a line.
+
+- `BP_DialogueDirector` runs a scene from its knot name and holds the one story for the session. `WBP_Dialogue` is only the display, because our tools can't edit widget graphs.
+- `IMC_Dialogue` (hold, look, skip) is added only while a scene runs. Move and look are blocked and come back after.
+- A line stays up for 1.5 s plus 0.06 s per character, between 2 and 8 s.
+- Without tags, choices fill right middle, right upper, right lower, then the left side in the same order. A choice keeps its place for the whole scene.
+- The look of the wheel is a grey-box proposal.
+
+The [plan is on Miro](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694070023371). Below, anything that isn't in the decisions list is Claude's proposal.
 
 ## How it fits with MissionCharts
 Tony's MissionCharts plugin already has Conversation Choice, Say and Play Level Sequence boxes. It leaves the drawing to the game. So there is one split and one screen:
@@ -56,6 +66,12 @@ Follows the design on Tony's card: replies on the right (warm, neutral, hard), q
 8. Test: every branch of Declan's pitch in Play.
 
 Version 1 is done when Declan's pitch plays start to finish in the Otter with the wheel, subtitles, voices and shots.
+
+## Known gaps
+- Stopping a scene halfway and starting it again keeps the flags, but the remaining choices can move to other spokes.
+- In scenes that don't lock movement, pointing with the mouse also turns the camera. This has to be fixed before walk-and-talks have choices.
+- Not seen on screen yet: six choices at once, and a choice with another character's name. The gamepad skip button is untested. Script tags don't pick a spoke yet.
+- Harmless log line: Inkpot says the story "is not running" once per Play session, when the director checks for one.
 
 ## Open
 - Whether to compare free open voice models with ElevenLabs. Its [free plan doesn't allow commercial use](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform.md), so free-plan lines are private placeholders only.
