@@ -10,13 +10,33 @@ related: ["The Flying Otter", "Dwarves", "Gravik", "Lumarite"]
 source: "Jordan, Dec 21 2026 (project chat); Brand Bible, section 4 and Dec 1 change"
 source_url: "https://docs.google.com/document/d/1QHlHCjRbOSCH54vRCj-wzq21ikvVQHDcZM2PEQgsA1A"
 relations: [{"to": "The Flying Otter", "kind": "ally", "note": "the house beer"}]
+gallery: [{"src": "/images/brunhold/logo-sheet.jpg", "caption": "The Brunhold Dwarf Stout logo: full colour, the simpler screen version, and one colour", "kind": "logo", "status": "Approved", "date": "2026-12-21", "source": "Design page https://claude.ai/artifact/BM9i6CAJNCW5BrFccwo4C5; masters and scripts in /mnt/project-files/brunhold/. Jordan approved it Dec 21, 7:52 PM PT."}, {"src": "/images/brunhold/label-bottle-screens.jpg", "caption": "The logo as a label, on a bottle, and on a 4:9 and a 4:3 screen at night in rain. The bottle and screens are mock-ups.", "kind": "sheet", "status": "Working", "date": "2026-12-21", "source": "Design page https://claude.ai/artifact/BM9i6CAJNCW5BrFccwo4C5; masters and scripts in /mnt/project-files/brunhold/. Jordan approved it Dec 21, 7:52 PM PT."}]
+decisions: [{"date": "2026-12-21", "text": "Brunhold's logo is the arched-top label in cobalt and amber, with DWARF STOUT on the banner.", "quote": "c / approved"}, {"date": "2026-12-21", "text": "No brown on Brunhold: it has to look good on giant screens.", "quote": "I don't want the brown. it's ugly. it won't look good on giant screens."}]
 ---
 Brunhold are brewers. They make beer, they have no family clan behind them, and they are independent dwarves (Jordan, Dec 21). Everything else about them is still to be decided.
 
 Their stout is [[The Flying Otter]]'s house beer and is on tap there (decided Dec 1, when it was still Gravik stout). It gets a mention in the prologue dialogue.
 
+## Look
+The logo is approved (Jordan, Dec 21; see the gallery): an arched-top label with the name in old-style blackletter, INDEPENDENT BREWERS on an arc above a small hop, and DWARF STOUT on a banner across the lower part.
+
+| Part | Colour |
+|---|---|
+| Field | Cobalt #1540D8 in print, #2456F0 on lit screens |
+| Banner, rings, hop | Amber #FFB31A |
+| Name and rim | Cream #FFF4DC |
+| Banner words and shading | Navy #0A1F78, #071B6B |
+
+- No brown anywhere (Jordan, Dec 21).
+- Screens use the simpler version: no INDEPENDENT BREWERS line, no thin inner ring, a bigger hop. Those details vanish at a distance.
+- The hop stays small and inside the label (Jordan, Dec 21).
+
+Vector logos (SVG masters): [colour](/images/brunhold/logo-colour.svg), [screen](/images/brunhold/logo-screen.svg) and [one colour](/images/brunhold/logo.svg). The lettering is set in two open-licence fonts for now (UnifrakturMaguntia and IM Fell English SC); redrawing the name as Brunhold's own lettering is still to do.
+
+The ads will use the sizes in [[GDD: Screen ad formats]].
+
 ## Renamed from Gravik stout
-Until Dec 21 the house beer was Gravik stout, made by the Gravik clan with a bronze chevron label. Jordan took beer away from [[Gravik]], who are now only metals, and gave the stout to a different set of dwarves. He picked the name Brunhold from a shortlist the same day; it was suggested for its root, "brown", which suits a dark beer. The old bronze chevron label was a Gravik clan mark, so Brunhold's label is open.
+Until Dec 21 the house beer was Gravik stout, made by the Gravik clan with a bronze chevron label. Jordan took beer away from [[Gravik]], who are now only metals, and gave the stout to a different set of dwarves. He picked the name Brunhold from a shortlist the same day; it was suggested for its root, "brown", which suits a dark beer. The old bronze chevron label was a Gravik clan mark, so Brunhold does not use it.
 
 The script now says Brunhold where it means the beer (Dec 21, at Jordan's ask): [[The Flying Otter: Declan's pitch]] ("Another Brunhold, Carrick."), and the drafts The glow and the late news and The Flying Otter, before Declan.
 
@@ -26,4 +46,3 @@ The GARRET'S BOTTLES kiosk on the [[Victoria harbourfront]] now reads BRUNHOLD O
 - Dwarf clans take in outsiders who swear the clan's oath (Jordan, Dec 21), so Brunhold's dwarves are ones who have sworn to no clan. Why they never swore is open.
 - Where they brew, who runs it, and how big they are.
 - Whether they make anything besides the stout.
-- The label and mark: round 2 in progress (Dec 21), in thread "Design Brunhold logo and screen ads".
