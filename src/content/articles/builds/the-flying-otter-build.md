@@ -50,4 +50,4 @@ Call the ends "stair end" (faces the Pac checkpoint, high Y) and "balcony end"; 
 - Commit the Dec 11-12 work to Diversion when Jordan asks.
 - Bartender's own look; Gabe's sit animation; re-stage the hidden cast; Gabe_Player and PlayerStart are about 6 m off the bar since the move.
 - Add a dated line to the Art Bible that the "one TV" rule changed (Dec 10).
-- Rename the house beer once the brewing clan is named (Gravik is metals now; see [[Gravik stout]]).
+- Rename the house beer in the level to Brunhold (named Dec 21; Gravik is metals now; see [[Brunhold]]).
