@@ -1,6 +1,6 @@
 ---
 // Comments for collaborators: one GitHub issue per article (label codex-comments), read and written with the
-// same token as editing. The repo is private, so only people with a token see or write comments.
+// same sign-in as editing (an edit code or a GitHub token). Comments posted with an edit code start with **Name:**.
 interface Props { slug: string; title: string }
 const { slug, title } = Astro.props;
 ---
@@ -11,7 +11,7 @@ const { slug, title } = Astro.props;
     <textarea rows="3" placeholder="Add a note for the team (questions, ideas, things to check)"></textarea>
     <button type="submit" class="primary">Post comment</button>
   </form>
-  <p class="dim small">Comments are kept as GitHub issues in the Codex repo. The token needs Issues read and write as well as Contents.</p>
+  <p class="dim small">Comments are kept as GitHub issues in the Codex repo. Sign in with your edit code to read and post.</p>
 </section>
 <script>
   import { api, withToken, toast } from '../lib/gh';
@@ -29,7 +29,7 @@ const { slug, title } = Astro.props;
   async function load() {
     await withToken('read comments', async (tok) => {
       const i = await find(tok);
-      const items = i ? (await api(`issues/${i.number}/comments?per_page=100`, tok)).map((c: any) => ({ user: c.user.login, when: c.created_at, body: c.body })) : [];
+      const items = i ? (await api(`issues/${i.number}/comments?per_page=100`, tok)).map((c: any) => { const m = String(c.body).match(/^\*\*([^*]+):\*\* ([\s\S]*)$/); return { user: m ? m[1] : c.user.login, when: c.created_at, body: m ? m[2] : c.body }; }) : [];
       show(items); form.hidden = false;
     });
   }
@@ -46,5 +46,5 @@ const { slug, title } = Astro.props;
       ta.value = ''; await load();
     } catch (err: any) { toast(`Couldn't post: ${err.message}`, 9000); } finally { btn.disabled = false; }
   });
-  if (localStorage.getItem('mv-gh-token') || localStorage.getItem('sveltia-cms.user')) load().catch(() => {});
+  if (localStorage.getItem('mv-edit-code') || localStorage.getItem('mv-gh-token') || localStorage.getItem('sveltia-cms.user')) load().catch(() => {});
 </script>
