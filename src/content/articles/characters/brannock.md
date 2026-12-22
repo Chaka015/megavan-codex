@@ -32,7 +32,7 @@ gallery: [{"src": "/images/brannock/outfit-megacorp.jpg", "caption": "Default ou
 ---
 Dwarf magic runs on oaths, and breaking one costs a dwarf their magic. That is Brannock, the oathbreaker. He fell out of the faith.
 
-His sabotage framed [[Open Source]] as domestic terrorists so the government looks like it's failing and handing magic to the megacorp looks sensible. Because the concession is renewed in Victoria, the sabotage is a lobbying campaign.
+His sabotage framed [[Open Source]] as domestic terrorists so the [[The Dominion|Dominion]] looks like it's failing and handing magic to the megacorp looks sensible. Because the concession is renewed in Victoria, the sabotage is a lobbying campaign.
 
 He has had a deal with [[The dragon syndicate]] since before the old betrayal. What the dragons got, and whether the betrayal was his idea or theirs, is open; his idea is the working answer.
 

@@ -5,8 +5,8 @@ canon: "Canon"
 summary: "The seat of the thin republic's legislature, in Victorian heritage stone; where the Pac concession must be renewed."
 aliases: ["The Legislature"]
 tags: ["victoria", "landmarks"]
-fields: {"kind": "Legislature", "district": "", "parent": "[[Victoria]]", "controlled_by": "[[The government]]"}
-related: ["The government", "Pacific Crown Residences, Block 7"]
+fields: {"kind": "Legislature", "district": "", "parent": "[[Victoria]]", "controlled_by": "[[The Dominion]]"}
+related: ["The Dominion", "Pacific Crown Residences, Block 7"]
 source: "World Bible, section 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 map: [{"id":"victoria","x":47.5,"y":63.5,"side":"left"}]

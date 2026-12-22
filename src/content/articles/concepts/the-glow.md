@@ -15,7 +15,7 @@ gallery: [{"src": "/images/the-glow/shallow-pocket.jpg", "caption": "Scavengers 
 The glow is why the story happens here. Small earthquakes follow a rhythm, the seafloor is cracking around the islands, and something glows down there, visible only from below. It causes hallucinations in human sailors and boats that go near it. Humans find it first because dwarves and orcs can't swim well and rarely go on the water.
 
 ## Where it is
-Mostly in the deepest water, which makes it hard to reach and easy for megacorps and the government to block off, with a few shallow pockets that anyone can reach. The ore surfaces in the open, so nobody owns it.
+Mostly in the deepest water, which makes it hard to reach and easy for megacorps and the [[The Dominion|Dominion]] to block off, with a few shallow pockets that anyone can reach. The ore surfaces in the open, so nobody owns it.
 
 ## Look
 Tentatively a pearl-white core with a jade halo, meant to read as alive and anti-tech next to the city's neon.

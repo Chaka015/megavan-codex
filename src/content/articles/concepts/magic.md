@@ -26,6 +26,6 @@ Refined magic starts with a small radius that grows as the user does. Users grow
 The old classic-RPG mapping (orcs tank, dwarves area control and damage, humans control and stealth, elves support and utility) is a rough fit, not a lock, since any species can learn magic from doses.
 
 ## Over the trilogy
-When the story starts magic already exists and the refining machines have to exist early too. The syndicate and government keep developing the process, so the game keeps introducing new magic. How strong someone can get isn't fully realised in this story nor the second; the third game is the full realisation, far too dangerous and on a truly atomic level, and it is how the whole story ends. Across this game black-market users get more common, and the player should feel the city getting worse from small local incidents to a sense that something is coming apart.
+When the story starts magic already exists and the refining machines have to exist early too. The syndicate and the [[The Dominion|Dominion]] keep developing the process, so the game keeps introducing new magic. How strong someone can get isn't fully realised in this story nor the second; the third game is the full realisation, far too dangerous and on a truly atomic level, and it is how the whole story ends. Across this game black-market users get more common, and the player should feel the city getting worse from small local incidents to a sense that something is coming apart.
 
 See also [[Lightning fusion]], [[Imbued eyes]] and [[Cyber]].
