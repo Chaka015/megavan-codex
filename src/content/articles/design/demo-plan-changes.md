@@ -11,3 +11,4 @@ source_url: "https://docs.google.com/document/d/1457GMggKjIcN1cbggadr-xnFrCO2OPf
 ---
 - Dec 17: drafted (Lead Writer). Beat map, script pass 1 in the Codex, demo scope and blockout order. Reviewed the same day by a separate Lead Writer pass (script) and the Gameplay Lead (scope and order); their fixes are in.  
 - Dec 17, later: Jordan's notes applied: the boat escape down a canal, the "scenes from" montage ending, the padded bar, the walk and talk, the guard types, no hulk-out, and guards on Tony's brain (with his Dec 17 MissionCharts note).
+- Dec 21: the beat map rebuilt in play order for Jordan's review (kind, control, choice, clock and what's built per beat), with a review page of pacing flags, choices, story gaps and build needs: [[Demo plan: Beat map review (Dec 21)]].
