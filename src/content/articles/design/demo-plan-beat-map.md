@@ -2,28 +2,47 @@
 title: "Demo plan: Beat map"
 type: "gdd"
 canon: "Draft"
-summary: "Ids match the concept colour script (Megavan Concept Pass 01: Prologue Lock) where a piece exists. Times are estimates for a first-time player."
-tags: ["design"]
+summary: "The whole prologue in play order, from the cold open to the montage: what kind of beat each one is (talk, cutscene, barks, action, traversal, story turn), where the player chooses, the script, the clock and what's built in grey. Updated Dec 21 for Jordan's review."
+tags: ["design", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 300, "updated": "2026-12-21"}
-related: ["Prologue demo plan"]
-source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
+related: ["Prologue demo plan", "Demo plan: Beat map review (Dec 21)", "Prologue: the pier", "Prologue: the docks", "Docks greybox build"]
+source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included); rebuilt Dec 21 by the Lead Writer for Jordan's review"
 source_url: "https://docs.google.com/document/d/1457GMggKjIcN1cbggadr-xnFrCO2OPf_2RLtoQH4qAw/edit"
 ---
-Ids match the concept colour script (Megavan Concept Pass 01: Prologue Lock) where a piece exists. Times are estimates for a first-time player.
+The whole prologue in play order. Every script is an unreviewed pass-1 draft that Jordan will rewrite: the links point at the scene, not at settled lines. Times are estimates for a first-time player, with the greybox timings where they exist. The clock is minutes from the start. Ids match the concept colour script (Megavan Concept Pass 01: Prologue Lock) where a piece exists.
 
-| \# | Beat | Level and spot | Mode | Story job | Gameplay or systems | Time | Concept | Script |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| 1 | The glow and the late news | Seafloor set, then the Otter bar TV | Cutscene | Show the glow before anyone names it; the news never says magic | None | 0:40 | First sighting of the glow | The glow and the late news |
-| 2 | The bar and Declan's pitch | Pier: the Otter bar | Playable: walk the bar, then a dialogue tree | Gabe at rock bottom, known and owing; he walks the bar before Declan arrives; the rushed job; the window lie | Dialogue choices (Ink) | 7:00 | pro.02 | The Flying Otter: before Declan; The Flying Otter: Declan's pitch (Dec 10, padded) |
-| 3 | Outside the Otter | Pier: the Otter's public pier | Cutscene | Meet Wren and Lu; Declan's look; Wren goes along. Then the walk and talk to the checkpoint (The walk to the checkpoint), about 1:15 more | None | 1:30 | pro.01 (locked) | Outside the Otter |
-| 4 | The seaplane checkpoint | Pier: Pac checkpoint | Cutscene | First taste of Pac power; tension, no incident | None | 1:00 | Checkpoint kit (locked) | The seaplane checkpoint |
-| 5 | Takeoff | Pier: terminal float and water lane | Cutscene | Declan watches the plane shrink | None | 0:40 | pro.03 | Takeoff and landing |
-| 6 | Flight and landing | Docks: landing float | Cutscene, level change | Mega Van and the spire; land dark | Level transition | 1:00 | pro.04, pro.05 (locked) | Takeoff and landing |
-| 7 | The walk in | Docks: service road | Playable walk-and-talk | Half strangers, old wounds; Gabe takes the lead | Walk, follow, talk triggers | 2:00 | none | The walk in |
-| 8 | The first gate | Docks: crates above the first gate | Interactive | The dosed orcs, unexplained; loud or quiet, chosen in play | Scope view, rifle pass; Wren's perch or Lu's gate panel | 1:30 | pro.06 | The first gate |
-| 9 | The docks run | Docks: container yard | Gameplay | Earn the way in | Loud: Wren's perch, gunfight. Quiet: Lu's hacks, cameras, lights. Both: guards, takedowns, pinned down and swap to Wren, bystanders | 6:00 to 10:00 | none | The docks run: barks |
-| 10 | The secondary gate | Docks: second gate, guard shack | Cutscene | Ray: the call, the offer, the punch, the kick | Alarm starts | 2:30 | pro.07 | The secondary gate |
-| 11 | The dash | Docks: north quay | Gameplay | Run under alarm, with Ray | Alarm, guards, Ray as follower | 1:30 | none | (barks) |
-| 12 | The container | Docks: the container | Cutscene | Injectors, the claw, Ray's line, the island; the dragons and the Pac are in it together | None | 1:30 | pro.08 (locked) | The container |
-| 13 | The getaway | Docks: the end of the north quay, then a canal into the city | Cutscene | Out on the boss's work launch, where nobody can follow; down a canal as the camera rises to the megabuildings | None (no boat-driving system) | 1:00 | pro.09 (a boat already; needs redoing for the quay and the canal) | The getaway |
-| 14 | Scenes from Megavan | Concept art | Cutscene | A fade from the skyline to a quick-cut montage: the crew, the city, the marks, a troll; then the end card | None | 0:45 | pro.00 key art (locked) | In The getaway |
+What to react to (pacing, gaps, where talk and action bunch up) is on [[Demo plan: Beat map review (Dec 21)]]. The same map is on the Miro board, section "Prologue demo: Jan 1 build". Every line, choice and flag in play order is on the Codex's /dialogue/ page.
+
+**Kinds:** Talk (a conversation the player takes part in), Cutscene, Walk-and-talk, Barks (short contextual lines), Action (guards, fighting, stealth), Traversal (moving through the space), Story turn (the story changes direction).
+
+## Victoria: the pier
+
+| \# | Beat | Kind | Player | Choice | Time | Clock | Script | Built in grey (Dec 21) |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| 1 | The glow and the late news | Cutscene | Watches | None | 0:40 | 0:00 | [[The glow and the late news]] | Not staged. Needs a seafloor shot and the TV news graphic. |
+| 2a | Before Declan | Talk, traversal | Walks the bar as Gabe (first control) | Which spots to visit (Carrick, the card table, the window, the jukebox). Flavour only. | 2:30 | 0:40 | [[The Flying Otter: before Declan]] | The bar is dressed (locked Dec 10). No interact spots, regulars or jukebox yet. |
+| 2b | Declan's pitch | Talk (dialogue tree), story turn | Seated, picks questions | Question order. "Take the job" opens after the job and "why tonight". Nothing is checked later. | 4:30 | 3:10 | [[The Flying Otter: Declan's pitch]] | Not built. Ink plugin installed Dec 21; scenes not wired in yet. |
+| 3a | Outside the Otter | Cutscene, story turn | Watches | None | 1:30 | 7:40 | [[Outside the Otter]] | pro.01 cameras exist. Not staged. |
+| 3b | The walk to the checkpoint | Walk-and-talk | Open: playable or camera-led | None | 1:15 | 9:10 | [[The walk to the checkpoint]] | The route is built (forecourt, market row, checkpoint approach). No triggers or camera path. |
+| 4 | The seaplane checkpoint | Cutscene | Watches | None | 1:00 | 10:25 | [[The seaplane checkpoint]] | The checkpoint kit is built. Not staged. Goblin guards confront in Tony's build. |
+| 5 | Takeoff | Cutscene | Watches | None | 0:40 | 11:25 | [[Takeoff and landing]] | No shots. |
+
+## Mega Van: the docks
+
+| \# | Beat | Kind | Player | Choice | Time | Clock | Script | Built in grey (Dec 21) |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| 6 | Flight and landing | Cutscene, level change | Watches | None | 1:00 | 12:05 | [[Takeoff and landing]] | The Shot05 landing set exists. No flight shot, no level transition. |
+| 7 | The walk in | Walk-and-talk, traversal | Walks as Gabe, crew follow | None | 2:05 | 13:05 | [[The walk in]] | Built and timed: 187 m, 2:05 to 2:13. Crew follow works. No line triggers. |
+| 8 | The first gate | Talk, story turn | Scope view, then commits | **Loud or quiet, in play:** Wren to her perch, or Lu to the gate panel. | 1:30 | 15:10 | [[The first gate]] | The perch and Lu's panel are built. No scope camera, no orc carry pair. |
+| 9 | The docks run | Action, barks | Full control, swap and command the crew | Lethal or not on each takedown (the crew comment). How to take each pocket. The swap to Wren at E2 is forced. | 6:00 to 10:00 | 16:40 | [[The docks run: barks]] | 3 pockets and 11 guard spots built; gate to CP3 is 1:53 walking. Guards notice, confront and shoot (Tony, commit 49). No Suspect/Alert tiers or search yet. |
+| 10 | The secondary gate | Cutscene, story turn | Watches | None | 2:30 | 24:40 | [[The secondary gate]] | The gate, shack and fence line are built. No falling gate, no Ray rig. |
+| 11 | The dash | Action, traversal | Runs the quay under alarm, Ray follows | None | 1:30 | 27:10 | No script (barks only) | 183 m of quay built; plays in 54 s against a 1:30 target. No searchlight, no alarm guards. |
+| 12 | The container | Cutscene, story turn | Watches | None | 1:30 | 28:40 | [[The container]] | The Shot08 set exists (open container, greybox cases, glow light). |
+| 13 | The getaway | Cutscene | Watches | None | 1:00 | 30:10 | [[The getaway]] | Ladder and a grey launch stand-in (12 s to reach it). No canal mouth. |
+| 14 | Scenes from Megavan | Montage, end card | Watches | None | 0:45 | 31:10 | Inside [[The getaway]] | No shot list yet. |
+
+Ends at about **32 minutes** (30 to 34 depending on the docks run). Pier: about 12 minutes. Docks: about 20.
+
+## Changes
+
+- Dec 21: rebuilt for Jordan's review. Beats 2 and 3 split in two (the padded bar and the walk to the checkpoint), and new columns for kind, control, choice, clock and what's built. The Dec 17 version had 14 rows. Its times and ids are unchanged except the walk in (2:05, from the greybox).

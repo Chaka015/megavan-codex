@@ -19,6 +19,7 @@ Working draft by the Lead Writer, Dec 17, 2026, for Jordan's notes. Nothing here
 - [[Demo plan: The demo in one paragraph]]
 - [[Demo plan: What this plan assumes]]
 - [[Demo plan: Beat map]]
+- [[Demo plan: Beat map review (Dec 21)]]
 - [[Demo plan: The script]]
 - [[Demo plan: What we build for the demo]]
 - [[Demo plan: Blockout order]]
