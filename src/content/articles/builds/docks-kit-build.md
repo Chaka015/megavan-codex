@@ -76,11 +76,17 @@ gallery:
     status: Approved
     date: 2026-12-22
     source: "/mnt/project-files/docks-kit/models/review/r3/"
+  - src: /images/docks-kit-build/model-door.jpg
+    caption: "Gate 2 door model: locked, kicked flat, and close up"
+    kind: model
+    status: Working
+    date: 2026-12-22
+    source: "/mnt/project-files/docks-kit/models/gate2-door-model.jpg"
 ---
 ## Now
-- **Modelled and textured in Blender:** low cover, guard shack, fence, quay edge and ladder.
-- **Gate 2:** the door picture is approved. The model (standing, and kicked flat) is being finished.
-- **Unreal:** the first 27 pieces are imported with their collision. Nothing is placed. An update brings the door and lighter textures (about 280 MB for the whole kit, down from about 1.2 GB).
+- **Modelled and textured in Blender:** low cover, guard shack, fence, quay edge, ladder and the Gate 2 door.
+- **Gate 2:** the door is modelled, standing and kicked flat, from the approved picture.
+- **Unreal:** the first 27 pieces are imported with their collision. Nothing is placed. An update zip with the door and lighter textures is ready to import (292 MB for the whole kit, down from about 1.2 GB).
 
 ## Pieces
 | Set | Pieces | Size |
@@ -96,6 +102,7 @@ The two tall cover spots use containers we already have.
 ## Files
 - `/mnt/project-files/docks-kit/round3/`: the approved mockup sheets.
 - `/mnt/project-files/docks-kit/models/DocksKit_for_Unreal.zip`: FBX files, textures, `import_docks_kit.py`, the collision boxes and a README with every offset. The script adds the collision itself and stops if any is missing, because Unreal 5.9 drops the hulls stored in an FBX. The script makes new assets in `/Game/Megavan/Props/DocksKit` and never touches a level.
+- `/mnt/project-files/docks-kit/models/DocksKit_update2_for_Unreal.zip`: copy over the first pack. Adds the door, refreshes every texture at its game size, and cleans tiny triangles out of five meshes.
 - `/mnt/project-files/docks-kit/models/scripts/`: the scripts that build and paint each piece.
 - `/mnt/project-files/docks-kit/door-r2/`: the approved door picture.
 
