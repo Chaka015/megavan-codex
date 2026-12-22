@@ -1,0 +1,39 @@
+---
+title: "Signs and names register"
+type: "guide"
+canon: "Canon"
+summary: "Locked names for Victoria's skyline buildings, the Harbour Line stations, big screens and vendor pockets (Dec 9), and the rules signs follow."
+aliases: ["Skyline names", "Vendor names", "Booth names"]
+tags: ["studio", "art", "signs", "victoria"]
+fields: {"topic": "Names and signs", "applies_to": "Victoria pier level", "updated": "2026-12-09"}
+related: ["Art direction rules", "Victoria harbourfront", "Harbour Line"]
+source: "Megavan skyline signs, screens and vendor names (locked), Dec 9 2026 (now in 99 Archive)"
+source_url: "https://docs.google.com/document/d/1bIUtQrS11ii9m-64DM35P6M3qm3Gn64igW6HUkYgIrs/edit"
+decisions: [{"date": "2026-12-09", "text": "Skyline screen copy, building and station names, and vendor pocket and booth names locked as recommended.", "quote": "good with all that"}]
+---
+## The rule
+These names were locked by Jordan on Dec 9. The full copy (every booth and market line) is in the archived Drive doc linked below; the naming rules are in [[Art direction rules]].
+
+## Skyline buildings
+| Building | Name | Note |
+|---|---|---|
+| Central tower | [[The Dunsmore Exchange]] | Old money; shows clock time only |
+| Sky-bridge cluster | [[The Fairfield]] / Glass Walk | Big screen |
+| Pac megablock | [[Pacific Crown Residences, Block 7]] | Big screen, including the RENEW concession spot |
+| The Wedge | [[The Standard Building]] | Human media family paper, [[The Victoria Standard]] |
+| Pod towers | [[Ogden Towers]] and [[HARBOUR 11]] | HARBOUR 11 is independent TV (CVHB), big screen; the port side is a Pac concession |
+| Gate | [[The Laurel Gate]] | An elven house trust, the elves' hand in the skyline; house name open |
+
+## Harbour Line
+PACIFIC CROWN TRANSIT, HARBOUR LINE stations: Rock Bay, Central, Block 7, Fairfield, Ogden, Laurel Gate. See [[Harbour Line]].
+
+## Screens
+Three big screens at most: Block 7 (Pac), Fairfield and HARBOUR 11. For legibility each shows a picture plus one short word. No currency symbols.
+
+## Vendor pockets
+Renamed on Dec 9: P06 FISGARD DUMPLING HOUSE, P07 NANA ROSE'S, P08 THE GALLEY, P10 BRENTWOOD BLOOMS. The others kept their Dec 8 names. The ferry is the Strait Runner.
+
+## Open
+- Confirm each real shop used as a source is still open before its sign is built.
+- The in-level TextRender signs still show the old Dec 8 names for P06, P07, P08 and P10 until an environment pass updates them.
+- The Fairfield's spot 2 (a GRAVIK pint) and GARRET'S BOTTLES ("GRAVIK ON ICE") need new copy now that Gravik is a metals house, not a brewer (Dec 21).

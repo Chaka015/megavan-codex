@@ -1,0 +1,28 @@
+---
+title: "Standard Building build"
+type: "build"
+canon: "Canon"
+summary: "The Wedge: a 238 m triangular stepped tower, the Victoria Standard's offices and press below and a residents' co-op of brick and iron glasshouses above. Modelled and in the level Dec 10."
+aliases: ["The Wedge build", "Wedge build"]
+tags: ["production", "victoria", "skyline"]
+fields: {"area": "[[The Standard Building]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead; Art Director reviews", "updated": "2026-12-10"}
+related: ["Victoria skyline build", "The Standard Building", "The Victoria Standard"]
+unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/Wedge"], "actors": ["HB_VSK_WG_*"], "location": {"x": -60933, "y": 43667, "z": 0}}
+decisions: [{"date": "2026-12-10", "text": "The Wedge gets one Gemini round-2 sheet and an AD lock, then Blender."}, {"date": "2026-12-09", "text": "The Wedge is a residents' co-op with a brick and glasshouse look (round-1 C body with B's iron glasshouses)."}]
+---
+## Now
+Modelled and in the level since Dec 10 (bucket 3), saved, not committed. The Codex gallery has the sheet and captures.
+
+## Target
+Sheet centrepieces/wedge-r2/wedge-design-sheet-r2.png (AD lock with notes and modelling spec). 69 floors on a 4.4 m column module; prow B with a 6 m chamfer and canted oriels; corner C a 4 m plain chamfer; 38 glasshouses of 28 x 10 m; timber balcony clusters; mast separate; no skytrain beam in the asset. Windows are a brick grid (piers 1.5 m, sill 1.0, lintel 0.3) over glass. 63k triangles.
+
+The owner was reconciled from two calls: the Victoria Standard's offices and press fill the podium and tier 1, and the upper tiers are a residents' co-op. Check this with Jordan.
+
+## Files
+skyline-plan/centrepieces/wedge-r2/ (brief, AD reviews, Blender bases, Gemini images, sheet) and skyline-plan/wedge-model/ (build_wedge.py, preview_wedge.py, AD reviews, in-level captures). Gemini chat d1021a9ea67cf3a9. Record Saved/HarbourBlockin/wedge_model_touched.json.
+
+## Gotchas
+Workbench rendering fails in Claude's container (no libEGL): use Cycles on the CPU. Gemini ignores "make the windows smaller"; the storey table governs.
+
+## Open
+Fire escapes allowed? Is the C chamfer OK? White tier-1 offices seen from the harbour? A stone apron or straight from the deck? Night pass list in ad-review-inlevel.md (brick night value, sash split, quoins, glasshouse bars and plants).

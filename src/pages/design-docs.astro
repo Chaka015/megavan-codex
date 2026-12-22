@@ -1,0 +1,18 @@
+---
+// The GDD and TDD stay in Google Docs (Jordan, Dec 21). This page is the Codex's door to them.
+import Base from '../layouts/Base.astro';
+import { DOC_GROUPS } from '../lib/docs.mjs';
+---
+<Base title="GDD and TDD">
+  <h1>GDD and TDD</h1>
+  <p class="lede">Game design and technical design stay in Google Docs (Jordan, Dec 21). Everything else, lore, brands, characters, places, scripts, art, production state and decisions, is mastered here in the Codex.</p>
+  {DOC_GROUPS.map((g) => (
+    <section>
+      <h2>{g.title}</h2>
+      {g.note && <p class="dim">{g.note}</p>}
+      <ul class="cards">
+        {g.docs.map((d) => <li><a href={d.url} target="_blank" rel="noopener">{d.title}</a> <span class={`canon ${d.role === 'master' ? 'c-canon' : 'c-draft'}`}>{d.role === 'master' ? 'Master' : 'Summary'}</span><p>{d.what}</p></li>)}
+      </ul>
+    </section>
+  ))}
+</Base>

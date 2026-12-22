@@ -96,6 +96,19 @@ export const PROMPTS = {
     ['Staging', ['Where are people standing? What does the camera see first?']],
     ['Production', ['Status (Idea, Written, Blockout, Playable, Final).', 'Voice, animation or shots still needed.']],
   ],
+  build: [
+    ['Now', ['Where it stands today, in two or three lines. Update this first; it is what people read.']],
+    ['Target', ['What it should look like when done: the locked concept or sheet (in Pictures), quality zone, poly budget.']],
+    ['Plan', ['The agreed steps, in order. Which lead plans, who reviews.']],
+    ['Files', ['Where the work lives: Unreal paths (also in the In Unreal box), Blender and FBX files, project files, Miro frames, Drive docs.']],
+    ['Gotchas', ['What bit us, and how to avoid it next time.']],
+    ['Open', ['Questions waiting on Jordan, and what is blocked.']],
+  ],
+  guide: [
+    ['The rule', ['The rule or recipe in one or two sentences.']],
+    ['Details', ['Steps in order, or the cases it covers.']],
+    ['Why', ['What went wrong without it, and who decided (with the date).']],
+  ],
 };
 
 // Markdown outline for a new article: each section heading, its questions as an HTML comment.

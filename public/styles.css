@@ -422,6 +422,14 @@ h2 .btn-new { margin-left: .8rem; vertical-align: middle; }
 .ink-err ul { margin: .3rem 0 0; padding-left: 1.2rem; }
 @media (max-width: 640px) { .ink-line { grid-template-columns: 1fr; gap: 0; } }
 
+/* Decisions (Dec 21) */
+.declist { list-style: none; padding: 0; margin: 0 0 1.5rem; }
+.declist li { padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.declist li p { margin: .2rem 0 0; }
+.ddate { display: inline-block; min-width: 6.5rem; margin-right: .75rem; color: var(--dim); font-variant-numeric: tabular-nums; }
+.dquote { margin: .3rem 0 0 1rem; padding-left: .6rem; border-left: 2px solid var(--amber-dim); color: var(--dim); font-style: italic; }
+.declist li[data-old] { opacity: .55; }
+
 /* Conversations (/dialogue/): branch maps, playtest, line tables, live editor, consequences */
 .crumbs { font-size: .85rem; color: var(--dim); margin: 0 0 .3rem; }
 .cv-meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }

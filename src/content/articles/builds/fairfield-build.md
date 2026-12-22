@@ -1,0 +1,25 @@
+---
+title: "Fairfield build"
+type: "build"
+canon: "Canon"
+summary: "The Fairfield sky-bridge cluster: four towers (168-242 m) joined by a curved bridge, low copper lantern crowns and a mirrored pair of big screens. Modelled and in the level Dec 10."
+aliases: ["Sky-bridge cluster build", "Glass Walk build"]
+tags: ["production", "victoria", "skyline"]
+fields: {"area": "[[The Fairfield]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead; Art Director reviews", "updated": "2026-12-10"}
+related: ["Victoria skyline build", "The Fairfield", "Harbour Line build"]
+unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/SkyBridge"], "actors": ["HB_VSK_SB_*"], "location": {"x": 41400, "y": -98000, "z": 0}}
+decisions: [{"date": "2026-12-10", "text": "Sky-bridge: round-1 option A with B's low copper lantern crowns and the screen pair below the bridge; one AD-locked sheet first to fix the screen centring."}, {"date": "2026-12-09", "text": "Screen pair approved: below the bridge on the tallest inner tower, with a matching screen on the other inner tower, same side, for symmetry.", "quote": "Love them both"}]
+---
+## Now
+Built, imported and saved on Dec 10 (bucket 2 of the overnight buildup), not committed. Waiting on the materials work.
+
+## Layout
+Unreal-local origin at world (414, -980, 0) m, mirrored Y. Towers along the line (yaw 204) at s 0, 72, 140 and 214 with heights 168, 242, 206 and 182 m and 30 m faces. Bridge soffit 162 - 0.00133(s-106)^2, a 9.6 m section, spans in the gaps only. Screens 22 x 50 m, z 104-154, centred on the fronts of T2 and T3 and mirrored about s 106. Podium 258 x 60 x 34 m. Station hall s 76-136, z 84-99.
+
+Skytrain contract: beam z 93-96 through portals; car and hanger 6.5 m at most; platform at 86 m. Viewport check camera (cm): (-5400, 7100, 3100), yaw -66, pitch 7.5, hFOV 22.
+
+## Files
+skyline-plan/skybridge-model/ (brief with AD changes, material intent, import log, build_skybridge.py, preview_skybridge.py, sheet-elevation.png, AD reviews, in-level captures); skyline-plan/centrepieces/skybridge-r2/ (screen-pair-b.png, ad-note-screens.md). Record Saved/HarbourBlockin/skybridge_model_touched.json.
+
+## Open
+Matched or independent screen content (Lead Writer); an optional peaked crown cap (+13.5 m).

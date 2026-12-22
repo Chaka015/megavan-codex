@@ -1,0 +1,44 @@
+---
+// Every dated decision in the Codex, newest first. Decisions live on the article they are about
+// (front matter `decisions:`); this page gathers them so "the newest dated decision wins" is easy to check.
+import Base from '../layouts/Base.astro';
+import { articles } from '../lib/data';
+import { TYPES, SECTIONS, sectionOf } from '../lib/types.mjs';
+const rows = (await articles()).flatMap((a) => a.data.decisions.map((d) => ({ a, d, sec: sectionOf(a.data.type) })))
+  .sort((x, y) => String(y.d.date || '').localeCompare(String(x.d.date || '')) || x.a.data.title.localeCompare(y.a.data.title));
+const months = [...new Set(rows.map((r) => String(r.d.date || 'Undated').slice(0, 7)))];
+const label = (m: string) => (m === 'Undated' ? m : new Date(m + '-01T12:00:00Z').toLocaleString('en', { month: 'long', year: 'numeric', timeZone: 'UTC' }));
+---
+<Base title="Decisions">
+  <h1>Decisions</h1>
+  <p class="lede">Every dated call, newest first. Each one lives on the page it is about. If two disagree, the newest one by Jordan wins, and the older one gets marked superseded.</p>
+  <p class="mapctl">
+    <label>Section <select id="dsec"><option value="">All</option>{Object.entries(SECTIONS).map(([k, s]) => <option value={k}>{s.label}</option>)}</select></label>
+    <label><input type="checkbox" id="dold" /> Show superseded</label>
+    <span class="dim">{rows.length} decisions</span>
+  </p>
+  {months.map((m) => (
+    <section class="dmonth">
+      <h2>{label(m)}</h2>
+      <ul class="declist">
+        {rows.filter((r) => String(r.d.date || 'Undated').slice(0, 7) === m).map(({ a, d, sec }) => (
+          <li data-sec={sec} data-old={d.superseded ? '' : undefined}>
+            <span class="ddate">{d.date || '?'}</span>
+            <a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a> <span class="dim small">{TYPES[a.data.type].label}{d.by && d.by !== 'Jordan' ? ` · ${d.by}` : ''}</span>
+            {d.superseded && <span class="canon c-proposed">Superseded</span>}
+            <p>{d.text}</p>
+            {d.quote && <blockquote class="dquote">“{d.quote}”</blockquote>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <script is:inline>
+    const sec = document.getElementById('dsec'), old = document.getElementById('dold');
+    const apply = () => {
+      document.querySelectorAll('.declist li').forEach((li) => { li.hidden = (sec.value && li.dataset.sec !== sec.value) || (!old.checked && li.hasAttribute('data-old')); });
+      document.querySelectorAll('.dmonth').forEach((s) => { s.hidden = ![...s.querySelectorAll('li')].some((li) => !li.hidden); });
+    };
+    sec.addEventListener('change', apply); old.addEventListener('change', apply); apply();
+  </script>
+</Base>
