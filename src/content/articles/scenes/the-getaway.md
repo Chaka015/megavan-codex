@@ -12,6 +12,12 @@ fields:
   status: Written
 decisions:
   - date: 2026-12-22
+    text: "The getaway boat is a Pacific Crown Security patrol boat, in Pac colours with grey, not black. The look is still being drawn."
+    quote: "This is Pac Crown Security, Pacific Crown Security boat. So it's like stealing a cop boat."
+  - date: 2026-12-22
+    text: "The canal reads as Gastown, an older part of Vancouver near the docks, which fits the shot. Make it a little wider. Keep the building at the end of the sight line."
+    quote: "I think it looks a lot like Gastown at first look, and kind of an older part of Vancouver, which is right about where the docks are anyways."
+  - date: 2026-12-22
     text: "Likes the canal mockup. It is only needed for quick shots, so no playable canal gets built. Exactly where it sits is still to be decided."
     quote: "I also very much like the canal. We're going to have to figure out exactly where that gets placed. Because we only need quick shots of these locations. We won't actually need playable space."
 gallery:
