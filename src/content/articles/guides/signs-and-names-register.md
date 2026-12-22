@@ -6,10 +6,10 @@ summary: "Locked names for Victoria's skyline buildings, the Harbour Line statio
 aliases: ["Skyline names", "Vendor names", "Booth names"]
 tags: ["studio", "art", "signs", "victoria"]
 fields: {"topic": "Names and signs", "applies_to": "Victoria pier level", "updated": "2026-12-21"}
-related: ["Art direction rules", "Victoria harbourfront", "Harbour Line"]
+related: ["GDD: Screen ad formats", "Art direction rules", "Victoria harbourfront", "Harbour Line"]
 source: "Megavan skyline signs, screens and vendor names (locked), Dec 9 2026 (now in 99 Archive)"
 source_url: "https://docs.google.com/document/d/1bIUtQrS11ii9m-64DM35P6M3qm3Gn64igW6HUkYgIrs/edit"
-decisions: [{"date": "2026-12-09", "text": "Skyline screen copy, building and station names, and vendor pocket and booth names locked as recommended.", "quote": "good with all that"}]
+decisions: [{"date": "2026-12-21", "text": "Six outdoor screen ad formats approved for street-level adverts (see GDD: Screen ad formats).", "quote": "ad formats approved. mark for add in codex/gdd."}, {"date": "2026-12-09", "text": "Skyline screen copy, building and station names, and vendor pocket and booth names locked as recommended.", "quote": "good with all that"}]
 ---
 ## The rule
 These names were locked by Jordan on Dec 9. The full copy (every booth and market line) is in the archived Drive doc linked below; the naming rules are in [[Art direction rules]].
@@ -29,6 +29,8 @@ PACIFIC CROWN TRANSIT, HARBOUR LINE stations: Rock Bay, Central, Block 7, Fairfi
 
 ## Screens
 Three big screens at most: Block 7 (Pac), Fairfield and HARBOUR 11. For legibility each shows a picture plus one short word. No currency symbols.
+
+Street-level ad screens use the six outdoor formats approved on Dec 21 (CRT video wall, column, single tube, LED message strip, video board and booth hologram); see [[GDD: Screen ad formats]].
 
 Two lines changed on Dec 21, so the archived doc is out of date for them: [[The Fairfield]]'s second spot is GRAVIK for [[Gravik Metals Consolidated]] (molten metal down the stepped mill, not a stout pint), and the GARRET'S BOTTLES kiosk line is BRUNHOLD ON ICE ([[Brunhold]]).
 

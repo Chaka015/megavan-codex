@@ -18,7 +18,7 @@ Megavan is cyber fantasy grounded like Blade Runner, set in 1989. It looks lived
 - **Era (the 40/30/30 rule, working name):** a broadly late-1980s world, with 1989-91 referenced heavily, mixed with cyberpunk inspiration and older fantasy styles. The split is not final; Jordan wants more art exploration.
 - **Grounded, not Cyberpunk the game.** Practical light sources: neon tube, fluorescent strip, backlit shelves, lit steam, sodium lamps. Worn, bolted-on tech, cables, wet surfaces. No holograms everywhere, no glowing magic wares, no saturated candy colour.
 - **Holograms:** small (about 1 m square at most), crude, limited in number, with a visible emitter or fitting.
-- **Big screens:** massive building-scale ad screens in the Blade Runner manner are welcome. In Victoria there are three at most (see [[Signs and names register]]). For gameplay legibility a screen shows a picture plus one short word.
+- **Big screens:** massive building-scale ad screens in the Blade Runner manner are welcome. In Victoria there are three at most (see [[Signs and names register]]). For gameplay legibility a screen shows a picture plus one short word. Street-level ads use the six outdoor formats in [[GDD: Screen ad formats]].
 - **Variety:** varied building sizes and window-light patterns; nearly every tall building has roof clutter (dish, antenna, plant).
 - **Lights:** there is no light budget and no rule against adding lights. Watch performance only.
 - **Glow hierarchy on the pier (AD, Dec 8):** the Flying Otter is the brightest warm mass, then the city row, then the lots and pools. Check brightness with aerial and eye-level captures, with rain on, before dressing.
