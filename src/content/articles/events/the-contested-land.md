@@ -12,11 +12,12 @@ decisions: [{"date": "2026-12-21", "text": "For thousands of years no one could 
 ---
 This land is older than the people who fight over it. For thousands of years it was contested, and no one could conquer it and hold it. The [[Trolls|mountain trolls]], the [[Deep sea spiders|deep sea spiders]] and the [[Swamp krakens|swamp krakens]] were among the reasons (Jordan, Dec 21).
 
+The orc empire held only the river valley, never the mountains, the swamps or the deep water (see [[The fall of orc rule]]).
+
 That is why [[The Dominion]] was long referred to as the Dominion of the Fallen.
 
 ## Wording
 Say that no one could *conquer and hold* the land. Don't write that it was empty, unclaimed or nobody's.
 
 ## Open
-- **How does orc rule fit?** Orcs ruled broadly through might before humans outmaneuvered them. The question and a suggested answer are on [[The fall of orc rule]].
 - **When did it end, if it did?** Suggested (Proposed): it never fully did. The Dominion claims the whole map, but its control stops where the mountains, the swamps and the deep water start.

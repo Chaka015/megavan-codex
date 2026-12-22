@@ -10,7 +10,7 @@ source: "World Bible, sections 3 and 4"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 ---
 ## Overview
-Orcs come from the Fraser River valley and delta, a fertile floodplain that suits an empire built on might. Orcs ruled broadly through might until [[Humans]] outmaneuvered them (see [[The fall of orc rule]]). Today's orc slums in East Van, Surrey and Delta sit on that old heartland, so they never left and now rent on their own land. The braided, serpentine river is the natural source of the dragon origin myth.
+Orcs come from the Fraser River valley and delta, a fertile floodplain that suits an empire built on might. Orcs ruled the valley through might until [[Humans]] outmaneuvered them (see [[The fall of orc rule]]). Their empire never held the mountains, the swamps or the deep water (Jordan, Dec 21). Today's orc slums in East Van, Surrey and Delta sit on that old heartland, so they never left and now rent on their own land. The braided, serpentine river is the natural source of the dragon origin myth.
 
 ## In 1989
 Orcs are broadly in slums, rentals and duplexes, drive buses and cook, and work front of house less because of racism. They can rise elsewhere but rarely do, and not on fairness. The [[The dragon syndicate|syndicate]] is where orcs hold real power.
