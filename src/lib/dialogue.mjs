@@ -348,6 +348,18 @@ export function parseBarks(body) {
   return out;
 }
 
+// Fingerprint of a scene's words (Ink, scripts and barks, not the notes around them). Stored when a
+// person passes a scene, so any later change to the words shows up. Line endings and trailing spaces don't count.
+export function scriptHash(body) {
+  const text = JSON.stringify([
+    blocksIn(String(body || '').replace(/\r\n/g, '\n')).map((b) => [b.lang, b.src.replace(/[ \t]+$/gm, '').trim()]),
+    parseBarks(String(body || '').replace(/\r\n/g, '\n')).map((b) => [b.group, b.trigger, b.variants]),
+  ]);
+  let h = 0xcbf29ce484222325n;
+  for (const c of new TextEncoder().encode(text)) h = BigInt.asUintN(64, (h ^ BigInt(c)) * 0x100000001b3n);
+  return `w${h.toString(16).padStart(16, '0')}`; // the letter keeps YAML from reading it as a number
+}
+
 // Ink names must be unique across the whole game story: scene entry knot from its slug.
 export const entryKnot = (slug, n = 0, count = 1) => `scene_${slug.replace(/[^A-Za-z0-9]+/g, '_')}${count > 1 ? `_${n + 1}` : ''}`;
 

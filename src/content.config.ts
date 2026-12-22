@@ -1,7 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { TYPE_KEYS, CANON, RELATION_KINDS, GALLERY_KINDS, GALLERY_STATUS } from './lib/types.mjs';
+import { TYPE_KEYS, CANON, RELATION_KINDS, GALLERY_KINDS, GALLERY_STATUS, REVIEW } from './lib/types.mjs';
 
 // The /admin editor can write "" or null for fields left empty; treat those as not set.
 const blank = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v instanceof Date ? v.toISOString().slice(0, 10) : v), t);
@@ -65,6 +65,14 @@ const articles = defineCollection({
       source: blank(z.string().optional()),
       superseded: blank(z.boolean().default(false)),
     })).default([])),
+    // Script review, for scenes. Set from the scene's /dialogue/ page by the person who read it. No review means Draft.
+    // hash is the script as it was when they passed it, so later changes show as "changed since review".
+    review: blank(z.object({
+      state: blank(z.enum(REVIEW as [string, ...string[]]).default('Draft')),
+      by: blank(z.string().optional()),
+      on: blank(z.string().optional()),
+      hash: blank(z.string().optional()),
+    }).optional()),
     // Where this lives in Unreal: level, asset folders or paths, actor labels (wildcards ok), a location in cm.
     unreal: blank(z.object({
       level: blank(z.string().optional()),

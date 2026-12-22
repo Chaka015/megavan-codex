@@ -32,6 +32,7 @@ Keep pages small: one page per area, build or rule, so either reader can open on
 
 - When a newer dated decision from Jordan disagrees with a page, the newest decision wins: fix the page and mark the older decision `superseded: true` (don't delete it).
 - Every article has `canon`: Canon (Jordan said so), Draft (being worked out) or Proposed (Claude's or a lead's idea, waiting on Jordan). Never write a proposal as Canon.
+- Every script and bark is an unreviewed draft until a person marks the scene Reviewed on its /dialogue/ page. Never set `review` in a scene yourself, polish the wording of a draft unasked, or record voice or build cutscenes from one.
 - Changes go through a pull request; Jordan merges.
 - Never delete, empty or archive a Google Doc unless Jordan says so.
 - Pictures: follow `docs/adding-pictures.md`.

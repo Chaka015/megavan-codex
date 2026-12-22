@@ -10,7 +10,7 @@ export async function GET() {
   for (const s of d.scenes) {
     const st = stats(s);
     convo.set(s.slug, {
-      dialogue_url: `/dialogue/${s.slug}/`, lines: st.lines, choices: st.choices,
+      dialogue_url: `/dialogue/${s.slug}/`, lines: st.lines, choices: st.choices, review: s.review.label,
       flags_set: [...new Set(d.flags.flatMap((f: any) => f.sets.filter((x: any) => x.scene === s.slug).map(() => f.name)))],
       flags_checked: [...new Set(d.flags.flatMap((f: any) => f.reads.filter((x: any) => x.scene === s.slug).map(() => f.name)))],
     });

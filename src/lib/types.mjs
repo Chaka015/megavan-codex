@@ -36,6 +36,8 @@ export const sectionOf = (type) => Object.keys(SECTIONS).find((k) => SECTIONS[k]
 export const FOLDERS = { character: 'characters', house: 'houses', faction: 'factions', institution: 'institutions', people: 'peoples', place: 'places', vehicle: 'vehicles', item: 'items', brand: 'brands', concept: 'concepts', event: 'events', term: 'glossary', language: 'languages', mission: 'missions', scene: 'scenes', build: 'builds', guide: 'guides', gdd: 'design', tdd: 'technical' };
 // Production status for missions and scenes (free text is allowed; these sort first on the dashboard).
 export const PROD_STATUS = ['Idea', 'Written', 'Blockout', 'Playable', 'Final'];
+// Script review for scenes: has a person read and passed the words? Separate from production status and canon.
+export const REVIEW = ['Draft', 'In rewrite', 'Reviewed'];
 // Build status for production pages (free text allowed; these sort first).
 export const BUILD_STATUS = ['Planned', 'Concept', 'Blockout', 'Grey model', 'In engine', 'AAA pass', 'Done', 'Paused'];
 export const TYPE_KEYS = Object.keys(TYPES);

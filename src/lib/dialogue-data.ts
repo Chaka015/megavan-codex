@@ -3,7 +3,7 @@
 import { articles, index, type Article } from './data';
 import { resolve, linksIn } from './wiki.mjs';
 import { compileInk } from './ink.mjs';
-import { parseInk, parseScript, parseBarks, blocksIn, lineTable, gameStory, entryKnot } from './dialogue.mjs';
+import { parseInk, parseScript, parseBarks, blocksIn, lineTable, gameStory, entryKnot, scriptHash } from './dialogue.mjs';
 
 export type Flag = {
   name: string; value: string; note: string; scene: string; line: number;
@@ -19,6 +19,15 @@ function whereOf(g: any, id: string) {
   const n = g.nodes.find((x: any) => x.id === id); if (!n) return '';
   const k = n.knot ? (n.stitch ? `${n.knot}.${n.stitch}` : n.knot) : 'start';
   return n.kind === 'choice' ? `${k}, choice "${n.title}"` : k;
+}
+
+// Where a scene's words stand: Draft until a person passes them, and "changed" if they were edited after that.
+function reviewOf(a: Article) {
+  const r = a.data.review; const hash = scriptHash(a.body);
+  const state = r?.state || 'Draft';
+  const changed = state === 'Reviewed' && r?.hash !== hash;
+  const label = state === 'Reviewed' ? (changed ? 'Changed since review' : 'Reviewed') : state === 'In rewrite' ? 'In rewrite' : 'Draft, needs a pass';
+  return { state, by: r?.by || '', on: r?.on || '', hash, changed, done: state === 'Reviewed' && !changed, label, cls: changed ? 'changed' : state.toLowerCase().replace(/\s+/g, '-') };
 }
 
 let cache: any = null;
@@ -43,6 +52,7 @@ export async function dialogue() {
       missionTitle: missions.find((m) => m.id === mission)?.data.title || '',
       kind: kindOf(a, blocks.map((b) => b.lang), barks.length), status: String(a.data.fields.status || ''),
       cast: String(a.data.fields.cast || ''), file: `src/content/articles/${a.filePath?.split('/articles/')[1] || `scenes/${a.id}.md`}`,
+      review: reviewOf(a),
       order: sceneOrder.get(a.id) ?? 99999, inks, scripts, barks,
       compile: [] as { errors: any[] }[],
     };
