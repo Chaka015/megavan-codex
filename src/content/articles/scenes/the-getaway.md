@@ -22,13 +22,13 @@ decisions:
     quote: "I also very much like the canal. We're going to have to figure out exactly where that gets placed. Because we only need quick shots of these locations. We won't actually need playable space."
 gallery:
   - src: /images/the-getaway/canal-from-the-boat.jpg
-    caption: "The canal from the boat as it comes in. Jordan likes this look; the bow in the foreground is a rejected speedboat and will change."
+    caption: "The canal from the boat as it comes in. Jordan likes this look. This version is widened to 18 m at Jordan's request, with the bow of the SEA SEC boat in front."
     kind: concept
     status: Approved
     date: 2026-12-22
     source: "project-files/escape-boat-canal/canal/canal-from-the-boat.png"
   - src: /images/the-getaway/canal-cross-section.jpg
-    caption: "Canal cross-section with working sizes: 15 m between walls, about 4.5 m clear under the bridge. The boat shown will change."
+    caption: "Canal cross-section with working sizes: 18 m between walls, about 4.5 m clear under the bridge, with the SEA SEC boat (3.6 m wide)."
     kind: concept
     status: Working
     date: 2026-12-22
