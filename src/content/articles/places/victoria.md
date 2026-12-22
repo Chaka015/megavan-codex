@@ -24,7 +24,7 @@ Victoria is the B city, the second place the story goes: the provincial capital,
 | [[Ogden Towers]] | Home of [[HARBOUR 11]], an independent TV channel; the port side is a Pac concession |
 | [[The Laurel Gate]] | An elven house trust's tower: the elves' only hand in the skyline |
 
-The Standard faces HARBOUR 11 across James Bay: the narrative fight over the truth made visible. The city's local paper is [[The Mile Zero Gazette]]: human-run, small, and known for truthful, hard-hitting reporting (Dec 13). The skytrain is Pac transit, the [[Harbour Line]].
+The Standard faces HARBOUR 11 across James Bay: the narrative fight over the truth made visible. The city's local paper is [[The Mile Zero Gazette]]: human-run, small, and known for truthful, hard-hitting reporting (Dec 13). The skytrain is the [[Harbour Line]], which the Pac controls by proxy rather than openly.
 
 ## The harbour
 The prologue opens at [[The Flying Otter]], on the [[Victoria harbourfront]]. On the prologue night the city's media cover the seafloor find but never call it magic.

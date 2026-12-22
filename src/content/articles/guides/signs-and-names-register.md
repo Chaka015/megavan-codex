@@ -25,7 +25,7 @@ These names were locked by Jordan on Dec 9. The full copy (every booth and marke
 | Gate | [[The Laurel Gate]] | An elven house trust, the elves' hand in the skyline; house name open |
 
 ## Harbour Line
-PACIFIC CROWN TRANSIT, HARBOUR LINE stations: Rock Bay, Central, Block 7, Fairfield, Ogden. See [[Harbour Line]].
+HARBOUR LINE stations (the operator name Pacific Crown Transit was dropped Dec 21; the new one is open): Rock Bay, Central, Block 7, Fairfield, Ogden. See [[Harbour Line]].
 
 ## Screens
 Three big screens at most: Block 7 (Pac), Fairfield and HARBOUR 11. For legibility each shows a picture plus one short word. No currency symbols.
