@@ -25,9 +25,11 @@ VAR asked_tonight = false
 VAR asked_why_me = false
 VAR asked_who = false
 VAR asked_crew = false
+VAR took_declans_job = false
 -> otter
 
 == otter ==
+{took_declans_job: -> otter_again}
 The TV over the bar runs the late news. Something is glowing on the seafloor, far out in the strait. # shot: OTR_010
 Gabe sits alone at the bar with the last inch of a Brunhold stout.
 Declan comes in out of the rain and takes the stool beside him.
@@ -84,6 +86,7 @@ DECLAN: Listen up. It has to be tonight. # vo: DEC_OTR_006
 - -> questions
 
 == yes ==
+~ took_declans_job = true
 GABE: How much? # vo: GAB_OTR_050
 DECLAN: Enough to sort out whatever this is. # vo: DEC_OTR_050
 Declan nods at the empty glass. Gabe looks at it for a long moment.
@@ -98,6 +101,11 @@ Carrick whistles low and reaches under the bar for a long strip of paper.
 CARRICK: Bring him back in one piece, Declan. # vo: CAR_OTR_051
 DECLAN: I always do. # vo: DEC_OTR_055
 -> END
+
+== otter_again ==
+DECLAN: You're still here? Your crew's outside, kid. # vo: DEC_OTR_070
+GABE: I'm going. # vo: GAB_OTR_070
+-> END
 ```
 
 ## Writer notes
@@ -111,6 +119,7 @@ Sources, newest first: Jordan's Dec 5 writers session (Otter beats), Prologue St
 - **Nothing invented about the pay.** No figure, and nothing about half up front. "Enough to sort out whatever this is" points at his state instead.
 - **Added Dec 17 to pad out the bar (Jordan's ask), need your yes:** the "Who's on it?" question (Lu "asked if you were dead yet", which sets up their first exchange outside; Declan still says only "my shooter", per Dec 5), and Carrick's three lines at the end. The new playable stretch before Declan walks in is [[The Flying Otter: before Declan]].
 - **New lines that need your yes:** "Went out, or got put out?", the whole "Why me?" exchange, and "Put his tab on mine, Carrick". The last one is Declan's warm habit of buying the round, turned around because he has just cut Gabe off.
+- **Added Dec 21 (Jordan asked for the gap to be fixed), need your yes:** two placeholder lines for talking to Declan again after taking the job ("You're still here?" and "I'm going."). Before this, a second visit ran out of choices. The new flag `took_declans_job` can also be checked by later scenes.
 - **Interactive or cutscene?** Not decided. As a cutscene, play the questions in this order: job, tonight, who's paying. "Why me?" is optional. As a tree, "Take the job" unlocks once the job and the reason for tonight have been asked.
 
 ## Open questions

@@ -68,7 +68,6 @@ Follows the design on Tony's card: replies on the right (warm, neutral, hard), q
 Version 1 is done when Declan's pitch plays start to finish in the Otter with the wheel, subtitles, voices and shots.
 
 ## Known gaps
-- Starting Declan's pitch a second time in one session plays the opening, then ends with no wheel, because every choice is used up. The script needs a short repeat-visit ending if players can ever come back to it.
 - Stopping a scene halfway and starting it again keeps the flags, but the remaining choices can move to other spokes.
 - In scenes that don't lock movement, pointing with the mouse also turns the camera. This has to be fixed before walk-and-talks have choices.
 - Not seen on screen yet: six choices at once, and a choice with another character's name. The gamepad skip button is untested. Script tags don't pick a spoke yet.
