@@ -20,7 +20,7 @@ Until Dec 21 the house beer was Gravik stout, made by the Gravik clan with a bro
 
 The script now says Brunhold where it means the beer (Dec 21, at Jordan's ask): [[The Flying Otter: Declan's pitch]] ("Another Brunhold, Carrick."), and the drafts The glow and the late news and The Flying Otter, before Declan.
 
-Two locked Dec 9 sign lines still say GRAVIK for the beer: the Fairfield big screen's pint spot and the GARRET'S BOTTLES kiosk line GRAVIK ON ICE. New copy is proposed in the Brand Bible's Dec 21 change line and is not locked.
+The GARRET'S BOTTLES kiosk on the [[Victoria harbourfront]] now reads BRUNHOLD ON ICE (locked Dec 21; it was GRAVIK ON ICE). [[The Fairfield]]'s screen no longer shows a beer: that spot is now an ad for [[Gravik Metals Consolidated]].
 
 ## Open
 - Where they brew, who runs it, and how big they are.
