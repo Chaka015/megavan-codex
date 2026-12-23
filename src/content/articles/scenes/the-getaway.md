@@ -100,6 +100,6 @@ SCENES FROM MEGAVAN
 
 ## Production
 
-Status: Written (pass 3). Planned as a cutscene, so no boat-driving system is needed. Needs: the SEA SEC boat (built, see [[SEA SEC boat build]]), a sun visor and key ring for its wheelhouse (not modelled yet), a quay ladder, police and Pac vehicles at the quay edge, one canal mouth with a bridge, and the rise to the skyline. The "scenes from" montage is its own sequence, built from concept art and existing shots (Cinematics Lead). The canal set only needs to exist for this one camera move in the demo.
+Status: Written (pass 3). Planned as a cutscene, so no boat-driving system is needed. Needs: the SEA SEC boat (built, see [[SEA SEC boat build]]), a sun visor and key ring for its wheelhouse (modelled, on the same page), a quay ladder, police and Pac vehicles at the quay edge, one canal mouth with a bridge, and the rise to the skyline. The "scenes from" montage is its own sequence, built from concept art and existing shots (Cinematics Lead). The canal set only needs to exist for this one camera move in the demo.
 
 **Canal, parked Dec 22.** Jordan likes the look (pictures above) and wants it for quick shots only, so there is no playable canal kit. Open question: where it sits. Proposed (Claude): build only what this camera sees, as a small shot-only set in its own level, and cut to it from the docks. The canal mouth stays on the south shore across the inlet, west of the yard, as in the approved docks route, so the boat still leaves the docks in the right direction.
