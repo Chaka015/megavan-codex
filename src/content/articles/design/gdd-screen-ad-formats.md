@@ -46,9 +46,9 @@ One campaign is two pictures (4:3 and 4:9), one line of copy and the logo.
 | [[Second Shift]] column | The kerb of the pier market | Hot noodles, beside the food stalls |
 | [[Brunhold]] message strip and small TV | A market wagon two along from REPAIRS | Sells what the wagon pours |
 
-The screens and housings are in Unreal under `/Game/Megavan/Props/AdScreens`. The five are being placed in `LVL_MV_Prologue_Pier` as actors named `HB_Ad_*`; `place_ad_screens.py` in the source folder `SourceArt/AdScreens/Dec22_r2` can check them or take them out. Import only with a blank level open: building the materials with the pier open crashed Unreal once.
+The screens and housings are in Unreal under `/Game/Megavan/Props/AdScreens`. The five were placed and saved in `LVL_MV_Prologue_Pier` on Dec 23 as actors named `HB_Ad_*`, and their border bulbs chase in Play (not committed to Diversion yet); `place_ad_screens.py` in the source folder `SourceArt/AdScreens/Dec22_r2` can check them or take them out. Import only with a blank level open: building the materials with the pier open crashed Unreal once.
 
 ## Open
-- The finer wall board is ready in the source files but not yet in Unreal, which still has 96 x 72 lamps. It goes in with the next advert package.
+- The finer wall board is in Unreal but not placed. In a test at 10 m it shows a grid of darker squares (moiré); fix that before placing one, without smoothing the dots up close.
 - Animating the billboards: what moves, and how many frames. Jordan wants this later.
 - The Gravik Metals ad for the Fairfield screen still needs artwork; it uses the 4:9 shape.
