@@ -2,8 +2,8 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck and the dwarf truck: approved designs and finished models, all in Unreal. None is placed in a level yet."
-aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "Human truck", "Dwarf truck"]
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models, all in Unreal. None is placed in a level yet. The crew's seaplane, Slack Tide, is a mockup."
+aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
 fields: {"area": "The docks and the pier", "level": "None yet", "status": "In Unreal, not placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
 related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star"]
@@ -34,6 +34,30 @@ decisions:
     text: "Approved building the human truck and the dwarf truck in Blender. The human truck's paint is made consistent: one scheme across the whole truck. The MEGA VAN badge on the Warden car is right."
     quote: "1 yes and yes - tho we want to fix the paint on the human truck - make it consistent- but yet build them"
 gallery:
+  - src: /images/prologue-vehicles/slack-tide-flight.jpg
+    caption: "Slack Tide mockup: the flight to Mega Van, from between the back seats. The people and the spire are stand-ins."
+    kind: "concept"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/slack-tide/"
+  - src: /images/prologue-vehicles/slack-tide-front.jpg
+    caption: "Slack Tide mockup from the front."
+    kind: "concept"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/slack-tide/"
+  - src: /images/prologue-vehicles/slack-tide-sheet.jpg
+    caption: "Slack Tide mockup sheet 1, waiting for Jordan's approval."
+    kind: "sheet"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/slack-tide/slack-tide-sheet-1.jpg"
+  - src: /images/prologue-vehicles/pacific-crown-seaplane.jpg
+    caption: "The Pacific Crown seaplane model in Unreal, nose and cabin."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-seaplane-update1/"
   - src: /images/prologue-vehicles/trucks.jpg
     caption: "The human truck and the dwarf truck models."
     kind: "model"
@@ -83,7 +107,7 @@ gallery:
     date: 2026-12-22
     source: "project-files/vehicles/models/"
 ---
-Six road vehicles for the prologue. Most build on one that was already in the levels. Nothing is placed yet.
+Six road vehicles and a parked seaplane for the prologue. Most build on one that was already in the levels. Nothing is placed yet.
 
 ## The models
 
@@ -95,6 +119,7 @@ Six road vehicles for the prologue. Most build on one that was already in the le
 | Warden car | about 168,000 | four doors, wheels, steering wheel | the pier sedan standing in for a cruiser |
 | Human truck | about 222,000 | two doors, ten wheels, steering wheel | the old semi in the docks |
 | Dwarf truck | about 292,000 | two doors, ten wheels, steering wheel | new |
+| Pacific Crown seaplane | about 64,000 | both propellers | the two old seaplanes at the pier |
 
 - The human truck is a mass-produced cab-over fleet truck: teal over cream with cream stripes on the cab, both doors and the roof fairing, worn but all one scheme. The cab has two seats, a bunk and a curtain.
 - The dwarf truck is a long-nosed hauler in rust brown and bottle green, with bronze and copper pipework. Every pipe has a job (exhaust, air intake, cooling, air brakes), and there are no dials or meters. Its roof lamps are green.
@@ -103,18 +128,22 @@ Six road vehicles for the prologue. Most build on one that was already in the le
 - The Warden car has a full cabin with a cage behind the front seats, also added beyond the mockup. Its bonnet and boot do not open. The red and amber halves of the roof bar are separate lamp materials, so each can flash on its own.
 - The rover's doors do not open.
 - The generic van comes in tan, blue, cream and rust. The colours share every other texture.
-- Texture sheets for each: outside 4096, inside 2048, loose parts 2048.
+- The seaplane is a repaired and repainted version of the old pier seaplane, 12.9 m long with a 15.2 m wingspan. It is a parked prop: the cabin door is fixed open and the cabin is only what shows through the windows.
+- Texture sheets for each road vehicle: outside 4096, inside 2048, loose parts 2048.
 - Lamps are off by default. Each lamp material has a Glow setting; keep it near 1 at night exposure.
 
 ## Files
 - Models, textures and import script: `/mnt/project-files/vehicles/models/`
 - Build scripts: `/mnt/project-files/vehicles/tools/gm/`
-- Pictures from Unreal: `/mnt/project-files/vehicles/unreal-captures/dec23/`; trucks in `dec23-trucks-update1/`
-- Unreal folders: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover`, `WardenCar`, `HumanTruck` and `DwarfTruck`
+- Pictures from Unreal: `/mnt/project-files/vehicles/unreal-captures/dec23/`; trucks in `dec23-trucks-update1/`, the seaplane in `dec23-seaplane-update1/`
+- Slack Tide mockup: `/mnt/project-files/vehicles/slack-tide/`; drawing scripts in `vehicles/tools/slack-tide/`, seaplane build scripts in `vehicles/tools/pac-seaplane/`
+- Unreal folders: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover`, `WardenCar`, `HumanTruck`, `DwarfTruck` and `PacSeaplane`
 
 ## In Unreal
-All six were imported Dec 23 with no errors in the import check. The trucks were then updated once with fixes from the Art Director. Nothing is placed or committed.
+All seven were imported Dec 23 with no errors in the import check. The trucks and the seaplane were then updated once with fixes from the Art Director. Nothing is placed or committed.
 - **Texture memory:** about 68.5 MB per vehicle at full detail, plus about 21 MB for each extra van colour. All four parked within about 10 m needed about 46 MB more. Not measured in the docks yet.
+- **Seaplane:** 82.6 MB of textures. Its height 0 is the waterline, so at the pier it goes at -300; the old planes sit at -250, which leaves their floats above the water.
+- **Seaplane berths:** the swap waits for Jordan. Berth A keeps its spot. In berth B the old plane sits on the big float and its propeller hangs over a fishing boat, so the plan moves it about 16 m into the open water behind that float. `place_pacseaplanes.py` in `vehicles/models/pacseaplane-place/` does it, with an undo.
 - **To check in the level:** ragged edges on small shadows under the door strips and handles. They look like shadow noise from the test sun, not paint, but that is untested at night.
 - **For the next vehicle package:** the human truck's mud flaps look grainy up close.
 - **Harmless so far:** Unreal logs "nearly zero tangents" on some parts, including the Warden car's cabin and doors, the rover's glass and the human truck's cab. Nothing shows in the pictures.
@@ -123,5 +152,4 @@ All six were imported Dec 23 with no errors in the import check. The trucks were
 Plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
 
 ## Not built
-- The Pacific Crown seaplane for the pier: approved, being built from mockup 1.
-- The crew's seaplane, Slack Tide, is the elf pilot's own charter. The whole plan is settled (see Decisions); the mockup is being drawn. No Blender build until Jordan approves it.
+- The crew's seaplane, Slack Tide, is the elf pilot's own charter. The plan is settled (see Decisions) and mockup sheet 1 is drawn, waiting for Jordan. No Blender build until Jordan approves it.
