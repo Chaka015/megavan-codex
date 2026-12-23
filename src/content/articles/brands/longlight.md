@@ -1,19 +1,19 @@
 ---
 title: "Longlight"
 type: "brand"
-canon: "Draft"
-summary: "Camera film made by an old elven family and sold at every till. The look is picked; the name is a proposal."
+canon: "Canon"
+summary: "Camera film made by an old elven family and sold at every till."
 aliases: ["Longlight film", "Evermore"]
 tags: ["brands", "advertising"]
 fields: {"products": "Colour print film"}
 related: ["Elves", "HARBOUR 11", "GDD: Screen ad formats"]
 source: "Jordan, Dec 23 2026 (thread \"Design Brunhold logo and screen ads\")"
-gallery: [{"src": "/images/longlight/adverts.jpg", "caption": "Adverts: lamp boards, message strip, single tube, hologram and poster. Street scenes are mock-ups. Waiting for Jordan.", "kind": "sheet", "status": "Working", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}, {"src": "/images/longlight/props.jpg", "caption": "The name, the colours and the product. Waiting for Jordan.", "kind": "sheet", "status": "Working", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}]
-decisions: [{"date": "2026-12-23", "text": "The film brand can't be called Evermore. The look, history and product stay.", "quote": "I like everything here, but pick a different name for it."}]
+gallery: [{"src": "/images/longlight/adverts.jpg", "caption": "Adverts: lamp boards, message strip, single tube, hologram and poster. Street scenes are mock-ups.", "kind": "sheet", "status": "Approved", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}, {"src": "/images/longlight/props.jpg", "caption": "The name, the colours and the product.", "kind": "sheet", "status": "Approved", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}]
+decisions: [{"date": "2026-12-23", "text": "The name Longlight is approved, with its props sheet, advert sheet and advert wording.", "quote": "All approved"}, {"date": "2026-12-23", "text": "The film brand can't be called Evermore. The look, history and product stay.", "quote": "I like everything here, but pick a different name for it."}]
 ---
 Longlight is the camera film everyone buys. It sits by the till in every drugstore, and nobody there thinks of it as elven. It's just the good film.
 
-The name is a proposal. The brand was pitched as Evermore, and Jordan asked for another name (Dec 23).
+The brand was pitched as Evermore. Jordan asked for another name and approved Longlight (Dec 23).
 
 ## Who makes it
 An old elven timber family. [[Elves]] believe you live on for as long as someone remembers you, so they made portrait plates for their own for centuries. Then they put the same recipe on cheap film.
@@ -28,6 +28,5 @@ An old elven timber family. [[Elves]] believe you live on for as long as someone
 - The name is our own slanted lettering. The first L's foot runs under the word as a ribbon.
 
 ## Open
-- The props sheet and advert sheet wait for Jordan's yes. The advert wording is proposed.
 - Where it appears in the levels. No spot is approved.
 - The name. A quick web search found no camera film or photo company called Longlight. It isn't a legal check.
