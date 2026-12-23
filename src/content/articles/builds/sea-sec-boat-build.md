@@ -15,7 +15,21 @@ decisions:
     quote: "I love this - it should be SEA SEC title - but i approve this model - build it in blender. there will need to be space for models inside for cinematics."
   - date: 2026-12-22
     text: "Build the bigger wheelhouse door, so Ray can walk in. The small starboard back window goes. (Picked on a decision card.)"
+  - date: 2026-12-22
+    text: "Build the sun visor and key ring over the wheel as mocked up: a worn flip-down visor with the keys on a cork float hidden behind it. (Picked on a decision card.)"
 gallery:
+  - src: /images/sea-sec-boat/visor-down.jpg
+    caption: "The sun visor model, flipped down. Jordan approved the mockup; this is the finished model in Blender."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-22
+    source: "project-files/escape-boat-canal/security-boat/visor-keys/model/"
+  - src: /images/sea-sec-boat/key-ring.jpg
+    caption: "The key ring model: cork float, two keys and a brass SEA SEC tag."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-22
+    source: "project-files/escape-boat-canal/security-boat/visor-keys/model/"
   - src: /images/sea-sec-boat/bigger-door.jpg
     caption: "The bigger wheelhouse door on the moored boat, before the lamp shadow fix."
     kind: "capture"
@@ -110,4 +124,4 @@ The roof and each of the four walls are separate meshes. Hide one to put a camer
 - Unreal reports about 2,200 triangles for the hull. That is the Nanite fallback; the full 20,776 went in.
 
 ## Open
-- The wheelhouse needs a sun visor and a key ring. In [[The getaway]], Ray flips the visor down and the keys drop out (Jordan, Dec 22). Neither is modelled yet; draw a mockup for Jordan first.
+- The sun visor and key ring are modelled and packed as update 9, waiting to run in Unreal. For the cutscene, the `Visor` component's pitch is 0 folded up and 88 down. When it drops, hide `KeyRing_Folded` and start a loose `SM_SeaSec_KeyRing` falling into Ray's palm.
