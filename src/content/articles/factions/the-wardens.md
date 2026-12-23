@@ -32,7 +32,7 @@ The Wardens are the city police of [[Mega Van]]. Uniforms and cars are lettered 
 - **Car:** a full-size late-1980s sedan, black with yellow doors and roof, WARDEN on the rear doors and the boot.
 
 ## State
-The car is approved for building in Blender (Jordan, Dec 23); see [[Prologue vehicles build]]. The uniform is waiting on Jordan. These details are Claude's proposals: the badge (a shield reading MEGA VAN with mountains and water), the number 214, the plate, the yellow beret and shoulder cord, and the WARDEN 214 name tape.
+The car is approved and built in Blender (Dec 23), not in Unreal yet; see [[Prologue vehicles build]]. The uniform is waiting on Jordan. These details are Claude's proposals: the badge (a shield reading MEGA VAN with mountains and water), the number 214, the plate, the yellow beret and shoulder cord, and the WARDEN 214 name tape.
 
 ## Open questions
 - [[The concession]] says policing was handed to [[Pacific Crown]] by contract, and the Wardens now wear Pac equipment. Do they work for the Pac, or for the city with Pac kit? Should the car or uniform carry a small PCC mark?
