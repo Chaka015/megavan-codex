@@ -231,8 +231,7 @@ The news van's plate CV 1104, other plates, the van's number 27, the rover's num
 - **Unreal folder:** `/Game/Megavan/Props/Vehicles/SlackTide`, with `BP_SlackTide`. Height 0 is the waterline, so at the pier it goes at -300.
 - **Flight camera:** from (-10, 0, 214) looking at (320, 0, 202) in the plane's own space, 72 degrees wide.
 - **For the flight scene:** the cabin is almost black at night with only the dials lit, so the scene needs its own cabin light.
-- **Fixes in Unreal (Dec 23):** weather strips behind the door gaps, smoother windshield rubber, and no more speckle on the Pacific Crown seaplane's cabin windows. Pictures: `vehicles/unreal-captures/dec23-seaplane-fixes/`.
-- **Fix waiting for import:** engine covers with a true curve, because the first version showed flat bands in low sun: `vehicles/models/SlackTide_Dec23_update2_for_Unreal.zip`.
-- **To check in the level:** grainy, ragged shadow edges on the left side. They vanish with the test sun's shadows off, so they come from the test level. The plane hasn't been seen under the pier's own lights yet.
+- **Fixes in Unreal (Dec 23):** weather strips behind the door gaps, smoother windshield rubber, engine covers with a true curve, and no more speckle on the Pacific Crown seaplane's cabin windows. Pictures: `vehicles/unreal-captures/dec23-seaplane-fixes/`.
+- **To check in the level:** grainy, ragged shadow edges on the left side. They vanish with the test sun's shadows off, so they come from the test level. A small dark speckle on the engine cover where the sunlight fades looks like the same thing, but wasn't tested. The plane hasn't been seen under the pier's own lights yet.
 - **Possible later polish (Art Director):** finer seat leather with a seam, less cloudy wall lining, wear on the door pockets, sharper rivets.
 - **No registration number** on it (Jordan, Dec 23): a pilot who lands with the lights off wouldn't advertise one.
