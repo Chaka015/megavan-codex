@@ -2,10 +2,10 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover and the Warden car: approved mockups, finished Blender models, on their way into Unreal."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover and the Warden car: approved mockups, finished models, imported into Unreal, not placed in a level yet."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "Human truck", "Dwarf truck"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
-fields: {"area": "The docks and the pier", "level": "None yet", "status": "Modelled, not in Unreal yet", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
+fields: {"area": "The docks and the pier", "level": "None yet", "status": "In Unreal, not placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
 related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star"]
 source: "Thread \"Mock up the prologue vehicles\" (Dec 22)"
 decisions:
@@ -86,7 +86,14 @@ Four road vehicles for the prologue, each built on one that was already in the l
 ## Files
 - Models, textures and import script: `/mnt/project-files/vehicles/models/`
 - Build scripts: `/mnt/project-files/vehicles/tools/gm/`
-- Unreal folders, once imported: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover` and `WardenCar`
+- Pictures from Unreal: `/mnt/project-files/vehicles/unreal-captures/dec23/`
+- Unreal folders: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover` and `WardenCar`
+
+## In Unreal
+Imported Dec 23 with no errors in the import check. Nothing is placed or committed.
+- **Texture memory:** about 68.5 MB per vehicle at full detail, plus about 21 MB for each extra van colour. All four parked within about 10 m needed about 46 MB more. Not measured in the docks yet.
+- **To check in the level:** ragged edges on small shadows under the door strips and handles. They look like shadow noise from the test sun, not paint, but that is untested at night.
+- **Harmless so far:** Unreal logs "nearly zero tangents" on some parts, including the Warden car's cabin and doors and the rover's glass. Nothing shows in the pictures.
 
 ## Placeholders
 Plates, the van's number 27 and the rover's number 07 are Claude's picks, not settled.
