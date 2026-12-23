@@ -42,7 +42,7 @@ The harbour is filled with three kinds of moored boat from bought packs, repaint
 
 | Boat | How many | What changed |
 |---|---|---|
-| Trawlers | 97, of which 72 replaced the dragon boats | painted hulls in several colours; GARMIN and SAMSUNG painted out; some have lamp-lit windows |
+| Trawlers | 97, of which 72 replaced the dragon boats; one is now hidden, with the work boat in its berth | painted hulls in several colours; GARMIN and SAMSUNG painted out; some have lamp-lit windows |
 | Fishing boats | 27 | their paint was missing, so they showed grey; repainted, with six made-up names |
 | Sailboats | 64, three of them hidden | hulls sat under the water; raised 150 cm, sails down, painted |
 
