@@ -16,6 +16,12 @@ decisions:
   - date: 2026-12-22
     text: "Build the bigger wheelhouse door, so Ray can walk in. The small starboard back window goes. (Picked on a decision card.)"
 gallery:
+  - src: /images/sea-sec-boat/bigger-door.jpg
+    caption: "The bigger wheelhouse door on the moored boat, before the lamp shadow fix."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-22
+    source: "project-files/escape-boat-canal/security-boat/unreal-captures/update6/"
   - src: /images/sea-sec-boat/unreal-front.jpg
     caption: "In Unreal, spawned in the docks for the picture only."
     kind: "capture"
@@ -60,13 +66,18 @@ Tried in Play: the player can drop from the quay to the back deck, stand on the 
 
 The back deck has two lamps, one each side of the door, so the open door no longer leaves the port half dark (update 5, Dec 22).
 
-Waiting to run: update 6, the bigger door. It is built in Blender, with its own 2048 texture set (`MI_SeaSec_Aft`) for the back wall and door.
+The bigger door is in (update 6). Ray walks in and out through it in Play, with about 10 cm of side play. The back wall and door have their own 2048 texture set, `MI_SeaSec_Aft`.
+
+Waiting to run: update 7, which moves the deck lamps' light off the wall to remove long streaky shadows, and narrows the bollard's collision box.
 
 ## Sizes
 - 11.9 m long, 3.6 m wide, radar top 3.7 m above the water at rest.
 - Wheelhouse floor about 2.4 x 2.1 m, 2.3 m headroom, 2.17 m under the radio shelf. The floor is level with the back deck.
 - About 79,000 triangles in 12 meshes; three 4096 texture sets plus lettering, dials and the radar screen.
 - Wheelhouse door: 1.0 m wide, 2.27 m from deck to frame. Ray's capsule (86 cm wide, 221 cm tall) clears it in Blender; the first door was 76 cm by 2 m and did not fit him.
+
+## Getting Ray aboard
+Ray's capsule is 221 cm tall and the pipe rack over the back deck stops it when he steps down from the rail. A simulation with the boat's collision says he gets all the way to the wheel if he stoops to about 180 cm under the rack, then stands. So have him duck there in the getaway cutscene. Gabe walks the whole way upright in the same simulation. Neither walk has been tried from the ladder in Play.
 
 ## Filming inside
 The roof and each of the four walls are separate meshes. Hide one to put a camera there; its glass and fittings go with it. The door opens, the wheel turns, the radar spins and the seat swivels. Four people inside is tight: 79 cm from seat to bench.
