@@ -52,6 +52,18 @@ decisions:
     text: "Approved building the HARBOUR 11 news van in Blender from mockup 1, by extending the finished generic van instead of starting from scratch."
     quote: "go ahead and build this, but you would just extend the original model and augment this, I assume, instead of starting from scratch."
 gallery:
+  - src: /images/prologue-vehicles/news-van-unreal-day.jpg
+    caption: "The HARBOUR 11 news van in Unreal, in a plain test level: side door open."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-news-van-update1/"
+  - src: /images/prologue-vehicles/news-van-unreal-night.jpg
+    caption: "The news van in Unreal at night, with its beacon and camera light on. Light strengths are not final."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-news-van-update2/"
   - src: /images/prologue-vehicles/news-van.jpg
     caption: "The HARBOUR 11 news van model, driving: mast folded and strapped down."
     kind: "model"
@@ -175,7 +187,7 @@ Seven road vehicles, a parked seaplane and the crew's own seaplane for the prolo
 |---|---|---|---|
 | Salish Star van | about 125,000 | front, sliding and rear doors, wheels, steering wheel | the pier's small van |
 | Generic van | about 146,000 | front and sliding doors, rear hatch, wheels, steering wheel | new |
-| HARBOUR 11 news van | about 201,000 (195,344 in the first import), plus the generic van's wheels | all the generic van's parts except the driver's-side sliding door; mast, dish, camera light | new, built on the generic van |
+| HARBOUR 11 news van | about 201,000, plus the generic van's wheels | all the generic van's parts except the driver's-side sliding door; mast, dish, camera light | new, built on the generic van |
 | Patrol rover | about 168,000 | wheels, roof lamp head | the docks' patrol rover |
 | Warden car | about 168,000 | four doors, wheels, steering wheel | the pier sedan standing in for a cruiser |
 | Human truck | about 222,000 | two doors, ten wheels, steering wheel | the old semi in the docks |
@@ -213,15 +225,16 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 - **Harmless so far:** Unreal logs "nearly zero tangents" on some parts, including the Warden car's cabin and doors, the rover's glass and the human truck's cab. Nothing shows in the pictures.
 
 ## HARBOUR 11 news van
-- **State (Dec 23):** imported into Unreal with no errors in the import check, at `/Game/Megavan/Props/Vehicles/NewsVan`. Not placed, not committed. Update 1 (`vehicles/models/NewsVan_Dec23_update1_for_Unreal.zip`) is packed and not run yet.
-- **Update 1 fixes:** a tape deck that had turned inside out and vanished, whole front panels glowing instead of just screens and meters, the stool's sunken base, dark spikes under the sills, and lamps that lit nothing.
+- **State (Dec 23):** imported into Unreal with no errors in the import check, at `/Game/Megavan/Props/Vehicles/NewsVan`. Not placed, not committed. Updates 1 and 2 (in `vehicles/models/`) have both run with 0 wrong.
+- **Update 1 fixes:** a tape deck that had turned inside out and vanished, whole front panels glowing instead of just screens and meters, the stool's sunken base, dark spikes under the sills, and lamps that lit nothing. Update 2 stopped the new lights shining through the roof and floor.
 - **From the generic van:** body shape, cab, doors, glass, moving points and collision. Its wheels and steering wheel are the generic van's own meshes, so that van must be in the project.
 - **New:** steel panels in place of the rear side windows, the livery, a roof rack with a folding mast and dish, a camera light, a beacon, sockets behind the kerb-side door, and racks of tape decks, monitors and sound gear.
 - **Mast:** two rams stand it up, four sections slide out, and the dish turns and tilts. The top of the dish reaches 8.0 m. The whole movement was checked and nothing hits the van.
-- **Two Blueprints:** `BP_NewsVan` is driving. `BP_NewsVan_Live` is on a story: mast up, side door open, screens and lamps glowing. Update 1 adds four lights to it: camera light, cabin, screens and beacon. Their strengths are first guesses.
+- **Two Blueprints:** `BP_NewsVan` is driving. `BP_NewsVan_Live` is on a story: mast up, side door open, screens and lamps glowing. It carries four lights: camera light, cabin, screens and beacon. Their strengths are first guesses, to be set at the pier's night exposure when the van is placed.
 - **Driver's-side sliding door:** stays shut, because the equipment racks stand against it.
 - **Textures:** outside 4096; cabin, equipment and roof gear 2048 each.
-- **Art Director:** reviewed on the first Unreal pictures. The outside is close to final; the inside and the night look needed the fixes in update 1, which has not been reviewed yet. Still open: the roof cooling box looks lumpy up close, and the tyres have no raised lettering, the same as on the generic van.
+- **Art Director (Dec 23):** lock with fixes, judged on the Unreal pictures. Two small fixes are held until the van is placed: the cabin lamp's housing throws a speckled black band on the ceiling and its light is a little strong on the patch leads; and the raised mast cable still bends sharply where it meets its coil.
+- **Also check when placed:** a white pinhole in the front tyre tread (the generic van's shared wheel), the beacon's brightness, and the lumpy surface of the roof cooling box. The tyres have no raised lettering, the same as on the generic van.
 - **Files:** `vehicles/news-van/` (pictures, tools) and `vehicles/models/blend/NewsVan/`. In the Blender file, frame 1 is driving and frame 90 is live.
 
 ## Placeholders
