@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "The standing visual rules for Megavan: grounded Blade Runner cyber fantasy, a late-1980s look, every glow with a real source, small crude holograms, big building-scale screens."
 aliases: ["Aesthetic", "Look rules", "Era rule", "40/30/30"]
 tags: ["studio", "art", "rules"]
-fields: {"topic": "Art direction", "applies_to": "All art, level dressing, concept prompts, signs", "updated": "2026-12-21"}
+fields: {"topic": "Art direction", "applies_to": "All art, level dressing, concept prompts, signs", "updated": "2026-12-23"}
 related: ["Hero zone and poly budgets", "How we work", "Signs and names register"]
 source: "Megavan GDD: Art Bible (older rules) and Jordan's calls since Dec 8"
 source_url: "https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760/edit"
@@ -18,7 +18,9 @@ Megavan is cyber fantasy grounded like Blade Runner, set in 1989. It looks lived
 - **Era (the 40/30/30 rule, working name):** a broadly late-1980s world, with 1989-91 referenced heavily, mixed with cyberpunk inspiration and older fantasy styles. The split is not final; Jordan wants more art exploration.
 - **Grounded, not Cyberpunk the game.** Practical light sources: neon tube, fluorescent strip, backlit shelves, lit steam, sodium lamps. Worn, bolted-on tech, cables, wet surfaces. No holograms everywhere, no glowing magic wares, no saturated candy colour.
 - **Holograms:** small (about 1 m square at most), crude, limited in number, with a visible emitter or fitting.
-- **Big screens:** massive building-scale ad screens in the Blade Runner manner are welcome. In Victoria there are three at most (see [[Signs and names register]]). For gameplay legibility a screen shows a picture plus one short word. Street-level ads use the six outdoor formats in [[GDD: Screen ad formats]].
+- **Big screens:** massive building-scale ad screens in the Blade Runner manner are welcome. In Victoria there are three at most (see [[Signs and names register]]). For gameplay legibility a screen shows a picture plus one short word. Street-level ads use the seven outdoor formats in [[GDD: Screen ad formats]].
+- **Advert screens look old:** 1990 Times Square and Blade Runner. Lamp boards with every lamp visible, chasing border bulbs, neon and TVs. Anything stacked is one lamp board (Jordan, Dec 22).
+- **No adverts on Pacific Crown Security property,** the docks included. Every advert needs someone who would pay for it and people walking past (Jordan, Dec 22).
 - **Colour:** the game needs colour; it can't all be black and red (Jordan, Dec 21). Pacific Crown's palette belongs to Pacific Crown, not to everything in the city.
 - **Variety:** varied building sizes and window-light patterns; nearly every tall building has roof clutter (dish, antenna, plant).
 - **Lights:** there is no light budget and no rule against adding lights. Watch performance only.
@@ -30,6 +32,9 @@ Megavan is cyber fantasy grounded like Blade Runner, set in 1989. It looks lived
 - Container liveries: brand colour need not equal box colour. Broadly consistent per brand, with a few older-looking stragglers.
 - The current Pacific Crown mark is the Dec 6 red crown of vertical blades (#FE0014); the short mark is PCC, not PAC. The Nov 22 shield is rejected. See [[Pacific Crown]].
 - The Flying Otter's logo is all warm yellow (Dec 5), a different colour from the Pac's sodium amber.
+
+- City police are [[The Wardens]]. Uniforms and cars say WARDEN, singular, in black and yellow, never blue (Jordan, Dec 22).
+- The skytrain is cream, yellow and navy and says DOMINION TRANSIT. Pacific Crown notices go in the stations, never on the trains (Jordan, Dec 21).
 
 ## Naming rules (Art Director, Dec 9)
 - No currency symbols on signs.

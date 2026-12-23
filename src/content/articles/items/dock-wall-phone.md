@@ -24,4 +24,4 @@ Ray is on this phone when the crew first sees him, sitting on a crate with the c
 A late-1980s industrial wall phone: chipped mustard steel body, black handset, a call lamp, and a long coiled cord.
 
 ## Files
-The game model (SM_DockPhone, with the handset and cord as separate pieces) and its textures are in the project files under prologue-props/small-props/model/ with a README. It is not in Unreal yet.
+The game model (SM_DockPhone, with the handset and cord as separate pieces) and its textures are in the project files under prologue-props/small-props/model/ with a README. It is in Unreal under /Game/Megavan/Props/Prologue (`SM_DockPhone`, imported Dec 22), not placed in a level.

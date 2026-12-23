@@ -30,4 +30,4 @@ The bar fills the ground floor, a 17.6 x 36.6 m room under exposed timber beams.
 [[Brunhold]] stout is the house beer and on tap (it was Gravik stout until Dec 21), and it gets a mention in the prologue dialogue. The bar TV shows a news report on the discovery of the ore, with no sponsor bar.
 
 ## Do not
-No magenta, pink, cyan or blue on the bar signage. No Pacific Crown marks on the bar itself; the PAC booth belongs to the dock, not the bar.
+No magenta, pink, cyan or blue on the bar signage. No Pacific Crown marks on the bar itself; the Pacific Crown booth belongs to the dock, not the bar.

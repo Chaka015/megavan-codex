@@ -24,4 +24,4 @@ Cream plastic gone yellow, a chipped teal end, brass contact pads and a small re
 "Credstick" is a term from the Shadowrun games, so it needs a name of our own before it appears on screen or in dialogue. Waiting on Jordan.
 
 ## Files
-The game model (SM_Credstick) and its textures are in the project files under prologue-props/small-props/model/ with a README. It is not in Unreal yet.
+The game model (SM_Credstick) and its textures are in the project files under prologue-props/small-props/model/ with a README. It is in Unreal under /Game/Megavan/Props/Prologue (`SM_Credstick`, imported Dec 22), not placed in a level.

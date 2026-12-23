@@ -26,4 +26,4 @@ The crew doesn't carry personal bags. One duffel holds everyone's weapons on the
 Heavy olive canvas, tan webbing straps and end caps, a flat side pocket, stained and faded. It is 86 cm long, so a long gun has to come apart to fit.
 
 ## Files
-The game model (SM_CrewDuffel) and its textures are in the project files under prologue-props/small-props/model/ with a README. It is not in Unreal yet.
+The game model (SM_CrewDuffel) and its textures are in the project files under prologue-props/small-props/model/ with a README. It is in Unreal under /Game/Megavan/Props/Prologue (`SM_CrewDuffel`, imported Dec 22), not placed in a level.

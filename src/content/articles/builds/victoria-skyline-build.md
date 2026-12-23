@@ -26,7 +26,7 @@ Review cameras (cm): view 1 (-3000, 8000, 1200) aimed at the Wedge, hFOV 41.4; v
 | Sky-bridge cluster | [[Fairfield build]] | Built Dec 10 |
 | The Wedge | [[Standard Building build]] | Built Dec 10 |
 | Pac megablock | [[Block 7 build]] | Built Dec 10 |
-| Hanging skytrain | [[Harbour Line build]] | Built Dec 10 |
+| Hanging skytrain | [[Harbour Line build]] | Two-track line placed Dec 22; it replaced the Dec 10 one |
 | Pod towers | [[Ogden Towers build]] | Built Dec 10 |
 
 ## City fill (mid-poly kit)
