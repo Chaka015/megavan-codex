@@ -23,14 +23,23 @@ They join at the shack, so Ray's scene plays the same way. **The dash** then spl
 
 | # | Type | What it does | How you get past | State on Dec 22 |
 | :-- | :-- | :-- | :-- | :-- |
-| 1 | Goblin guards | Patrol in pairs. Quick to notice, quick to talk themselves out of it. | Time the gap, take down the one at the back, or go over the top. | See and shoot today. Patrols, takedowns to build |
-| 2 | Human shift lead | Stands at the crossing with a radio. If the call goes out, help comes. | Slip past behind the boxes, or stop the call: Gabe up close, Wren from above. | Radio call to build |
-| 3 | Dwarf heavy | Holds the main road. Slow to suspect, very hard to stop. | Go round while the rover blocks the view, or Gabe calls the play and all three fire together. | Own behaviour to build |
-| 4 | Searchlight | Sweeps the quay. If it touches you, it locks on and the alarm goes. | Move between sweeps, or Lu turns it away. | Designed, not built |
-| 5 | Fixed camera | Watches the back lane from a pole. | Use its blind side, or Lu shuts it off while Gabe stands guard. | To build |
-| 6 | Pac rover | Drives a slow loop of the main road with its headlights on. | Get off the road, or walk behind it and use it as cover. | New idea. Parked rovers are in the level |
-| 7 | Locked gate | Closes the back lane beside the goblins’ hut. | Lu opens it, or Gabe takes the card from the hut. | New idea. Can reuse the fence kit |
-| 8 | Idle workers | Orcs waiting for the next load. Not guards, but they run and report you. | Keep your distance, or go when they turn. They are never targets. | Orcs and reporting to build |
+| 1 | Goblin guards | Patrol in pairs. Quick to notice, quick to talk themselves out of it. | Time the gap, take down the one at the back, or go over the top. | **Works today.** Standing guards only, on Tony’s test map. Patrols and takedowns need building |
+| 2 | Human shift lead | Stands at the crossing with a radio. If the call goes out, help comes. | Slip past behind the boxes, or stop the call: Gabe up close, Wren from above. | **Needs building.** Radio call and backup |
+| 3 | Dwarf heavy | Holds the main road. Slow to suspect, very hard to stop. | Go round while the rover blocks the view, or Gabe calls the play and all three fire together. | **Needs building.** All guards share one behaviour now |
+| 4 | Searchlight | Sweeps the quay. If it touches you, it locks on and the alarm goes. | Move between sweeps, or Lu turns it away. | **Needs building.** Designed on paper |
+| 5 | Fixed camera | Watches the back lane from a pole. | Use its blind side, or Lu shuts it off while Gabe stands guard. | **Needs building.** Camera and Lu’s hack |
+| 6 | Pac rover | Drives a slow loop of the main road with its headlights on. | Get off the road, or walk behind it and use it as cover. | **Needs building.** New idea. Only parked rovers exist |
+| 7 | Locked gate | Closes the back lane beside the goblins’ hut. | Lu opens it, Gabe takes the card from the hut, or Gabe bluffs the goblins. | **Small step.** New idea. Guards can already ask for credentials; the bluff is untested |
+| 8 | Idle workers | Orcs waiting for the next load. Not guards, but they run and report you. | Keep your distance, or go when they turn. They are never targets. | **Needs building.** Orc workers and their reporting |
+
+**What Tony's guards can do (tested in Play on Tony's test map, Dec 22; not in the docks yet, and marked uncommitted in Tony's notes):**
+
+- Works: noticing (16 m, 120 degree cone), walking up and asking for credentials, a timed warning ladder, turning hostile in a no-go zone, alerting a guard close by, shooting in bursts, and one short run to where the player was last seen.
+- Not confirmed: damage. Nobody lost health in the test.
+- Not tested: hearing and the outcome of a bluff.
+- Not found: patrols, taking cover, searching, suspicion, returning to post, different behaviour per guard type.
+
+A challenge post and a no-go zone are the cheapest security to add. They could go in with Tony's agreement.
 
 ## Quiet moments
 
