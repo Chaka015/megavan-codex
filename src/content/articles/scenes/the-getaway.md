@@ -3,7 +3,7 @@ title: "The getaway"
 type: scene
 voice: {code: GET, used: {GAB: 6, LU: 1, RAY: 6, WRN: 1}}
 canon: Proposed
-summary: "Writer pass 3 (Dec 22): a stolen Pacific Crown Security boat with its keys behind the sun visor, off the end of the north quay and into a city canal while the police pile up on the dock. The camera rises to the megabuildings, then the \"scenes from\" montage ends the demo."
+summary: "Writer pass 3 (Dec 22): a stolen Pacific Crown Security boat with its keys behind the sun visor, off the end of the north quay and into a city canal while the Wardens pile up on the dock. The camera rises to the megabuildings, then the \"scenes from\" montage ends the demo."
 tags: ["prologue"]
 fields:
   mission: "[[Prologue: the docks]]"
@@ -40,7 +40,7 @@ gallery:
 ---
 ## Overview
 
-Beats 13 and 14. The boat escape (Jordan, Dec 17, replacing the Nov 29 car). The container sits at the far end of the docks, so the way out is the water: a Pacific Crown Security patrol boat, SEA SEC, is tied up at the end of the quay, and Ray knows its keys are always left behind the sun visor. Police cars can follow a car, but nobody can follow a boat. The crew takes it across the inlet and into one of Mega Van's canals. The camera pans up off the boat to the megabuildings, then the demo fades to a short "scenes from" montage and ends.
+Beats 13 and 14. The boat escape (Jordan, Dec 17, replacing the Nov 29 car). The container sits at the far end of the docks, so the way out is the water: a Pacific Crown Security patrol boat, SEA SEC, is tied up at the end of the quay, and Ray knows its keys are always left behind the sun visor. Warden cars can follow a car, but nobody can follow a boat. The crew takes it across the inlet and into one of Mega Van's canals. The camera pans up off the boat to the megabuildings, then the demo fades to a short "scenes from" montage and ends.
 
 ## Script
 
@@ -69,7 +69,7 @@ GABE: Then you steer. # vo: GAB_GET_004
 RAY: I've only ever washed it. # vo: RAY_GET_004
 The engine coughs, catches. Gabe throws off the line.
 EXT. THE QUAY - CONTINUOUS
-Headlights and red-and-blue lights pour onto the quay behind them. Police cars, Pac trucks, doors banging open.
+Headlights and red-and-blue lights pour onto the quay behind them. Warden cars, Pac trucks, doors banging open.
 Goblin guards run to the edge and stop. A searchlight swings out over the water and finds nothing but rain.
 (From the quay, the boat is already a small light going away.)
 EXT. THE INLET - MOVING - NIGHT
@@ -91,15 +91,15 @@ SCENES FROM MEGAVAN
 
 ## Writer notes
 
-- **Built on:** Jordan's Dec 17 call (the docks are at the end of the pier, so they take a dock boat, not a car; cars get followed by police and boats can't be; down a canal into the city as the camera pans up to the megabuildings; fade to a quick "scenes from" cut, and the demo wraps), the Dec 5 writers session (Ray drives), Jordan's Dec 22 calls (a stolen security boat; the keys are behind the sun visor and Ray knows it), Prologue Story section 8 (the trailer-shot contents), World Bible section 6 (the spire, lightning on the blades).
+- **Built on:** Jordan's Dec 17 call (the docks are at the end of the pier, so they take a dock boat, not a car; cars get followed by Wardens and boats can't be; down a canal into the city as the camera pans up to the megabuildings; fade to a quick "scenes from" cut, and the demo wraps), the Dec 5 writers session (Ray drives), Jordan's Dec 22 calls (a stolen security boat; the keys are behind the sun visor and Ray knows it), Prologue Story section 8 (the trailer-shot contents), World Bible section 6 (the spire, lightning on the blades).
 - **Canals are new canon (Jordan, Dec 17):** Mega Van gets canals. His reference is Venice's Grand Canal. Everything about how they look here (stone bridges, water taxis, houseboats, a noodle barge) is proposed.
 - **How Ray knows:** his old line "I've only ever washed it" now does that job. He cleans the boat, so he has seen where they leave the keys.
 - **"Where's the car?"** is Gabe saying Jordan's own question out loud, and it lets Ray and Lu explain the boat in two lines.
-- **Proposed, needs Jordan's yes:** every line, including Wren's "That's a cop boat" and Ray's two new ones, the police arriving too late, the searchlight missing, and the "SCENES FROM MEGAVAN" card wording.
+- **Proposed, needs Jordan's yes:** every line, including Wren's "That's a cop boat" and Ray's two new ones, the Wardens arriving too late, the searchlight missing, and the "SCENES FROM MEGAVAN" card wording.
 - **The last spoken line is still a joke on purpose:** Ray, who has just thrown his life away, asking who these people even are.
 
 ## Production
 
-Status: Written (pass 3). Planned as a cutscene, so no boat-driving system is needed. Needs: the SEA SEC boat (built, see [[SEA SEC boat build]]), a sun visor and key ring for its wheelhouse (modelled, on the same page), a quay ladder, police and Pac vehicles at the quay edge, one canal mouth with a bridge, and the rise to the skyline. The "scenes from" montage is its own sequence, built from concept art and existing shots (Cinematics Lead). The canal set only needs to exist for this one camera move in the demo.
+Status: Written (pass 3). Planned as a cutscene, so no boat-driving system is needed. Needs: the SEA SEC boat (built, see [[SEA SEC boat build]]), a sun visor and key ring for its wheelhouse (modelled, on the same page), a quay ladder, Warden and Pac vehicles at the quay edge, one canal mouth with a bridge, and the rise to the skyline. The "scenes from" montage is its own sequence, built from concept art and existing shots (Cinematics Lead). The canal set only needs to exist for this one camera move in the demo.
 
 **Canal, parked Dec 22.** Jordan likes the look (pictures above) and wants it for quick shots only, so there is no playable canal kit. Open question: where it sits. Proposed (Claude): build only what this camera sees, as a small shot-only set in its own level, and cut to it from the docks. The canal mouth stays on the south shore across the inlet, west of the yard, as in the approved docks route, so the boat still leaves the docks in the right direction.

@@ -72,7 +72,7 @@ Beat 9 as designed is several systems too big for a first playable, and the guar
 
 ## Props and vehicles
 
-Injector, injector case and foam, the claw mark decal on each injector, the manifest on a clipboard, the sealed cargo case, the wall phone with its coiled cord, a gate that can fall, the SEA SEC security boat (built), a quay ladder, police and Pac vehicles at the quay edge, a jukebox, and the news graphic for the bar TV. Approved already: seaplane A, pass card, scanner and gate A, and container A (needs the injector revision).
+Injector, injector case and foam, the claw mark decal on each injector, the manifest on a clipboard, the sealed cargo case, the wall phone with its coiled cord, a gate that can fall, the SEA SEC security boat (built), a quay ladder, Warden and Pac vehicles at the quay edge, a jukebox, and the news graphic for the bar TV. Approved already: seaplane A, pass card, scanner and gate A, and container A (needs the injector revision).
 
 ## What stays out of the demo
 

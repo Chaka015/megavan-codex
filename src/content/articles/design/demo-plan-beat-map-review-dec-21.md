@@ -34,7 +34,7 @@ Watched time is about 10:35 to 11:50 of the 32 minutes (a third). That's normal 
 3. **The checkpoint is the place to give the player something to do.** It's written as tension with no incident. A small playable moment (hand over the cards, put the case on the rollers, hold still under the guard's stare at Lu) would keep the tension and break up the watched run. Tony's guards can already confront at a checkpoint.
 4. **The same banter three times.** Gabe and Lu needle each other in Outside the Otter, the walk to the checkpoint and the walk in. Gabe probes Wren in all three. Suggested split: Outside plants the lie, the walk to the checkpoint briefs the checkpoint and Wren, and the walk in holds Gabe and Lu's history and the plan. That would also shorten the pier.
 5. **The dash is squeezed.** It sits between the 2:30 secondary gate and 3:15 of closing cutscenes, plays in 54 s against a 1:30 target, and has no script. It's the only playable stretch with Ray in it. It needs the searchlight and alarm guards (approved Dec 18) and a few lines for Ray.
-6. **The end is three cutscenes in a row** (the container, the getaway, the montage). That's fine for a finale. The getaway's police arrival could be seen from the dash, so the player feels the chase before watching the escape.
+6. **The end is three cutscenes in a row** (the container, the getaway, the montage). That's fine for a finale. The Wardens' arrival in the getaway could be seen from the dash, so the player feels the chase before watching the escape.
 
 ## Choices, and what they lead to
 
