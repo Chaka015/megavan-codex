@@ -1,0 +1,70 @@
+---
+title: "Yard and harbour vehicles build"
+type: "build"
+canon: "Canon"
+summary: "The docks forklift and yard tractor, the civilian hatchback in four paints and the work boat: approved designs and finished models. Each replaces something grey or low-detail in the levels. None is placed yet."
+aliases: ["Forklift", "Yard forklift", "Yard tractor", "Terminal tractor", "Hatchback", "Civilian car", "Work boat", "Kettle"]
+tags: ["production", "docks", "pier", "vehicles", "harbour", "prologue"]
+fields: {"area": "The docks, the pier and the harbour", "level": "None yet", "status": "Modelled, not placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
+related: ["Prologue vehicles build", "Docks greybox build", "Harbour boats build", "Pacific Crown"]
+source: "Thread \"Find art that breaks our look\" (Dec 23)"
+decisions:
+  - date: 2026-12-23
+    text: "Approved building the forklift, yard tractor, hatchback and work boat in Blender from their mockup sheets."
+    quote: "Build all, place sailboats (picked on a card)"
+gallery:
+  - src: /images/yard-harbour-vehicles/forklift-sheet.jpg
+    caption: "The yard forklift mockup sheet: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-23
+    source: "project-files/vehicles/forklift/forklift-mockup-1.jpg"
+  - src: /images/yard-harbour-vehicles/yard-tractor-sheet.jpg
+    caption: "The yard tractor mockup sheet: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-23
+    source: "project-files/vehicles/yard-tractor/yard-tractor-mockup-1.jpg"
+  - src: /images/yard-harbour-vehicles/hatchback-sheet.jpg
+    caption: "The civilian hatchback mockup sheet with its paint versions: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-23
+    source: "project-files/vehicles/hatchback/hatchback-mockup-1.jpg"
+  - src: /images/yard-harbour-vehicles/work-boat-sheet.jpg
+    caption: "The harbour work boat mockup sheet: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-23
+    source: "project-files/vehicles/work-boat/work-boat-mockup-1.jpg"
+  - src: /images/yard-harbour-vehicles/models.jpg
+    caption: "The four finished models: forklift, yard tractor, hatchback and work boat."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/yard-harbour-models/previews/"
+---
+Four working vehicles that replace grey stand-ins and low-detail pieces in the docks, the pier and the harbour. They came out of the Dec 23 review of art that breaks the locked look.
+
+## The models
+
+| Vehicle | Triangles | Size | Moves | Replaces or partners |
+|---|---|---|---|---|
+| Forklift | about 93,000 | 3.9 m long, 2.5 m high | mast tilts; inner mast, carriage and forks rise; wheels | the grey forklifts in the docks |
+| Yard tractor | about 116,000 | 5.0 m long, 3.3 m high | coupling plate lifts; wheels | the grey tractor in the docks |
+| Hatchback | about 156,000 | 3.8 m long, 1.4 m high | wheels | the simplest parked cars on the pier |
+| Work boat | about 140,000 | 8.4 m long, 4.4 m above the water | crane turns | new |
+
+- The forklift and yard tractor are Pacific Crown machines: the red crown and PCC. The hatchback is an ordinary person's car with no badge. The work boat is an independent's.
+- The hatchback comes in sea green, dark red, mustard (with one grey-blue door from another car) and cream. Mustard and cream carry a roof rack. The doors don't open.
+- The coupling plate is what a trailer locks onto. The yard tractor has no trailer.
+- The work boat's height 0 is the waterline.
+- Lamps are off by default. Each lamp material has a Glow setting; keep it near 1 at night.
+
+## Files
+- Models, textures, import script and pictures: `/mnt/project-files/vehicles/yard-harbour-models/`
+- Build scripts: `/mnt/project-files/vehicles/tools/yard-harbour/`
+- Unreal folders: `/Game/Megavan/Props/Vehicles/Forklift`, `YardTractor`, `Hatchback` and `WorkBoat`
+
+## Placeholders
+PCC 14, PCC T07, the boat's name KETTLE and number W 218, and all the plates are Claude's picks, not settled.
