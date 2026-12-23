@@ -6,9 +6,12 @@ summary: "From the Dec 18 docks route survey (Trello card \"Docks route survey\"
 tags: ["design"]
 fields: {"doc": "GDD", "area": "Docks vertical slice", "part_of": "[[Gameplay design]]", "order": 1300, "updated": "2026-12-21"}
 related: ["Gameplay design"]
+decisions: [{"date": "2026-12-22", "text": "The docks route needs exploration and variety: use the whole space, several guard and security types with different ways past them, and a few passive worldbuilding moments. It goes through the beat review first. (8:44 PM PT)", "quote": "i don't like the lack of exploration and variety. we're not using the space well at all currently. we need a variety of guard and security types to avoid through various means, and a few moments for passive worldbuilding story beats"}]
 source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
 source_url: "https://docs.google.com/document/d/1poKQtM5Qkt5ZK4iVD_wVQqBM37GaspOzEFKaT_vdyYs/edit"
 ---
+> [!note] Being reworked. On Dec 22 Jordan asked for more exploration and variety than this route has. The proposal is [[Demo plan: Docks route options (Dec 22)]]. This page still describes what is in the greybox today.
+
 From the Dec 18 docks route survey (Trello card "Docks route survey"; Miro frame "Docks route survey: approved route, Dec 18" on the main Megavan board). Jordan approved all 13 recommendations on Dec 18, 9:49 AM PT ("1-13 yes"). Level and build facts are in Megavan TDD: Environment. Coordinates are world units (cm) in LVL\_MV\_Prologue\_Docks.
 
 * Route: landing float, the walk in (\~187 m), the first gate, the docks run through bays A and B (\~164 m), the secondary gate halfway down the yard, the dash west along the north quay (\~183 m), the container, the launch at the end of the quay. Docks play is about 11 to 14 minutes.  

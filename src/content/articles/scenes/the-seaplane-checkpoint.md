@@ -1,6 +1,7 @@
 ---
 title: "The seaplane checkpoint"
 type: scene
+voice: {code: CHK, used: {GAB: 1, GOB: 4, LU: 2, XRA: 2}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 17): the crew passes the Pacific Crown seaplane checkpoint. Goblin guards, a lazy scan of the sealed case, tension, no incident."
 tags: ["prologue"]
@@ -22,23 +23,23 @@ EXT. PACIFIC CROWN SEAPLANE CHECKPOINT - NIGHT
 
 Sodium floods. The big red SECURITY sign. PACIFIC CROWN SECURITY / SEAPLANE INSPECTION on the wall.
 A GOBLIN GUARD at the gate holds out a hand without looking up.
-GOBLIN GUARD: Passes.
+GOBLIN GUARD: Passes. # vo: GOB_CHK_001
 Gabe hands over three pass cards. The scanner's amber screen blinks. A green lamp. A beep.
-GOBLIN GUARD: Case.
+GOBLIN GUARD: Case. # vo: GOB_CHK_002
 Wren swings the sealed cargo case onto the X-ray rollers. It rumbles into the cabinet.
 INT. X-RAY ROOM - CONTINUOUS
 The X-RAY OPERATOR, another goblin, watches the CRT through a yawn. Shapes in the case. He doesn't lean in.
-X-RAY OPERATOR: What's in it?
-LU: Survey equipment.
-X-RAY OPERATOR: Sure it is.
+X-RAY OPERATOR: What's in it? # vo: XRA_CHK_001
+LU: Survey equipment. # vo: LU_CHK_001
+X-RAY OPERATOR: Sure it is. # vo: XRA_CHK_002
 He stamps the tag without looking at it.
 The first goblin guard looks up at Lu. Lu's red eyes. A long look.
 Lu looks back, patient, for exactly as long.
-GOBLIN GUARD: Go.
+GOBLIN GUARD: Go. # vo: GOB_CHK_003
 The rotor turnstile clunks round, once for each of them.
-GOBLIN GUARD (flat, by rote): Pacific Crown thanks you for flying safe.
-GABE (under his breath, once he's through): Fly safe.
-LU: Keep walking.
+GOBLIN GUARD (flat, by rote): Pacific Crown thanks you for flying safe. # vo: GOB_CHK_004
+GABE (under his breath, once he's through): Fly safe. # vo: GAB_CHK_001
+LU: Keep walking. # vo: LU_CHK_002
 ```
 
 ## Writer notes

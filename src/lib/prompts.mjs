@@ -92,7 +92,7 @@ export const PROMPTS = {
   scene: [
     ['Overview', ['What happens, and why does it matter to the mission?']],
     ['Script', ['Linear cutscene: a ```script block with NAME: line, (direction) and INT./EXT. headings, closed with ```.']],
-    ['Dialogue tree', ['Branching talk: an ```ink block (Ink language). Lines as NAME: text, choices start with *, tags like # vo: GABE_001 or # shot: SH010. The page plays it, and Unreal gets the .ink file.']],
+    ['Dialogue tree', ['Branching talk: an ```ink block (Ink language). Lines as NAME: text, choices start with *, voice IDs (# vo:) are added when you save or # shot: SH010. The page plays it, and Unreal gets the .ink file.']],
     ['Staging', ['Where are people standing? What does the camera see first?']],
     ['Production', ['Status (Idea, Written, Blockout, Playable, Final).', 'Voice, animation or shots still needed.']],
   ],

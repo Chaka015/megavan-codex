@@ -1,6 +1,7 @@
 ---
 title: "The first gate"
 type: scene
+voice: {code: GT1, used: {GAB: 20, LU: 20, WRN: 20}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 17): Wren scopes the yard and passes the rifle round. Dosed orcs carry containers by hand. Then Gabe picks loud or quiet."
 tags: ["prologue"]

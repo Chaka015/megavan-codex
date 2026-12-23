@@ -1,6 +1,7 @@
 ---
 title: "The Flying Otter: Declan's pitch"
 type: scene
+voice: {code: OTR, used: {CAR: 121, DEC: 70, GAB: 130}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 10): Declan pulls Gabe off the stout and pitches a rushed job at the Pac docks. Built on the Nov 26 lock and the Dec 5 Otter beats; waiting on Jordan."
 tags: ["prologue"]

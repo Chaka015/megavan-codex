@@ -38,7 +38,7 @@ const flagsOf = (s: any) => {
               <td>{t.spoken}{t.barkLines ? <span class="dim small"> + {t.barkLines} barks</span> : ''}</td>
               <td>{t.choices || ''}</td>
               <td class="small">{f.set.length > 0 && <div>sets {f.set.map((x: string) => <><a href={`/dialogue/consequences/#flag-${x}`}><code>{x}</code></a>{' '}</>)}</div>}{f.read.length > 0 && <div>pays off {f.read.map((x: string) => <><a href={`/dialogue/consequences/#flag-${x}`}><code>{x}</code></a>{' '}</>)}</div>}</td>
-              <td class="small">{t.errors ? <span class="bad">✕ {t.errors} error{t.errors > 1 ? 's' : ''}</span> : t.warnings ? <span class="warn">{t.warnings} warning{t.warnings > 1 ? 's' : ''}</span> : <span class="ok">✓</span>}{t.noVo > 0 && <div class="dim" title="Spoken lines with no # vo: id">{t.noVo} no VO id</div>}</td>
+              <td class="small">{t.errors ? <span class="bad">✕ {t.errors} error{t.errors > 1 ? 's' : ''}</span> : t.warnings ? <span class="warn">{t.warnings} warning{t.warnings > 1 ? 's' : ''}</span> : <span class="ok">✓</span>}{t.noVo > 0 && <div class="dim" title="Saving the scene gives them one">{t.noVo} without a voice ID</div>}</td>
             </tr>); })}
         </tbody>
       </table>
@@ -54,12 +54,13 @@ const flagsOf = (s: any) => {
 
   <section data-wo>
     <h2>For the game</h2>
-    <p class="small">Built from the scenes on every save. Unreal loads the game story with the Inkpot plugin and starts a conversation at its scene's <code>scene_</code> knot; barks and the VO script go into Data Tables.</p>
+    <p class="small">Built from the scenes on every save. Every spoken line has a permanent voice ID that ties it to its recording: it stays when the words change and is never reused. Unreal loads the game story with the Inkpot plugin and starts a conversation at its scene's <code>scene_</code> knot; barks and the VO script go into Data Tables.</p>
     <ul class="small">
-      <li><a href="/ink/game.ink">game.ink</a>: every conversation in one Ink story ({d.game.entries.length} scenes{d.game.errors.length ? `, ${d.game.errors.length} errors` : ', compiles clean'}).</li>
+      <li><a href="/ink/game.ink">game.ink</a>: every conversation and cutscene in one Ink story ({d.game.entries.length} scenes; barks are in the files below{d.game.errors.length ? `, ${d.game.errors.length} errors` : ', compiles clean'}).</li>
       <li><a href="/ink/game.json">game.json</a>: the same, compiled (for the runtime or the Inky editor).</li>
-      <li><a href="/dialogue/barks.csv">barks.csv</a>: one row per bark line (scene, group, trigger, variant).</li>
-      <li><a href="/dialogue/lines.csv">lines.csv</a>: every spoken line with its VO id, speaker and scene (the recording script).</li>
+      <li><a href="/dialogue/voice-lines.json">voice-lines.json</a>: every scene and every line in it, barks included, by voice ID (for the Unreal import).</li>
+      <li><a href="/dialogue/barks.csv">barks.csv</a>: one row per bark line (voice ID, scene, group, trigger, variant, speaker).</li>
+      <li><a href="/dialogue/lines.csv">lines.csv</a>: every spoken line with its voice ID, speaker and scene (the recording script).</li>
     </ul>
   </section>
 </Base>

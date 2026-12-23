@@ -1,6 +1,7 @@
 ---
 title: "The Flying Otter: before Declan"
 type: scene
+voice: {code: OTB, used: {}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 17): the playable stretch in the bar before Declan walks in. Gabe off his stool: Carrick and the tab, the regulars arguing about the glow, the window on the Pac checkpoint, the jukebox. Pads out the bar at Jordan's ask."
 tags: ["prologue"]
