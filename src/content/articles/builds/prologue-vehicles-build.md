@@ -2,11 +2,11 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes are in the pier level; the road vehicles are not placed yet. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet."
-aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes are in the pier level; the road vehicles are not placed yet. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The HARBOUR 11 news van is a finished model, not in Unreal yet."
+aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "News van", "HARBOUR 11 news van", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
 fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes only)", "status": "In Unreal, seaplanes placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
-related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star"]
+related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star", "HARBOUR 11"]
 source: "Thread \"Mock up the prologue vehicles\" (Dec 22)"
 decisions:
   - date: 2026-12-22
@@ -48,7 +48,34 @@ decisions:
   - date: 2026-12-23
     text: "The finished Slack Tide model is approved, and it carries no registration number."
     quote: "salck tide is approved - 1 yes 2 agreed"
+  - date: 2026-12-23
+    text: "Approved building the HARBOUR 11 news van in Blender from mockup 1, by extending the finished generic van instead of starting from scratch."
+    quote: "go ahead and build this, but you would just extend the original model and augment this, I assume, instead of starting from scratch."
 gallery:
+  - src: /images/prologue-vehicles/news-van.jpg
+    caption: "The HARBOUR 11 news van model, driving: mast folded and strapped down."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/news-van/model/ and news-van-model-sheet.jpg"
+  - src: /images/prologue-vehicles/news-van-open.jpg
+    caption: "The news van model on a story: side door open, mast raised."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/news-van/model/"
+  - src: /images/prologue-vehicles/news-van-mast-up.jpg
+    caption: "The news van model with its mast up, 8 m to the top of the dish. The night setting is a stand-in."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/news-van/model/"
+  - src: /images/prologue-vehicles/news-van-sheet.jpg
+    caption: "The HARBOUR 11 news van mockup sheet: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-23
+    source: "project-files/vehicles/news-van/news-van-sheet-1.jpg"
   - src: /images/prologue-vehicles/slack-tide-model.jpg
     caption: "The finished Slack Tide model."
     kind: "model"
@@ -140,7 +167,7 @@ gallery:
     date: 2026-12-22
     source: "project-files/vehicles/models/"
 ---
-Six road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the road vehicles are not placed yet.
+Seven road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the road vehicles are not placed yet.
 
 ## The models
 
@@ -148,6 +175,7 @@ Six road vehicles, a parked seaplane and the crew's own seaplane for the prologu
 |---|---|---|---|
 | Salish Star van | about 125,000 | front, sliding and rear doors, wheels, steering wheel | the pier's small van |
 | Generic van | about 146,000 | front and sliding doors, rear hatch, wheels, steering wheel | new |
+| HARBOUR 11 news van | about 195,000, plus the generic van's wheels | all the generic van's parts except the driver's-side sliding door; mast, dish, camera light | new, built on the generic van |
 | Patrol rover | about 168,000 | wheels, roof lamp head | the docks' patrol rover |
 | Warden car | about 168,000 | four doors, wheels, steering wheel | the pier sedan standing in for a cruiser |
 | Human truck | about 222,000 | two doors, ten wheels, steering wheel | the old semi in the docks |
@@ -184,8 +212,19 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 - **For the next vehicle package:** the human truck's mud flaps look grainy up close.
 - **Harmless so far:** Unreal logs "nearly zero tangents" on some parts, including the Warden car's cabin and doors, the rover's glass and the human truck's cab. Nothing shows in the pictures.
 
+## HARBOUR 11 news van
+- **State (Dec 23):** the model is finished and packed as `vehicles/models/NewsVan_Dec23_for_Unreal.zip`. Not imported into Unreal yet, and the import script has not been run there.
+- **From the generic van:** body shape, cab, doors, glass, moving points and collision. Its wheels and steering wheel are the generic van's own meshes, so that van must be in the project.
+- **New:** steel panels in place of the rear side windows, the livery, a roof rack with a folding mast and dish, a camera light, a beacon, sockets behind the kerb-side door, and racks of tape decks, monitors and sound gear.
+- **Mast:** two rams stand it up, four sections slide out, and the dish turns and tilts. The top of the dish reaches 8.0 m. The whole movement was checked and nothing hits the van.
+- **Two Blueprints:** `BP_NewsVan` is driving. `BP_NewsVan_Live` is on a story: mast up, side door open, screens and lamps glowing. No light actors are included.
+- **Driver's-side sliding door:** stays shut, because the equipment racks stand against it.
+- **Textures:** outside 4096; cabin, equipment and roof gear 2048 each.
+- **Art Director:** seven build faults found in the first version are fixed, but not reviewed again. Still open: the tyres have no raised lettering, the same as on the generic van.
+- **Files:** `vehicles/news-van/` (pictures, tools) and `vehicles/models/blend/NewsVan/`. In the Blender file, frame 1 is driving and frame 90 is live.
+
 ## Placeholders
-Plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
+The news van's plate CV 1104, other plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
 
 ## Slack Tide
 - **State (Dec 23):** the model is in Unreal with no errors in the import check, from `vehicles/models/SlackTide_Dec23_for_Unreal.zip`. It is not placed. Textures use 95.8 MB. Pictures: `vehicles/unreal-captures/dec23-slack-tide/`.
