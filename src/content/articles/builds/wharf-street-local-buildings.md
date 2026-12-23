@@ -9,7 +9,7 @@ fields: {"area": "Wharf St city row", "level": "LVL_MV_Prologue_Pier", "status":
 related: ["Dekogon street props pass", "Hero zone and poly budgets", "Signs and names register"]
 source: "Thread \"Upgrade the pier's local buildings\" (Dec 23)"
 unreal: {"level": "LVL_MV_Prologue_Pier", "assets": ["/Game/Megavan/Environment/Victoria/Street/LocalBuildings"], "actors": ["HB_LB_*"], "notes": "The 133 old pieces are hidden on DL_Pier_OldLayout, not deleted. Records: Saved/HarbourBlockin/localbuildings_first4.json (undo with place_local_buildings.undo()) and localbuildings_next10.json (undo with place_next_ten.undo())."}
-decisions: [{"date": "2026-12-23", "text": "Build the other ten Wharf St buildings the same way as the first four.", "quote": "Build the other ten"}, {"date": "2026-12-23", "text": "Build the first four Wharf St buildings (Cormorant, Kingston, Beacon Hill, Harbour Video) from the approved mockup and show them in Unreal before the other ten.", "quote": "Build four first"}, {"date": "2026-12-23", "text": "Upgrade the pier's local buildings; each should be somewhat unique through clever asset reuse.", "quote": "They look too much like Minecraft. Each should be somewhat unique with clever asset reuse"}]
+decisions: [{"date": "2026-12-23", "text": "Move and dim HB_WF_SW_Fill_5, the fill light that washed out the View St Drugs front.", "quote": "Move and dim it"}, {"date": "2026-12-23", "text": "Build the other ten Wharf St buildings the same way as the first four.", "quote": "Build the other ten"}, {"date": "2026-12-23", "text": "Build the first four Wharf St buildings (Cormorant, Kingston, Beacon Hill, Harbour Video) from the approved mockup and show them in Unreal before the other ten.", "quote": "Build four first"}, {"date": "2026-12-23", "text": "Upgrade the pier's local buildings; each should be somewhat unique through clever asset reuse.", "quote": "They look too much like Minecraft. Each should be somewhat unique with clever asset reuse"}]
 gallery:
   - src: /images/wharf-street-local-buildings/mockup-before-and-after.jpg
     caption: The approved mockup of the first four, under the old fronts
@@ -29,11 +29,20 @@ gallery:
     status: Working
     date: 2026-12-23
     source: /mnt/project-files/local-buildings/show/other-ten-before-and-after.jpg
+  - src: /images/wharf-street-local-buildings/view-st-drugs-light.jpg
+    caption: View St Drugs before and after its fill light was moved and dimmed
+    kind: capture
+    status: Working
+    date: 2026-12-23
+    source: /mnt/project-files/local-buildings/show/view-st-drugs-light-before-and-after.jpg
 ---
 ## Now
 All fourteen Wharf St buildings are in the pier level and saved: Broughton, Pandora, To Let, Yates, Cormorant, Kingston, Beacon Hill, Harbour Video, Wharf St Pawn, View St Drugs, Langley, Trounce Alley, Oak Harbour and Broad St. The last tidy-up (Langley's hanging sign redrawn, overlapping posters separated, newer shop doors on Cormorant, Kingston and Harbour Video) was imported and checked in the pier on Dec 23. The row is finished apart from the open points below. Not committed to Diversion.
 
 After this row come the heritage lane, the back row and Belleville, which have no mockup yet.
+
+## The View St Drugs light
+`HB_WF_SW_Fill_5`, one of six fill lights along the south lawn and street, bleached this front (the old one too). Switching it off made the white spot disappear. On Dec 23 it moved from (-15000, 1800, 1400) at 380 candela to (-14690, 1467, 1400) at 130. The upper front dropped from 0.39 to 0.17 average linear brightness, and the front no longer stands out against the Otter from the raised lawn view. The lawn and car park beside it are slightly darker. The other five fills are still at 380. To put it back, run `drugs_light.undo()`; the script is in `tools/game/`.
 
 ## Why the old ones looked blocky
 302 of the 356 building pieces surveyed on Dec 23 are stretched engine cubes with the windows painted on by M_DKD_Facade.
@@ -53,7 +62,6 @@ Measured Dec 23 in that view (average linear brightness), with all fourteen in: 
 The row costs about 0.3 ms of GPU time more than the old fronts, from the two across-the-street cameras.
 
 ## Open
-- **View St Drugs has a white spot on its upper front.** It was there on the old front too. The likely cause is `HB_WF_SW_Fill_5`, an existing fill light 3.3 m from the wall (380 candela), judged from its position and strength, not proven. The proposal is to move it to about 8 m and dim it to about 130. It also lights the south lawn, so it waits for Jordan. Nothing has been changed.
 - Shadow edges under Beacon Hill's sills and window hoods look torn. In a test on Dec 23, `r.Shadow.Virtual.ResolutionLodBiasDirectional` at -1.5 (was 0) and `ResolutionLodBiasLocal` at -0.5 (was 1) mostly fixed it, with no measurable cost from the bank camera. Nothing was saved. It would change the whole level, so it needs Jordan's yes. From the two across-the-street cameras it cost 0.02 to 0.03 ms, within the noise, and on To Let it looked only slightly crisper.
 - Small things that can wait: the two diner customers are simple up close, one poster at Kingston's hi-fi shop is partly hidden by the door frame, and Harbour Video's posters sit behind the tape shelves.
 
