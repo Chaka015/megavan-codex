@@ -6,7 +6,7 @@ summary: "Hacking through LED or VR-like glasses (Jordan, Dec 13). Jordan picked
 aliases: ["Hyperjack", "Hyperjacker", "Hyperjacked", "Hyperjack glasses"]
 tags: ["tech", "hacking"]
 fields: {"kind": "Hacking technique and gear"}
-related: ["Hacking", "Decking", "Bent decks", "Cyber", "Lu", "Pacific Crown"]
+related: ["Hacking", "Decking", "Bent decks", "Cyber", "Lu", "Pacific Crown", "Lookalong"]
 source: "Jordan, Dec 13 2026 (hacking thread). The directions and everything under Proposed are the Lead Writer's, Gameplay Lead's and Art Director's suggestions, not canon."
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 gallery:
@@ -56,7 +56,7 @@ Everything else on this page (the cost, snapback, where the glasses come from, t
 ## Jordan's pick: glims and their colours (Dec 13)
 Display glasses are not only a decker's tool. Jordan's words: "I don't like the idea of the only colour that glasses give off are blue. There should be a language... depending on what people are doing, there's a different colour spectrum. Wireframes are blue. Data is green. If people are watching entertainment on their glasses, it's colourful." He then accepted these rules ("perfect"):
 
-- **They're everywhere.** Display glasses (working name "glims", not yet confirmed) are a common 1989 consumer gadget, like a Walkman or a pager.
+- **They're everywhere.** Display glasses (working name "glims", not yet confirmed) are a common 1989 consumer gadget, like a Walkman or a pager. The shop-bought ones are sold as [[Lookalong]] (Jordan, Dec 22).
 - **Colour means activity**, and other people can see it at conversation distance, on the front of the lens and as light spilled on the wearer's face:
 
 | Colour | What the wearer is doing |
