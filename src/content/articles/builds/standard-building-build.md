@@ -5,13 +5,17 @@ canon: "Canon"
 summary: "The Wedge: a 238 m triangular stepped tower, the Victoria Standard's offices and press below and a residents' co-op of brick and iron glasshouses above. Modelled and in the level Dec 10."
 aliases: ["The Wedge build", "Wedge build"]
 tags: ["production", "victoria", "skyline"]
-fields: {"area": "[[The Standard Building]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead; Art Director reviews", "updated": "2026-12-10"}
+fields: {"area": "[[The Standard Building]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead; Art Director reviews", "updated": "2026-12-23"}
 related: ["Victoria skyline build", "The Standard Building", "The Victoria Standard"]
 unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/Wedge"], "actors": ["HB_VSK_WG_*"], "location": {"x": -60933, "y": 43667, "z": 0}}
 decisions: [{"date": "2026-12-23", "text": "Gets the same night light and window setup as the Fairfield, Dunsmore Exchange and Block 7: light and windows only. Picked on a decision card."}, {"date": "2026-12-10", "text": "The Wedge gets one Gemini round-2 sheet and an AD lock, then Blender."}, {"date": "2026-12-09", "text": "The Wedge is a residents' co-op with a brick and glasshouse look (round-1 C body with B's iron glasshouses)."}]
 ---
 ## Now
 Modelled and in the level since Dec 10 (bucket 3), saved, not committed. The Codex gallery has the sheet and captures.
+
+## Night light and windows (Dec 23)
+In the pier level, saved, shown to Jordan, waiting on a look. Art Director: lock with notes. Lamps on each stone band graze up the brick at 3000 K, which brings back its red; 18% of the co-op's windows are lit. The 36 old spot lights are at 0, which saves about 2.5 ms a frame in the view that faces it. Same method as the [[Fairfield build]].
+- To change it: skyline_light.py, paint_light.py, make_lamps.py and look.json in project files skyline-light/for-unreal/. Import with a **blank level open**. `g.undo("WG")` puts the old look back.
 
 ## Target
 Sheet centrepieces/wedge-r2/wedge-design-sheet-r2.png (AD lock with notes and modelling spec). 69 floors on a 4.4 m column module; prow B with a 6 m chamfer and canted oriels; corner C a 4 m plain chamfer; 38 glasshouses of 28 x 10 m; timber balcony clusters; mast separate; no skytrain beam in the asset. Windows are a brick grid (piers 1.5 m, sill 1.0, lintel 0.3) over glass. 63k triangles.
