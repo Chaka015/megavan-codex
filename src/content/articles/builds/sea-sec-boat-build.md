@@ -68,7 +68,9 @@ The back deck has two lamps, one each side of the door, so the open door no long
 
 The bigger door is in (update 6). Ray walks in and out through it in Play, with about 10 cm of side play. The back wall and door have their own 2048 texture set, `MI_SeaSec_Aft`.
 
-Waiting to run: update 7, which moves the deck lamps' light off the wall to remove long streaky shadows, and narrows the bollard's collision box.
+Update 7 moved the deck lamps' light off the wall, which removed the long streaky shadows, and narrowed the bollard's collision box. The Art Director passed the model, paint and shadows.
+
+Waiting to run: update 8, a soft glow at the port deck lamp.
 
 ## Sizes
 - 11.9 m long, 3.6 m wide, radar top 3.7 m above the water at rest.
@@ -77,7 +79,11 @@ Waiting to run: update 7, which moves the deck lamps' light off the wall to remo
 - Wheelhouse door: 1.0 m wide, 2.27 m from deck to frame. Ray's capsule (86 cm wide, 221 cm tall) clears it in Blender; the first door was 76 cm by 2 m and did not fit him.
 
 ## Getting Ray aboard
-Ray's capsule is 221 cm tall and the pipe rack over the back deck stops it when he steps down from the rail. A simulation with the boat's collision says he gets all the way to the wheel if he stoops to about 180 cm under the rack, then stands. So have him duck there in the getaway cutscene. Gabe walks the whole way upright in the same simulation. Neither walk has been tried from the ladder in Play.
+Tried in Play on Dec 22 with Ray's 86 cm wide capsule:
+- At his full 221 cm he sticks on the rail under the pipe rack. At 180 cm he steps down and gets into the wheelhouse, only just clearing the rack. So have him duck there.
+- Keep the door shut while he steps down, then open it. Open, it walls off that side of the deck.
+- His capsule stops 143 cm short of the wheel, between the seat and the bench. His body does fit at the wheel: a 2.05 m stand-in driver clears the seat, wheel, walls and roof in Blender. So in the cutscene, place him at the helm on a cut, as the script needs him steering.
+- A Gabe-sized capsule walks from the rail to beside the wheel upright.
 
 ## Filming inside
 The roof and each of the four walls are separate meshes. Hide one to put a camera there; its glass and fittings go with it. The door opens, the wheel turns, the radar spins and the seat swivels. Four people inside is tight: 79 cm from seat to bench.
@@ -93,6 +99,7 @@ The roof and each of the four walls are separate meshes. Hide one to put a camer
 - For Sequencer, turn the Door component's yaw: 0 is shut, -100 is open.
 - Glass reflections are painted into the boat's own glass material, because the project has reflections on see-through surfaces turned off.
 - When a script adds parts to a Blueprint, find the root with `is_root_component`. Unreal does not list the root first, and update 5's lamps first landed on the radar.
+- Before taking pictures, make Unreal load the boat's textures at full size (update 8, STEP "sharp"). A tiny copy puts a red edge on the door and loses the small lettering.
 - The side lettering reads correctly in Unreal on both sides.
 - Each lamp material needs a real light beside it. The Blueprint carries them, so they move with the boat.
 - Unreal reports about 2,200 triangles for the hull. That is the Nanite fallback; the full 20,776 went in.
