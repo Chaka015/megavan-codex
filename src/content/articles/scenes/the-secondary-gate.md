@@ -65,7 +65,6 @@ He turns and kicks the gate. The track shears. The gate slams flat into the quay
 EXT. THE NORTH QUAY - CONTINUOUS
 (From the far side of the fallen gate, the camera pulls back slightly: Ray in the gap, the crew behind him about to step through.)
 A klaxon starts somewhere in the yard. Red lights begin to turn. (If the yard is already on alarm from the loud route, the klaxon changes pitch instead.)
-On his way through, Ray stoops and takes the key ring off his boss's belt.
 RAY: That gate's alarmed. Move.
 They step through.
 ```
@@ -75,7 +74,8 @@ They step through.
 - **Built on:** Prologue Story section 6 and the Nov 26 notes, GDD section 5 (Ray is a dock orc and a rejecter, at the end of his rope), Gameplay Design section 6 (security is alerted here; Ray joins as a scripted NPC).
 - **Lu does the talking** (Prologue Story, section 6): the offer and the "not looking for trouble" line are his. Gabe stays back.
 - **Jordan's lines, used as he said them:** the tired call to his wife about extra hours and being home soon, the rant about hating his job and the people he works for, "want to make some real cash?", the threat to call security, "not looking for trouble, just want through, make it worth your while", "if I try anything I'll get caught and lose my job", "What the hell is going on here? What have you done, Ray?", "God, that felt good", "fuck it", "you'd better be good for that money", "you better make this worth my while", the kick through the gate, the camera from the far side.
-- **Proposed, needs Jordan's yes:** why Lu can't hack this gate (it isn't on the net), Wren's "No. He didn't." (her doubt from the pier, kept small), Gabe's reason for sending Lu, the wall phone, the boss's look, and Ray taking the boss's keys. The keys set up the boat escape: the ring holds the key to the yard's work launch (Jordan, Dec 17, replacing the Dec 5 car keys).
+- **Proposed, needs Jordan's yes:** why Lu can't hack this gate (it isn't on the net), Wren's "No. He didn't." (her doubt from the pier, kept small), Gabe's reason for sending Lu, the wall phone, and the boss's look.
+- **Ray no longer takes his boss's keys** (Dec 22). The boat's keys are behind its sun visor: see [[The getaway]].
 - **The 1989 phone:** a wall phone on the guard shack with a long coiled cord, which suits the era better than a handset.
 - **Open:** the boss's people. Written as a Pac shift boss with no race given; a human boss over orc workers fits the World Bible's labour picture.
 
