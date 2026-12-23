@@ -2,10 +2,10 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover and the Warden car: approved mockups, finished models, imported into Unreal, not placed in a level yet."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck and the dwarf truck: approved designs and finished models. None is placed in a level yet."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "Human truck", "Dwarf truck"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
-fields: {"area": "The docks and the pier", "level": "None yet", "status": "In Unreal, not placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
+fields: {"area": "The docks and the pier", "level": "None yet", "status": "Four in Unreal, two trucks modelled, none placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
 related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star"]
 source: "Thread \"Mock up the prologue vehicles\" (Dec 22)"
 decisions:
@@ -30,7 +30,16 @@ decisions:
   - date: 2026-12-23
     text: "The crew's plane is settled. Gabe sits up front beside the pilot, with Wren and Lu behind. One wide sliding door on the left and a small glass-panelled pilot's door. Faded cream over deep sea green with one orange stripe. A tired, salt-stained body with one mismatched panel and patched seats, but well-kept engines. It is called Slack Tide, hand-painted under the pilot's window, with no company name."
     quote: "Approved"
+  - date: 2026-12-23
+    text: "Approved building the human truck and the dwarf truck in Blender. The human truck's paint is made consistent: one scheme across the whole truck. The MEGA VAN badge on the Warden car is right."
+    quote: "1 yes and yes - tho we want to fix the paint on the human truck - make it consistent- but yet build them"
 gallery:
+  - src: /images/prologue-vehicles/trucks.jpg
+    caption: "The human truck and the dwarf truck models."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/models/"
   - src: /images/prologue-vehicles/warden-car.jpg
     caption: "The Warden car model, front and rear."
     kind: "model"
@@ -74,7 +83,7 @@ gallery:
     date: 2026-12-22
     source: "project-files/vehicles/models/"
 ---
-Four road vehicles for the prologue, each built on one that was already in the levels. Nothing is placed yet.
+Six road vehicles for the prologue. Most build on one that was already in the levels. Nothing is placed yet.
 
 ## The models
 
@@ -84,7 +93,12 @@ Four road vehicles for the prologue, each built on one that was already in the l
 | Generic van | about 146,000 | front and sliding doors, rear hatch, wheels, steering wheel | new |
 | Patrol rover | about 168,000 | wheels, roof lamp head | the docks' patrol rover |
 | Warden car | about 168,000 | four doors, wheels, steering wheel | the pier sedan standing in for a cruiser |
+| Human truck | about 219,000 | two doors, ten wheels, steering wheel | the old semi in the docks |
+| Dwarf truck | about 287,000 | two doors, ten wheels, steering wheel | new |
 
+- The human truck is a mass-produced cab-over fleet truck: teal over cream with cream stripes on the cab, both doors and the roof fairing, worn but all one scheme. The cab has two seats, a bunk and a curtain.
+- The dwarf truck is a long-nosed hauler in rust brown and bottle green, with bronze and copper pipework. Every pipe has a job (exhaust, air intake, cooling, air brakes), and there are no dials or meters. Its roof lamps are green.
+- Both trucks are tractors only, with no trailer. Their cab interiors were added beyond the mockups.
 - Both vans have a full cab and cargo bay. The mockups did not show the insides or the doors open; that was added so they can be used up close.
 - The Warden car has a full cabin with a cage behind the front seats, also added beyond the mockup. Its bonnet and boot do not open. The red and amber halves of the roof bar are separate lamp materials, so each can flash on its own.
 - The rover's doors do not open.
@@ -99,15 +113,14 @@ Four road vehicles for the prologue, each built on one that was already in the l
 - Unreal folders: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover` and `WardenCar`
 
 ## In Unreal
-Imported Dec 23 with no errors in the import check. Nothing is placed or committed.
+The first four were imported Dec 23 with no errors in the import check. The two trucks are packaged but not imported yet. Nothing is placed or committed.
 - **Texture memory:** about 68.5 MB per vehicle at full detail, plus about 21 MB for each extra van colour. All four parked within about 10 m needed about 46 MB more. Not measured in the docks yet.
 - **To check in the level:** ragged edges on small shadows under the door strips and handles. They look like shadow noise from the test sun, not paint, but that is untested at night.
 - **Harmless so far:** Unreal logs "nearly zero tangents" on some parts, including the Warden car's cabin and doors and the rover's glass. Nothing shows in the pictures.
 
 ## Placeholders
-Plates, the van's number 27 and the rover's number 07 are Claude's picks, not settled.
+Plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
 
 ## Not built
-- A human truck and a dwarf truck: mockup 1 of each is drawn and waiting on Jordan. The human truck is the older semi redrawn as a mass-produced fleet truck its driver has patched. The dwarf truck is a long-nosed hauler with bronze and copper pipework where every pipe has a job, and no dials or meters.
 - The Pacific Crown seaplane for the pier: approved, being built from mockup 1.
 - The crew's seaplane, Slack Tide, is the elf pilot's own charter. The whole plan is settled (see Decisions); the mockup is being drawn. No Blender build until Jordan approves it.
