@@ -2,7 +2,7 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes are in the pier level; the road vehicles are not placed yet. The crew's seaplane, Slack Tide, is a finished model in Unreal, not placed yet. The HARBOUR 11 news van is a finished model, not in Unreal yet."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes are in the pier level; the road vehicles are not placed yet. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The HARBOUR 11 news van is a finished model, not in Unreal yet."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "News van", "HARBOUR 11 news van", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
 fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes only)", "status": "In Unreal, seaplanes placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
@@ -43,6 +43,12 @@ decisions:
     text: "The Pacific Crown seaplane's front window must be much bigger."
     quote: "Can we fix the pack planes front window right now? It is just way too small."
   - date: 2026-12-23
+    text: "The Pacific Crown seaplane with its bigger front window is approved."
+    quote: "The new planelooks great approved"
+  - date: 2026-12-23
+    text: "The finished Slack Tide model is approved, and it carries no registration number."
+    quote: "salck tide is approved - 1 yes 2 agreed"
+  - date: 2026-12-23
     text: "Approved building the HARBOUR 11 news van in Blender from mockup 1, by extending the finished generic van instead of starting from scratch."
     quote: "go ahead and build this, but you would just extend the original model and augment this, I assume, instead of starting from scratch."
 gallery:
@@ -73,13 +79,13 @@ gallery:
   - src: /images/prologue-vehicles/slack-tide-model.jpg
     caption: "The finished Slack Tide model."
     kind: "model"
-    status: "Working"
+    status: "Approved"
     date: 2026-12-23
     source: "project-files/vehicles/slack-tide/model/"
   - src: /images/prologue-vehicles/slack-tide-model-cockpit.jpg
     caption: "The Slack Tide model from the flight camera, between the back seats."
     kind: "model"
-    status: "Working"
+    status: "Approved"
     date: 2026-12-23
     source: "project-files/vehicles/slack-tide/model/"
   - src: /images/prologue-vehicles/slack-tide-flight.jpg
@@ -103,7 +109,7 @@ gallery:
   - src: /images/prologue-vehicles/pacific-crown-seaplane-windshield.jpg
     caption: "The Pacific Crown seaplane model with its full-width windshield."
     kind: "model"
-    status: "Working"
+    status: "Approved"
     date: 2026-12-23
     source: "project-files/vehicles/seaplane/front-window/"
   - src: /images/prologue-vehicles/pacific-crown-seaplane.jpg
@@ -175,7 +181,7 @@ Seven road vehicles, a parked seaplane and the crew's own seaplane for the prolo
 | Human truck | about 222,000 | two doors, ten wheels, steering wheel | the old semi in the docks |
 | Dwarf truck | about 292,000 | two doors, ten wheels, steering wheel | new |
 | Pacific Crown seaplane | about 87,000 | both propellers | the two old seaplanes at the pier |
-| Slack Tide | about 224,000 | both propellers, pilot's door, sliding door, both control yokes | the crew's plane for the flight to Mega Van |
+| Slack Tide | about 251,000 | both propellers, pilot's door, sliding door, both control yokes | the crew's plane for the flight to Mega Van |
 
 - The human truck is a mass-produced cab-over fleet truck: teal over cream with cream stripes on the cab, both doors and the roof fairing, worn but all one scheme. The cab has two seats, a bunk and a curtain.
 - The dwarf truck is a long-nosed hauler in rust brown and bottle green, with bronze and copper pipework. Every pipe has a job (exhaust, air intake, cooling, air brakes), and there are no dials or meters. Its roof lamps are green.
@@ -225,7 +231,7 @@ The news van's plate CV 1104, other plates, the van's number 27, the rover's num
 - **Unreal folder:** `/Game/Megavan/Props/Vehicles/SlackTide`, with `BP_SlackTide`. Height 0 is the waterline, so at the pier it goes at -300.
 - **Flight camera:** from (-10, 0, 214) looking at (320, 0, 202) in the plane's own space, 72 degrees wide.
 - **For the flight scene:** the cabin is almost black at night with only the dials lit, so the scene needs its own cabin light.
-- **Fixes under way (Art Director):** lumpy rubber around the bottom of the windshield, pale lines along the ceiling joints, and hard shading bands on the engine covers and propeller hubs.
+- **Fixes (Dec 23):** rounded engine covers and propeller hubs, weather strips behind the door gaps, and smoother windshield rubber. They are in `vehicles/models/Seaplanes_Dec23_fixes_for_Unreal.zip`, which also stops the speckle on the Pacific Crown seaplane's cabin windows. Not confirmed in Unreal yet.
 - **To check in the level:** grainy, ragged shadow edges on the left side in the test level. They follow the sun's shadow, not the paint.
 - **Possible later polish (Art Director):** finer seat leather with a seam, less cloudy wall lining, wear on the door pockets, sharper rivets.
-- **Open:** whether it carries a registration number. It has none now.
+- **No registration number** on it (Jordan, Dec 23): a pilot who lands with the lights off wouldn't advertise one.
