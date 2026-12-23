@@ -2,10 +2,10 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck and the dwarf truck: approved designs and finished models. None is placed in a level yet."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck and the dwarf truck: approved designs and finished models, all in Unreal. None is placed in a level yet."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "Human truck", "Dwarf truck"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
-fields: {"area": "The docks and the pier", "level": "None yet", "status": "Four in Unreal, two trucks modelled, none placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
+fields: {"area": "The docks and the pier", "level": "None yet", "status": "In Unreal, not placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
 related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star"]
 source: "Thread \"Mock up the prologue vehicles\" (Dec 22)"
 decisions:
@@ -93,8 +93,8 @@ Six road vehicles for the prologue. Most build on one that was already in the le
 | Generic van | about 146,000 | front and sliding doors, rear hatch, wheels, steering wheel | new |
 | Patrol rover | about 168,000 | wheels, roof lamp head | the docks' patrol rover |
 | Warden car | about 168,000 | four doors, wheels, steering wheel | the pier sedan standing in for a cruiser |
-| Human truck | about 219,000 | two doors, ten wheels, steering wheel | the old semi in the docks |
-| Dwarf truck | about 287,000 | two doors, ten wheels, steering wheel | new |
+| Human truck | about 222,000 | two doors, ten wheels, steering wheel | the old semi in the docks |
+| Dwarf truck | about 292,000 | two doors, ten wheels, steering wheel | new |
 
 - The human truck is a mass-produced cab-over fleet truck: teal over cream with cream stripes on the cab, both doors and the roof fairing, worn but all one scheme. The cab has two seats, a bunk and a curtain.
 - The dwarf truck is a long-nosed hauler in rust brown and bottle green, with bronze and copper pipework. Every pipe has a job (exhaust, air intake, cooling, air brakes), and there are no dials or meters. Its roof lamps are green.
@@ -109,14 +109,15 @@ Six road vehicles for the prologue. Most build on one that was already in the le
 ## Files
 - Models, textures and import script: `/mnt/project-files/vehicles/models/`
 - Build scripts: `/mnt/project-files/vehicles/tools/gm/`
-- Pictures from Unreal: `/mnt/project-files/vehicles/unreal-captures/dec23/`
-- Unreal folders: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover` and `WardenCar`
+- Pictures from Unreal: `/mnt/project-files/vehicles/unreal-captures/dec23/`; trucks in `dec23-trucks-update1/`
+- Unreal folders: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover`, `WardenCar`, `HumanTruck` and `DwarfTruck`
 
 ## In Unreal
-The first four were imported Dec 23 with no errors in the import check. The two trucks are packaged but not imported yet. Nothing is placed or committed.
+All six were imported Dec 23 with no errors in the import check. The trucks were then updated once with fixes from the Art Director. Nothing is placed or committed.
 - **Texture memory:** about 68.5 MB per vehicle at full detail, plus about 21 MB for each extra van colour. All four parked within about 10 m needed about 46 MB more. Not measured in the docks yet.
 - **To check in the level:** ragged edges on small shadows under the door strips and handles. They look like shadow noise from the test sun, not paint, but that is untested at night.
-- **Harmless so far:** Unreal logs "nearly zero tangents" on some parts, including the Warden car's cabin and doors and the rover's glass. Nothing shows in the pictures.
+- **For the next vehicle package:** the human truck's mud flaps look grainy up close.
+- **Harmless so far:** Unreal logs "nearly zero tangents" on some parts, including the Warden car's cabin and doors, the rover's glass and the human truck's cab. Nothing shows in the pictures.
 
 ## Placeholders
 Plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
