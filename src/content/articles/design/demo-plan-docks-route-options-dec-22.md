@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "A proposal for Jordan's beat review: three ways through the docks run, two lines for the dash, eight kinds of security with ways past each, and eight quiet worldbuilding moments. Nothing here is decided."
 tags: ["design", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 320, "updated": "2026-12-22"}
-related: ["Demo plan: Beat map", "Demo plan: Beat map review (Dec 21)", "Docks kit build", "The docks run: barks"]
+related: ["Demo plan: Docks cranes (Dec 23)", "Demo plan: Beat map", "Demo plan: Beat map review (Dec 21)", "Docks kit build", "The docks run: barks"]
 source: "Jordan's Dec 22, 2026 note on the docks pathing; proposal by Claude after a separate gameplay and story review"
 gallery: [{"src": "/images/docks-route-options/map.jpg", "caption": "Three ways through the docks run and two lines for the dash. Play runs right to left.", "kind": "map", "status": "Exploration", "date": "2026-12-22", "source": "/mnt/project-files/docks-kit/route-options/"}, {"src": "/images/docks-route-options/security.jpg", "caption": "Eight kinds of security and how you get past each.", "kind": "map", "status": "Exploration", "date": "2026-12-22", "source": "/mnt/project-files/docks-kit/route-options/"}, {"src": "/images/docks-route-options/quiet-moments.jpg", "caption": "Eight passive worldbuilding moments.", "kind": "map", "status": "Exploration", "date": "2026-12-22", "source": "/mnt/project-files/docks-kit/route-options/"}]
 ---
