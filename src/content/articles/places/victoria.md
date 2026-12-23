@@ -19,7 +19,7 @@ Victoria is the B city, the second place the story goes: the capital, where the 
 | --- | --- |
 | [[The Dunsmore Exchange]] | The Central station tower; old money |
 | [[The Fairfield]] | The sky-bridge cluster, with the Glass Walk bridge |
-| [[Pacific Crown Residences, Block 7]] | The Pac megablock; its screen lobbies for renewing the concession in sight of the Legislature |
+| [[Pacific Crown Residences, Block 7]] | The Pac megablock; its big screen faces the Legislature and runs Residences adverts |
 | [[The Standard Building]] | Home of [[The Victoria Standard]], a human media family's paper |
 | [[Ogden Towers]] | Home of [[HARBOUR 11]], an independent TV channel; the port side is a Pac concession |
 | [[The Laurel Gate]] | An elven house trust's tower: the skyline's one fully elven building |

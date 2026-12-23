@@ -25,7 +25,7 @@ A fairlead is the ring or guide on a ship that a rope runs through.
 - Expect them in a seedy bar. A fine dining place probably doesn't have them.
 
 ## Open
-- No advert spots are approved.
+- Two pier spots are approved (Jordan, Dec 23), not placed yet: the newsstand by the Otter and outside the Cormorant Diner. See [[GDD: Screen ad formats]].
 - Smoking sections: Jordan said maybe.
 - Whether trading cigarettes is something the player can do.
 - Who owns the company.

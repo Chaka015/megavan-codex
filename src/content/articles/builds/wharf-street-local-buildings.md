@@ -17,6 +17,12 @@ gallery:
     status: Approved
     date: 2026-12-23
     source: /mnt/project-files/local-buildings/mockup/1-before-and-after.jpg
+  - src: /images/wharf-street-local-buildings/first-four-in-engine.jpg
+    caption: The first four in the pier level, before and after
+    kind: capture
+    status: Working
+    date: 2026-12-23
+    source: /mnt/project-files/local-buildings/show/finished-four-before-and-after.jpg
 ---
 ## Now
 Cormorant Diner, Kingston Radio & TV, Beacon Hill Savings and Harbour Video are in the pier level and saved. The other ten Wharf St fronts wait until Jordan has seen these four. After them come the heritage lane, the back row and Belleville. Not committed to Diversion.
@@ -34,10 +40,17 @@ Cormorant Diner, Kingston Radio & TV, Beacon Hill Savings and Harbour Video are 
 ## Brightness
 The Flying Otter stays the brightest warm mass, then this row, then the lots. Check with the otter_both camera, before against after.
 
+Measured Dec 23 in that view (average linear brightness): Otter 0.089, row 0.072. Keep the row at or below about 0.072.
+
+## Open
+- Shadow edges under Beacon Hill's sills and window hoods look torn. In a test on Dec 23, `r.Shadow.Virtual.ResolutionLodBiasDirectional` at -1.5 (was 0) and `ResolutionLodBiasLocal` at -0.5 (was 1) mostly fixed it, with no measurable cost from the bank camera. Nothing was saved. It would change the whole level, so it needs timing in a wide view first.
+- The two diner customers are simple up close.
+
 ## Files
 /mnt/project-files/local-buildings/: mockup/, survey/ (real sizes of every building), tools/ (kit.py and recipes.py for the mockup, game/ for the models and Unreal scripts), for-unreal/ (packages), captures/, and the Art Director reviews.
 
 ## Gotchas
 - Several old actors share a label (two Cormorant signs, doubled awnings). Match them by name and place, never by name alone.
 - Smooth shading across bevelled edges makes flat trim look like shiny tubes. Weight the normals by face area.
+- Small painted parts that share a tileable texture can load a blurred copy. T_LB_Worn never streams for that reason.
 - In UE 5.9 the number of UV channels comes from StaticMeshEditorSubsystem, not from the mesh.
