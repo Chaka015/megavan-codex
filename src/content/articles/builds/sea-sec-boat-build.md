@@ -70,7 +70,12 @@ The bigger door is in (update 6). Ray walks in and out through it in Play, with 
 
 Update 7 moved the deck lamps' light off the wall, which removed the long streaky shadows, and narrowed the bollard's collision box. The Art Director passed the model, paint and shadows.
 
-Waiting to run: update 8, a soft glow at the port deck lamp.
+Update 8 added a soft glow at the port deck lamp, so the wall there reads. The Art Director checked the pictures on Dec 22: the red edge on the door is gone and the port wall is lit.
+
+Still to do for the getaway cutscene:
+- Light shining onto the dash has jagged shadow edges when seen through the door window. Fix it if a shot looks in that way.
+- From the back deck, the red label on the dash was still blurred after STEP "sharp". It reads clearly from the helm.
+- The door hasn't yet been looked at in the normal Play view since update 8.
 
 ## Sizes
 - 11.9 m long, 3.6 m wide, radar top 3.7 m above the water at rest.
