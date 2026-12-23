@@ -21,7 +21,7 @@ Checked in the level on Dec 23:
 - Lit windows are flat panels, and the three big screens are blank.
 - 16 of the 27 values in mi-changes.csv match the level. The other 11 are lamp brightness and colour from a later tuning pass that the file missed, not lost work.
 
-Jordan picked the Fairfield as the first light and window test (Dec 23); the method and result are on [[Fairfield build]]. The [[Dunsmore Exchange build|Dunsmore Exchange]] and [[Block 7 build|Block 7]] followed the same day. The Laurel Gate, Ogden Towers and the Standard Building are not approved yet. Don't light the skyline with many real floods: paint the light into the wall material.
+Jordan picked the Fairfield as the first light and window test (Dec 23); the method and result are on [[Fairfield build]]. The [[Dunsmore Exchange build|Dunsmore Exchange]] and [[Block 7 build|Block 7]] followed the same day. Jordan then approved light and windows for the Laurel Gate, Ogden Towers and the Standard Building; those are queued for Unreal. Settings and scripts: project files skyline-light/. Don't light the skyline with many real floods: paint the light into the wall material.
 
 Proposed, not approved: a brightness order for the skyline, wall and crown floods, one light colour per owner, one shared window with depth, art on the three screens, and dressing along the train route. Pictures and mockups are in project files building-review/.
 
