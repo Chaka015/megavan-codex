@@ -72,4 +72,6 @@ A yellow security sticker is stuck across the gap between the doors, and it has 
 The Dec 21 Pacific Crown door texture carries the size code 22G1 and the side texture carries 2210. They should match. Check whether the painted boxes in the yard have the same mismatch. 2210 is the older style of code and suits 1989 better. This was noticed by the art review on Dec 22 and hasn't been changed.
 
 ## Files
-Full-size pictures are in the project files under prologue-props/container-manifest/. The container model, with doors that open and whole and cut straps, is in prologue-props/story-container/. The sticker, cases and manifest are in Unreal under /Game/Megavan/Props/Prologue. The container and its straps aren't imported yet.
+Full-size pictures are in the project files under prologue-props/container-manifest/. The container model, with doors that open and whole and cut straps, is in prologue-props/story-container/. The sticker, cases and manifest are in Unreal under /Game/Megavan/Props/Prologue. The container itself is in /Game/Megavan/Props/Prologue/StoryContainer and stands in the docks level (LVL_MV_Prologue_Docks) at (17474, 16652, 0), yaw 25, in place of the hidden stand-in.
+
+**Lights (saved Dec 22):** a jade glow from the open case (3 cd) and one quay lamp nearby (30 cd). The case labels and the injectors' textures are set to stay loaded in full, about 26 MB, because Unreal was showing blurred copies.
