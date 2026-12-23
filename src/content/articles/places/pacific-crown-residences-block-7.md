@@ -2,7 +2,7 @@
 title: "Pacific Crown Residences, Block 7"
 type: "place"
 canon: "Canon"
-summary: "The Pac megablock in Victoria, whose screen lobbies for renewing the concession in sight of the Legislature."
+summary: "The Pac megablock in Victoria, in sight of the Legislature, with a big screen for Residences adverts."
 aliases: ["Block 7"]
 tags: ["victoria", "skyline", "pac"]
 fields: {"kind": "Megablock", "district": "", "parent": "[[Victoria]]", "controlled_by": "[[Pacific Crown]]"}
@@ -13,4 +13,4 @@ gallery: [{"src": "/images/pacific-crown-residences-block-7/design-sheet-r2.jpg"
 map: [{"id":"victoria","x":43.1,"y":85.0}]
 unreal: {"level": "/Game/Megavan/Levels/LVL_MV_Prologue_Pier", "actors": ["HB_VSK_B7_*"], "location": {"x": -43000, "y": -48500, "z": 0}, "notes": "Model imported Dec 10 (Shell, Pods, Screen, Crown, Lamps); blockout retired.", "assets": ["/Game/Megavan/Environment/Victoria/Skyline/Block7/SM_VSK_B7_Shell"]}
 ---
-The Pac megablock is Pacific Crown Residences, Block 7. Its big screen, in the Pac palette, runs housing, clinic, transit and security spots and a RENEW concession spot, lobbying for renewing the concession in sight of the [[Victoria Legislature|Legislature]]. Block 7 is a stop on the [[Harbour Line]].
+The Pac megablock is Pacific Crown Residences, Block 7. Its big screen, in the Pac palette, runs a set of adverts in rotation, starting with one for Pacific Crown Residences (Jordan, Dec 23). The old RENEW spot, lobbying to renew the concession, is dropped: politics is not one of the company's arms (Jordan, Dec 23). The building stands in sight of the [[Victoria Legislature|Legislature]]. Block 7 is a stop on the [[Harbour Line]].

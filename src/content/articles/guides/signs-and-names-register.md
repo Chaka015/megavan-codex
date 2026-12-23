@@ -19,7 +19,7 @@ These names were locked by Jordan on Dec 9. The full copy (every booth and marke
 |---|---|---|
 | Central tower | [[The Dunsmore Exchange]] | Old money; shows clock time only |
 | Sky-bridge cluster | [[The Fairfield]] / Glass Walk | Big screen |
-| Pac megablock | [[Pacific Crown Residences, Block 7]] | Big screen, including the RENEW concession spot |
+| Pac megablock | [[Pacific Crown Residences, Block 7]] | Big screen, starting with a Residences advert |
 | The Wedge | [[The Standard Building]] | Human media family paper, [[The Victoria Standard]] |
 | Pod towers | [[Ogden Towers]] and [[HARBOUR 11]] | HARBOUR 11 is independent TV (CVHB), big screen; the port side is a Pac concession |
 | Gate | [[The Laurel Gate]] | An elven house trust, the elves' hand in the skyline; house name open |
@@ -35,7 +35,7 @@ Street-level ad screens use the seven outdoor formats approved on Dec 21 and 22 
 Two lines changed on Dec 21, so the archived doc is out of date for them: [[The Fairfield]]'s second spot is GRAVIK for [[Gravik Metals Consolidated]] (molten metal down the stepped mill, not a stout pint), and the GARRET'S BOTTLES kiosk line is BRUNHOLD ON ICE ([[Brunhold]]).
 
 ## Police and security
-- City police: WARDEN, singular, on uniforms and cars ([[The Wardens]]; Jordan, Dec 22).
+- Government police: WARDEN, singular, on uniforms and cars ([[The Wardens]]; Jordan, Dec 22).
 - Pacific Crown Security's patrol boat: SEA SEC ([[SEA SEC boat build]]; Jordan, Dec 22).
 - Short mark for Pacific Crown: PCC.
 
