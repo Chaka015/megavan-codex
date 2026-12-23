@@ -30,7 +30,7 @@ This is the playable heart of the demo (Gameplay Design, section 6).
 8. **The first gate** (interactive). Wren's scope, the rifle passed round, the dosed orcs; then loud or quiet, chosen in play (Wren's shot or Lu at the gate panel). Script: [[The first gate]].
 9. **The docks run** (gameplay). Through the yard to the second gate. Loud: Wren's perch and a gunfight. Quiet: Lu on the gate panel, cameras and lights. Gabe gets pinned and the player swaps to Wren. Barks: [[The docks run: barks]].
 10. **The secondary gate** (cutscene). Ray's call, Lu's offer, the boss, the punch, the kick. Security is alerted. Script: [[The secondary gate]].
-11. **The dash** (gameplay). Across the north quay to the container under alarm, with Ray.
+11. **The dash** (gameplay). Across the north quay to the container under alarm, with Ray. The right box is the one with the slit security sticker: see [[The injector container]].
 12. **The container** (cutscene). Injectors, the claw mark, Ray's line, the island manifest. Script: [[The container]].
 13. **The getaway** (cutscene). A stolen Pac security boat off the end of the quay, the police too late, a canal into the city, the camera rising to the megabuildings and the spire. Script: [[The getaway]].
 14. **Scenes from Megavan** (cutscene). Fade from the skyline to a quick-cut montage: the crew, the city, the dragon and Open Source marks, a flash of a troll. Then the end card, and the demo wraps.
@@ -38,6 +38,8 @@ This is the playable heart of the demo (Gameplay Design, section 6).
 ## Crew
 
 Gabe, Wren and Lu, all playable by swapping. Ray joins at the secondary gate as a scripted NPC and is not playable.
+
+**One bag (Jordan, Dec 22):** the crew brings its weapons in one shared duffel. They are handed out and the bag is dumped. See [[The crew duffel]].
 
 ## Opposition
 

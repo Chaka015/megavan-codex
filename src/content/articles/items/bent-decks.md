@@ -6,7 +6,7 @@ summary: "Hacking gear built by rewiring cheap consumer electronics, after circu
 aliases: ["Bent deck", "Bent gear"]
 tags: ["tech", "hacking", "props"]
 fields: {"kind": "Hacking equipment", "maker": "Hand-built by deckers and benders", "owner": "Deckers"}
-related: ["Hacking", "Hyperjacking", "Decking", "Kelvane", "Gabe", "Lu"]
+related: ["Hacking", "Hyperjacking", "Decking", "Kelvane", "Gabe", "Lu", "Lu's deck and goggles"]
 source: "Jordan, Dec 13 2026 (hacking thread): circuit-bent aesthetics for hacking equipment. The kit and look rules are the Art Director's and Lead Writer's proposals, not canon."
 source_url: "https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760"
 ---
@@ -27,7 +27,7 @@ In Mega Van that becomes how decks are made. See [[Hacking]] for why the gear is
 
 ## Proposed: two crew rigs
 - **Gabe** (canon: no implants, an external rig and cabling, worn leather and tape). An old bent deck carried in a battered leather camera-style case, with the leads run through his coat. It is older than Lu's and he has had it for years.
-- **Lu.** A neater, quieter deck in a smoked or clear plastic shell so the board shows. One personal touch is open: the Art Bible keeps elven forms off machines but allows them on personal items, so a hand-cut brass faceplate could be his. That is the Art Director's question for Jordan.
+- **Lu.** Settled on Dec 22: a rebuilt Chordling kids' toy with hyperjack goggles. See [[Lu's deck and goggles]].
 
 ## Look rules (Art Director, proposed)
 - **Every light has a source.** LEDs poked through the case, small LED or phosphor readouts, a needle meter, a neon indicator bulb, a lamp on a lead. No glowing seams, light strips or glowing cables.
@@ -43,5 +43,4 @@ A deck warbles, chirps, stutters and screeches like a bent toy. Each crew deck s
 ## Open
 - Which kit pieces are kept, and what a deck is called on the street.
 - The LED colour rule against the Pac palette.
-- Lu's personal touch.
-- Concept art: no sheets yet. A look-pick round (two looks across three or four pieces, then a pilot) follows once Jordan picks a hyperjacking direction, with the Art Director's review before anything goes in this gallery.
+- Lu's own deck is designed and approved: see [[Lu's deck and goggles]]. The other kit pieces have no sheets yet. A look-pick round (two looks across three or four pieces, then a pilot) follows once Jordan picks a hyperjacking direction, with the Art Director's review before anything goes in this gallery.

@@ -54,6 +54,9 @@ GABE: Grab a case. We're leaving. # vo: GAB_CTN_005
 - **Jordan's line used:** "That's what they've been feeding us so we can work longer, harder hours", split in two for breath.
 - **The callback:** "Neural jacks, he said." pays off Declan's cover story from the bar. It is the first crack in the lie for Gabe, and Wren's silent look sharpens it. Nobody says Declan lied.
 - **Proposed, needs Jordan's yes:** every other line. Wren's "That's the dragons' mark" is quiet because she owes them; the player doesn't know that yet.
+- **The tell (Jordan, Dec 22):** a security sticker across the doors has been slit. That is how the crew knows this is the container they are looking for. The script doesn't show anyone spotting it yet. Who slit it, and who told the crew to look for it, are open. See [[The injector container]].
+- **The open case (Jordan, Dec 22):** it is opened where it sits, on top of the middle stack, not on the ground. The script still has Gabe dragging one down.
+- **Paint:** the script says "Pac-red container". The approved Pacific Crown paint is charcoal with a red crown.
 - **Placeholder:** {island_name}. Which island the manifest points to is still open.
 
 ## Production
