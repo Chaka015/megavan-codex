@@ -59,11 +59,11 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
 
   {s.scripts.map((sc: any, n: number) => (
     <section class="convo-sec">
-      <h2>Script{s.scripts.length > 1 ? ` ${n + 1}` : ''} <span class="dim small">· screenplay, plays straight through</span> <a class="editlink" href={`/wiki/${s.slug}/#edit`} data-wo>Edit</a></h2>
-      <table class="lt"><thead><tr><th>Line</th><th>VO id</th><th>Speaker</th><th>Line</th></tr></thead><tbody>
+      <h2>Script{s.scripts.length > 1 ? ` ${n + 1}` : ''} <span class="dim small">· screenplay, plays straight through · the game starts it at <code>{sc.entry}</code></span> <a class="editlink" href={`/wiki/${s.slug}/#edit`} data-wo>Edit</a></h2>
+      <table class="lt"><thead><tr><th>Line</th><th>Voice ID</th><th>Speaker</th><th>Line</th></tr></thead><tbody>
         {sc.lines.map((l: any) => l.kind === 'slug'
           ? <tr class="slug"><td class="dim">{l.line}</td><td></td><td colspan="2"><b>{l.text}</b></td></tr>
-          : <tr class={l.kind}><td class="dim">{l.line}</td><td><code>{l.vo}</code></td><td><b>{l.kind === 'say' ? l.who.toUpperCase() : ''}</b>{l.paren && <i> ({l.paren})</i>}</td><td>{l.kind === 'act' ? <i class="dim">{l.text}</i> : l.text}</td></tr>)}
+          : <tr class={l.kind}><td class="dim">{l.line}</td><td><code>{l.vo}</code></td><td><b>{l.kind === 'say' ? l.who.toUpperCase() : ''}</b>{l.paren && <i> ({l.paren})</i>}</td><td>{l.kind === 'act' ? <i class="dim">{l.text}</i> : l.text}{l.optional && <span class="dim small"> (can be trimmed)</span>}</td></tr>)}
       </tbody></table>
       <p class="dim small">Cutscene scripts can't branch. If this scene should change with an earlier choice, rewrite it as Ink (a ```ink block) and check the flag there.</p>
     </section>
@@ -76,7 +76,7 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
         <>
           <h3>{g || 'Barks'}</h3>
           <table class="lt barks"><thead><tr><th>Trigger</th><th>Variants (one plays at random)</th></tr></thead><tbody>
-            {s.barks.filter((b: any) => b.group === g).map((b: any) => <tr><td><b>{b.trigger}</b></td><td>{b.variants.map((v: string) => <div>“{v}”</div>)}</td></tr>)}
+            {s.barks.filter((b: any) => b.group === g).map((b: any) => <tr><td><b>{b.trigger}</b></td><td>{b.lines.map((v: any) => <div>“{v.text}” <span class="dim small">{b.speaker.includes('/') && `${v.speaker} `}<code>{v.vo}</code></span></div>)}</td></tr>)}
           </tbody></table>
         </>
       ))}

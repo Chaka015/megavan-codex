@@ -2,23 +2,31 @@
 title: "Gameplay systems: MissionCharts first"
 type: tdd
 canon: Proposed
-summary: "World scripting in Megavan is built as MissionCharts charts. Conversations, the existing docks triggers and background movement sit outside the rule. Gaps go into the plugin: Jordan's side asks, Tony's side builds."
+summary: "World scripting in Megavan is built as MissionCharts charts. Conversations are moving into charts too (Dec 22), with the words still written in the Codex. The existing docks triggers and background movement sit outside the rule. Gaps go into the plugin: Jordan's side asks, Tony's side builds."
 fields:
   doc: TDD
   area: Gameplay code and Blueprints
-  updated: 2026-12-21
+  updated: 2026-12-22
 tags:
   - technical
 related:
   - Gameplay systems
+  - Conversation player build
 ---
 *Proposed by Tony on Dec 21, 2026. Jordan's comments of the same day are folded in. It counts once Jordan marks it Canon.*
 
 MissionCharts is Megavan's world scripting layer. Level design and mission design work is built as MissionCharts charts. This covers characters acting on cue, NPC reactions to the player and crew, narrative beats, combat setups and encounters, and area and mission flow. It isn't built in level Blueprints, actor Tick, timers or one-off triggers. The plugin's README (`Plugins/MissionCharts/README.md`) is its manual.
 
+## Conversations (changed Dec 22)
+
+Mission charts will run conversations too, so one chart holds the whole scene: moves, guards, player replies and performances. This replaces the Dec 21 rule that a chart only starts an Ink conversation and reacts to its choices.
+
+- **The words stay in the Codex.** They are written and playtested there and come into Unreal through an import. Nobody types story lines into a chart by hand. Charts and sequences pick a line by its voice ID.
+- **Until a chart can play all of Declan's pitch,** with its branches, loops and remembered choices, Inkpot and `BP_DialogueDirector` stay, and a chart starts a conversation by its Ink knot, `scene_<name>`.
+- Details and the other answers to Tony are on [[Conversation player build]].
+
 ## Outside the rule
 
-- **Conversations.** A chart starts a conversation (by its Ink knot, `scene_<name>`) and reacts to the choices made in it. The words stay in the Codex's Ink scripts, and the conversation wheel shows them. This is the intended split, not a workaround: story lines aren't copied into a chart's Say or Conversation Choice boxes.
 - **Existing work.** The simple triggers already in the docks greybox (checkpoints, gates, falling in the water) stay. Moving them to charts is planned work that Jordan and Tony agree on first. Nothing is moved over automatically.
 - **Background movement** that reacts to no one, such as the skytrain passing.
 

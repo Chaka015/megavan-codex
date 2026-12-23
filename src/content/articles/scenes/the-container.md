@@ -1,6 +1,7 @@
 ---
 title: "The container"
 type: scene
+voice: {code: CTN, used: {GAB: 5, LU: 4, RAY: 3, WRN: 1}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 17): the crew rips the container open. Not neural jacks: glowing injectors with the dragon mark. Ray knows what they are. The manifest points to an island."
 tags: ["prologue"]
@@ -25,26 +26,26 @@ INT. THE CONTAINER - CONTINUOUS
 Dark. Cases stacked to the roof, plain and heavy, strapped down.
 Gabe drags one down and snaps the latches. Lifts the lid.
 (Pearl-white and jade light spills up out of the case and across their faces. pro.08: we see the glow on them before we see what makes it.)
-GABE: Neural jacks, he said.
-LU: No.
+GABE: Neural jacks, he said. # vo: GAB_CTN_001
+LU: No. # vo: LU_CTN_001
 In close-up, rows of injectors in foam, each one glowing faintly from inside. On every one, the claw mark: two crossed slashes.
-WREN (barely): That's the dragons' mark.
+WREN (barely): That's the dragons' mark. # vo: WRN_CTN_001
 Ray stares into the case. He knows these.
-RAY: That's what they've been feeding us.
-RAY: So we can work longer, harder hours.
+RAY: That's what they've been feeding us. # vo: RAY_CTN_001
+RAY: So we can work longer, harder hours. # vo: RAY_CTN_002
 Nobody says anything.
 Lu pulls a clipboard from a pocket on the door and tilts the manifest to the glow.
-LU: Pacific Crown container. Shipped out of {island_name}.
-GABE: Dragon product in a Pac can.
-LU: Or Pac product with a dragon on it. Either way, they're working together.
+LU: Pacific Crown container. Shipped out of {island_name}. # vo: LU_CTN_002
+GABE: Dragon product in a Pac can. # vo: GAB_CTN_002
+LU: Or Pac product with a dragon on it. Either way, they're working together. # vo: LU_CTN_003
 Wren looks at Gabe. She says nothing.
 Gabe looks at the case for a long moment.
-GABE: I don't want to know what this is.
-LU: Yes, you do.
-GABE: Yeah. I do.
+GABE: I don't want to know what this is. # vo: GAB_CTN_003
+LU: Yes, you do. # vo: LU_CTN_004
+GABE: Yeah. I do. # vo: GAB_CTN_004
 The klaxon changes pitch. Boots, far off, getting closer.
-RAY: They're coming. Whatever you're doing, do it now.
-GABE: Grab a case. We're leaving.
+RAY: They're coming. Whatever you're doing, do it now. # vo: RAY_CTN_003
+GABE: Grab a case. We're leaving. # vo: GAB_CTN_005
 ```
 
 ## Writer notes
@@ -53,6 +54,9 @@ GABE: Grab a case. We're leaving.
 - **Jordan's line used:** "That's what they've been feeding us so we can work longer, harder hours", split in two for breath.
 - **The callback:** "Neural jacks, he said." pays off Declan's cover story from the bar. It is the first crack in the lie for Gabe, and Wren's silent look sharpens it. Nobody says Declan lied.
 - **Proposed, needs Jordan's yes:** every other line. Wren's "That's the dragons' mark" is quiet because she owes them; the player doesn't know that yet.
+- **The tell (Jordan, Dec 22):** a security sticker across the doors has been slit. That is how the crew knows this is the container they are looking for. The script doesn't show anyone spotting it yet. Who slit it, and who told the crew to look for it, are open. See [[The injector container]].
+- **The open case (Jordan, Dec 22):** it is opened where it sits, on top of the middle stack, not on the ground. The script still has Gabe dragging one down.
+- **Paint:** the script says "Pac-red container". The approved Pacific Crown paint is charcoal with a red crown.
 - **Placeholder:** {island_name}. Which island the manifest points to is still open.
 
 ## Production

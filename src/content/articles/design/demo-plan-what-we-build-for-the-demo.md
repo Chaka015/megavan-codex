@@ -16,7 +16,7 @@ The working definition of blockout: the whole prologue plays start to finish in 
 | Level | Have | Need for the demo |
 | :---- | :---- | :---- |
 | LVL\_MV\_Prologue\_Pier (Victoria) | The Otter (new pub, bar interior locked), pier, forecourt, Pac checkpoint (greybox v2.3 plus the AAA kit), floats and seaplanes, skyline, Shot01 camera | The bar's playable space checked for the pitch, staging spots for beats 3 to 5, interact spots in the bar (Carrick, the card table, the window, the jukebox), the walk and talk route from the Otter across the forecourt and the market row to the checkpoint, the walk from the checkpoint to the float, the takeoff water lane, Declan's spot on the deck |
-| LVL\_MV\_Prologue\_Docks (Mega Van) | Backdrop at the art bar (Nov 29), landing float with the PlayerStart, Shot05 (landing) and Shot08 (container) sets, Ray's NPC Blueprint, the injector container | The gameplay route, greyboxed: float, service road, overlook and first gate, the yard with a loud route and a quiet route, a pinned-down lane, the second gate and guard shack, the north quay dash, the work launch at the end of the quay, and one canal mouth in the city for the final camera move |
+| LVL\_MV\_Prologue\_Docks (Mega Van) | Backdrop at the art bar (Nov 29), landing float with the PlayerStart, Shot05 (landing) and Shot08 (container) sets, Ray's NPC Blueprint, the injector container | The gameplay route, greyboxed: float, service road, overlook and first gate, the yard with a loud route and a quiet route, a pinned-down lane, the second gate and guard shack, the north quay dash, the security boat at the end of the quay, and one canal mouth in the city for the final camera move |
 | Seafloor (beat 1\) | none | A small set or a VFX shot for the glow |
 
 ## Characters
@@ -72,7 +72,7 @@ Beat 9 as designed is several systems too big for a first playable, and the guar
 
 ## Props and vehicles
 
-Injector, injector case and foam, the claw mark decal on each injector, the manifest on a clipboard, the sealed cargo case, the wall phone with its coiled cord, a gate that can fall, a 1989 harbour work launch with PCC on the bow (no vehicle is approved yet), a quay ladder, police and Pac vehicles at the quay edge, a jukebox, and the news graphic for the bar TV. Approved already: seaplane A, pass card, scanner and gate A, and container A (needs the injector revision).
+Injector, injector case and foam, the claw mark decal on each injector, the manifest on a clipboard, the sealed cargo case, the wall phone with its coiled cord, a gate that can fall, the SEA SEC security boat (built), a quay ladder, police and Pac vehicles at the quay edge, a jukebox, and the news graphic for the bar TV. Approved already: seaplane A, pass card, scanner and gate A, and container A (needs the injector revision).
 
 ## What stays out of the demo
 
