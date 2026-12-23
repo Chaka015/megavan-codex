@@ -14,12 +14,13 @@ decisions: [{"date": "2026-12-23", "text": "Light the Dunsmore more like the Emp
 Grey model built in Unreal on Dec 9 with interim materials; part of the skyline materials work. Night light and windows added Dec 23. Saved, not committed.
 
 ## Night light and windows (Dec 23)
-- **Changing now:** Jordan asked for columns of light, like the Empire State Building. One narrow lamp stands at the foot of each strip of stone between the windows on every setback, the window bays stay dark, and each tier is brighter than the one below. Bare stone goes to 0.7 so moonlight doesn't flatten it. Drawn and queued for Unreal, not in the level yet; the lines below describe what is there until it runs.
-- Same method as the [[Fairfield build]]: light painted into the stone (T_VSK_DX_Wash), M_VSK_WindowRooms for the windows, no real floods. The two old orange floods are at 0. Frame cost +0.06 ms (median of 6 alternating pairs).
-- 3800 K; about 1.0 lux behind each cornice, which moonlit stone needs before painted light shows. 17% of windows lit. No distance boost. The lamps are one mesh, SM_VSK_DX_NightLamps, on the stone piers and clear of windows, the train opening and its sign.
-- To change it: skyline_light.py, paint_light.py, make_lamps.py and look.json in project files skyline-light/for-unreal/. Import with a **blank level open**. g.undo("DX") puts the old look back.
+In the pier level, saved, shown to Jordan, waiting on a look. Art Director: lock with notes.
+- **Columns of light**, from Jordan's Empire State Building note: a narrow lamp at the foot of each strip of stone between the windows on every setback, dark window bays between, each tier brighter than the one below, 4200 K. The columns can be counted from the Otter deck.
+- What made them read was darker bare stone (tint 0.45) under a stronger light (level 2.6). Brighter light alone drowned in the moonlight.
+- Same method as the [[Fairfield build]]: light painted into the stone (T_VSK_DX_Wash), M_VSK_WindowRooms for the windows, no real floods. The two old orange floods are at 0. No measurable frame cost.
+- 17% of windows lit. The lamps are one mesh, SM_VSK_DX_NightLamps, on the stone piers and clear of windows, the train opening and its sign.
 - The main mesh in the level is the `_v2` copy in Props/Vehicles/HarbourLineTrain/Stations, not the one in Skyline/Central. Same windows and UVs; only the train openings differ.
-- Art Director: lock with notes. Next round: base lamps 0.75 to 1.0, lit copper across the gap over the train opening, copper tint blue 1.24 to 1.05.
+- To change it: skyline_light.py, paint_light.py, make_lamps.py and look.json in project files skyline-light/for-unreal/. Import with a **blank level open**. `g.undo("DX")` puts the old look back.
 
 ## Target
 Locked sheet skyline-plan/central-concept/r2/central-design-sheet-r2.png. 4 m floors, lancet pairs on arched floors, one centred dormer per face, copper cornice at every setback, 14.5 m eave. Clock ring at z 237-253 with tungsten-white digits (not sodium amber, which is Pac light); status green #24D46B as a thin strip only. Roof at 300 m (a 24 m roof variant exists), mast to 312 m. Station portal 70.0-72.8 m. Avoid looking like a famous real Gothic skyscraper. Deco is dwarf-coded in canon, so Empire State's setbacks are done in Victorian stone and copper.
