@@ -5,13 +5,23 @@ canon: "Canon"
 summary: "Victoria's skyline: seven centrepiece megabuildings and the hanging Harbour Line, a mid-poly city-fill kit, a 5-8-storey mid-layer and a night lighting rig, all modelled and in the level by Dec 10. Saved, not committed."
 aliases: ["Skyline", "Victoria skyline", "Megabuildings", "Overnight art buildup, Dec 10"]
 tags: ["production", "victoria", "skyline"]
-fields: {"area": "[[Victoria]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead, Props Lead; Art Director reviews", "updated": "2026-12-10"}
+fields: {"area": "[[Victoria]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead, Props Lead; Art Director reviews", "updated": "2026-12-23"}
 related: ["Dunsmore Exchange build", "Laurel Gate build", "Fairfield build", "Standard Building build", "Block 7 build", "Harbour Line build", "Ogden Towers build", "Signs and names register"]
 unreal: {"level": "/Game/Megavan/Levels/LVL_MV_Prologue_Pier", "assets": ["/Game/Megavan/Environment/Victoria/Skyline"], "actors": ["HB_VSK_*"], "notes": "Data layer DL_HB_Skyline; night floods on DL_HB_SkylineNightRig. Outliner Harbour_Skyline/<building>."}
 decisions: [{"date": "2026-12-10", "text": "Skyline polish saved as is.", "quote": "Looks much better"}, {"date": "2026-12-10", "text": "Skyline mid-layer: more, shorter buildings. Bimodal rule: 5-8 storeys or 100 m and over, nothing between; the giants stay dominant.", "quote": "this is a good plan"}, {"date": "2026-12-10", "text": "Brighter moon, AD-tuned to moon 1.2 lux and sky 0.6 (from 0.3 / 0.3).", "quote": "broadly I dig this"}, {"date": "2026-12-10", "text": "City fill: S2_T03 stays 200 m; magenta domes and cyan rings in view 2 stay; 62 night lights OK; delete the retired skyline boxes (done)."}, {"date": "2026-12-10", "text": "Overnight buildup in five buckets: Pac checkpoint kit, sky-bridge, the Wedge, Block 7 and the skytrain, night materials and city fill. Budgets per mesh; skyline buildings 30-80k each; an AD lock stands in for Jordan overnight."}, {"date": "2026-12-09", "text": "Not every building needs a skytrain station, only where it fits; the beam is steel."}, {"date": "2026-12-08", "text": "Build things taller than in real life (overrides the 240 m cap and the old no-taller-than-the-wheel rule)."}, {"date": "2026-12-08", "text": "Victoria is much taller than the real city but not as big as Mega Van. Centrepiece megabuildings, AAA, leaning into cyber fantasy, with a skytrain through the background and stations inside megabuildings.", "quote": "make sure it pops"}, {"date": "2026-12-08", "text": "Production route: blockout, Gemini concept sheet of four per centrepiece from grey bases, Jordan picks, AD-locked design sheet, distance check, Blender grey model, Nanite, materials and window glow."}]
 ---
 ## Now
 Every centrepiece is modelled and in the level, with the city fill, mid-layer and night rig. All saved, none committed to Diversion. Edits to existing actors on Dec 10 may have reverted (One File Per Actor); check after a reload.
+
+## Art review, Dec 23 (proposed, waiting on Jordan)
+Jordan asked for an art review of the signature buildings and proposals to bring them to the next level. The seven covered are the Fairfield, Block 7, the Dunsmore Exchange, the Laurel Gate, Ogden Towers with HARBOUR 11, the Standard Building and [[The Flying Otter build|the Flying Otter]]. Review: Miro board, frames [Signature buildings 1 to 9](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694189020565).
+
+Checked in the level on Dec 23:
+- Base colour on the Fairfield, Block 7 and Ogden is right (pale stone, grey concrete, green copper). The night floods are the fault: orange pools at the base, dark walls above. The Laurel Gate is the exception and needs new stone.
+- Lit windows are flat panels, and the three big screens are blank.
+- 16 of the 27 values in mi-changes.csv match the level. The other 11 are lamp brightness and colour from a later tuning pass that the file missed, not lost work.
+
+Proposed, not approved: a brightness order for the skyline, wall and crown floods, one light colour per owner, one shared window with depth, art on the three screens, and dressing along the train route. Pictures and mockups are in project files building-review/.
 
 ## Layout
 District centres in world metres: S3 downtown core with [[Dunsmore Exchange build|the Dunsmore Exchange]] at (-340, 20); S2 [[Block 7 build|Block 7]] at (-430, -485); T [[Standard Building build|the Wedge]] around (-480..-674, 251..629); S4 around (-400, 820); S1 around (-450, -1120); [[Fairfield build|the Fairfield]] sky-bridge cluster at (414, -980); [[Ogden Towers build|Ogden Towers]] at (780, -830); [[Laurel Gate build|the Laurel Gate]] at (652, -305). Keep the Otter-to-fair corridor clear.
