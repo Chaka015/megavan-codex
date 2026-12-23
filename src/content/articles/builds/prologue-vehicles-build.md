@@ -21,6 +21,15 @@ decisions:
   - date: 2026-12-23
     text: "Approved building the Warden car in Blender, from mockup 4."
     quote: "Yes yes yes"
+  - date: 2026-12-23
+    text: "Approved building the Pacific Crown seaplane in Blender as drawn, as a parked prop for the pier with no detailed interior."
+    quote: "Yes to all"
+  - date: 2026-12-23
+    text: "The crew's seaplane is a separate design: the elf pilot's own charter, no Pacific Crown marks, floats, two engines on a high wing, about 10 m long, with a windshield that wraps down to the pilot's feet and a full cockpit and cabin. Mockup before any build."
+    quote: "Yes to all"
+  - date: 2026-12-23
+    text: "The crew's plane is settled. Gabe sits up front beside the pilot, with Wren and Lu behind. One wide sliding door on the left and a small glass-panelled pilot's door. Faded cream over deep sea green with one orange stripe. A tired, salt-stained body with one mismatched panel and patched seats, but well-kept engines. It is called Slack Tide, hand-painted under the pilot's window, with no company name."
+    quote: "Approved"
 gallery:
   - src: /images/prologue-vehicles/warden-car.jpg
     caption: "The Warden car model, front and rear."
@@ -100,4 +109,5 @@ Plates, the van's number 27 and the rover's number 07 are Claude's picks, not se
 
 ## Not built
 - A human truck and a dwarf truck: mockup 1 of each is drawn and waiting on Jordan. The human truck is the older semi redrawn as a mass-produced fleet truck its driver has patched. The dwarf truck is a long-nosed hauler with bronze and copper pipework where every pipe has a job, and no dials or meters.
-- The flight's own seaplane: design questions are with Jordan. The current Pacific Crown seaplane stays as a prop on the pier.
+- The Pacific Crown seaplane for the pier: approved, being built from mockup 1.
+- The crew's seaplane, Slack Tide, is the elf pilot's own charter. The whole plan is settled (see Decisions); the mockup is being drawn. No Blender build until Jordan approves it.

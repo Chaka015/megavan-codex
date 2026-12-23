@@ -32,8 +32,8 @@ The plane shrinks to a light, then to nothing. Declan stays a moment longer.
 
 INT. SEAPLANE CABIN - NIGHT
 
-Engine drone. Lu has his eyes closed. Wren watches Gabe. Gabe watches the window.
-Out over the strait, Mega Van rises on the horizon. Above everything, the Pacific Crown spire, its blades in low cloud. Lightning flickers inside the cloud.
+Engine drone. From behind the PILOT, the windshield wraps from the roof down to the pilot's feet, with black water sliding under it. Gabe is up front in the other seat. Behind them, Lu has his eyes closed and Wren watches Gabe.
+Mega Van rises on the horizon and keeps growing until it fills the glass. Above everything, the Pacific Crown spire, its blades in low cloud. Lightning flickers inside the cloud.
 GABE: Never gets any smaller. # vo: GAB_FLY_001
 LU (eyes still closed): It isn't meant to. # vo: LU_FLY_001
 
@@ -51,6 +51,7 @@ The plane pushes off, dark, and is gone.
 
 - **Built on:** Prologue Story sections 2 and 3, the elf pilot (only the ride in, gone after), TDD Environment section 6 (Declan under a clear key light on the Otter's public deck; the takeoff down the water runway past the fair), the pro.05 lock (crew walking on the float in profile, Wren's rifle on her back).
 - **Proposed, needs Jordan's yes:** the pilot's two lines ("I don't do pickups" also tells the player the plane is not the way out), the cabin exchange and the weapons coming out of the cargo case. That last one follows from the checkpoint scene, where the weapons travel sealed.
+- **The plane (Jordan, Dec 23):** Slack Tide, the pilot's own charter, with no company marks and a windshield that wraps down to the pilot's feet. Jordan approved the new cabin action lines the same day; the spoken lines did not change.
 - **The pilot's name** is still not decided, so she is PILOT.
 
 ## Production
