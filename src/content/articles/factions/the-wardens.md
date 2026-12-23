@@ -2,13 +2,13 @@
 title: "The Wardens"
 type: "faction"
 canon: "Canon"
-summary: "The city police of Mega Van. They are called Wardens, not police, wear black and yellow, and carry a Pac security chest camera."
+summary: "The city police of Mega Van, employed by Pacific Crown and the lowest tier of policing. They are called Wardens, not police, wear black and yellow, and carry a Pac security chest camera."
 aliases: ["Wardens", "Warden", "City police", "Police", "Cops"]
 tags: ["law", "city", "vehicles"]
-fields: {"kind": "City police", "leader": "", "base": "[[Mega Van]]", "founded": "", "allies": "", "rivals": ""}
+fields: {"kind": "City police, the lowest tier", "leader": "Employed by [[Pacific Crown]]", "base": "[[Mega Van]]", "founded": "", "allies": "", "rivals": ""}
 related: ["Pacific Crown", "The concession", "Mega Van", "The getaway"]
 source: "Jordan, Dec 22 2026 (vehicle mockups thread)"
-decisions: [{"date": "2026-12-23", "text": "Approved building the Warden car in Blender, from mockup 4.", "quote": "Yes yes yes"}, {"date": "2026-12-23", "text": "Our pages and the getaway script's action lines say Wardens instead of police. Wren's spoken line \"That's a cop boat\" stays as it is.", "quote": "Yes yes yes"}, {"date": "2026-12-22", "text": "The city police are called WARDENS instead of POLICE, on the uniform and on the car. The lettering on the back of the uniform is large.", "quote": "i would like to call these WARDENS instead of POLICE. I also want that larger on the back here in letters. update the car as well.", "superseded": true}, {"date": "2026-12-22", "text": "The lettering is WARDEN, singular, on the back of the uniform and on the car. It replaces POLICE and stays large.", "quote": "it needs to say warden. not wardens. my bad."}, {"date": "2026-12-22", "text": "Wardens wear the Pac security chest camera, the unit the goblin guards already wear.", "quote": "they should also wear one of those pac sec body cams"}, {"date": "2026-12-22", "text": "Their colours are black and yellow, never blue, on the car and the uniform.", "quote": "i don't want them to be blue in this. we need a different colour. they can be black and yellow themed."}]
+decisions: [{"date": "2026-12-23", "text": "The Wardens work for Pacific Crown. They are the lowest tier of policing in Mega Van.", "quote": "For the wardens do work for Pacific Ground. The wardens are the lowest tier of policing in Megavan."}, {"date": "2026-12-23", "text": "Approved building the Warden car in Blender, from mockup 4.", "quote": "Yes yes yes"}, {"date": "2026-12-23", "text": "Our pages and the getaway script's action lines say Wardens instead of police. Wren's spoken line \"That's a cop boat\" stays as it is.", "quote": "Yes yes yes"}, {"date": "2026-12-22", "text": "The city police are called WARDENS instead of POLICE, on the uniform and on the car. The lettering on the back of the uniform is large.", "quote": "i would like to call these WARDENS instead of POLICE. I also want that larger on the back here in letters. update the car as well.", "superseded": true}, {"date": "2026-12-22", "text": "The lettering is WARDEN, singular, on the back of the uniform and on the car. It replaces POLICE and stays large.", "quote": "it needs to say warden. not wardens. my bad."}, {"date": "2026-12-22", "text": "Wardens wear the Pac security chest camera, the unit the goblin guards already wear.", "quote": "they should also wear one of those pac sec body cams"}, {"date": "2026-12-22", "text": "Their colours are black and yellow, never blue, on the car and the uniform.", "quote": "i don't want them to be blue in this. we need a different colour. they can be black and yellow themed."}]
 gallery:
   - src: /images/the-wardens/warden-car-mockup-4.jpg
     caption: Warden car mockup 4, black and yellow, approved for building
@@ -23,7 +23,7 @@ gallery:
     date: 2026-12-22
     source: /mnt/project-files/vehicles/police-uniform/warden-uniform-sheet-3.jpg
 ---
-The Wardens are the city police of [[Mega Van]]. Uniforms and cars are lettered WARDEN, singular, never POLICE (Jordan, Dec 22).
+The Wardens are the city police of [[Mega Van]]. They work for [[Pacific Crown]] and are the lowest tier of policing in the city (Jordan, Dec 23). [[The concession]] explains how policing came to the Pac. Uniforms and cars are lettered WARDEN, singular, never POLICE (Jordan, Dec 22).
 
 ## Look
 - **Colours:** black and yellow. No blue anywhere, the car's roof lights included.
@@ -35,6 +35,7 @@ The Wardens are the city police of [[Mega Van]]. Uniforms and cars are lettered 
 The car is approved and built, and is in Unreal but not placed (Dec 23); see [[Prologue vehicles build]]. The uniform is waiting on Jordan. The badge, a shield reading MEGA VAN with mountains and water, is approved (Jordan, Dec 23). These details are Claude's proposals: the number 214, the plate, the yellow beret and shoulder cord, and the WARDEN 214 name tape.
 
 ## Open questions
-- [[The concession]] says policing was handed to [[Pacific Crown]] by contract, and the Wardens now wear Pac equipment. Do they work for the Pac, or for the city with Pac kit? Should the car or uniform carry a small PCC mark?
+- What are the higher tiers of policing? Jordan has said only that the Wardens are the lowest.
+- Now that they work for the Pac, should the car or uniform carry a small PCC mark?
 - The getaway script still has "red-and-blue lights" in an action line, which clashes with the no-blue rule. The car's lights are red and amber. Change the line?
 - Do people in the city still say "police" or "cops" in conversation?

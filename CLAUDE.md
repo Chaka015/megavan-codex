@@ -35,7 +35,7 @@ Keep pages small: one page per area, build or rule, so either reader can open on
 - Every script and bark is an unreviewed draft until a person marks the scene Reviewed on its /dialogue/ page. Never set `review` in a scene yourself, polish the wording of a draft unasked, or record voice or build cutscenes from one.
 - Every spoken line has a permanent voice ID (`# vo: GAB_OTR_001`) that ties it to its recording. Keep it when a line is reworded, never type or reuse one, and run `npm run voice` after editing a scene (`docs/dialogue.md`).
 - Mission charts will run conversations in the game (Jordan, Dec 22); the words are still written here. Inkpot and `BP_DialogueDirector` stay until a chart can play all of Declan's pitch: see `conversation-player-build`.
-- Changes go through a pull request; Jordan merges.
+- Changes go through a pull request. Claude merges its own Codex pull requests once checks pass, as long as they hold nothing Jordan hasn't settled; a proposal marked Draft, Proposed or Working is fine (Jordan, Dec 23). This doesn't cover Diversion commits or marking scripts reviewed.
 - Never delete, empty or archive a Google Doc unless Jordan says so.
 - Pictures: follow `docs/adding-pictures.md`.
 - After changing articles, check whether a lore Google Doc states the same fact: `docs/docs-sync.md`.
