@@ -9,6 +9,8 @@ related: ["Demo plan: Docks cranes (Dec 23)", "Demo plan: Beat map", "Demo plan:
 source: "Jordan's Dec 22, 2026 note on the docks pathing; proposal by Claude after a separate gameplay and story review"
 gallery: [{"src": "/images/docks-route-options/map.jpg", "caption": "Three ways through the docks run and two lines for the dash. Play runs right to left.", "kind": "map", "status": "Exploration", "date": "2026-12-22", "source": "/mnt/project-files/docks-kit/route-options/"}, {"src": "/images/docks-route-options/security.jpg", "caption": "Eight kinds of security and how you get past each.", "kind": "map", "status": "Exploration", "date": "2026-12-22", "source": "/mnt/project-files/docks-kit/route-options/"}, {"src": "/images/docks-route-options/quiet-moments.jpg", "caption": "Eight passive worldbuilding moments.", "kind": "map", "status": "Exploration", "date": "2026-12-22", "source": "/mnt/project-files/docks-kit/route-options/"}]
 ---
+> **Being replaced (Dec 23):** the three full-length ways were too straight and flat. See [[Demo plan: Docks research and four spaces (Dec 23)]]. The security list and quiet moments below still feed it.
+
 Jordan asked on Dec 22 for more exploration and variety in the docks, with varied security and a few passive story moments, as part of the beat review. Everything below is a proposal. Nothing changes in the level until Jordan has marked it up.
 
 ## Three ways to Gate 2
