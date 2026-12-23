@@ -2,15 +2,16 @@
 title: "Demo plan: Docks cranes (Dec 23)"
 type: "gdd"
 canon: "Proposed"
-summary: "A review of the docks cranes for size, placement and play. Proposes three big cranes on one pair of quay rails in place of today's five, with one the player can climb. Nothing here is decided."
+summary: "The docks get three big cranes on one pair of quay rails in place of today's five, and the player can climb one (Jordan, Dec 23). Exact positions wait for the docks route; the rest of the page is proposed."
 aliases: ["Docks cranes", "Dock cranes", "Quay cranes"]
 tags: ["design", "prologue", "docks"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 330, "updated": "2026-12-23"}
 related: ["Demo plan: Docks route options (Dec 22)", "Docks greybox build", "Docks kit build", "The injector container"]
+decisions: [{"date": "2026-12-23", "text": "The docks cranes become three on one pair of rails, one of them climbable. Direction only: nothing moves in the level until the route is settled, and the new crane look gets a mockup first."}]
 source: "Jordan's Dec 23, 2026 request for a review of the docks cranes; proposal by Claude after a separate art and gameplay check"
 gallery: [{"src": "/images/docks-cranes/placement.jpg", "caption": "Today's five cranes, and three on one pair of rails. Play runs right to left.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}, {"src": "/images/docks-cranes/player-views.jpg", "caption": "What the player sees, today and proposed. Simple shapes, for size and position only.", "kind": "reference", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}, {"src": "/images/docks-cranes/size.jpg", "caption": "Crane size against the stacks, the ship and a person.", "kind": "reference", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}]
 ---
-Jordan asked on Dec 23 for a review: "I like epic cranes but we need to consider size and final placement and how that plays into our playthru of the area". Everything below is a proposal. Nothing moves in the level until Jordan picks.
+Jordan asked on Dec 23 for a review: "I like epic cranes but we need to consider size and final placement and how that plays into our playthru of the area". On Dec 23 Jordan picked the direction: **three cranes on one pair of rails, one to climb.** Exact positions, the walkway rule and the lamps below are still proposed. Nothing moves in the level until the docks route is settled, and the new crane look gets a mockup first.
 
 ## What is there today
 
