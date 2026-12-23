@@ -31,7 +31,7 @@ gallery:
     source: /mnt/project-files/local-buildings/show/other-ten-before-and-after.jpg
 ---
 ## Now
-All fourteen Wharf St buildings are in the pier level and saved: Broughton, Pandora, To Let, Yates, Cormorant, Kingston, Beacon Hill, Harbour Video, Wharf St Pawn, View St Drugs, Langley, Trounce Alley, Oak Harbour and Broad St. A last tidy-up of the models is being prepared (Langley's hanging sign, overlapping posters, and the newer shop doors and shutters on Cormorant, Kingston and Harbour Video). Not committed to Diversion.
+All fourteen Wharf St buildings are in the pier level and saved: Broughton, Pandora, To Let, Yates, Cormorant, Kingston, Beacon Hill, Harbour Video, Wharf St Pawn, View St Drugs, Langley, Trounce Alley, Oak Harbour and Broad St. The last tidy-up (Langley's hanging sign redrawn, overlapping posters separated, newer shop doors on Cormorant, Kingston and Harbour Video) was imported and checked in the pier on Dec 23. The row is finished apart from the open points below. Not committed to Diversion.
 
 After this row come the heritage lane, the back row and Belleville, which have no mockup yet.
 
@@ -55,7 +55,7 @@ The row costs about 0.3 ms of GPU time more than the old fronts, from the two ac
 ## Open
 - **View St Drugs has a white spot on its upper front.** It was there on the old front too. The likely cause is `HB_WF_SW_Fill_5`, an existing fill light 3.3 m from the wall (380 candela), judged from its position and strength, not proven. The proposal is to move it to about 8 m and dim it to about 130. It also lights the south lawn, so it waits for Jordan. Nothing has been changed.
 - Shadow edges under Beacon Hill's sills and window hoods look torn. In a test on Dec 23, `r.Shadow.Virtual.ResolutionLodBiasDirectional` at -1.5 (was 0) and `ResolutionLodBiasLocal` at -0.5 (was 1) mostly fixed it, with no measurable cost from the bank camera. Nothing was saved. It would change the whole level, so it needs Jordan's yes. From the two across-the-street cameras it cost 0.02 to 0.03 ms, within the noise, and on To Let it looked only slightly crisper.
-- The two diner customers are simple up close.
+- Small things that can wait: the two diner customers are simple up close, one poster at Kingston's hi-fi shop is partly hidden by the door frame, and Harbour Video's posters sit behind the tape shelves.
 
 ## Files
 /mnt/project-files/local-buildings/: mockup/, survey/ (real sizes of every building), tools/ (kit.py and recipes.py for the mockup, game/ for the models and Unreal scripts), for-unreal/ (packages), captures/, and the Art Director reviews.
