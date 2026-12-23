@@ -35,7 +35,7 @@ The rails run 10.2 and 28.2 m from the quay edge. The cranes can slide along the
 | :-- | :-- | :-- |
 | A, in the run | +56 | Nearly fits in view from the perch (104 m). The water side and the stacks pass it. The player can climb it. |
 | B, behind Gate 2 | -3 | Fills the sky behind the door Ray kicks in. |
-| C, at the end | -117 | Its arm swings inland over the goal container, with a warm lamp on the hook. It leads the dash. |
+| C, at the end | -114 | Its arm swings inland over the goal container, with a warm lamp on the hook. It leads the dash. |
 
 ## Height and line of sight
 
@@ -59,6 +59,7 @@ It could replace quiet moment G (the view from the boxes) in [[Demo plan: Docks 
 - **Night.** Today the cranes are black on a black sky. The arms and hooks need warm working lamps, each crane lit a little differently. Red stays for alarm and the aircraft lights.
 - **The fence crosses both rails.** The gaps under it must be closed, or they look like a way round Gate 2.
 - The proposed stacks way moves about 5 m inland to clear the rail and feet.
+- The end crane keeps at least 4 m clear of the last leg of the dash, so it stands about 3 m east of where the picture shows it.
 
 ## Not checked
 
