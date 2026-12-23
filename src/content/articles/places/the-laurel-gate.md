@@ -2,7 +2,7 @@
 title: "The Laurel Gate"
 type: "place"
 canon: "Canon"
-summary: "An elven house trust's tower: the only place the elves' hand shows in Victoria's skyline, in art nouveau architecture with no screens or slogans."
+summary: "An elven house trust's tower: the one building in Victoria's skyline that is fully elven, in art nouveau architecture with no screens or slogans."
 aliases: ["Harbour Gate"]
 tags: ["victoria", "skyline", "elves"]
 fields: {"kind": "Tower", "district": "", "parent": "[[Victoria]]", "controlled_by": "An elven house trust (house name open)"}
@@ -14,3 +14,5 @@ map: [{"id":"victoria","x":50.1,"y":21.4}]
 unreal: {"level": "/Game/Megavan/Levels/LVL_MV_Prologue_Pier", "actors": ["HB_VSK_JB_HarbourGate*"], "location": {"x": 65200, "y": -30500, "z": 0}, "notes": "Harbour Gate, Dec 9 blockout labels. Check for a newer hero model."}
 ---
 Answered Dec 9 (Jordan): the elves' hand in the skyline shows only in The Laurel Gate, owned by an elven house trust, as art nouveau on architecture only, with no screens or slogans. The house's name is still open. It has no [[Harbour Line]] station: the elves wouldn't allow one, so the line ends at [[Ogden Towers]] (Jordan, Dec 9).
+
+Update, Dec 23 (Jordan): the Gate is no longer the only elven touch. The [[Victoria Legislature]] and the Harbour Regent get a light elven influence too, because elves are most of the island. See [[Legislature and Harbour Regent build]].
