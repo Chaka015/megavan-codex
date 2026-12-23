@@ -45,7 +45,7 @@ The box the glasses plug into, and a clean, new sister of the [[Chordling]].
 - The wall board and single tube show the visor and the LA-3, on navy with the headline in white and yellow.
 - Group the products: the visor in front, overlapping the LA-3, never side by side with a gap at the centre (Jordan, Dec 22).
 - The column, video board and hologram use the LA-3's eye. The hologram is the eye alone: the logo's two lenses on their own look too much like a real company's infinity mark.
-- The wall and the column are each one lamp board now, not stacked tubes (Jordan, Dec 22). The sheet in the gallery draws the wall board with 192 x 144 lamps, about as fine as the column, because its small words couldn't be read at 96 x 72. Jordan approved this on Dec 23. The Unreal version still has 96 x 72 and needs updating. "And neither will we." is too small for the wall board, so it stays on the single tube, the column and print.
+- The wall and the column are each one lamp board now, not stacked tubes (Jordan, Dec 22). The sheet in the gallery draws the wall board with 192 x 144 lamps, about as fine as the column, because its small words couldn't be read at 96 x 72. Jordan approved this on Dec 23. "And neither will we." is too small for the wall board, so it stays on the single tube, the column and print.
 - Each screen is saved in separate layers, ready to animate. The visor's lens has the backdrop showing through it, so keep it over the same background. The top of the coiled cord needs a clean-up if it moves.
 - The sizes and rules are in [[GDD: Screen ad formats]].
 
