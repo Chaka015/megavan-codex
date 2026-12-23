@@ -21,6 +21,12 @@ decisions:
   - date: 2026-12-23
     text: "Approved building the Warden car in Blender, from mockup 4."
     quote: "Yes yes yes"
+  - date: 2026-12-23
+    text: "Approved building the Pacific Crown seaplane in Blender as drawn, as a parked prop for the pier with no detailed interior."
+    quote: "Yes to all"
+  - date: 2026-12-23
+    text: "The crew's seaplane is a separate design: the elf pilot's own charter, no Pacific Crown marks, floats, two engines on a high wing, about 10 m long, with a windshield that wraps down to the pilot's feet and a full cockpit and cabin. Mockup before any build."
+    quote: "Yes to all"
 gallery:
   - src: /images/prologue-vehicles/warden-car.jpg
     caption: "The Warden car model, front and rear."
@@ -100,4 +106,5 @@ Plates, the van's number 27 and the rover's number 07 are Claude's picks, not se
 
 ## Not built
 - A human truck and a dwarf truck: mockup 1 of each is drawn and waiting on Jordan. The human truck is the older semi redrawn as a mass-produced fleet truck its driver has patched. The dwarf truck is a long-nosed hauler with bronze and copper pipework where every pipe has a job, and no dials or meters.
-- The flight's own seaplane: design questions are with Jordan. The current Pacific Crown seaplane stays as a prop on the pier.
+- The Pacific Crown seaplane for the pier: approved, being built from mockup 1.
+- The crew's seaplane: the main choices are settled (see Decisions). Seating, doors, colours, wear and a name are with Jordan, then a mockup.

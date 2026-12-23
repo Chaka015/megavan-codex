@@ -51,6 +51,7 @@ The plane pushes off, dark, and is gone.
 
 - **Built on:** Prologue Story sections 2 and 3, the elf pilot (only the ride in, gone after), TDD Environment section 6 (Declan under a clear key light on the Otter's public deck; the takeoff down the water runway past the fair), the pro.05 lock (crew walking on the float in profile, Wren's rifle on her back).
 - **Proposed, needs Jordan's yes:** the pilot's two lines ("I don't do pickups" also tells the player the plane is not the way out), the cabin exchange and the weapons coming out of the cargo case. That last one follows from the checkpoint scene, where the weapons travel sealed.
+- **The plane (Jordan, Dec 23):** the pilot's own charter, no Pacific Crown marks, with a windshield that wraps down to the pilot's feet. The flight is filmed from behind the pilot, with the city and the spire filling the glass. The cabin action above still has Gabe at a side window; new wording is with Jordan.
 - **The pilot's name** is still not decided, so she is PILOT.
 
 ## Production
