@@ -8,28 +8,28 @@ tags: ["law", "city", "vehicles"]
 fields: {"kind": "City police", "leader": "", "base": "[[Mega Van]]", "founded": "", "allies": "", "rivals": ""}
 related: ["Pacific Crown", "The concession", "Mega Van", "The getaway"]
 source: "Jordan, Dec 22 2026 (vehicle mockups thread)"
-decisions: [{"date": "2026-12-22", "text": "The city police are called WARDENS instead of POLICE, on the uniform and on the car. The lettering on the back of the uniform is large.", "quote": "i would like to call these WARDENS instead of POLICE. I also want that larger on the back here in letters. update the car as well."}, {"date": "2026-12-22", "text": "Wardens wear the Pac security chest camera, the unit the goblin guards already wear.", "quote": "they should also wear one of those pac sec body cams"}, {"date": "2026-12-22", "text": "Their colours are black and yellow, never blue, on the car and the uniform.", "quote": "i don't want them to be blue in this. we need a different colour. they can be black and yellow themed."}]
+decisions: [{"date": "2026-12-22", "text": "The city police are called WARDENS instead of POLICE, on the uniform and on the car. The lettering on the back of the uniform is large.", "quote": "i would like to call these WARDENS instead of POLICE. I also want that larger on the back here in letters. update the car as well.", "superseded": true}, {"date": "2026-12-22", "text": "The lettering is WARDEN, singular, on the back of the uniform and on the car. It replaces POLICE and stays large.", "quote": "it needs to say warden. not wardens. my bad."}, {"date": "2026-12-22", "text": "Wardens wear the Pac security chest camera, the unit the goblin guards already wear.", "quote": "they should also wear one of those pac sec body cams"}, {"date": "2026-12-22", "text": "Their colours are black and yellow, never blue, on the car and the uniform.", "quote": "i don't want them to be blue in this. we need a different colour. they can be black and yellow themed."}]
 gallery:
-  - src: /images/the-wardens/wardens-car-mockup-3.jpg
-    caption: Wardens car mockup 3, black and yellow, waiting on Jordan
+  - src: /images/the-wardens/warden-car-mockup-4.jpg
+    caption: Warden car mockup 4, black and yellow, waiting on Jordan
     kind: sheet
     status: Working
     date: 2026-12-22
-    source: /mnt/project-files/vehicles/police/wardens-car-sheet-3.jpg
-  - src: /images/the-wardens/wardens-uniform-mockup-2.jpg
-    caption: Wardens uniform mockup 2, large back lettering and the Pac chest camera, waiting on Jordan
+    source: /mnt/project-files/vehicles/police/warden-car-sheet-4.jpg
+  - src: /images/the-wardens/warden-uniform-mockup-3.jpg
+    caption: Warden uniform mockup 3, large back lettering and the Pac chest camera, waiting on Jordan
     kind: sheet
     status: Working
     date: 2026-12-22
-    source: /mnt/project-files/vehicles/police-uniform/wardens-uniform-sheet-2.jpg
+    source: /mnt/project-files/vehicles/police-uniform/warden-uniform-sheet-3.jpg
 ---
-The Wardens are the city police of [[Mega Van]]. Signs, uniforms and cars say WARDENS, never POLICE (Jordan, Dec 22).
+The Wardens are the city police of [[Mega Van]]. Uniforms and cars are lettered WARDEN, singular, never POLICE (Jordan, Dec 22).
 
 ## Look
 - **Colours:** black and yellow. No blue anywhere, the car's roof lights included.
-- **Uniform:** black service uniform with yellow details and WARDENS in large yellow letters across the back.
+- **Uniform:** black service uniform with yellow details and WARDEN in large yellow letters across the back.
 - **Chest camera:** the same unit the goblin guards wear, a field radio and camera in one with a red eye, on the left breast pocket. The model is `SM_MV_SecRadio`; see [[Character tech: Goblin guards (Dec 4, 2026)]].
-- **Car:** a full-size late-1980s sedan, black with yellow doors and roof, WARDENS on the rear doors and the boot.
+- **Car:** a full-size late-1980s sedan, black with yellow doors and roof, WARDEN on the rear doors and the boot.
 
 ## Mockups, waiting on Jordan
 Drawn Dec 22, not approved and not built. These details are Claude's proposals: the badge (a shield reading MEGA VAN with mountains and water), the number 214, the plate, the yellow beret and shoulder cord, and the WARDEN 214 name tape.
