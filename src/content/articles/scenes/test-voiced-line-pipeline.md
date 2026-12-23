@@ -1,6 +1,7 @@
 ---
 title: TEST Voiced line pipeline
 type: scene
+voice: {code: TST, used: {WRN: 1}}
 canon: Draft
 summary: Test only, not story. One Wren line used to try pulling voiced lines from the Codex into Unreal. Safe to delete.
 fields:

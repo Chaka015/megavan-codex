@@ -299,7 +299,10 @@ export function parseScript(src) {
     const t = raw.trim(); if (!t) return;
     if (/^(INT\.|EXT\.|INT\/EXT\.|I\/E\.)/.test(t)) { out.push({ kind: 'slug', text: t, line: i + 1 }); return; }
     if (/^\(.*\)$/.test(t)) { out.push({ kind: 'act', text: t.slice(1, -1), line: i + 1 }); return; }
-    out.push({ ...readLine(t), line: i + 1 });
+    const l = { ...readLine(t), line: i + 1 };
+    // "[trim]" marks a line that can go if the scene runs long. It is a note, not something anyone says.
+    if (/\s*\[trim\]$/i.test(l.text)) { l.text = l.text.replace(/\s*\[trim\]$/i, ''); l.optional = true; }
+    out.push(l);
   });
   return out;
 }
@@ -329,31 +332,48 @@ export function replaceBlock(body, lang, n, src) {
   return String(body).replace(new RegExp('```' + lang + '\\n([\\s\\S]*?)```', 'g'), (all) => (++i === n ? '```' + lang + '\n' + src.replace(/\n*$/, '\n') + '```' : all));
 }
 
-// Barks: markdown tables whose first column is "Trigger" and second "Variants" (lines split by " / ").
-export function parseBarks(body) {
-  const out = []; let group = '';
+// Barks: markdown tables headed "Trigger | Variants" or "Trigger | Speaker | Variants". Lines are in quotes,
+// split by " / ", each with its own "# vo:" id. Notes in (brackets) are sounds or directions, not lines.
+// When a row has several speakers, each group of lines ends with its name: "Moving." / "Going." (Wren) · "If I must." (Lu)
+export function barkCells(body) {
+  const out = []; let group = ''; let fenced = false;
   const lines = String(body || '').split('\n');
   for (let i = 0; i < lines.length; i++) {
+    if (/^```/.test(lines[i])) { fenced = !fenced; continue; }
+    if (fenced) continue;
     const h = lines[i].match(/^#{2,4}\s+(.*)$/); if (h) { group = h[1].trim(); continue; }
-    if (!/^\|\s*Trigger\s*\|\s*Variants?\s*\|/i.test(lines[i])) continue;
+    const head = lines[i].match(/^\|\s*Trigger\s*\|(\s*Speaker\s*\|)?\s*Variants?\s*\|/i);
+    if (!head) continue;
     i += 2;
     for (; i < lines.length && /^\|/.test(lines[i]); i++) {
-      const cells = lines[i].split('|').slice(1, -1).map((c) => c.trim());
-      const [trigger, variants] = cells;
-      if (!trigger) continue;
-      const vs = [...String(variants || '').matchAll(/"([^"]+)"/g)].map((x) => x[1]);
-      out.push({ group, trigger, variants: vs.length ? vs : String(variants || '').split(' / ').map((s) => s.trim()).filter(Boolean), line: i + 1 });
+      const cells = []; let at = 1;
+      for (const c of lines[i].slice(1).split('|')) { cells.push({ text: c, at }); at += c.length + 1; }
+      const trigger = cells[0]?.text.trim(); const cell = cells[head[1] ? 2 : 1];
+      if (!trigger || !cell) continue;
+      const names = head[1] ? cells[1].text.trim() : group.replace(/\s*[,(].*$/, '');
+      const list = names.split('/').map((s) => s.trim()).filter(Boolean);
+      const tag = '(?:\\s*#\\s*vo:[ \\t]*[^\\s#"/|]*)?';
+      const quoted = [...cell.text.matchAll(new RegExp(`["“]([^"”]+)["”]${tag}`, 'g'))];
+      const found = quoted.length ? quoted.map((m) => ({ raw: m[0], text: m[1], from: m.index }))
+        : [...cell.text.matchAll(/(?:^|\s\/\s)\s*((?:(?!\s\/\s).)+)/g)].map((m) => ({ raw: m[1].trimEnd(), text: m[1].replace(/#\s*vo:.*$/, '').trim(), from: m.index + m[0].length - m[1].length })).filter((v) => v.text && !/^\(.*\)$/.test(v.text));
+      const ends = [...cell.text.matchAll(/\(([^()]+)\)/g)].filter((m) => list.includes(m[1].trim()));
+      const rows = found.map((v) => ({ ...v, from: cell.at + v.from, vo: (v.raw.match(/#\s*vo:[ \t]*([^\s#"/|]*)/) || [])[1] || '', speaker: ends.find((e) => e.index > v.from)?.[1].trim() || names }));
+      out.push({ group, trigger, speaker: names, lines: rows, line: i + 1 });
     }
   }
   return out;
 }
+export function parseBarks(body) {
+  return barkCells(body).map(({ group, trigger, speaker, lines, line }) => ({ group, trigger, speaker, line, variants: lines.map((l) => l.text), lines: lines.map(({ text, vo, speaker: who }) => ({ text, vo, speaker: who })) }));
+}
 
 // Fingerprint of a scene's words (Ink, scripts and barks, not the notes around them). Stored when a
-// person passes a scene, so any later change to the words shows up. Line endings and trailing spaces don't count.
+// person passes a scene, so any later change to the words shows up. Line endings, trailing spaces and
+// voice ids don't count, so adding an id never undoes a review.
 export function scriptHash(body) {
   const text = JSON.stringify([
-    blocksIn(String(body || '').replace(/\r\n/g, '\n')).map((b) => [b.lang, b.src.replace(/[ \t]+$/gm, '').trim()]),
-    parseBarks(String(body || '').replace(/\r\n/g, '\n')).map((b) => [b.group, b.trigger, b.variants]),
+    blocksIn(String(body || '').replace(/\r\n/g, '\n')).map((b) => [b.lang, b.src.replace(/[ \t]*#\s*vo:[ \t]*[^\s#]*/g, '').replace(/[ \t]+$/gm, '').trim()]),
+    parseBarks(String(body || '').replace(/\r\n/g, '\n')).map((b) => [b.group, b.trigger, b.lines.map((l) => [l.speaker, l.text])]),
   ]);
   let h = 0xcbf29ce484222325n;
   for (const c of new TextEncoder().encode(text)) h = BigInt.asUintN(64, (h ^ BigInt(c)) * 0x100000001b3n);
@@ -363,14 +383,30 @@ export function scriptHash(body) {
 // Ink names must be unique across the whole game story: scene entry knot from its slug.
 export const entryKnot = (slug, n = 0, count = 1) => `scene_${slug.replace(/[^A-Za-z0-9]+/g, '_')}${count > 1 ? `_${n + 1}` : ''}`;
 
-// Build the one game story Unreal loads: every scene's Ink, each behind its own entry knot,
-// with every VAR hoisted to the top. Returns { ink, entries, problems }.
+// A cutscene's entry knot. It only needs its own name when the scene also holds a conversation.
+export const scriptKnot = (slug, n = 0, count = 1, inks = 0) => `${entryKnot(slug)}${inks ? '_script' : ''}${count > 1 ? `_${n + 1}` : ''}`;
+
+// A screenplay as Ink: the same lines in order, no choices. Marks that mean something in Ink are escaped.
+const inkText = (s) => String(s).replace(/[\\{}|#~<>\[\]]/g, '\\$&').replace(/->/g, '-\\>').replace(/\/(?=[/*])/g, '/\\').replace(/^([*+=-])/, '\\$1').replace(/^(VAR|CONST|LIST|INCLUDE|EXTERNAL|TODO)\b/, '\\$1');
+export function scriptInk(src) {
+  const rows = parseScript(src).map((l) => {
+    const tags = [...(l.tags || []), ...(l.optional ? ['optional'] : []), ...(l.kind === 'slug' ? ['slug'] : [])];
+    const text = l.kind === 'say' ? `${l.who}${l.paren ? ` (${l.paren})` : ''}: ${l.text}` : l.text;
+    return inkText(text) + tags.map((t) => ` # ${t}`).join('');
+  });
+  return [...rows, '-> END', ''].join('\n');
+}
+
+// Build the one game story Unreal loads: every conversation and cutscene, each behind its own entry knot,
+// with every VAR hoisted to the top. Barks aren't in it: they are picked by trigger, not played in order. Returns { ink, entries, problems }.
 export function gameStory(scenes) {
   const header = ['// MEGAVAN game story. Built from the Codex scene articles on every deploy.', '// Do not edit this file: edit the scene on the Codex. Each scene starts at its scene_ knot.', ''];
   const decl = []; const body = []; const entries = []; const problems = []; const seenVar = new Map(); const seenKnot = new Map();
   for (const s of scenes) {
-    s.blocks.forEach((src, n) => {
-      const entry = entryKnot(s.slug, n, s.blocks.length);
+    const scripts = s.scripts || [];
+    [...s.blocks, ...scripts.map(scriptInk)].forEach((src, i) => {
+      const n = i - s.blocks.length;
+      const entry = n < 0 ? entryKnot(s.slug, i, s.blocks.length) : scriptKnot(s.slug, n, scripts.length, s.blocks.length);
       entries.push({ slug: s.slug, title: s.title, knot: entry });
       const pre = []; const rest = []; let inKnot = false;
       for (const line of src.split('\n')) {

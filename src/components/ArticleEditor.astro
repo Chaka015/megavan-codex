@@ -53,7 +53,7 @@ const prompts: [string, string[]][] = PROMPTS[type] || [];
 </div>
 <script>
   import { marked } from 'marked';
-  import { readDoc, writeDoc, withToken, toast, GhError, type Doc } from '../lib/gh';
+  import { readDoc, stampScene, writeDoc, withToken, toast, GhError, type Doc } from '../lib/gh';
   const ed = document.getElementById('ed') as HTMLElement;
   const $ = <T extends Element>(s: string) => ed.querySelector(s) as T;
   const file = ed.dataset.file!, slug = ed.dataset.slug!;
@@ -130,7 +130,8 @@ const prompts: [string, string[]][] = PROMPTS[type] || [];
       await withToken('edit the Codex', async (tok) => {
         const fresh = await readDoc(file, tok);
         if (fresh.sha !== doc!.sha) throw new GhError('conflict', 'Someone else saved this article while you were editing. Copy your text, reload and try again.');
-        await writeDoc(file, data, body, msg, tok, doc!.sha);
+        const s = await stampScene(file, data, body, fresh);
+        await writeDoc(file, s.data, s.body, msg, tok, doc!.sha);
       });
       dirty = false; close(true);
       document.querySelector('.art h1')!.firstChild!.textContent = (data.title || '') + ' ';

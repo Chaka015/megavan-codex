@@ -64,7 +64,7 @@ const data = { slug: '', title: 'Example', file: '', n: 0, src: example, who: Ob
   <p>Conversations are written in <a href="https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md" target="_blank" rel="noopener">Ink</a>, inside a <code>```ink</code> block in the scene's article. It reads like a script with a few marks for choices. The same text runs in the game.</p>
   <table class="lt">
     <tbody>
-      <tr><td><code>GABE: Line. # vo: GAB_OTR_001</code></td><td>A spoken line, with its VO id. A line with no <code>NAME:</code> is action or direction.</td></tr>
+      <tr><td><code>GABE: Line. # vo: GAB_OTR_001</code></td><td>A spoken line, with its voice ID. Leave the ID off a new line: saving adds it. When you reword a line, keep the ID, so its recording stays attached. A line with no <code>NAME:</code> is action or direction.</td></tr>
       <tr><td><code>* [What's the job?]</code></td><td>A choice the player can pick once. The lines under it are the reply.</td></tr>
       <tr><td><code>+ [Who's paying?]</code></td><td>A choice that stays on offer (for hubs the player keeps coming back to).</td></tr>
       <tr><td><code>** [Push him]</code></td><td>A choice inside a choice.</td></tr>

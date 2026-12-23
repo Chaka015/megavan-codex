@@ -156,7 +156,7 @@ export function remarkAutolink() {
 const SPEAKER_RE = /^([A-Z][A-Za-z0-9 .'’-]{0,40}?)(?:\s*\(([^)]*)\))?:\s+(.+)$/;
 export function scriptLines(text) {
   return String(text).split('\n').map((raw) => {
-    const l = raw.trim();
+    const l = raw.replace(/\s*#\s*vo:[ \t]*[^\s#]*/g, '').trim(); // voice ids show on /dialogue/, not here
     if (!l) return { k: 'gap' };
     if (/^(INT|EXT|INT\/EXT)[. ]/i.test(l)) return { k: 'head', t: l };
     if (/^\(.*\)$/.test(l)) return { k: 'dir', t: l };
@@ -170,6 +170,10 @@ export function scriptSpeakers(body) {
   const out = new Set();
   for (const m of String(body || '').matchAll(/```script\n([\s\S]*?)```/g)) for (const l of scriptLines(m[1])) if (l.k === 'line') out.add(l.who);
   return [...out];
+}
+// Bark tables: hide the voice ids on the article page.
+export function remarkVoiceIds() {
+  return (tree) => { visit(tree, 'tableCell', (cell) => { visit(cell, 'text', (n) => { n.value = n.value.replace(/\s*#\s*vo:[ \t]*[^\s#"/]*/g, ''); }); }); };
 }
 export function remarkScript() {
   return (tree) => {

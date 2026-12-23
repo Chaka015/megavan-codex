@@ -1,6 +1,7 @@
 ---
 title: "The getaway"
 type: scene
+voice: {code: GET, used: {GAB: 5, LU: 1, RAY: 5}}
 canon: Proposed
 summary: "Writer pass 2 (Dec 17): Ray's boss's work launch, off the end of the north quay and into a city canal while the police pile up on the dock. The camera rises to the megabuildings, then the \"scenes from\" montage ends the demo."
 tags: ["prologue"]
@@ -22,18 +23,18 @@ EXT. THE NORTH QUAY, THE END OF THE DOCKS - NIGHT
 
 The crew runs the last stretch of the quay, Gabe hauling the case. Behind them the alarm lights turn and the klaxon howls.
 The quay just stops. Black water. Rain on it.
-GABE: Where's the car?
-RAY: What car?
-GABE: Any car! We're at the end of a pier!
+GABE: Where's the car? # vo: GAB_GET_001
+RAY: What car? # vo: RAY_GET_001
+GABE: Any car! We're at the end of a pier! # vo: GAB_GET_002
 Ray jangles his boss's key ring and points down the ladder.
 A Pac work launch rides at the foot of the quay: a squat steel boat with a little lit wheelhouse, PCC stencilled on the bow.
-RAY: That one. He makes us wash it.
-LU: Even better. Nobody follows you on water.
+RAY: That one. He makes us wash it. # vo: RAY_GET_002
+LU: Even better. Nobody follows you on water. # vo: LU_GET_001
 They scramble down the ladder. The case goes on Wren's lap.
-GABE: You drive.
-RAY: It's a boat.
-GABE: Then you steer.
-RAY: I've only ever washed it.
+GABE: You drive. # vo: GAB_GET_003
+RAY: It's a boat. # vo: RAY_GET_003
+GABE: Then you steer. # vo: GAB_GET_004
+RAY: I've only ever washed it. # vo: RAY_GET_004
 The engine coughs, catches. Ray throws off the line.
 EXT. THE QUAY - CONTINUOUS
 Headlights and red-and-blue lights pour onto the quay behind them. Police cars, Pac trucks, doors banging open.
@@ -42,8 +43,8 @@ Goblin guards run to the edge and stop. A searchlight swings out over the water 
 EXT. THE INLET - MOVING - NIGHT
 The launch cuts across the black inlet. The city wall ahead, all lit windows.
 Ray's hands are tight on the wheel.
-RAY: Somebody want to tell me who you people are?
-GABE: Later.
+RAY: Somebody want to tell me who you people are? # vo: RAY_GET_005
+GABE: Later. # vo: GAB_GET_005
 Wren looks down at the case. The glow leaks out around the lid seal.
 EXT. A CANAL MOUTH, MEGA VAN - NIGHT
 The launch slides in under a stone bridge and into a canal.

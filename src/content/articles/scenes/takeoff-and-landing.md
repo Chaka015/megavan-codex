@@ -1,6 +1,7 @@
 ---
 title: "Takeoff and landing"
 type: scene
+voice: {code: FLY, used: {GAB: 1, LU: 1, PIL: 2}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 17): the seaplane takes off past the fair while Declan watches, flies the strait toward the spire, and lands dark beside the Pac docks."
 tags: ["prologue"]
@@ -23,7 +24,7 @@ The level changes here, from the Victoria pier to the docks.
 EXT. TERMINAL FLOAT, VICTORIA - NIGHT
 
 The seaplane idles at the end of the gated float. The elf PILOT stands on the float, headset round her neck.
-PILOT: Three of you. Sit where I put you.
+PILOT: Three of you. Sit where I put you. # vo: PIL_FLY_001
 EXT. THE INNER HARBOUR - NIGHT
 The plane runs down the water lane past the lit fair, throwing a wake, and lifts.
 On the Otter's public deck, under a single warm lamp, DECLAN watches it climb.
@@ -33,8 +34,8 @@ INT. SEAPLANE CABIN - NIGHT
 
 Engine drone. Lu has his eyes closed. Wren watches Gabe. Gabe watches the window.
 Out over the strait, Mega Van rises on the horizon. Above everything, the Pacific Crown spire, its blades in low cloud. Lightning flickers inside the cloud.
-GABE: Never gets any smaller.
-LU (eyes still closed): It isn't meant to.
+GABE: Never gets any smaller. # vo: GAB_FLY_001
+LU (eyes still closed): It isn't meant to. # vo: LU_FLY_001
 
 EXT. THE PAC DOCKS, A SMALL FLOAT - NIGHT
 
@@ -42,7 +43,7 @@ Cranes, container stacks, red security lights far off across the yard.
 The seaplane comes in low. Its lights go out. It glides the last stretch in the dark and bumps against the float.
 The crew jumps down onto the boards. Wren cracks the cargo case.
 Weapons come out. Wren's rifle goes over her shoulder. Gabe checks his pistol. Lu settles the glasses he decks through on his nose.
-PILOT (from the cockpit, low): I don't do pickups.
+PILOT (from the cockpit, low): I don't do pickups. # vo: PIL_FLY_002
 The plane pushes off, dark, and is gone.
 ```
 

@@ -73,6 +73,9 @@ const articles = defineCollection({
       on: blank(z.string().optional()),
       hash: blank(z.string().optional()),
     }).optional()),
+    // Voice IDs, for scenes: this scene's code and the highest number given to each speaker. Written by
+    // src/lib/voice-ids.mjs on every save; don't edit by hand, or a cut line's ID could be handed out again.
+    voice: blank(z.object({ code: z.string(), used: z.record(z.string(), z.number()).default({}) }).optional()),
     // Where this lives in Unreal: level, asset folders or paths, actor labels (wildcards ok), a location in cm.
     unreal: blank(z.object({
       level: blank(z.string().optional()),

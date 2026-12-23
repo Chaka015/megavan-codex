@@ -1,6 +1,7 @@
 ---
 title: "The secondary gate"
 type: scene
+voice: {code: GT2, used: {BOS: 3, GAB: 3, LU: 7, RAY: 14, WRN: 1}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 17): a second gate the crew didn't know about. They overhear Ray, Lu makes the offer, Ray's boss turns up, and Ray kicks the gate in."
 tags: ["prologue"]
@@ -25,48 +26,48 @@ EXT. THE PAC DOCKS, SECONDARY GATE - NIGHT
 Chain-link topped with wire. A slab steel gate on a track. A scanner box beside it, its amber screen dark.
 Beyond the fence, the north quay. The container stands in the open, in Pac red.
 Lu crouches at the reader, listens to it, frowns.
-LU: This one's not on the net. Nothing for me to talk to.
-GABE: Declan didn't mention a second fence.
-WREN: No. He didn't.
+LU: This one's not on the net. Nothing for me to talk to. # vo: LU_GT2_001
+GABE: Declan didn't mention a second fence. # vo: GAB_GT2_001
+WREN: No. He didn't. # vo: WRN_GT2_001
 (Off to one side, by a guard shack, a huge orc sits on an upturned crate with a wall phone's coiled cord stretched to his ear. RAY. His eyes glow a dull yellow.)
-RAY (into the phone): I know, baby. I know. Couple more hours. They want another double.
-RAY (into the phone): Kiss the kids for me. Home soon. Love you.
+RAY (into the phone): I know, baby. I know. Couple more hours. They want another double. # vo: RAY_GT2_001
+RAY (into the phone): Kiss the kids for me. Home soon. Love you. # vo: RAY_GT2_002
 He hangs up. He stares at the phone.
-RAY (to himself): Another double. "Another double, Ray."
-RAY (to himself): Like I'm a forklift. Like I'm a goddamn forklift with a mortgage.
-RAY (to himself): I hate this job. I hate these people. I hate every one of these people.
+RAY (to himself): Another double. "Another double, Ray." # vo: RAY_GT2_003
+RAY (to himself): Like I'm a forklift. Like I'm a goddamn forklift with a mortgage. # vo: RAY_GT2_004
+RAY (to himself): I hate this job. I hate these people. I hate every one of these people. # vo: RAY_GT2_005
 Gabe looks at Lu.
-GABE: Lu.
-LU: Why me?
-GABE: Because if I go over there, he'll hit me.
+GABE: Lu. # vo: GAB_GT2_002
+LU: Why me? # vo: LU_GT2_002
+GABE: Because if I go over there, he'll hit me. # vo: GAB_GT2_003
 Lu sighs and walks over, unhurried, hands where Ray can see them.
-LU: Long night.
+LU: Long night. # vo: LU_GT2_003
 Ray is on his feet at once. He is enormous.
-RAY: Who the hell are you? You can't be back here.
-LU: Easy. We're not here for you.
-LU: You want to make some real cash?
-RAY: What?
-RAY: I should call security. I'm gonna call security.
-LU: We're not looking for trouble. We just want through.
-LU: Open that gate and we'll make it worth your while.
-RAY: If I try anything, they'll catch me. I lose this job, I lose everything.
-BOSS (off): What the hell is going on here?
+RAY: Who the hell are you? You can't be back here. # vo: RAY_GT2_006
+LU: Easy. We're not here for you. # vo: LU_GT2_004
+LU: You want to make some real cash? # vo: LU_GT2_005
+RAY: What? # vo: RAY_GT2_007
+RAY: I should call security. I'm gonna call security. # vo: RAY_GT2_008
+LU: We're not looking for trouble. We just want through. # vo: LU_GT2_006
+LU: Open that gate and we'll make it worth your while. # vo: LU_GT2_007
+RAY: If I try anything, they'll catch me. I lose this job, I lose everything. # vo: RAY_GT2_009
+BOSS (off): What the hell is going on here? # vo: BOS_GT2_001
 A Pac SHIFT BOSS rounds the stack, in a hard hat, with a clipboard and a radio.
-BOSS: Who are these people?
-BOSS: What have you done, Ray?
+BOSS: Who are these people? # vo: BOS_GT2_002
+BOSS: What have you done, Ray? # vo: BOS_GT2_003
 Ray looks at the boss. At the crew. At the phone on the wall. He's in trouble now, whatever he does.
 He punches the boss in the face. One punch. The boss drops, out cold.
 Ray shakes out his hand.
-RAY: God, that felt good.
-RAY: Fuck it.
-RAY: All right, guys. You'd better be good for that money, though.
-RAY: You better make this worth my while.
+RAY: God, that felt good. # vo: RAY_GT2_010
+RAY: Fuck it. # vo: RAY_GT2_011
+RAY: All right, guys. You'd better be good for that money, though. # vo: RAY_GT2_012
+RAY: You better make this worth my while. # vo: RAY_GT2_013
 He turns and kicks the gate. The track shears. The gate slams flat into the quay.
 EXT. THE NORTH QUAY - CONTINUOUS
 (From the far side of the fallen gate, the camera pulls back slightly: Ray in the gap, the crew behind him about to step through.)
 A klaxon starts somewhere in the yard. Red lights begin to turn. (If the yard is already on alarm from the loud route, the klaxon changes pitch instead.)
 On his way through, Ray stoops and takes the key ring off his boss's belt.
-RAY: That gate's alarmed. Move.
+RAY: That gate's alarmed. Move. # vo: RAY_GT2_014
 They step through.
 ```
 
