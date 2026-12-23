@@ -2,14 +2,14 @@
 title: "Dominion public warnings"
 type: "brand"
 canon: "Canon"
-summary: "The government's signs and adverts about krakens and other dangers. Calm, practical and slightly too late. The look is picked; the sheets wait for a yes."
+summary: "The government's signs and adverts about krakens and other dangers. Calm, practical and slightly too late."
 aliases: ["Public warnings office", "Kraken warning"]
 tags: ["brands", "advertising"]
 fields: {"products": "Free public warnings"}
 related: ["The Dominion", "Swamp krakens", "Deep sea spiders", "Trolls", "GDD: Screen ad formats"]
 source: "Jordan, Dec 23 2026 (thread \"Design Brunhold logo and screen ads\")"
-gallery: [{"src": "/images/dominion-public-warnings/adverts.jpg", "caption": "Adverts: lamp boards, message strip, single tube, hologram and poster. Street scenes are mock-ups. Waiting for Jordan.", "kind": "sheet", "status": "Working", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}, {"src": "/images/dominion-public-warnings/props.jpg", "caption": "The name, the colours and the product. Waiting for Jordan.", "kind": "sheet", "status": "Working", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}]
-decisions: [{"date": "2026-12-23", "text": "The Dominion puts out public warnings, with the look of a late 1980s road sign.", "quote": "I love the rest of everything. I think that's good. Go ahead and build them up."}]
+gallery: [{"src": "/images/dominion-public-warnings/adverts.jpg", "caption": "Adverts: lamp boards, message strip, single tube, hologram and poster. Street scenes are mock-ups.", "kind": "sheet", "status": "Approved", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}, {"src": "/images/dominion-public-warnings/props.jpg", "caption": "The name, the colours and the product.", "kind": "sheet", "status": "Approved", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}]
+decisions: [{"date": "2026-12-23", "text": "The props sheet, the advert sheet and the advert wording are approved.", "quote": "All approved"}, {"date": "2026-12-23", "text": "The Dominion puts out public warnings, with the look of a late 1980s road sign.", "quote": "I love the rest of everything. I think that's good. Go ahead and build them up."}]
 ---
 [[The Dominion]]'s warning office tells people what to do about the things that live here. The notices are free.
 
@@ -30,6 +30,5 @@ It puts the government on the same streets as [[Pacific Crown]], and it backs up
 - The tone never changes. It is polite, practical and slightly too late.
 
 ## Open
-- The props sheet and advert sheet wait for Jordan's yes. The advert wording is proposed.
 - Where it appears in the levels. No spot is approved.
 - Warnings for spiders and trolls could follow as a set.

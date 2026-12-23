@@ -2,14 +2,14 @@
 title: "Tonebox"
 type: "brand"
 canon: "Canon"
-summary: "A loud toy keyboard with two octaves of big keys, made by two orc brothers. The look is picked; the sheets wait for a yes."
+summary: "A loud toy keyboard with two octaves of big keys, made by two orc brothers."
 aliases: ["Tonebox XL", "XL-2"]
 tags: ["brands", "advertising"]
 fields: {"products": "Toy keyboards. The model shown is the XL-2"}
 related: ["Orcs", "Chordling", "Lumarite", "GDD: Screen ad formats"]
 source: "Jordan, Dec 23 2026 (thread \"Design Brunhold logo and screen ads\")"
-gallery: [{"src": "/images/tonebox/adverts.jpg", "caption": "Adverts: lamp boards, message strip, single tube, hologram and poster. Street scenes are mock-ups. Waiting for Jordan.", "kind": "sheet", "status": "Working", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}, {"src": "/images/tonebox/props.jpg", "caption": "The name, the colours and the product. Waiting for Jordan.", "kind": "sheet", "status": "Working", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}]
-decisions: [{"date": "2026-12-23", "text": "The Tonebox has two octaves and more on it. It shares faint elements with the Chordling, because it's the same technology in the same world, but another maker's product.", "quote": "give it a second octave. There's only one octave. It needs two. Make it a bit more elaborate. It should have vague elements of the chordling because it's the same tech in the same world, but it's not the same product by the same people."}, {"date": "2026-12-23", "text": "Tonebox is a brand in the game, with the black XL look.", "quote": "I love the rest of everything. I think that's good. Go ahead and build them up."}]
+gallery: [{"src": "/images/tonebox/adverts.jpg", "caption": "Adverts: lamp boards, message strip, single tube, hologram and poster. Street scenes are mock-ups.", "kind": "sheet", "status": "Approved", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}, {"src": "/images/tonebox/props.jpg", "caption": "The name, the colours and the product.", "kind": "sheet", "status": "Approved", "date": "2026-12-23", "source": "Project files: new-brands/sheets/ (tools in new-brands/tools/). Drawn by Claude's own renderer."}]
+decisions: [{"date": "2026-12-23", "text": "The props sheet, the advert sheet and the advert wording are approved.", "quote": "All approved"}, {"date": "2026-12-23", "text": "The Tonebox has two octaves and more on it. It shares faint elements with the Chordling, because it's the same technology in the same world, but another maker's product.", "quote": "give it a second octave. There's only one octave. It needs two. Make it a bit more elaborate. It should have vague elements of the chordling because it's the same tech in the same world, but it's not the same product by the same people."}, {"date": "2026-12-23", "text": "Tonebox is a brand in the game, with the black XL look.", "quote": "I love the rest of everything. I think that's good. Go ahead and build them up."}]
 ---
 Tonebox makes the toy keyboard you find in bedrooms, schools and buskers' pitches.
 
@@ -28,6 +28,5 @@ Two orc brothers from Surrey who fixed jukeboxes. Every keyboard they tried was 
 - "Louder than your brother."
 
 ## Open
-- The props sheet and advert sheet wait for Jordan's yes. The advert wording is proposed.
 - Where it appears in the levels. No spot is approved.
 - The name. A quick web search found no keyboard called Tonebox. It isn't a legal check.
