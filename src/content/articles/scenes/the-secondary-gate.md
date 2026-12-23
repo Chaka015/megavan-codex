@@ -22,7 +22,7 @@ This is the scene Jordan has written most of. His lines are used as he said them
 ```script
 EXT. THE PAC DOCKS, SECONDARY GATE - NIGHT
 
-Chain-link topped with wire. A slab steel gate on a track. A scanner box beside it, its amber screen dark.
+Chain-link topped with wire. A heavy steel door in a bolted yellow frame, container metal below, chain-link above. A scanner box beside it, its amber screen dark.
 Beyond the fence, the north quay. The container stands in the open, in Pac red.
 Lu crouches at the reader, listens to it, frowns.
 LU: This one's not on the net. Nothing for me to talk to.
@@ -61,7 +61,7 @@ RAY: God, that felt good.
 RAY: Fuck it.
 RAY: All right, guys. You'd better be good for that money, though.
 RAY: You better make this worth my while.
-He turns and kicks the gate. The track shears. The gate slams flat into the quay.
+He turns and kicks the gate. The steel buckles round his boot, the hinges tear, and the door slams flat onto the quay.
 EXT. THE NORTH QUAY - CONTINUOUS
 (From the far side of the fallen gate, the camera pulls back slightly: Ray in the gap, the crew behind him about to step through.)
 A klaxon starts somewhere in the yard. Red lights begin to turn. (If the yard is already on alarm from the loud route, the klaxon changes pitch instead.)
@@ -81,4 +81,4 @@ They step through.
 
 ## Production
 
-Status: Written (pass 1). Concept pro.07 is planned as a paintover of a shot at this gate. Ray needs a real rig and animations (GDD section 5). The gate needs a version that can fall.
+Status: Written (pass 1). Concept pro.07 is planned as a paintover of a shot at this gate. Ray needs a real rig and animations (GDD section 5). The gate is a door, not a wide gate (Jordan, Dec 22): the standing and kicked-flat versions are in [[Docks kit build]].
