@@ -47,4 +47,4 @@ Never: the claw or the O-S on a Pac logo or vehicle; elven curves, plants or fil
 - The old application sheets (passes, crates, vehicles, notices) still show the rejected shield. They are marked Superseded and need redrawing with the crown.
 - The redrawn PCC patch is in the docks but wasn't on the sheets Jordan approved.
 - Jordan approved the tall, straight-cut capitals for containers. Whether they replace the older lettering everywhere, the seaplane checkpoint signs included, isn't settled.
-- "EST from an early sheet is unconfirmed, so the founding year is unknown.
+- "EST. 2052" from an early sheet is unconfirmed, so the founding year is unknown.
