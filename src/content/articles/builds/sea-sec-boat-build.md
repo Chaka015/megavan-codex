@@ -110,4 +110,4 @@ The roof and each of the four walls are separate meshes. Hide one to put a camer
 - Unreal reports about 2,200 triangles for the hull. That is the Nanite fallback; the full 20,776 went in.
 
 ## Open
-- [[The getaway]] still calls it a work launch that Ray's boss makes them wash. A security boat needs a reason Ray's boss has the keys. The script has not been changed.
+- The wheelhouse needs a sun visor and a key ring. In [[The getaway]], Ray flips the visor down and the keys drop out (Jordan, Dec 22). Neither is modelled yet; draw a mockup for Jordan first.
