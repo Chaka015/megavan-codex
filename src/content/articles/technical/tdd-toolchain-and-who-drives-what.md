@@ -12,7 +12,7 @@ source_url: "https://docs.google.com/document/d/1O3lnee7PM_bGEEbpJZRB64psoq0_ldZ
 | Tool | Used for | How it is driven | Limits that matter   |
 | :---- | :---- | :---- | :---- |
 | Gemini (Jordan's Plus account) | 2D only: character sheets, concept art, texture colour | Text prompts through Claude's browser; follow-ups in the same chat | Colour images only (Normal and ORM are derived elsewhere); uploads from Claude's browser are refused, so Jordan drops files in by hand; can't guarantee seamless tiling |
-| Meshy (image-to-3D) | Head meshes from bald head sheets | Jordan uploads; Claude sets options | Upload is a hand step; credits were 238 on Nov 17; often returns a bust, sometimes a whole figure |
+| Meshy (image-to-3D; plan ends at the end of December 2026, see [[AI 3D models: Meshy and Tripo]]) | Head meshes from bald head sheets | Jordan uploads; Claude sets options | Upload is a hand step; credits were 238 on Nov 17; often returns a bust, sometimes a whole figure |
 | Blender | Head cleanup, rigid parts, skinning, refit | Headless bpy in Claude's sandbox; scripts in /home/claude/megavan/scripts; Jordan also has Blender 5.2 locally | Sandbox bpy is 5.3, so deliver FBX only (no .blend); it is memory-hungry on Jordan's machine |
 | Z-Weave (free tier) | Cloth drape for garments | Computer use on Jordan's machine, one garment per file | Needs a person at the machine; FBX export only (OBJ and glTF locked, FBX+mc and Alembic are PRO); a coat sim is slow |
 | MetaHuman Creator | Conform head to MetaHuman, rig, assembly | Computer use; MetaHumanToolset over MCP for create, body shape, skin tone, eye colour | No conform-from-mesh tool over MCP, so conform, Create Full Rig and Assembly are hand steps |
