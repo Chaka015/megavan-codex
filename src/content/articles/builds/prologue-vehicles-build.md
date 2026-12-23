@@ -2,7 +2,7 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes are in the pier level; the road vehicles are not placed yet. The crew's seaplane, Slack Tide, is a finished model on its way into Unreal."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes are in the pier level; the road vehicles are not placed yet. The crew's seaplane, Slack Tide, is a finished model in Unreal, not placed yet."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
 fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes only)", "status": "In Unreal, seaplanes placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
@@ -182,9 +182,11 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 Plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
 
 ## Slack Tide
-- **State (Dec 23):** the model is built and packaged as `vehicles/models/SlackTide_Dec23_for_Unreal.zip`. The import is not confirmed yet, and nothing is placed.
+- **State (Dec 23):** the model is in Unreal with no errors in the import check, from `vehicles/models/SlackTide_Dec23_for_Unreal.zip`. It is not placed. Textures use 95.8 MB. Pictures: `vehicles/unreal-captures/dec23-slack-tide/`.
 - **Unreal folder:** `/Game/Megavan/Props/Vehicles/SlackTide`, with `BP_SlackTide`. Height 0 is the waterline, so at the pier it goes at -300.
 - **Flight camera:** from (-10, 0, 214) looking at (320, 0, 202) in the plane's own space, 72 degrees wide.
-- **To check:** the flight camera in Unreal at night with the dials lit.
+- **For the flight scene:** the cabin is almost black at night with only the dials lit, so the scene needs its own cabin light.
+- **Fixes under way (Art Director):** lumpy rubber around the bottom of the windshield, pale lines along the ceiling joints, and hard shading bands on the engine covers and propeller hubs.
+- **To check in the level:** grainy, ragged shadow edges on the left side in the test level. They follow the sun's shadow, not the paint.
 - **Possible later polish (Art Director):** finer seat leather with a seam, less cloudy wall lining, wear on the door pockets, sharper rivets.
 - **Open:** whether it carries a registration number. It has none now.
