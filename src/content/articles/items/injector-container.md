@@ -23,13 +23,13 @@ gallery:
     date: 2026-12-22
     source: "Project files, prologue-props/story-container/ (Blender previews)"
   - src: /images/injector-container/container-sheet.jpg
-    caption: "Design sheet: the open container, the manifest, the slit sticker and the doors shut"
+    caption: "Design sheet (before the stacks were evened up and strapped one by one): the open container, the manifest, the slit sticker and the doors shut"
     kind: sheet
     status: Approved
     date: 2026-12-22
     source: "Project files, prologue-props/container-manifest/ (drawn by Claude's own renderer)"
   - src: /images/injector-container/container-open-night.jpg
-    caption: "What the crew sees. The open case is the top one on the middle stack"
+    caption: "What the crew sees. Earlier version with uneven stacks and one strap; the model pictures are current"
     kind: concept
     status: Approved
     date: 2026-12-22

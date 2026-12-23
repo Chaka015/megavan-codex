@@ -18,6 +18,12 @@ decisions:
   - date: 2026-12-22
     text: "Build the sun visor and key ring over the wheel as mocked up: a worn flip-down visor with the keys on a cork float hidden behind it. (Picked on a decision card.)"
 gallery:
+  - src: /images/sea-sec-boat/mockup-sheet.jpg
+    caption: "The mockup Jordan approved for modelling. It still says SECURITY; Jordan changed that to SEA SEC in the same message, and the finished boat is right."
+    kind: "sheet"
+    status: "Superseded"
+    date: 2026-12-22
+    source: "project-files/escape-boat-canal/security-boat/pcs-boat-sheet.png"
   - src: /images/sea-sec-boat/visor-unreal.jpg
     caption: "The visor down in Unreal, under the boat's own light. The keys are placed in mid-air for the picture only."
     kind: "capture"

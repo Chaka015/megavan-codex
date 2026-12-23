@@ -4,7 +4,7 @@ type: "build"
 canon: "Canon"
 summary: "The Dominion's hanging skytrain: two tracks, four built stations and an enclosed dark stretch, placed in the Victoria level Dec 22. Trains are brought in by the trailer sequences."
 aliases: ["Skytrain build", "Hanging skytrain build"]
-tags: ["production", "victoria", "skyline", "pac"]
+tags: ["production", "victoria", "skyline", "dominion"]
 fields: {"area": "[[Harbour Line]]", "level": "LVL_MV_Prologue_Pier", "status": "Line placed; first full-quality trailer cut done; next pass parked", "lead": "Environment Art Lead, Props Lead; Art Director reviews", "updated": "2026-12-22"}
 related: ["Victoria skyline build", "Harbour Line", "Ogden Towers build", "Block 7 build", "Fairfield build", "Dunsmore Exchange build"]
 unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/Skytrain", "/Game/Megavan/Props/Vehicles/HarbourLineTrain"], "actors": ["BP_HBL_Line_*", "HB_VSK_ST_*"]}

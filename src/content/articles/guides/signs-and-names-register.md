@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "Locked names for Victoria's skyline buildings, the Harbour Line stations, big screens and vendor pockets (Dec 9), and the rules signs follow."
 aliases: ["Skyline names", "Vendor names", "Booth names"]
 tags: ["studio", "art", "signs", "victoria"]
-fields: {"topic": "Names and signs", "applies_to": "Victoria pier level", "updated": "2026-12-21"}
+fields: {"topic": "Names and signs", "applies_to": "Victoria pier level", "updated": "2026-12-23"}
 related: ["GDD: Screen ad formats", "Art direction rules", "Victoria harbourfront", "Harbour Line"]
 source: "Megavan skyline signs, screens and vendor names (locked), Dec 9 2026 (now in 99 Archive)"
 source_url: "https://docs.google.com/document/d/1bIUtQrS11ii9m-64DM35P6M3qm3Gn64igW6HUkYgIrs/edit"
@@ -30,9 +30,14 @@ HARBOUR LINE stations (operator: Dominion Transit, Jordan, Dec 21; it replaces P
 ## Screens
 Three big screens at most: Block 7 (Pac), Fairfield and HARBOUR 11. For legibility each shows a picture plus one short word. No currency symbols.
 
-Street-level ad screens use the six outdoor formats approved on Dec 21 (CRT video wall, column, single tube, LED message strip, video board and booth hologram); see [[GDD: Screen ad formats]].
+Street-level ad screens use the seven outdoor formats approved on Dec 21 and 22 (wall board, column, single tube, message strip, video board, booth hologram and lit painted sign); see [[GDD: Screen ad formats]].
 
 Two lines changed on Dec 21, so the archived doc is out of date for them: [[The Fairfield]]'s second spot is GRAVIK for [[Gravik Metals Consolidated]] (molten metal down the stepped mill, not a stout pint), and the GARRET'S BOTTLES kiosk line is BRUNHOLD ON ICE ([[Brunhold]]).
+
+## Police and security
+- City police: WARDEN, singular, on uniforms and cars ([[The Wardens]]; Jordan, Dec 22).
+- Pacific Crown Security's patrol boat: SEA SEC ([[SEA SEC boat build]]; Jordan, Dec 22).
+- Short mark for Pacific Crown: PCC.
 
 ## Vendor pockets
 Renamed on Dec 9: P06 FISGARD DUMPLING HOUSE, P07 NANA ROSE'S, P08 THE GALLEY, P10 BRENTWOOD BLOOMS. The others kept their Dec 8 names. The ferry is the Strait Runner.

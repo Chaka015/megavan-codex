@@ -2,11 +2,11 @@
 title: "Docks greybox build"
 type: "build"
 canon: "Canon"
-summary: "The approved docks gameplay route (Dec 18) and its greybox sublevel: gates, checkpoints, guard pockets, the boat launch, timings and what's still open."
+summary: "The approved docks gameplay route (Dec 18) and its greybox sublevel: gates, checkpoints, guard pockets, the getaway boat, timings and what's still open."
 aliases: ["Docks route", "Docks blockout", "Docks route survey"]
 tags: ["production", "docks", "prologue", "gameplay"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks (+ LVL_MV_Prologue_Docks_Gameplay)", "status": "Blockout", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-21"}
-related: ["Prologue demo blockout", "Container liveries build", "Container paint build"]
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks (+ LVL_MV_Prologue_Docks_Gameplay)", "status": "Blockout", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-23"}
+related: ["Prologue demo blockout", "Container liveries build", "Container paint build", "Docks kit build", "SEA SEC boat build"]
 source: "Route written into TDD: Environment and GDD: Gameplay Design section 16 (Dec 18)"
 source_url: "https://docs.google.com/document/d/1CKhwt20tsQaDL0g99PBu49N7Sho7AffYSxnxfpbo3a0/edit"
 unreal: {"level": "LVL_MV_Prologue_Docks", "assets": ["/Game/Megavan/Greybox"], "actors": ["GB_*", "GB_Light_*", "Docks_Gate_Barrier"], "notes": "Everything gameplay is in the sublevel LVL_MV_Prologue_Docks_Gameplay. The docks map is NOT World Partition or One File Per Actor (one .umap)."}
@@ -15,8 +15,10 @@ decisions: [{"date": "2026-12-21", "text": "Yes to uploading the docks greybox s
 ## Now
 Greybox passes 1-3 built Dec 18 and play-tested. Pass 4 (Dec 21): climb markup (Tony's method: LevelBlock_Traversable plus NavLinkProxies about 110 cm each side) and the crew-follow fix (invisible walls round the float, a ramp over the float steps, nav on Wren's perch); the docks map was saved with the nav rebuild. Still open for Tony: the crew sometimes stall coming down the perch stairs. The containers were repainted on Dec 22 with the approved, lived-in brand paint: see Container paint build. Local work is uncommitted.
 
+The route is being reworked: on Dec 22 Jordan asked for more exploration and variety. The proposal is [[Demo plan: Docks route options (Dec 22)]]. Until it's settled, the finished cover, shack, fence and door from [[Docks kit build]] stay unplaced.
+
 ## Route (approved Dec 18)
-Second gate fence (33375, 18992)-(29487, 27330); quay gate (33122, 19535); shack (33019, 20701); Wren's perch (45000, 27600); Lu's panel (43650, 28250). Guard pockets E1 gate (3 guards), E2 pinned lane (a dwarf heavy and a goblin), E3 (2 goblins); 11 guards in all. Checkpoints CP1 (41824, 28559), CP2 (35540, 26180), CP3 (32759, 19366). Ladder (19781, 12652); launch (19950, 12290, -300); the canal mouth on the south shore across the inlet. Walk speed 150 cm/s. Estimated docks play 11-14 minutes.
+Second gate fence (33375, 18992)-(29487, 27330); quay gate (33122, 19535); shack (33019, 20701); Wren's perch (45000, 27600); Lu's panel (43650, 28250). Guard pockets E1 gate (3 guards), E2 pinned lane (a dwarf heavy and a goblin), E3 (2 goblins); 11 guards in all. Checkpoints CP1 (41824, 28559), CP2 (35540, 26180), CP3 (32759, 19366). Ladder (19781, 12652); getaway boat, now the moored [[SEA SEC boat build|SEA SEC boat]], at (19711, 12388, -300); the canal mouth on the south shore across the inlet. Walk speed 150 cm/s. Estimated docks play 11-14 minutes.
 
 ## Greybox
 - Sublevel LVL_MV_Prologue_Docks_Gameplay, 289 actors; BP_MV_GB_Logic (checkpoints, sea respawn by triggers, gates, a ToggleTestArea console command).
@@ -30,4 +32,4 @@ Second gate fence (33375, 18992)-(29487, 27330); quay gate (33122, 19535); shack
 On Jordan's PC: Saved/PrologueDemo/route_survey/ (route_plan.md, open_questions.md, annotated plan, ortho capture: World X = 14000 + 15.625 x px, Y = 8000 + 15.625 x py) and Saved/PrologueDemo/greybox/ (greybox_report.md, actor list, captures, backups backup_20261218 and _pass2). Container survey Saved/PrologueDemo/containers/survey.md (530 yard and 321 ship boxes). Miro frames "Docks route survey: approved route, Dec 18" and "Docks greybox: built and play-tested, Dec 18".
 
 ## Open
-AD notes: light the gate 1 opening, tighter magenta, brighter cover at the second gate. Climb markup, crew follow.
+AD notes: light the gate 1 opening, tighter magenta, brighter cover at the second gate.

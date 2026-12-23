@@ -2,7 +2,7 @@
 title: "Pacific Crown"
 type: "faction"
 canon: "Canon"
-summary: "\"The Pac\": the one dominant megacorp. It owns the daily-life layer everyone pays for (transit, housing, medical care, taxis and policing) through concession contracts."
+summary: "\"The Pac\": the one dominant megacorp. It owns the daily-life layer everyone pays for (housing, medical care, taxis, policing and most transit) through concession contracts."
 aliases: ["The Pac", "Pac", "Pacifica"]
 tags: ["pac", "megacorp", "spoilers"]
 fields: {"kind": "Megacorp", "leader": "Fronted by humans; elves hold the strings (working)", "base": "[[Pacific Crown tower]]", "founded": "", "allies": "Works with [[The dragon syndicate]] at the docks (Nov 26)", "rivals": "[[Open Source]]"}
@@ -19,7 +19,7 @@ unreal: {"level": "/Game/Megavan/Levels/LVL_MV_Prologue_Pier", "actors": ["HB_PC
 Pacific Crown, "the Pac" (locked Nov 16: a multi-syllable name that clips to one syllable). Dec 1: renamed from Pacifica, because Pacifica is a Cyberpunk 2077 district.
 
 ## Reach
-Mega Van has one dominant megacorp, not a handful. It controls large swaths of the city but not all of it, and anything that can be corporatized and turned into a dollar runs through it: transit, housing, medical care, taxis and a police state. The working way to square this with many overvalued elven corporations is that the megacorp owns the daily-life layer everyone has to pay for while other powers hold their own pieces. Its reach matches the borders of its corpostate, which match the local government's reach. See [[The concession]].
+Mega Van has one dominant megacorp, not a handful. It controls large swaths of the city but not all of it, and anything that can be corporatized and turned into a dollar runs through it: housing, medical care, taxis, a police state and most transit. The exception is Victoria's skytrain, the [[Harbour Line]], which [[The Dominion]] still runs (Jordan, Dec 21). The city police are [[The Wardens]]; whether they answer to the Pac is open. The working way to square this with many overvalued elven corporations is that the megacorp owns the daily-life layer everyone has to pay for while other powers hold their own pieces. Its reach matches the borders of its corpostate, which match the local government's reach. See [[The concession]].
 
 Riders in any megacorp vehicle are scanned, hacking the megacorp lets you track people around the city (so does hacking phones), and surveillance tech should feel futuristic but clunky. The megacorp holds the docks, so the port is the warehouse floor of the city, and it doses orc workers for output. It sees the ore and the machines moving through its docks and may choose to look away.
 
@@ -39,7 +39,12 @@ Primary logo (Dec 6, Jordan): an abstract crown of vertical blades on a base bar
 
 Vector logos (SVG masters): [one colour](/images/pacific-crown/logo.svg), [colour](/images/pacific-crown/logo-colour.svg) and [stencil](/images/pacific-crown/logo-stencil.svg).
 
+There are no adverts on Pacific Crown Security property, the docks included (Jordan, Dec 22). The patrol boat at the docks is lettered SEA SEC: see [[SEA SEC boat build]].
+
 Never: the claw or the O-S on a Pac logo or vehicle; elven curves, plants or filigree. The security back patch on guard uniforms reads PACIFIC CROWN SECURITY.
 
 ## Open
-The application sheets and PCC short mark need regenerating with the new crown mark. "EST. 2052" from an early sheet is unconfirmed, so the founding year is unknown.
+- The old application sheets (passes, crates, vehicles, notices) still show the rejected shield. They are marked Superseded and need redrawing with the crown.
+- The redrawn PCC patch is in the docks but wasn't on the sheets Jordan approved.
+- Jordan approved the tall, straight-cut capitals for containers. Whether they replace the older lettering everywhere, the seaplane checkpoint signs included, isn't settled.
+- "EST from an early sheet is unconfirmed, so the founding year is unknown.

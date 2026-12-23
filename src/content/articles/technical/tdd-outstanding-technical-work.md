@@ -16,5 +16,5 @@ source_url: "https://docs.google.com/document/d/1O3lnee7PM_bGEEbpJZRB64psoq0_ldZ
 5. **Lu's decking minigame:** no design and no Trello card yet.  
 6. Docks caveats from the Nov 29 wrap (section 7).  
 7. **Characters:** grooms (GUI only), coats, Lu's jaw implant and ears, Brannock's braided beard, and the elf pilot's ears, eyes and flight gear.  
-8. Rename Pacifica to Pacific Crown in the container livery and precinct sign assets (Trello card, Dec 1).  
+8. Rename Pacifica to Pacific Crown: done on the containers (Dec 22). Still to do: the precinct signs and the 18 truck and machine boxes in old paint (Trello card, Dec 1).  
 9. Keep merging each session's logs into the reference docs. The Nov 18 to Dec 5 backlog was merged on Dec 5, and the Dec 5 harbour and sign logs on Dec 7\. The Dec 7 and Dec 8 harbour logs were merged on Dec 9; the skyline and booth logs stay in 04 Claude Logs while that work is live.
