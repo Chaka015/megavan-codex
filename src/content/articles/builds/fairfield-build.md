@@ -5,13 +5,20 @@ canon: "Canon"
 summary: "The Fairfield sky-bridge cluster: four towers (168-242 m) joined by a curved bridge, low copper lantern crowns and a mirrored pair of big screens. Modelled and in the level Dec 10."
 aliases: ["Sky-bridge cluster build", "Glass Walk build"]
 tags: ["production", "victoria", "skyline"]
-fields: {"area": "[[The Fairfield]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead; Art Director reviews", "updated": "2026-12-10"}
+fields: {"area": "[[The Fairfield]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead; Art Director reviews", "updated": "2026-12-23"}
 related: ["Victoria skyline build", "The Fairfield", "Harbour Line build"]
 unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/SkyBridge"], "actors": ["HB_VSK_SB_*"], "location": {"x": 41400, "y": -98000, "z": 0}}
-decisions: [{"date": "2026-12-10", "text": "Sky-bridge: round-1 option A with B's low copper lantern crowns and the screen pair below the bridge; one AD-locked sheet first to fix the screen centring."}, {"date": "2026-12-09", "text": "Screen pair approved: below the bridge on the tallest inner tower, with a matching screen on the other inner tower, same side, for symmetry.", "quote": "Love them both"}]
+decisions: [{"date": "2026-12-23", "text": "Fairfield first: a night light and window test on this building before the other signature buildings, with before and after pictures. New models still get a mockup first. Picked on a decision card."}, {"date": "2026-12-10", "text": "Sky-bridge: round-1 option A with B's low copper lantern crowns and the screen pair below the bridge; one AD-locked sheet first to fix the screen centring."}, {"date": "2026-12-09", "text": "Screen pair approved: below the bridge on the tallest inner tower, with a matching screen on the other inner tower, same side, for symmetry.", "quote": "Love them both"}]
 ---
 ## Now
-Built, imported and saved on Dec 10 (bucket 2 of the overnight buildup), not committed. Waiting on the materials work.
+Built, imported and saved on Dec 10 (bucket 2 of the overnight buildup), not committed. The night light and window test is in the level since Dec 23 and waiting on Jordan's look.
+
+## Night light and windows (test, Dec 23, waiting on Jordan)
+- **Painted light, not lamps.** Lighting it with 101 real floods cost 2.3 ms a frame, so they were taken out. The light is painted into a copy of the stone material (M_VSK_WallWash) from one 1024 x 512 picture (T_VSK_SB_Wash). Frame time at the Otter deck view: 6.20 ms before, 6.22 after. The four old orange floods (HB_VSK_NL_Fairfield_0 to 3) are at 0, and plain iron boxes (HB_VSK_NL_FF_*) stand in for the lamp troughs.
+- **Shared window.** M_VSK_WindowRooms shows a room with depth, blinds, curtains and mixed bulbs behind each window. It needs one UV1 tile per window. No measurable cost.
+- Assets are in Skyline/Shared. Only the Fairfield uses them; M_HB_WorldAligned_Wet and the old instances are unchanged.
+- To repaint: make_lights.py, then g.tune() in fairfield_test.py. g.undo() puts the old look back. Files, pictures and plan: project files fairfield-test/.
+- Known weakness: from the Otter deck the towers read fainter than with the orange floods.
 
 ## Layout
 Unreal-local origin at world (414, -980, 0) m, mirrored Y. Towers along the line (yaw 204) at s 0, 72, 140 and 214 with heights 168, 242, 206 and 182 m and 30 m faces. Bridge soffit 162 - 0.00133(s-106)^2, a 9.6 m section, spans in the gaps only. Screens 22 x 50 m, z 104-154, centred on the fronts of T2 and T3 and mirrored about s 106. Podium 258 x 60 x 34 m. Station hall s 76-136, z 84-99.
