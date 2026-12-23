@@ -2,16 +2,19 @@
 title: "Yard and harbour vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The docks forklift and yard tractor, the civilian hatchback in four paints and the work boat: approved designs and finished models. Each replaces something grey or low-detail in the levels. None is placed yet."
+summary: "The docks forklift and yard tractor, the civilian hatchback in four paints and the work boat: approved designs and finished models. All are placed and saved in the pier and docks levels."
 aliases: ["Forklift", "Yard forklift", "Yard tractor", "Terminal tractor", "Hatchback", "Civilian car", "Work boat", "Kettle"]
 tags: ["production", "docks", "pier", "vehicles", "harbour", "prologue"]
-fields: {"area": "The docks, the pier and the harbour", "level": "None yet", "status": "Modelled, not placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
+fields: {"area": "The docks, the pier and the harbour", "level": "LVL_MV_Prologue_Pier, LVL_MV_Prologue_Docks", "status": "Placed in both levels; guard paths near the docks machines not tested", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
 related: ["Prologue vehicles build", "Docks greybox build", "Harbour boats build", "Pacific Crown"]
 source: "Thread \"Find art that breaks our look\" (Dec 23)"
 decisions:
   - date: 2026-12-23
     text: "Approved building the forklift, yard tractor, hatchback and work boat in Blender from their mockup sheets."
     quote: "Build all, place sailboats (picked on a card)"
+  - date: 2026-12-23
+    text: "Approved placing the hatchbacks and work boat in the pier level, and the forklifts and yard tractors in the docks level."
+    quote: "Pier and docks (picked on a card)"
 gallery:
   - src: /images/yard-harbour-vehicles/forklift-sheet.jpg
     caption: "The yard forklift mockup sheet: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
@@ -43,6 +46,30 @@ gallery:
     status: "Working"
     date: 2026-12-23
     source: "project-files/vehicles/yard-harbour-models/previews/"
+  - src: /images/yard-harbour-vehicles/placed-hatchback.jpg
+    caption: "The cream hatchback in front of the Flying Otter, in the pier level."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-yard-harbour-placed/yardharbour6_1_otter_forecourt.png"
+  - src: /images/yard-harbour-vehicles/placed-work-boat.jpg
+    caption: "The work boat in its berth in the marina, with the cabin lit."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-yard-harbour-placed/yardharbour6_2_workboat_bow.png"
+  - src: /images/yard-harbour-vehicles/placed-yard-tractor.jpg
+    caption: "A yard tractor beside the containers in the docks level."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-yard-harbour-placed/yardharbour6_3_tractor01.png"
+  - src: /images/yard-harbour-vehicles/placed-forklift.jpg
+    caption: "A forklift by the docks fence. It is still very dark in this spot."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-yard-harbour-placed/yardharbour6_4_forklift01.png"
 ---
 Four working vehicles that replace grey stand-ins and low-detail pieces in the docks, the pier and the harbour. They came out of the Dec 23 review of art that breaks the locked look.
 
@@ -59,9 +86,19 @@ Four working vehicles that replace grey stand-ins and low-detail pieces in the d
 - The hatchback comes in sea green, dark red, mustard (with one grey-blue door from another car) and cream. Mustard and cream carry a roof rack. The doors don't open.
 - The coupling plate is what a trailer locks onto. The yard tractor has no trailer.
 - The work boat's height 0 is the waterline.
-- Lamps are off by default. Each lamp material has a Glow setting; keep it near 1 at night.
+- Each lamp material has a Glow setting; keep it near 1 at night.
+
+## In the levels
+Placed and saved on Dec 23. The old pieces are hidden, not deleted. Not yet in Diversion.
+
+- **Pier:** seven hatchbacks (two green, two red, two mustard, one cream) in old parked cars' spots, and the work boat in one trawler's berth. The second copies of cars that stood twice in the same spot are hidden too.
+- **Docks:** four forklifts and three yard tractors in the grey machines' spots, with their lamps on. Only `LVL_MV_Prologue_Docks` was saved.
+- **Not tested:** guards walking near the docks machines. The navigation mesh is stored in the docks map, so watch the guards there in Play.
+- **Still weak:** the forklift by the fence is very dark, and the tractor's headlight pool shows two lobes.
+- **Undo:** `undo()` in `place_vehicles.py` was proved on trial placements, not on the saved levels. Copies from before are in `Saved/Backups/Vehicles_before_placement_pier_20261223` and `Vehicles_before_placement_docks_20261223` on Jordan's PC. Reload the script for each level, or it still remembers the last one and stops.
 
 ## Files
+- Placement script and steps: `/mnt/project-files/vehicles/yard-harbour-models/placement/`
 - Models, textures, import script and pictures: `/mnt/project-files/vehicles/yard-harbour-models/`
 - Build scripts: `/mnt/project-files/vehicles/tools/yard-harbour/`
 - Unreal folders: `/Game/Megavan/Props/Vehicles/Forklift`, `YardTractor`, `Hatchback` and `WorkBoat`
