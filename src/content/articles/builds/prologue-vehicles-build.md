@@ -2,7 +2,7 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models, all in Unreal. The two parked seaplanes are in the pier level; the road vehicles are not placed yet. The crew's seaplane, Slack Tide, is approved and being built."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes are in the pier level; the road vehicles are not placed yet. The crew's seaplane, Slack Tide, is a finished model on its way into Unreal."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
 fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes only)", "status": "In Unreal, seaplanes placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
@@ -43,6 +43,18 @@ decisions:
     text: "The Pacific Crown seaplane's front window must be much bigger."
     quote: "Can we fix the pack planes front window right now? It is just way too small."
 gallery:
+  - src: /images/prologue-vehicles/slack-tide-model.jpg
+    caption: "The finished Slack Tide model."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/slack-tide/model/"
+  - src: /images/prologue-vehicles/slack-tide-model-cockpit.jpg
+    caption: "The Slack Tide model from the flight camera, between the back seats."
+    kind: "model"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/slack-tide/model/"
   - src: /images/prologue-vehicles/slack-tide-flight.jpg
     caption: "Slack Tide mockup: the flight to Mega Van, from between the back seats. The people and the spire are stand-ins."
     kind: "concept"
@@ -122,7 +134,7 @@ gallery:
     date: 2026-12-22
     source: "project-files/vehicles/models/"
 ---
-Six road vehicles and a parked seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the road vehicles are not placed yet.
+Six road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the road vehicles are not placed yet.
 
 ## The models
 
@@ -135,6 +147,7 @@ Six road vehicles and a parked seaplane for the prologue. Most build on one that
 | Human truck | about 222,000 | two doors, ten wheels, steering wheel | the old semi in the docks |
 | Dwarf truck | about 292,000 | two doors, ten wheels, steering wheel | new |
 | Pacific Crown seaplane | about 87,000 | both propellers | the two old seaplanes at the pier |
+| Slack Tide | about 224,000 | both propellers, pilot's door, sliding door, both control yokes | the crew's plane for the flight to Mega Van |
 
 - The human truck is a mass-produced cab-over fleet truck: teal over cream with cream stripes on the cab, both doors and the roof fairing, worn but all one scheme. The cab has two seats, a bunk and a curtain.
 - The dwarf truck is a long-nosed hauler in rust brown and bottle green, with bronze and copper pipework. Every pipe has a job (exhaust, air intake, cooling, air brakes), and there are no dials or meters. Its roof lamps are green.
@@ -144,6 +157,7 @@ Six road vehicles and a parked seaplane for the prologue. Most build on one that
 - The rover's doors do not open.
 - The generic van comes in tan, blue, cream and rust. The colours share every other texture.
 - The seaplane is a repaired and repainted version of the old pier seaplane, 12.9 m long with a 15.2 m wingspan. It is a parked prop: the cabin door is fixed open and the cabin is only what shows through the windows.
+- Slack Tide is 10.0 m long with a 13.1 m span, and has a full cockpit and cabin with four seats, because the flight is filmed from inside. Its dials, wingtip lights, landing lamp, cabin lamp and radio are separate lamp materials.
 - Texture sheets for each road vehicle: outside 4096, inside 2048, loose parts 2048.
 - Lamps are off by default. Each lamp material has a Glow setting; keep it near 1 at night exposure.
 
@@ -151,7 +165,7 @@ Six road vehicles and a parked seaplane for the prologue. Most build on one that
 - Models, textures and import script: `/mnt/project-files/vehicles/models/`
 - Build scripts: `/mnt/project-files/vehicles/tools/gm/`
 - Pictures from Unreal: `/mnt/project-files/vehicles/unreal-captures/dec23/`; trucks in `dec23-trucks-update1/`, the seaplane in `dec23-seaplane-update1/`
-- Slack Tide mockup: `/mnt/project-files/vehicles/slack-tide/`; drawing scripts in `vehicles/tools/slack-tide/`, seaplane build scripts in `vehicles/tools/pac-seaplane/`
+- Slack Tide mockup: `/mnt/project-files/vehicles/slack-tide/`; drawing scripts in `vehicles/tools/slack-tide/`, game model scripts in its `game/` folder, seaplane build scripts in `vehicles/tools/pac-seaplane/`
 - Unreal folders: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover`, `WardenCar`, `HumanTruck`, `DwarfTruck` and `PacSeaplane`
 
 ## In Unreal
@@ -167,5 +181,10 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 ## Placeholders
 Plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
 
-## Not built
-- The crew's seaplane, Slack Tide, is the elf pilot's own charter. Mockup sheet 1 is approved and the Blender model is under way.
+## Slack Tide
+- **State (Dec 23):** the model is built and packaged as `vehicles/models/SlackTide_Dec23_for_Unreal.zip`. The import is not confirmed yet, and nothing is placed.
+- **Unreal folder:** `/Game/Megavan/Props/Vehicles/SlackTide`, with `BP_SlackTide`. Height 0 is the waterline, so at the pier it goes at -300.
+- **Flight camera:** from (-10, 0, 214) looking at (320, 0, 202) in the plane's own space, 72 degrees wide.
+- **To check:** the flight camera in Unreal at night with the dials lit.
+- **Possible later polish (Art Director):** finer seat leather with a seam, less cloudy wall lining, wear on the door pockets, sharper rivets.
+- **Open:** whether it carries a registration number. It has none now.
