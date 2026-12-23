@@ -19,6 +19,24 @@ decisions:
     text: "Approved building the patrol rover from mockup 2. It leans well towards a 1990s Humvee, but not entirely."
     quote: "yes yes"
 gallery:
+  - src: /images/prologue-vehicles/salish-star-van-sheet.jpg
+    caption: "The Salish Star cargo van mockup, sheet 2: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-22
+    source: "project-files/vehicles/van/cargo-van-sheet-2.jpg"
+  - src: /images/prologue-vehicles/generic-van-sheet.jpg
+    caption: "The generic van mockup sheet: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-22
+    source: "project-files/vehicles/generic-van/generic-van-sheet.jpg"
+  - src: /images/prologue-vehicles/patrol-rover-sheet.jpg
+    caption: "The patrol rover mockup, sheet 2: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-22
+    source: "project-files/vehicles/rover/patrol-rover-sheet-2.jpg"
   - src: /images/prologue-vehicles/salish-star-van-open.jpg
     caption: "The Salish Star van model with its doors open."
     kind: "model"
