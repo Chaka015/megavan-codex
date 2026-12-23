@@ -34,4 +34,8 @@ The coiled cord runs from the project box to a plug that fits the slot in the de
 ## The game models
 Built in Blender from the approved sheet: about 88,000 triangles for the deck and 49,000 for the goggles. The four knobs, joystick, keys and screen are separate parts, so they can move or change. The screen has its own picture, which can be swapped.
 
+**Performance:** deck 88,374 triangles, goggles 48,910, cord 22,908, clip leads 7,872, plug 3,492. Nanite is on. Textures are capped at 2K for play, an estimated 70 MB for both at full size; the 4K versions stay in the files for cinematic close-ups.
+
+**Still to check (Dec 22):** the Unreal import is queued and hasn't run. After it: real texture memory, the look at night and in plain light, and the update to the container's lights and case labels that travels in the same zip.
+
 **Files:** project files, prologue-props/lu-deck/ (Blender file, and the Unreal import package with a README). How the goggles sit on Lu, and the deck in Lu's hands, are character work, so those are Tony's.
