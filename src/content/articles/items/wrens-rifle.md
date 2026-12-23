@@ -32,4 +32,4 @@ It comes in taken apart inside [[The crew duffel]], the one bag that carries eve
 ## The game model
 Built in Blender from the approved sheet: 79,690 triangles. The bolt, magazine and trigger are separate parts that move, and it splits into the same two halves as the design. The slot for the bolt handle opens to the rear so the bolt can slide back, which is a small change from the sheet.
 
-**Files:** project files, prologue-props/wrens-rifle/ (Blender file, previews and the Unreal import package with a README). The package has not been imported into Unreal yet. Putting the rifle in Wren's hands is character work, so that is Tony's.
+**Files:** project files, prologue-props/wrens-rifle/ (Blender file, previews and the Unreal import package with a README). It is in Unreal (/Game/Megavan/Props/Prologue/WrensRifle), not placed in a level. Putting the rifle in Wren's hands is character work, so that is Tony's.
