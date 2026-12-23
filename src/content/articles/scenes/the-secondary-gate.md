@@ -23,7 +23,7 @@ This is the scene Jordan has written most of. His lines are used as he said them
 ```script
 EXT. THE PAC DOCKS, SECONDARY GATE - NIGHT
 
-Chain-link topped with wire. A slab steel gate on a track. A scanner box beside it, its amber screen dark.
+Chain-link topped with wire. A heavy steel door in a bolted yellow frame, container metal below, chain-link above. A scanner box beside it, its amber screen dark.
 Beyond the fence, the north quay. The container stands in the open, in Pac red.
 Lu crouches at the reader, listens to it, frowns.
 LU: This one's not on the net. Nothing for me to talk to. # vo: LU_GT2_001
@@ -62,11 +62,10 @@ RAY: God, that felt good. # vo: RAY_GT2_010
 RAY: Fuck it. # vo: RAY_GT2_011
 RAY: All right, guys. You'd better be good for that money, though. # vo: RAY_GT2_012
 RAY: You better make this worth my while. # vo: RAY_GT2_013
-He turns and kicks the gate. The track shears. The gate slams flat into the quay.
+He turns and kicks the gate. The steel buckles round his boot, the hinges tear, and the door slams flat onto the quay.
 EXT. THE NORTH QUAY - CONTINUOUS
 (From the far side of the fallen gate, the camera pulls back slightly: Ray in the gap, the crew behind him about to step through.)
 A klaxon starts somewhere in the yard. Red lights begin to turn. (If the yard is already on alarm from the loud route, the klaxon changes pitch instead.)
-On his way through, Ray stoops and takes the key ring off his boss's belt.
 RAY: That gate's alarmed. Move. # vo: RAY_GT2_014
 They step through.
 ```
@@ -76,10 +75,11 @@ They step through.
 - **Built on:** Prologue Story section 6 and the Nov 26 notes, GDD section 5 (Ray is a dock orc and a rejecter, at the end of his rope), Gameplay Design section 6 (security is alerted here; Ray joins as a scripted NPC).
 - **Lu does the talking** (Prologue Story, section 6): the offer and the "not looking for trouble" line are his. Gabe stays back.
 - **Jordan's lines, used as he said them:** the tired call to his wife about extra hours and being home soon, the rant about hating his job and the people he works for, "want to make some real cash?", the threat to call security, "not looking for trouble, just want through, make it worth your while", "if I try anything I'll get caught and lose my job", "What the hell is going on here? What have you done, Ray?", "God, that felt good", "fuck it", "you'd better be good for that money", "you better make this worth my while", the kick through the gate, the camera from the far side.
-- **Proposed, needs Jordan's yes:** why Lu can't hack this gate (it isn't on the net), Wren's "No. He didn't." (her doubt from the pier, kept small), Gabe's reason for sending Lu, the wall phone, the boss's look, and Ray taking the boss's keys. The keys set up the boat escape: the ring holds the key to the yard's work launch (Jordan, Dec 17, replacing the Dec 5 car keys).
+- **Proposed, needs Jordan's yes:** why Lu can't hack this gate (it isn't on the net), Wren's "No. He didn't." (her doubt from the pier, kept small), Gabe's reason for sending Lu, the wall phone, and the boss's look.
+- **Ray no longer takes his boss's keys** (Dec 22). The boat's keys are behind its sun visor: see [[The getaway]].
 - **The 1989 phone:** a wall phone on the guard shack with a long coiled cord, which suits the era better than a handset.
 - **Open:** the boss's people. Written as a Pac shift boss with no race given; a human boss over orc workers fits the World Bible's labour picture.
 
 ## Production
 
-Status: Written (pass 1). Concept pro.07 is planned as a paintover of a shot at this gate. Ray needs a real rig and animations (GDD section 5). The gate needs a version that can fall.
+Status: Written (pass 1). Concept pro.07 is planned as a paintover of a shot at this gate. Ray needs a real rig and animations (GDD section 5). The gate is a door, not a wide gate (Jordan, Dec 22): the standing and kicked-flat versions are in [[Docks kit build]].
