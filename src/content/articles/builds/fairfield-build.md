@@ -11,12 +11,12 @@ unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/SkyBridge"], "ac
 decisions: [{"date": "2026-12-23", "text": "Make the Fairfield brighter from the Otter deck before moving to the other buildings. Picked on a decision card."}, {"date": "2026-12-23", "text": "Fairfield first: a night light and window test on this building before the other signature buildings, with before and after pictures. New models still get a mockup first. Picked on a decision card."}, {"date": "2026-12-10", "text": "Sky-bridge: round-1 option A with B's low copper lantern crowns and the screen pair below the bridge; one AD-locked sheet first to fix the screen centring."}, {"date": "2026-12-09", "text": "Screen pair approved: below the bridge on the tallest inner tower, with a matching screen on the other inner tower, same side, for symmetry.", "quote": "Love them both"}]
 ---
 ## Now
-Built, imported and saved on Dec 10 (bucket 2 of the overnight buildup), not committed. The night light and window test is in the level since Dec 23 and waiting on Jordan's look.
+Built, imported and saved on Dec 10 (bucket 2 of the overnight buildup), not committed. The night light and window test is in the level since Dec 23, and Jordan has moved on to the next buildings with it.
 
-## Night light and windows (test, Dec 23, waiting on Jordan)
+## Night light and windows (Dec 23)
 - **Painted light, not lamps.** Lighting it with 101 real floods cost 2.3 ms a frame, so they were taken out. The light is painted into a copy of the stone material (M_VSK_WallWash) from one 1024 x 512 picture (T_VSK_SB_Wash). Frame time at the Otter deck view: 6.20 ms before, 6.22 after. The four old orange floods (HB_VSK_NL_Fairfield_0 to 3) are at 0, and plain iron boxes (HB_VSK_NL_FF_*) stand in for the lamp troughs.
 - **Shared window.** M_VSK_WindowRooms shows a room with depth, blinds, curtains and mixed bulbs behind each window. It needs one UV1 tile per window. No measurable cost.
-- Assets are in Skyline/Shared. Only the Fairfield uses them; M_HB_WorldAligned_Wet and the old instances are unchanged.
+- Assets are in Skyline/Shared. The [[Dunsmore Exchange build|Dunsmore Exchange]] and [[Block 7 build|Block 7]] use the same two masters, so never edit those for one building; M_HB_WorldAligned_Wet and the old instances are unchanged.
 - **Stronger with distance.** From the deck the haze hid it, so the glow grows between 600 m and 1100 m from the camera (FarGlow, FarStart and FarEnd on the material instances: stone 2.8, copper 2.0, windows and bridge 1.8). Nearer than 600 m it adds nothing. Set these per building and distance; don't copy them.
 - To repaint: make_lights.py, then g.repaint() in fairfield_test.py with a **blank level open** (importing with the pier open has crashed the editor). g.undo() puts the old look back. Files, pictures and plan: project files fairfield-test/.
 - Known weakness: the lowest part of the towers is still faint from the deck, where the haze is thickest.
