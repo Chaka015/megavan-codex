@@ -1,0 +1,66 @@
+---
+title: "Demo plan: Docks cranes (Dec 23)"
+type: "gdd"
+canon: "Proposed"
+summary: "A review of the docks cranes for size, placement and play. Proposes three big cranes on one pair of quay rails in place of today's five, with one the player can climb. Nothing here is decided."
+aliases: ["Docks cranes", "Dock cranes", "Quay cranes"]
+tags: ["design", "prologue", "docks"]
+fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 330, "updated": "2026-12-23"}
+related: ["Demo plan: Docks route options (Dec 22)", "Docks greybox build", "Docks kit build", "The injector container"]
+source: "Jordan's Dec 23, 2026 request for a review of the docks cranes; proposal by Claude after a separate art and gameplay check"
+gallery: [{"src": "/images/docks-cranes/placement.jpg", "caption": "Today's five cranes, and three on one pair of rails. Play runs right to left.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}, {"src": "/images/docks-cranes/player-views.jpg", "caption": "What the player sees, today and proposed. Simple shapes, for size and position only.", "kind": "reference", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}, {"src": "/images/docks-cranes/size.jpg", "caption": "Crane size against the stacks, the ship and a person.", "kind": "reference", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}]
+---
+Jordan asked on Dec 23 for a review: "I like epic cranes but we need to consider size and final placement and how that plays into our playthru of the area". Everything below is a proposal. Nothing moves in the level until Jordan picks.
+
+## What is there today
+
+- **Three big cranes**, 72 m tall with an arm about 72 m long, on four-legged towers 47 m high.
+- **Two grey stand-ins** made of plain blocks, about 45 m tall, with their legs 1.5 m from the quay edge.
+- **Four legs stand inside containers.** The big cranes are turned 25 degrees off the yard and stand 23 to 31 m from the quay, each at a different distance.
+- **The first crane is too close.** It is 40 to 49 m from Gate 1 and the perch, so the player sees legs. The top is cut off.
+
+## Size: keep it
+
+- [Liebherr's dockside cranes](https://www.liebherr.com/en-ca/maritime-cranes/products/port-equipment/portal-cranes/portal-slewing-cranes-8694968) reach 35 to 66 m, so ours are already at the big end.
+- With a level camera and a 90 degree view, a 72 m crane only fits on screen from about 125 m away. A taller one would be cut off more often.
+- The legs go from 16 to 18 m apart, so they stand either side of the first stack (12.0 to 26.4 m from the quay). The quay lane stays open.
+- Detail belongs in the bottom 14 m, where the player walks past.
+
+## Placement: three on one pair of rails
+
+The rails run 10.2 and 28.2 m from the quay edge. The cranes can slide along them to match whatever route Jordan settles on, except through the Gate 2 fence. Positions are metres along the quay, east positive, with Gate 2 at +18.
+
+| Crane | Position | What it does in play |
+| :-- | :-- | :-- |
+| A, in the run | +56 | Nearly fits in view from the perch (104 m). The water side and the stacks pass it. The player can climb it. |
+| B, behind Gate 2 | -3 | Fills the sky behind the door Ray kicks in. |
+| C, at the end | -117 | Its arm swings inland over the goal container, with a warm lamp on the hook. It leads the dash. |
+
+## Height and line of sight
+
+A walkway on crane A, 12 m up, clears the tallest stack (9.8 m). Share of the yard in sight, counting containers only, from single points:
+
+| From | Yard before Gate 2 | Yard past Gate 2 |
+| :-- | :-- | :-- |
+| The ground between the stacks | 28% | 24% |
+| On top of one container | 41% | 28% |
+| Wren's perch outside Gate 1 | 69% | 33% |
+| The walkway, middle | 69% | 48% |
+
+That is strong enough to break the stealth, so it needs a rule. Proposed: it is for scouting, and the first shot from it alerts the whole yard. Guards past Gate 2 stay inactive until Ray's scene.
+
+It could replace quiet moment G (the view from the boxes) in [[Demo plan: Docks route options (Dec 22)]].
+
+## Things to watch
+
+- **Still cranes.** Two orcs carry a full container by hand past cranes that could lift it. That works if the cranes sit still at night. A moving load would undercut it.
+- **C marks the area, not the box.** The slit sticker is still how the crew finds [[The injector container]].
+- **Night.** Today the cranes are black on a black sky. The arms and hooks need warm working lamps, each crane lit a little differently. Red stays for alarm and the aircraft lights.
+- **The fence crosses both rails.** The gaps under it must be closed, or they look like a way round Gate 2.
+- The proposed stacks way moves about 5 m inland to clear the rail and feet.
+
+## Not checked
+
+- Nothing was tried in Unreal. Sizes and positions come from the Dec 22 level export, and the crane shapes in the pictures are stand-ins.
+- Whether the crew can follow up the crane. They already stall on the perch stairs.
+- How the first crane past Gate 2 sits in the shot of Ray kicking the door.
