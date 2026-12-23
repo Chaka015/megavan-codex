@@ -14,3 +14,6 @@ map: [{"id":"victoria","x":43.1,"y":85.0}]
 unreal: {"level": "/Game/Megavan/Levels/LVL_MV_Prologue_Pier", "actors": ["HB_VSK_B7_*"], "location": {"x": -43000, "y": -48500, "z": 0}, "notes": "Model imported Dec 10 (Shell, Pods, Screen, Crown, Lamps); blockout retired.", "assets": ["/Game/Megavan/Environment/Victoria/Skyline/Block7/SM_VSK_B7_Shell"]}
 ---
 The Pac megablock is Pacific Crown Residences, Block 7. Its big screen, in the Pac palette, runs housing, clinic, transit and security spots and a RENEW concession spot, lobbying for renewing the concession in sight of the [[Victoria Legislature|Legislature]]. Block 7 is a stop on the [[Harbour Line]].
+
+## Open
+- Jordan said on Dec 23 that politics is the conflict between the government and [[Pacific Crown]], not one of the company's arms, and that the company doesn't do the transporting. Does the RENEW spot stay as pressure on the government, and does the transit spot come off?
