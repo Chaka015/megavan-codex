@@ -19,7 +19,7 @@ const OUTLINES = Object.fromEntries(Object.keys(TYPES).map((k) => [k, outline(k)
     <p class="result"></p>
   </form>
   <script>
-    import { writeDoc, withToken, toast } from '../lib/gh';
+    import { stampScene, writeDoc, withToken, toast } from '../lib/gh';
     const f = document.getElementById('newf') as HTMLFormElement;
     const folders = JSON.parse(f.dataset.folders!); const fields = JSON.parse(f.dataset.fields!); const outlines = JSON.parse(f.dataset.outlines!);
     const bodyEl = f.querySelector('[name=body]') as HTMLTextAreaElement; const typeEl = f.querySelector('[name=type]') as HTMLSelectElement;
@@ -42,7 +42,7 @@ const OUTLINES = Object.fromEntries(Object.keys(TYPES).map((k) => [k, outline(k)
       const out = f.querySelector('.result') as HTMLElement; const btn = f.querySelector('button') as HTMLButtonElement;
       btn.disabled = true; out.textContent = 'Creating…';
       try {
-        const r = await withToken('create articles', (tok) => writeDoc(file, data, body, `Codex new: ${slug} (${v.type})`, tok));
+        const r = await withToken('create articles', async (tok) => { const s = await stampScene(file, data, body); return writeDoc(file, s.data, s.body, `Codex new: ${slug} (${v.type})`, tok); });
         if (!r) { out.textContent = ''; return; }
         out.innerHTML = `Created. <a href="/wiki/${slug}/">/wiki/${slug}/</a> goes live in about a minute (until then that link shows "not found").`;
         f.reset(); useOutline(); show();

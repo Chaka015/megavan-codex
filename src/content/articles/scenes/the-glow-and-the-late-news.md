@@ -1,6 +1,7 @@
 ---
 title: "The glow and the late news"
 type: scene
+voice: {code: NWS, used: {ANC: 4}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 17): the cold open. The camera sinks to the glow on the seafloor, then cuts to the same pictures on the Flying Otter's TV."
 tags: ["prologue"]
@@ -31,10 +32,10 @@ The glow swells once, slowly, like something breathing. Far too deep for anyone 
 INT. THE FLYING OTTER - NIGHT
 
 On a TV above the bar, the same glow in grainy underwater camera footage, shot from below. Late news on HARBOUR 11.
-ANCHOR (on TV): Fishing crews in the strait have talked about it for weeks. Tonight, for the first time, there are pictures.
-ANCHOR (on TV): Something on the seafloor, far down, is giving off light. Nobody can yet say what it is.
-ANCHOR (on TV): Crews who passed over it report headaches, lost time, and things they would not describe on camera.
-ANCHOR (on TV): Pacific Crown calls it a mineral deposit, and says there is no danger to the public.
+ANCHOR (on TV): Fishing crews in the strait have talked about it for weeks. Tonight, for the first time, there are pictures. # vo: ANC_NWS_001
+ANCHOR (on TV): Something on the seafloor, far down, is giving off light. Nobody can yet say what it is. # vo: ANC_NWS_002
+ANCHOR (on TV): Crews who passed over it report headaches, lost time, and things they would not describe on camera. # vo: ANC_NWS_003
+ANCHOR (on TV): Pacific Crown calls it a mineral deposit, and says there is no danger to the public. # vo: ANC_NWS_004
 Under the TV, GABE sits alone at the bar with the last inch of a Brunhold stout. He isn't watching.
 (Hand to "The Flying Otter: Declan's pitch". The anchor keeps talking under Declan's arrival.)
 ```

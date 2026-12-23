@@ -1,6 +1,7 @@
 ---
 title: "The getaway"
 type: scene
+voice: {code: GET, used: {GAB: 6, LU: 1, RAY: 6, WRN: 1}}
 canon: Proposed
 summary: "Writer pass 3 (Dec 22): a stolen Pacific Crown Security boat with its keys behind the sun visor, off the end of the north quay and into a city canal while the police pile up on the dock. The camera rises to the megabuildings, then the \"scenes from\" montage ends the demo."
 tags: ["prologue"]
@@ -48,24 +49,24 @@ EXT. THE NORTH QUAY, THE END OF THE DOCKS - NIGHT
 
 The crew runs the last stretch of the quay, Gabe hauling the case. Behind them the alarm lights turn and the klaxon howls.
 The quay just stops. Black water. Rain on it.
-GABE: Where's the car?
-RAY: What car?
-GABE: Any car! We're at the end of a pier!
+GABE: Where's the car? # vo: GAB_GET_001
+RAY: What car? # vo: RAY_GET_001
+GABE: Any car! We're at the end of a pier! # vo: GAB_GET_002
 Ray points down the ladder.
 A Pacific Crown Security patrol boat rides at the foot of the quay: low, grey, built to chase. SEA SEC on the side. A light on in the wheelhouse. Nobody aboard.
-WREN: That's a cop boat.
-RAY: That's our best chance.
-LU: Even better. Nobody follows you on water.
+WREN: That's a cop boat. # vo: WRN_GET_001
+RAY: That's our best chance. # vo: RAY_GET_002
+LU: Even better. Nobody follows you on water. # vo: LU_GET_001
 They scramble down the ladder.
 INT. THE WHEELHOUSE - CONTINUOUS
 Radar glow. Rain on the glass. Wren takes the bench with the case on her lap. Ray squeezes in behind the wheel.
-GABE: Keys?
+GABE: Keys? # vo: GAB_GET_006
 Ray flips down the sun visor. A key ring drops into his palm.
-RAY: They always leave them in here.
-GABE: You drive.
-RAY: It's a boat.
-GABE: Then you steer.
-RAY: I've only ever washed it.
+RAY: They always leave them in here. # vo: RAY_GET_006
+GABE: You drive. # vo: GAB_GET_003
+RAY: It's a boat. # vo: RAY_GET_003
+GABE: Then you steer. # vo: GAB_GET_004
+RAY: I've only ever washed it. # vo: RAY_GET_004
 The engine coughs, catches. Gabe throws off the line.
 EXT. THE QUAY - CONTINUOUS
 Headlights and red-and-blue lights pour onto the quay behind them. Police cars, Pac trucks, doors banging open.
@@ -74,8 +75,8 @@ Goblin guards run to the edge and stop. A searchlight swings out over the water 
 EXT. THE INLET - MOVING - NIGHT
 The boat cuts across the black inlet. The city wall ahead, all lit windows.
 Ray's hands are tight on the wheel.
-RAY: Somebody want to tell me who you people are?
-GABE: Later.
+RAY: Somebody want to tell me who you people are? # vo: RAY_GET_005
+GABE: Later. # vo: GAB_GET_005
 Wren looks down at the case. The glow leaks out around the lid seal.
 EXT. A CANAL MOUTH, MEGA VAN - NIGHT
 The boat slides in under a stone bridge and into a canal.

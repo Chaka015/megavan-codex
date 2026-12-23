@@ -5,7 +5,7 @@ import { Compiler, CompilerOptions } from 'inkjs/full';
 import { parseInk, lineTable, replaceBlock, blocksIn } from './dialogue.mjs';
 import { drawMap, type MapApi } from './convo-map';
 import { mountPlayer } from './convo-player';
-import { withToken, readDoc, writeDoc, toast } from './gh';
+import { withToken, readDoc, stampScene, writeDoc, toast } from './gh';
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 
@@ -50,7 +50,7 @@ export function mountConversation(root: HTMLElement, d: ConvoData) {
         <p><code>- </code> on its own line: the branches above rejoin here and the conversation carries on.</p>
         <p><code>== questions ==</code> a named part (a knot). <code>-> questions</code> jumps there; jumping back to a hub of choices is how a BioWare-style conversation loops.</p>
         <p><code>VAR trusts_declan = false // why it matters</code> a story flag. <code>~ trusts_declan = true</code> sets it. <code>* {trusts_declan} [Ask about Wren]</code> only offers the choice when it's true. <code>{trusts_declan: line if true|line if false}</code> changes a line. Flags declared in one scene can be checked in any later scene: that's a consequence.</p>
-        <p><code>GABE: line # vo: GAB_OTR_001</code> a spoken line with its VO id. A line with no NAME: is action or direction.</p>
+        <p><code>GABE: line # vo: GAB_OTR_001</code> a spoken line with its voice ID. Leave the ID off a new line: saving adds it. When you reword a line, keep its ID, so its recording stays attached. A line with no NAME: is action or direction.</p>
       </div></details>
     </div>
     <div class="cv-pane" data-p="map"><div class="cv-map"></div></div>
@@ -102,7 +102,7 @@ export function mountConversation(root: HTMLElement, d: ConvoData) {
   };
   const renderLines = () => {
     const rows = lineTable(cur.graph);
-    $('.cv-lines').innerHTML = rows.length ? `<table class="lt"><thead><tr><th>Ink line</th><th>VO id</th><th>Speaker</th><th>Line</th><th>Where</th><th>Only if</th></tr></thead><tbody>${rows.map((r: any) => `<tr class="${r.kind}"><td class="dim"><a href="#" data-line="${r.line}">${r.line}</a></td><td><code>${esc(r.vo)}</code></td><td><b>${r.kind === 'say' ? esc(r.who.toUpperCase()) : ''}</b>${r.paren ? ` <i>(${esc(r.paren)})</i>` : ''}</td><td>${r.kind === 'act' ? `<i class="dim">${esc(r.text)}</i>` : esc(r.text)}</td><td class="dim small">${esc(r.knot)}${r.where ? `, ${esc(r.where)}` : ''}</td><td class="small">${esc(r.cond || '')}</td></tr>`).join('')}</tbody></table>` : '<p class="dim">No lines yet.</p>';
+    $('.cv-lines').innerHTML = rows.length ? `<table class="lt"><thead><tr><th>Ink line</th><th>Voice ID</th><th>Speaker</th><th>Line</th><th>Where</th><th>Only if</th></tr></thead><tbody>${rows.map((r: any) => `<tr class="${r.kind}"><td class="dim"><a href="#" data-line="${r.line}">${r.line}</a></td><td><code>${esc(r.vo)}</code></td><td><b>${r.kind === 'say' ? esc(r.who.toUpperCase()) : ''}</b>${r.paren ? ` <i>(${esc(r.paren)})</i>` : ''}</td><td>${r.kind === 'act' ? `<i class="dim">${esc(r.text)}</i>` : esc(r.text)}</td><td class="dim small">${esc(r.knot)}${r.where ? `, ${esc(r.where)}` : ''}</td><td class="small">${esc(r.cond || '')}</td></tr>`).join('')}</tbody></table>` : '<p class="dim">No lines yet.</p>';
   };
   const renderFlags = () => {
     const g = cur.graph;
@@ -123,12 +123,12 @@ export function mountConversation(root: HTMLElement, d: ConvoData) {
     const items = [...cur.errors.map((e) => ({ level: e.type === 'error' ? 'error' : 'warn', msg: e.msg, line: lineOf(e.msg) })), ...cur.graph.issues];
     const spoken = lineTable(cur.graph).filter((l: any) => l.kind === 'say');
     const noVo = spoken.filter((l: any) => !l.vo);
-    if (noVo.length) items.push({ level: 'note', msg: `${noVo.length} spoken line${noVo.length > 1 ? 's have' : ' has'} no VO id (# vo: ...).`, line: noVo[0].line });
+    if (noVo.length) items.push({ level: 'note', msg: `${noVo.length} new line${noVo.length > 1 ? 's' : ''} without a voice ID. ${noVo.length > 1 ? 'They get theirs' : 'It gets one'} when you save.`, line: noVo[0].line });
     const unknown = [...new Set(spoken.map((l: any) => l.who).filter((w: string) => !d.who[w]))];
     if (unknown.length) items.push({ level: 'note', msg: `Speakers with no Codex article: ${unknown.join(', ')}.`, line: 0 });
     $('.cv-n').textContent = items.some((i) => i.level === 'error') ? '✕' : items.filter((i) => i.level === 'warn').length ? String(items.filter((i) => i.level === 'warn').length) : '✓';
     $('.cv-n').className = `cv-n ${items.some((i) => i.level === 'error') ? 'bad' : items.some((i) => i.level === 'warn') ? 'warn' : 'ok'}`;
-    $('.cv-checks').innerHTML = items.length ? `<ul class="checks">${items.map((i: any) => `<li class="${i.level}">${i.line ? `<a href="#" data-line="${i.line}">line ${i.line}</a> ` : ''}${esc(i.msg)}</li>`).join('')}</ul>` : '<p>All clear: it compiles, every branch ends or rejoins, and every spoken line has a VO id.</p>';
+    $('.cv-checks').innerHTML = items.length ? `<ul class="checks">${items.map((i: any) => `<li class="${i.level}">${i.line ? `<a href="#" data-line="${i.line}">line ${i.line}</a> ` : ''}${esc(i.msg)}</li>`).join('')}</ul>` : '<p>All clear: it compiles, every branch ends or rejoins, and every spoken line has a voice ID.</p>';
   };
   const show = (t: string) => {
     tab = t;
@@ -177,8 +177,13 @@ export function mountConversation(root: HTMLElement, d: ConvoData) {
         const doc = await readDoc(d.file, tok);
         const onMain = blocksIn(doc.body).filter((b: any) => b.lang === 'ink')[d.n]?.src;
         if (onMain !== undefined && onMain !== d.src && onMain !== ta.value && !confirm('Someone changed this conversation on the Codex since this page was built. Save over their version?')) return;
-        await writeDoc(d.file, doc.data, replaceBlock(doc.body, 'ink', d.n, ta.value), `Codex edit: ${d.slug}: ${note || 'dialogue edit'}`, tok, doc.sha);
-        d.src = ta.value; localStorage.removeItem(key); state();
+        const typed = ta.value;
+        const s = await stampScene(d.file, doc.data, replaceBlock(doc.body, 'ink', d.n, typed), doc);
+        await writeDoc(d.file, s.data, s.body, `Codex edit: ${d.slug}: ${note || 'dialogue edit'}`, tok, doc.sha);
+        // Show the voice IDs the save added, unless more was typed while it ran.
+        d.src = blocksIn(s.body).filter((b: any) => b.lang === 'ink')[d.n].src;
+        if (ta.value === typed) { ta.value = d.src; localStorage.removeItem(key); cur = compileLive(d.src, d.flags); refresh(); }
+        state();
         toast('Saved. The Codex and the game story update in about a minute.');
       });
     } catch (e: any) { toast(`Couldn't save: ${e.message}`); }

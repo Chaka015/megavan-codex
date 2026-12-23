@@ -4,6 +4,7 @@
 // one shared GitHub key: see functions/api/gh/[[path]].js), or a personal GitHub token
 // (the one /admin stores, or one pasted once). An edit code is passed around as "code:<code>".
 import { parse, stringify } from 'yaml';
+import { stampVoiceIds, voiceSlots, sceneCode } from './voice-ids.mjs';
 
 export const REPO = 'Chaka015/megavan-codex';
 const API = `https://api.github.com/repos/${REPO}/`;
@@ -47,6 +48,21 @@ export async function readDoc(file: string, tok: string): Promise<Doc> {
 
 export function render(data: Record<string, any>, body: string) {
   return `---\n${stringify(data, { lineWidth: 0 })}---\n${body.replace(/^\n+/, '')}`;
+}
+
+// Before a scene is saved: give new spoken lines their voice ID, and keep every other line's own.
+// `was` is the version being replaced. Anything that isn't a scene passes through unchanged.
+export async function stampScene(file: string, data: Record<string, any>, body: string, was: Doc | null = null) {
+  if (data.type !== 'scene') return { data, body };
+  const voice = was?.data.voice || data.voice || null; let code = voice?.code || '';
+  if (!code) {
+    if (!voiceSlots(body).length) return { data, body };
+    const r = await fetch('/dialogue/voice-codes.json', { cache: 'no-store' });
+    if (!r.ok) throw new GhError('other', 'Could not give the new lines their voice IDs. Try again in a minute.');
+    code = sceneCode(file.split('/').pop()!.replace(/\.md$/, ''), Object.keys(await r.json()));
+  }
+  const s = stampVoiceIds(body, { voice, old: was ? was.body : null, code });
+  return { data: s.voice ? { ...data, voice: s.voice } : data, body: s.body };
 }
 
 export async function writeDoc(file: string, data: Record<string, any>, body: string, message: string, tok: string, sha?: string) {
