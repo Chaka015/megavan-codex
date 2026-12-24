@@ -2,8 +2,11 @@
 // Every script, conversation and bark set in the game, in play order. The scene articles are the
 // source; this page, the conversation pages and the game files are all built from them.
 import Base from '../../layouts/Base.astro';
+import { threads } from '../../lib/data';
 import { dialogue, stats, storyChecks } from '../../lib/dialogue-data';
 const d = await dialogue();
+const th = await threads();
+const carries = (slug: string) => th.filter((t) => t.scenes.some((x) => x.id === slug));
 const groups = [...d.missions.map((m: any) => ({ ...m, scenes: d.scenes.filter((s: any) => s.mission === m.slug) })), { slug: 'other', title: 'Not in a mission yet', scenes: d.scenes.filter((s: any) => !s.mission || !d.missions.some((m: any) => m.slug === s.mission)) }].filter((g) => g.scenes.length);
 const checks = storyChecks(d);
 const carried = d.flags.filter((f: any) => f.reads.some((r: any) => r.scene !== f.scene));
@@ -20,7 +23,7 @@ const flagsOf = (s: any) => {
   <p>Every script, conversation and bark in the game, in play order. Open one to see its <b>branch map</b> (choices fanning out and rejoining the main conversation), <b>play it</b> with any earlier choices set, read the <b>line table</b>, and <b>edit</b> it with the map updating as you type.</p>
   <p class="dim small">The scene articles on the Codex are the source of truth. The game reads the same words: every save rebuilds the game story file below.</p>
   <p class="cv-stats"><span><b>{reviewed} of {d.scenes.length}</b> reviewed</span><span><b>{d.scenes.length}</b> scenes</span><span><b>{total.lines}</b> spoken lines</span><span><b>{total.choices}</b> player choices</span><span><b>{total.barks}</b> barks</span><span><b>{d.flags.length}</b> story flags, <a href="/dialogue/consequences/">{carried.length} carry into later scenes</a></span></p>
-  <p class="cv-actions" data-wo><a class="btn" href="/new/">New scene</a> <a class="btn" href="/dialogue/consequences/">Consequences</a> <a class="btn" href="/dialogue/guide/">How to write a conversation</a></p>
+  <p class="cv-actions" data-wo><a class="btn" href="/new/">New scene</a> <a class="btn" href="/types/thread/">Story threads</a> <a class="btn" href="/dialogue/consequences/">Consequences</a> <a class="btn" href="/dialogue/guide/">How to write a conversation</a></p>
 
   {groups.map((g) => (
     <section id={`m-${g.slug}`}>
@@ -31,7 +34,7 @@ const flagsOf = (s: any) => {
           {g.scenes.map((s: any, n: number) => { const t = stats(s); const f = flagsOf(s); return (
             <tr>
               <td class="dim">{n + 1}</td>
-              <td><a href={`/dialogue/${s.slug}/`}><b>{s.title}</b></a> <span class={`canon c-${String(s.canon).toLowerCase()}`}>{s.canon}</span><div class="dim small">{t.speakers.slice(0, 6).join(', ')}</div></td>
+              <td><a href={`/dialogue/${s.slug}/`}><b>{s.title}</b></a> <span class={`canon c-${String(s.canon).toLowerCase()}`}>{s.canon}</span><div class="dim small">{t.speakers.slice(0, 6).join(', ')}</div>{carries(s.slug).length > 0 && <div class="small" data-wo>Threads: {carries(s.slug).map((c, k) => <>{k > 0 && ', '}<a href={`/wiki/${c.a.id}/`}>{c.a.data.title}</a></>)}</div>}</td>
               <td class="small">{s.kind}</td>
               <td class="small"><span class={`rv rv-${s.review.cls}`}>{s.review.label}</span>{s.review.state === 'Reviewed' && <div class="dim">{s.review.by}{s.review.on && `, ${s.review.on}`}</div>}</td>
               <td class="small">{s.status}</td>

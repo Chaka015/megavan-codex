@@ -88,6 +88,18 @@ export async function appearsIn(a: Article): Promise<Article[]> {
   return (await articles()).filter((x) => x.id !== a.id && (x.data.type === 'mission' || x.data.type === 'scene') && outgoing(x).some((n) => resolve(idx, n) === a.id));
 }
 
+// Story threads, in play order of the first scene that plants them. Each hangs on one person and one relationship;
+// planted_in lists the scenes that carry it, so those scenes can show it.
+export async function threads() {
+  const idx = index();
+  const all = await articles();
+  const byId = new Map(all.map((x) => [x.id, x]));
+  const refs = (v: unknown) => linksIn(String(v ?? '')).map((n: string) => byId.get(resolve(idx, n) || '')).filter((x): x is Article => !!x);
+  return all.filter((a) => a.data.type === 'thread')
+    .map((a) => ({ a, person: refs(a.data.fields.person), scenes: refs(a.data.fields.planted_in), status: String(a.data.fields.status || 'Planned'), paysOff: String(a.data.fields.pays_off || '') }))
+    .sort((x, y) => (Number(x.a.data.fields.order) || 99) - (Number(y.a.data.fields.order) || 99) || x.a.data.title.localeCompare(y.a.data.title));
+}
+
 // A rough "is this still a stub" test: little text once headings and hidden prompts are removed.
 export function isStub(a: Article): boolean {
   const t = (a.body || '').replace(/<!--[\s\S]*?-->/g, '').replace(/^#+.*$/gm, '').replace(/Not written yet\.?/g, '').trim();

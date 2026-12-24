@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { articles } from '../../lib/data';
+import { articles, threads } from '../../lib/data';
 import { TYPES } from '../../lib/types.mjs';
 export function getStaticPaths() {
   return Object.keys(TYPES).map((type) => ({ params: { type } }));
@@ -9,6 +9,9 @@ const { type } = Astro.params;
 const t = TYPES[type!];
 const list = (await articles()).filter((a) => a.data.type === type);
 // GDD and TDD pages are one doc split into parts: show them as an outline, doc by doc, in reading order.
+// Story threads are a tracker: who each one hangs on, where it is planted, and whether it has a payoff yet.
+const tracked = type === 'thread' ? await threads() : [];
+const plain = (v) => String(v || '').replace(/\[\[(?:[^\]|]+\|)?([^\]]+)\]\]/g, '$1');
 const outlined = type === 'gdd' || type === 'tdd';
 const ord = (a) => Number(a.data.fields.order) || 0;
 const kidsOf = (title) => list.filter((a) => String(a.data.fields.part_of || '') === `[[${title}]]`).sort((a, b) => ord(a) - ord(b));
@@ -39,7 +42,22 @@ const short = (a, parent) => a.data.title.replace(/^[^:]+:\s*/, '');
       ))}
     </div>
   )}
-  {!outlined && (list.length === 0 ? <p class="dim">Nothing here yet.</p> : (
+  {tracked.length > 0 && (<>
+    <p>Things the story plants early and pays off later. Each one hangs on one person and one relationship. <b>{tracked.filter((t) => !t.paysOff).length} of {tracked.length}</b> still need an agreed payoff.</p>
+    <div class="tw"><table class="lt">
+      <thead><tr><th>Thread</th><th>Core person</th><th>With</th><th>Planted in</th><th>Pays off</th><th>Status</th></tr></thead>
+      <tbody>{tracked.map((t) => (
+        <tr data-nc={t.a.data.canon !== 'Canon' ? '' : undefined}>
+          <td><a class="wl" href={`/wiki/${t.a.id}/`} data-slug={t.a.id}><b>{t.a.data.title}</b></a><div class="dim small">{t.a.data.summary}</div></td>
+          <td>{t.person.map((p) => <a class="wl" href={`/wiki/${p.id}/`} data-slug={p.id}>{p.data.title}</a>)}</td>
+          <td>{plain(t.a.data.fields.with)}</td>
+          <td class="small">{t.scenes.map((s) => <div><a href={`/dialogue/${s.id}/`}>{s.data.title}</a></div>)}</td>
+          <td class="small">{t.paysOff ? plain(t.paysOff) : <span class="warn">Not decided</span>}</td>
+          <td class="small">{t.status}</td>
+        </tr>))}</tbody>
+    </table></div>
+  </>)}
+  {!outlined && !tracked.length && (list.length === 0 ? <p class="dim">Nothing here yet.</p> : (
     <ul class="cards">
       {list.map((a) => (
         <li data-nc={a.data.canon !== 'Canon' ? '' : undefined}><a class="wl" href={`/wiki/${a.id}/`} data-slug={a.id}>{a.data.title}</a>

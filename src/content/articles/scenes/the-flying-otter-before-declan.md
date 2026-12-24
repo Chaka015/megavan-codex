@@ -3,16 +3,18 @@ title: "The Flying Otter: before Declan"
 type: scene
 voice: {code: OTB, used: {}}
 canon: Proposed
-summary: "Writer pass 1 (Dec 17): the playable stretch in the bar before Declan walks in. Gabe off his stool: Carrick and the tab, the regulars arguing about the glow, the window on the Pac checkpoint, the jukebox. Pads out the bar at Jordan's ask."
+summary: "Not in the current prologue (Dec 23): the old playable stretch in the bar before Declan walks in. Declan now comes straight in. Kept because parts of it could move to the walk outside."
 tags: ["prologue"]
 fields:
   mission: "[[Prologue: the pier]]"
   kind: dialogue tree
   location: "[[The Flying Otter]]"
   cast: "[[Gabe]], Carrick, two regulars"
-  status: Written
+  status: Left over
 ---
 ## Overview
+
+**Not in the current prologue.** On Dec 23 Jordan cut the walk around the bar: "I want Declan to come in and talk to him at this point." Nothing here has been deleted or changed. What could move outside, and what couldn't, is on [[The walk to the checkpoint]].
 
 Beat 2, first part, between [[The glow and the late news]] and [[The Flying Otter: Declan's pitch]]. Jordan, Dec 17: the bar scene is short and needs padding out. This is the padding, and it is the player's first control in the game: Gabe gets off his stool and can walk the bar. Each spot is an optional interaction. Once the player has done at least two and sits back down at the bar (or after a set time), Declan walks in and the pitch starts.
 

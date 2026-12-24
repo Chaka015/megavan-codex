@@ -20,6 +20,7 @@ Don't read the whole articles folder. Use the catalog:
 |---|---|
 | World lore (peoples, houses, factions, places, items, concepts, terms, events, brands, characters) | the matching type folder under `src/content/articles/` |
 | Missions, scenes, scripts and barks | `missions/`, `scenes/` (see the Story section) |
+| A story thread: something planted early to pay off later | `threads/` (type `thread`); tracker at /types/thread/ |
 | The state of an area or asset build: status, files, Unreal paths, gotchas, open questions | `builds/` (type `build`) |
 | Game design: how the game plays, systems, the demo plan | `design/` (type `gdd`) |
 | Technical design: how it's built, recipes, engine gotchas, onboarding | `technical/` (type `tdd`) |

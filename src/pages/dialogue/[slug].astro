@@ -3,7 +3,7 @@
 // lines; its barks. The scene article is the source, and the editor here saves back into it.
 import Base from '../../layouts/Base.astro';
 import { dialogue, stats } from '../../lib/dialogue-data';
-import { index } from '../../lib/data';
+import { index, threads } from '../../lib/data';
 import { resolve } from '../../lib/wiki.mjs';
 import { lineTable } from '../../lib/dialogue.mjs';
 
@@ -17,6 +17,7 @@ const i = d.scenes.findIndex((s: any) => s.slug === slug);
 const s = d.scenes[i];
 const prev = d.scenes[i - 1], next = d.scenes[i + 1];
 const st = stats(s);
+const carries = (await threads()).filter((t) => t.scenes.some((x) => x.id === slug));
 const idx = index();
 const speakers = [...new Set([...s.inks.flatMap((k: any) => lineTable(k.graph)), ...s.scripts.flatMap((x: any) => x.lines)].filter((l: any) => l.kind === 'say').map((l: any) => l.who))];
 const who = Object.fromEntries(speakers.map((n) => [n, resolve(idx, n)]).filter(([, v]) => v));
@@ -48,6 +49,9 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
   </div>
   {s.summary && <p class="dim">{s.summary}</p>}
   {s.cast && <p class="small"><b>Cast:</b> <span class="dim">{s.cast.replace(/\[\[|\]\]/g, '')}</span></p>}
+
+  {carries.length > 0 && <div class="small" data-wo><b>Story threads this scene has to carry</b> (<a href="/types/thread/">all threads</a>)
+    <ul>{carries.map((t) => <li><a href={`/wiki/${t.a.id}/`}>{t.a.data.title}</a>: {t.a.data.summary}</li>)}</ul></div>}
 
   {s.inks.map((ink: any, n: number) => (
     <section class="convo-sec">

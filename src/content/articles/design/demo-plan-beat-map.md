@@ -21,12 +21,12 @@ What to react to (pacing, gaps, where talk and action bunch up) is on [[Demo pla
 
 | \# | Beat | Kind | Player | Choice | Time | Clock | Script | Built in grey (Dec 21) |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| 1 | The glow and the late news | Cutscene | Watches | None | 0:40 | 0:00 | [[The glow and the late news]] | Not staged. Needs a seafloor shot and the TV news graphic. |
-| 2a | Before Declan | Talk, traversal | Walks the bar as Gabe (first control) | Which spots to visit (Carrick, the card table, the window, the jukebox). Flavour only. | 2:30 | 0:40 | [[The Flying Otter: before Declan]] | The bar is dressed (locked Dec 10). No interact spots, regulars or jukebox yet. |
-| 2b | Declan's pitch (changed) | Talk (dialogue tree), story turn | Seated, picks questions | Question order. The job is now to drive a truck out, and the dead man is the driver. | 4:30 | 3:10 | [[The Flying Otter: Declan's pitch]] | Not built. Ink plugin installed Dec 21; scenes not wired in yet. |
-| 3a | Meeting the team in the booth (changed) | Talk, story turn | Open: watched or part of the conversation | None yet | 1:30 | 7:40 | [[Outside the Otter]] (still set outside) | Now inside the bar. The pro.01 cameras outside no longer fit. Not staged. |
-| 3b | The walk to the checkpoint (changed) | Walk-and-talk, traversal | Some control and exploration, with some cinematic moments | None | 1:15 | 9:10 | [[The walk to the checkpoint]] | The route is built (forecourt, market row, checkpoint approach). No triggers. |
-| 4 | The seaplane checkpoint | Cutscene | Watches | None | 1:00 | 10:25 | [[The seaplane checkpoint]] | The checkpoint kit is built. Not staged. Goblin guards confront in Tony's build. |
+| 1 | The glow and the late news | Cutscene | Watches | None | 0:50 | 0:00 | [[The glow and the late news]] | Not staged. Needs a seafloor shot, the TV news graphic and Gabe at the back window. |
+| 2 | Declan's pitch | Talk (dialogue tree), story turn | Seated, picks questions | Question order | 4:30 | 0:50 | [[The Flying Otter: Declan's pitch]] | The bar is dressed. Not built. Ink plugin installed Dec 21; scenes not wired in yet. |
+| 3a | Meeting the team in the booth | Cutscene, story turn | Watches | None | 1:30 | 5:20 | [[The Flying Otter: the booth]] | Not staged. The booth has to hide Lu from Gabe's stool. |
+| 3b | Declan's goodbye | Cutscene | Watches | None | 0:20 | 6:50 | [[Outside the Otter]] | Not staged. |
+| 3c | The walk to the checkpoint | Walk-and-talk, traversal | **First control.** Walks with Wren and Lu, or explores | Stay with them or wander | 1:30 and up | 7:10 | [[The walk to the checkpoint]] | The route is built. No triggers, vendors, crowd, or Wren and Lu walking on their own. |
+| 4 | The seaplane checkpoint | Cutscene, with playable moments | Walks the detector arch, then down the float | None | 1:45 | 8:40 | [[The seaplane checkpoint]] | The checkpoint kit is built. Not staged. No orc guard on the float. |
 | 5 | Takeoff | Cutscene | Watches | None | 0:40 | 11:25 | [[Takeoff and landing]] | No shots. |
 
 ## Mega Van: the docks
@@ -49,5 +49,6 @@ Ends at about **32 minutes** (30 to 34 depending on the docks run). Pier: about 
 
 ## Changes
 
+- Dec 23, evening: Victoria rewritten after a talk-through with Jordan. The walk around the bar before Declan is out ([[The Flying Otter: before Declan]] is kept as a leftover). New times are estimates. The clock from beat 5 on hasn't been re-added and runs about a minute late.
 - Dec 23: updated to Jordan's reworked story. The booth, the split crew, the quiet walk, the truck, the headlights and Declan's phone call.
 - Dec 21: rebuilt for Jordan's review. Beats 2 and 3 split in two (the padded bar and the walk to the checkpoint), and new columns for kind, control, choice, clock and what's built. The Dec 17 version had 14 rows. Its times and ids are unchanged except the walk in (2:05, from the greybox).
