@@ -13,9 +13,18 @@ decisions:
     text: "Build the freight shed, trailers and truck gate in Blender, to the approved docks layout. Placing them in the level needs another yes."
     quote: "Yes"
   - date: 2026-12-24
+    text: "Save the finished trailers, the new tram tracks and the shed's brighter roof lights in the docks."
+    quote: "Save all three (picked on a card)"
+  - date: 2026-12-24
     text: "Approved the lit signs from the mockups: the sign at the end of the lane and the five bay numbers. Covers the models and a trial in Unreal. Saving them in the docks waits for the game pictures. Picked on a decision card."
     quote: "Both signs and the rovers"
 gallery:
+  - src: /images/freight-shed-build/docks-before-after.jpg
+    caption: "Before and after in the docks: the trailers in the truck lot and on the road, the tram tracks and the shed's roof lights. Unreal, brightened a little."
+    kind: "capture"
+    status: "Approved"
+    date: 2026-12-24
+    source: "project-files/docks-kit/review2/card/"
   - src: /images/freight-shed-build/lane-sign.jpg
     caption: "Approved: a lit sign at the end of the lane. Mockup drawn in Blender with stand-in containers."
     kind: "concept"
@@ -165,6 +174,17 @@ Where the crew find the truck. The shed is open on all sides, with five bays; ou
 - **Left for later:** patches of rust in the office are too evenly spread, the dock face concrete reads a little like boards, and lock bars cover part of some door lettering.
 - **Placing:** Jordan said yes on Dec 24 ([[Demo plan: Docks port layout (Dec 24)]]). Placed and saved in `LVL_MV_Prologue_Docks` and its gameplay sublevel the same morning, with navigation rebuilt. The maps from before are in `Saved/Backups/DocksPort_20261224_074738`, and `STEP = "undo"` in the newest script still puts everything back. The shed stands 1 m nearer the water than the port layout drew it, because its back wall met the fence. 58 containers moved, 30 were added, and the grey blocks, stand-in guards and old story container are hidden, not deleted.
 - **The cargo is the approved one.** The 42 cases, the straps, the open case and the manifest are the story container's own props, moved into this trailer. The container number (PCCU 318452 7) and seal number (770219) match the manifest. The cases stand 2.4 m inside so the crew has room to stand in the container.
+
+## Second review fixes in the docks (Dec 24)
+
+Saved in `LVL_MV_Prologue_Docks` and its gameplay sublevel, and right after a reload. Not in Diversion. The first guard's test passed all nine cases before the save.
+
+- **Trailers:** the eight block trailers (`Veh_Semi_01` to `04`, `Veh_LotSemi_01` to `04`) are now this page's trailer under painted containers, on the same footprint, because the first guard's dark gaps depend on it. The old tractors have our wheels and stand 106 cm further back, up to their trailers. The old blocks are hidden, not deleted.
+- **Contact shadows:** most docks lights cast no shadow, so tyres looked as if they floated. A soft baked shadow sheet lies under each trailer and tractor. Do the same for any vehicle placed here.
+- **Tram tracks:** real sleepers and gravel replace sleepers whose faces pointed inwards, which showed as black squares. Four lamp posts moved off the rails onto base plates. One now stands between the tracks at (51000, 34050), so people walk round it.
+- **Roof tubes:** bay 1 at 45 candela and bay 4 at 70 cast shadows; bays 2 and 5 stay at 11 without. Bay 3 stays dead.
+- **Still dark:** the bays seen from the lane, and the lot's trucks seen from behind the fence. Judge the bays with the lit signs in before adding a light.
+- **Files:** `docks-kit/review2/` in the project files (`DocksReview2_run3_for_Unreal.zip`). Its `undo` must run before the port layout's own undo. The maps from before are in `Saved/Backups/DocksReview2_20261224_161003`.
 
 ## Lit signs (Dec 24)
 

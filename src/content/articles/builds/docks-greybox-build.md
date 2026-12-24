@@ -63,9 +63,9 @@ A fresh review of the docks at noon on Dec 24, from 32 pictures in Play along th
 
 1. Five old searchlights (`Docks_Searchlight_02`, `_03`, `_04`, `_05`, `_07`) shine like the ones that catch you but do nothing. Hiding them was tried and undone the same day: the boat end stays readable, and the container wall past Gate 2 goes nearly black. **Fixed Dec 24 with Jordan's yes:** they are hidden, and a new floodlight lights that wall. Details on [[Docks stealth test build]].
 2. Gate 1 was still test blocks, and two glowing test posts stand on the walk in. The finished gate is approved: [[Gate 1 build]].
-3. Block-built machines stand beside finished ones: eight trailers, `Veh_ReachStacker_01` and `Veh_StraddleCarrier_01`. The trailers can take the finished model on the same footprint, because the dark hiding gaps depend on it. The two machines need a choice from Jordan.
+3. Block-built machines stood beside finished ones: eight trailers, `Veh_ReachStacker_01` and `Veh_StraddleCarrier_01`. **Trailers fixed Dec 24 with Jordan's yes** and saved: see [[Freight shed build]]. The two machines get a finished crane truck and a parked trailer, approved the same day and not in the level yet: [[Yard and harbour vehicles build]].
 4. The yard floor is one plain surface. The finished floor is approved: [[Docks yard floor build]].
-5. The freight shed is dark when you arrive. Its four roof tube lights work but are very dim (11 candela), so turn those up instead of adding lights. A lit bay sign would need Jordan's yes.
+5. The freight shed was dark when you arrive. **Partly fixed Dec 24 with Jordan's yes:** the roof tubes light the dock now, but from the lane the bays are still very dark, because the parked trailers block the light. The lit signs come next, so judge it with them in.
 
 Measured: 18 to 24 ms a frame standing and 20 to 21 moving, in the editor; graphics card under 5 ms; textures 527 of 600 MB at most. 116 lights stand within 25 m of the review spots and 51 cast shadows. The first review's light counts missed plain point lights, so they are too low. What takes the time: [[Docks frame time]].
 
