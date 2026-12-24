@@ -86,6 +86,14 @@ The sizes were read from the saved widget file, not measured on screen.
 - **Low on the screen on purpose:** in Tony's scenes the wheel is never up during a line. A scene that shows both at once needs the subtitles moved.
 - **Open:** Jordan's Dec 21 rule is that subtitles are always on, with the speaker's name in bold. Here the name isn't bold. The rule stands until Jordan says otherwise.
 
+## Tony's defaults (Dec 23, proposed)
+Tony has staged all of Declan's pitch as a chart playing Level Sequences, in the test map `Megavan_DeclanPitch_Test`. `CONVERSATIONS.md` in the Unreal project says how to build one. Tony set these four along the way. None clashes with a decision here, so they stand as Tony's proposals until Jordan changes one.
+
+- **Fact names:** `Story.<ink variable>` for anything a script remembers, and `Conversation.Active` while a conversation holds the controls. Ink variables are already unique across the game, so the names can't collide.
+- **Declan killed mid-pitch,** or while the wheel is up: the conversation ends and the player gets control back. Whether the player should be able to kill Declan at all isn't decided.
+- **A downed crew member stops talking mid-line,** the same as a dead one.
+- **Carrick's stand-in is a Brannock dwarf,** because Carrick has no finished character. It's only for the test: Carrick is an orc ([[GDD: The cast]]).
+
 ## Voice
 - Each line's `# vo:` id finds its sound. With no sound yet, the line stays up for a time based on its length.
 - The player asks one small "play this line" component for audio, so it can start on normal Unreal sounds and switch to Wwise without touching the rest.
