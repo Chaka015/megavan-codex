@@ -13,4 +13,4 @@ map: [{"id":"victoria","x":47.5,"y":63.5,"side":"left"}]
 ---
 [[Victoria]]'s legislature stays Victorian heritage stone. The concession has to be renewed in Victoria, which makes the elves' long game of privatizing magic a charter rewrite, and [[Brannock]]'s sabotage a lobbying campaign. [[Pacific Crown Residences, Block 7]] looms in sight of it, its big screen running the company's adverts.
 
-A grander design with a light elven influence is being drawn (Jordan, Dec 23): see [[Legislature and Harbour Regent build]].
+It now has a grander design with a much bigger copper dome and a light elven influence (Jordan, Dec 23), and stands in the pier level: see [[Legislature and Harbour Regent build]].
