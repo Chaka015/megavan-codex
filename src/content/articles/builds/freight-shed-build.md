@@ -188,6 +188,7 @@ About 48 MB of textures: one 4 m tiling paint, tinted per part, with the letteri
 ## Open
 
 - The gate's movement and Lu's hack are gameplay work.
-- The yard is still dark in places: the run to the boat and the container tops wait for the floodlight plan.
-- The gates don't open yet. The swap to the kicked Gate 2 door is written and worked in a Play test on Dec 24, where Gabe walked over the fallen door both ways. It isn't saved yet: Wren and Lu get stuck at Gate 2 with or without it, and that is being fixed first.
-- Shut gates cut the docks navigation into separate areas, and it is Static. The stealth package adds navigation links at the gates.
+- The floodlights are in. The run to the boat is still dark, and how bright the tall lamps should be is with Jordan.
+- Lu's gate opens with a stand-in (hold L at the box), and the gate leaves vanish instead of sliding. Gate 2 falls when the player reaches it; see [[Docks kit build]]. How the crew gets through the gates is on [[Docks stealth test build]].
+- Bay 4's doors don't open in Play yet: that belongs to the reveal scene.
+- The greybox's unseen wall `GB_Gate2_FenceBlock_S` crossed truck gate 2. Since Dec 24 it has a 9 m gap there (`DP_FenceBlock_TruckGate_2` is the short piece on the far side).
