@@ -111,7 +111,7 @@ Scene: [[Outside the Otter]]. Declan stays under the lamp. The frame opens to th
 | OUT 060 | Behind Gabe, game camera | Settles into the player's camera | 24 mm | The sign ahead, Wren and Lu in front of him. The player has control. | 3 s | (-5965, 8590, 282) to (-6250, 11200, 265) |
 
 ## Still open
-- NWS 010 needs a small seafloor set or an effects shot. The Otter's TVs show a placeholder newsreader, so the seafloor news picture still has to be made; pass 2 uses a stand-in, and the frame cuts off the last 1 of HARBOUR 11.
+- NWS 010 needs a small seafloor set. Mockups, camera path and a rough moving version are on [[Opening seafloor shot]], waiting on Jordan's pick. The Otter's TVs show a placeholder newsreader, so the seafloor news picture still has to be made; pass 2 uses a stand-in, and the frame cuts off the last 1 of HARBOUR 11.
 - NWS 050: tested, and the window behind the bar does not reflect Gabe. A dim mirrored stand-in behind the glass was tried in pass 2 and can't be read either. The shot needs a proper answer.
 - FOB 120 and OUT 010 need the street door open, but its leaves are part of one mesh with the front window frames.
 - Lengths are guesses from the draft lines. They change when the lines do.
