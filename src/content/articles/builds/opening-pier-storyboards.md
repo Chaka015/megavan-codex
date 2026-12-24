@@ -1,0 +1,101 @@
+---
+title: "Opening pier storyboards"
+type: "build"
+canon: "Proposed"
+summary: "Storyboards and shot list for the four cutscenes before the player gets control: the glow and the late news, Declan's pitch, the booth, and Declan's goodbye outside the Otter. 34 boards with every bar and pier camera at a real position in the level. Waiting on Jordan."
+aliases: ["Pier storyboards", "Opening shot list", "Booth sightline"]
+tags: ["production", "cinematics", "cameras", "storyboards", "prologue"]
+fields: {"area": "Prologue: the pier", "level": "LVL_MV_Prologue_Pier", "status": "Boards drawn, waiting on Jordan. Rough Unreal camera pass written, not built", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-23"}
+related: ["The glow and the late news", "The Flying Otter: Declan's pitch", "The Flying Otter: the booth", "Outside the Otter", "Prologue story", "Conversation player build"]
+unreal: {"level": "LVL_MV_Prologue_Pier", "notes": "The camera pass will make new assets only, in /Game/Cinematics/Prologue. HB_Cam_* cameras and the Otter's seating stay as they are."}
+gallery: [{"src": "/images/opening-pier-storyboards/glow-and-late-news.jpg", "caption": "Storyboards: the glow and the late news, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/declans-pitch.jpg", "caption": "Storyboards: Declan's pitch, 7 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/the-booth.jpg", "caption": "Storyboards: the booth, 13 boards, with a floor plan of the sightline.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/outside-the-otter.jpg", "caption": "Storyboards: outside the Otter, 6 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}]
+---
+On Miro: [the four storyboard frames](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694233974064), to the right of the prologue beat map.
+
+## What this is
+The boards follow the beats Jordan talked through on Dec 23. They board the moments, not the wording, so the lines can still change. The faces, clothes and hair are stand-ins and not designs.
+
+They were drawn over a 3D copy of the real Otter, made from a read-only export of the level on Dec 23. A camera on this list can be placed in Unreal at the position given and will see the same room.
+
+## Which booth is Wren's
+Proposed: the last booth on the street side before the glass screen, `Bar_BoothTable_12` at Y 8687.
+
+- **It has the clear view.** From the bench nearest the screen, aisle side, the line to Gabe's stool is open for all 24 metres. That line was tested against every piece of furniture in the export. The long settles in the middle of the room block the four booths nearest the bar end. The booth beside the door only clears by about 24 cm.
+- **Lu is hidden.** Lu sits opposite, window side, and the high booth back blocks the view from the stool. Lu shows on the last step of the walk.
+- **Gabe's stool** is the second from the end, `Bar_V2_BarStool_2`, where the Brunhold bottle already stands.
+- **Nothing moves** except one background patron, `HB_Otter_Patron_08`, who sits in that booth today.
+
+## Rules the shots follow
+- In the pitch, the camera stays on the water side of the bar, so Gabe and Declan never swap sides of the frame.
+- In the booth, every shot from the table onward stays on the aisle side of Gabe and Lu.
+- The TV is the only cold light in the bar.
+- The question hub in the pitch leaves the lower left clear for the dialogue wheel.
+- Declan stays under the Otter's lamp, and the frame opens to the market row and the red SECURITY sign.
+
+## Shot list
+Lenses are full-frame. The project's Cine Camera back is 23.76 x 13.365 mm, so multiply by 0.66 for the number to type in Unreal. Positions are Unreal centimetres.
+
+### The glow and the late news
+Scene: [[The glow and the late news]]. One slow sink from the boat to the glow, then the same glow on a bar TV. We find Gabe and stay on him too long.
+
+| Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
+|---|---|---|---|---|---|---|
+| NWS 010A | Wide, from under the hull | Sinks past the hull, one continuous shot | 24 mm | A fishing boat idles in the rain above us. We drop below it. | 5 s | Needs a small seafloor set |
+| NWS 010B | Very wide, looking down | Same shot, still falling | 24 mm | The light goes. Far below, along the anchor line, something is glowing. | 6 s | Needs a small seafloor set |
+| NWS 010C | Wide, over the seafloor | Same shot, slows to a stop | 28 mm | Pearl-white cracks with a jade edge. The glow swells once, like breathing. | 5 s | Needs a small seafloor set |
+| NWS 020 | Close on the bar TV | Match cut, then a slow pull back | 38 mm | The same shape, now grainy news pictures on HARBOUR 11. | 5 s | (-4045, 6868, 405) to (-3850, 6890, 447) |
+| NWS 030 | Wide, the length of the bar | Still | 28 mm | Gabe, alone at the counter. The TV is the only cold light in a warm room. | 5 s | (-4640, 6260, 215) to (-4000, 7010, 262) |
+| NWS 040 | Medium close, from behind the bar | Very slow push in | 50 mm | Gabe glances up at the news, half listens, then loses it. | 6 s | (-3845, 6735, 256) to (-4070, 6778, 263) |
+| NWS 050 | Long lens over his shoulder | Still. Held too long | 125 mm | His own reflection in the black window, with nothing but dark behind it. | 6 s | (-4170, 6745, 267) to (-3753, 6776, 264) |
+| NWS 060 | Medium, deep room behind him | Still | 38 mm | He is not as alone as he thinks. In the last booth, a figure under a lamp is watching. | 4 s | (-3850, 6602, 264) to (-4250, 7046, 249) |
+
+### Declan's pitch
+Scene: [[The Flying Otter: Declan's pitch]]. A voice, then a hand. The camera stays on the water side of the bar, so Gabe and Declan never swap sides of the frame.
+
+| Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
+|---|---|---|---|---|---|---|
+| OTR 010 | Medium close, from behind the bar | Same frame as NWS_040 | 45 mm | Declan's voice first, then a hand on the shoulder. Gabe stiffens. | 8 s | (-3850, 6752, 258) to (-4080, 6800, 262) |
+| OTR 020 | Wide two-shot along the bar | Slow drift right | 28 mm | Declan takes the next stool. Carrick takes the empty glass and leaves the tap alone. | 12 s | (-3790, 6615, 266) to (-4040, 6900, 240) |
+| OTR 030 | Close on Declan, past Gabe | Still | 50 mm | He means it about being around more. For a second there is no charm in it. | 10 s | (-3952, 6722, 268) to (-4070, 6850, 259) |
+| OTR 040 | Close on Gabe, past Declan | Still | 50 mm | Gabe hears the job. He admits to the money, not to being needed. | 12 s | (-3940, 6905, 268) to (-4066, 6768, 259) |
+| OTR 050 | Insert, looking down at the bar | Still | 32 mm | The empty glass, a few bills, and a long, long strip of bar tab. | 4 s | (-4048, 6806, 292) to (-3978, 6814, 211) |
+| OTR 060 | Medium two-shot, Gabe on the right | Holds while the player chooses | 35 mm | The questions, in any order. The lower left of the frame stays clear for the dialogue wheel. | Player's time | (-3872, 6650, 262) to (-4035, 6885, 248) |
+| OTR 070 | Wide from the end of the bar | Still | 26 mm | Gabe looks at the street door. Declan is already walking the other way, deeper in. | 5 s | (-3850, 6555, 268) to (-4330, 7120, 232) |
+
+### The booth
+Scene: [[The Flying Otter: the booth]]. Wren has had a clear view all night. Lu is hidden by the high booth back until the last step.
+
+| Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
+|---|---|---|---|---|---|---|
+| FOB 010 | Medium wide, in front of them | Tracks back through the gap in the settles | 28 mm | Declan leads Gabe across the room. Gabe looks back at his stool. | 6 s | (-5190, 7985, 248) to (-4780, 7755, 236) |
+| FOB 020 | Gabe's view of the last booth | Handheld, walking closer | 50 mm | Wren is watching them come. She is arguing with someone the booth back hides. | 5 s | (-5130, 7985, 268) to (-5410, 8690, 214) |
+| FOB 030 | Wren's view, over her head | Still | 42 mm | Straight down the room to his stool. She has had this view all night. | 3 s | (-5452, 8872, 248) to (-4600, 7120, 236) |
+| FOB 040 | Medium close on Lu | Slides sideways past the booth back, focus lands on them | 50 mm | One more step and Lu comes into focus. Perfectly still, perfectly dry. | 4 s | (-5322, 8722, 250) to (-5474, 8622, 222) |
+| FOB 050 | Medium, from inside the booth | Still. Gabe walks into it and stops | 35 mm | Gabe stops walking. Declan is right behind him, saying nothing. | 6 s | (-5500, 8668, 238) to (-5262, 8612, 250) |
+| FOB 060 | Medium, at table height | Small push in | 30 mm | Wren puts a hand out before it can get any worse. Gabe shakes it. | 10 s | (-5252, 8568, 232) to (-5350, 8705, 218) |
+| FOB 070 | Wide on the whole booth | Still | 32 mm | Gabe sits as far from Lu as the booth allows, which isn't far. Declan stays standing. | 6 s | (-4960, 8575, 262) to (-5440, 8705, 200) |
+| FOB 080A | Close on Lu, past Gabe | Still, cut on each line | 50 mm | The bickering. Lu is pleasant and gives him nothing. | 10 s | (-5345, 8802, 256) to (-5474, 8622, 226) |
+| FOB 080B | Close on Gabe and Wren | Still, cut on each line | 50 mm | Gabe gets worse. Wren watches it land. | 10 s | (-5418, 8556, 262) to (-5424, 8752, 220) |
+| FOB 090 | Wide, locked off | Dead still. Held far too long | 35 mm | Silence. Gabe studies the table, Lu studies Gabe. Then Wren breaks it. | 8 s | (-5080, 8588, 212) to (-5450, 8702, 203) |
+| FOB 100 | Close on Declan | Very slow push in | 60 mm | Gabe asks about the driver. Declan holds Wren's eye: go along with it. | 4 s | (-5452, 8738, 246) to (-5322, 8690, 260) |
+| FOB 110 | Close on Wren, Gabe at the edge | Very slow push in | 60 mm | She looks past Gabe at Declan, and answers a beat too late. | 6 s | (-5345, 8620, 254) to (-5478, 8744, 222) |
+| FOB 120 | Wide, behind Wren at the door | Follows her, then stops | 30 mm | Declan herds them out. Wren is last, with the sealed case. He holds the door and smiles. | 7 s | (-5155, 8010, 246) to (-5480, 7868, 218) |
+
+### Outside the Otter
+Scene: [[Outside the Otter]]. Declan stays under the lamp. The frame opens to the market row and the red SECURITY sign, then the player has control.
+
+| Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
+|---|---|---|---|---|---|---|
+| OUT 010 | Low and wide on the Otter's door | Slow drift back | 28 mm | The crew steps out under the canopy as the rain eases. | 5 s | (-6300, 7640, 180) to (-5680, 7830, 285) |
+| OUT 020 | Medium two-shot under the lamp | Still | 32 mm | Declan hands over three passes. Between them, the red SECURITY sign. | 6 s | (-5688, 7555, 236) to (-5722, 7850, 236) |
+| OUT 030 | Close on Gabe, past Declan | Still | 40 mm | A second hand on the shoulder. This time Gabe lets it stay a moment. | 6 s | (-5592, 7838, 274) to (-5700, 7876, 262) |
+| OUT 040 | Wide, looking along the pier | Slow push forward | 32 mm | Wren and Lu are already walking, heads together. Wren looks back once. | 4 s | (-5990, 8140, 195) to (-6090, 9200, 262) |
+| OUT 050 | Wren's view, long lens | Still | 45 mm | Past Gabe, at Declan. He is still standing under the lamp. | 3 s | (-6095, 9040, 262) to (-5820, 8180, 262) |
+| OUT 060 | Behind Gabe, game camera | Settles into the player's camera | 24 mm | The sign ahead, Wren and Lu in front of him. The player has control. | 2 s | (-5965, 8590, 282) to (-6250, 11200, 265) |
+
+## Still open
+- Jordan's notes on the boards. Tony directs the cameras, so Tony should see them too.
+- NWS 010 needs a small seafloor set or an effects shot, and the TV needs its news picture.
+- NWS 050 depends on the bar window reflecting Gabe. That has not been tested in the level.
+- Lengths are guesses from the draft lines. They change when the lines do.
+- Rough camera pass: the script is in the project files at `pier-storyboards/unreal-jobs/02-rough-camera-pass/`. It makes one sequence per shot and one master per scene, with coloured stand-ins, and adds nothing to the level.
