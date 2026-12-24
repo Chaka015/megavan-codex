@@ -19,7 +19,7 @@ Drafted Nov 23, 2026 from a design conversation with Jordan; extended Nov 25 wit
 - [[Gameplay design: Roles]]
 - [[Gameplay design: Gated actions]]
 - [[Gameplay design: Swap and commands]]
-- [[Gameplay design: Mission run (locked Nov 26)]]
+- [[Gameplay design: Mission run]]
 - [[Gameplay design: Technical shape]]
 - [[Gameplay design: Open questions]]
 - [[Gameplay design: Combat, abilities and security (Nov 25)]]

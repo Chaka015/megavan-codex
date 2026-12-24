@@ -17,11 +17,11 @@ For now each race has exactly one religion, and inside it people fall into follo
 | People | Faith | Devout | Outside | In-between |
 | --- | --- | --- | --- | --- |
 | [[Humans]] | One religion, Roman or Greek in flavour, civic gods (names open) | | | |
-| [[Orcs]] | One dragon faith | Loyalists, the devout dragon believers | Rejecters | A quiet middle that keeps the traditions without backing the syndicate |
+| [[Orcs]] | One faith, not a dragon religion (Jordan, Dec 23); carrying for others is a tenet | Believers such as [[Ray Drake]] | Open | Those who go mostly on the holidays |
 | [[Dwarves]] | Oaths; the deep earth is the witness | Clan elders and oath-keepers | Those who treat oaths as plain contracts | Those who keep oaths from habit or clan loyalty |
 | [[Elves]] | Ancestor remembrance; being remembered is the afterlife | The houses and lineage keepers | [[The Unnamed]] | Young elves on their year out |
 
 [[Brannock]] fell out of the faith.
 
 ## Open
-The finer religion beyond what is locked, and the human god names.
+The finer religion beyond what is locked, and the human god names. The name of the orc faith.

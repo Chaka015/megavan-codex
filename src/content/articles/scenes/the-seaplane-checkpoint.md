@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** This is to be as playable as we can make it. See [[Prologue story]].
+
 Beat 4. The player's first sense of Pac oppression (TDD Environment, section 6). The crew walks through the built checkpoint: the red SECURITY sign, the rotor turnstile, the X-ray room with its CRTs, goblin guards. Their weapons are in a sealed cargo case. The scan is lazy. Nothing happens, and it should feel like something could.
 
 ## Script

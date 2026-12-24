@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** If they go loud, Lu jams the guards' radios so the fight stays at the gate. See [[Prologue story]].
+
 Beat 8 (concept pro.06). From the crates above the first gate, Wren scopes the yard and passes the rifle round so everyone looks. Two orcs carry a whole shipping container between them, with more doing the same down the quay. Their eyes glow yellow and look sad or angry, because the dosing hurts. Nobody understands what they are looking at, and nobody explains it (Prologue Story, section 5).
 
 Then the player's call. Each companion pushes the way that suits them, and the choice itself is made in play, not in a menu (Gameplay Design, section 6): send Wren to her perch and take the shot (loud), or put Lu on the gate panel (quiet). The two short knots at the end play when the player commits to one.

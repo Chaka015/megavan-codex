@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** The player has some control and exploration here. It now starts straight from the bar. See [[Prologue story]].
+
 Beat 3, second part, between [[Outside the Otter]] and [[The seaplane checkpoint]]. Jordan's order for the Victoria half (Dec 17): bar scene, go outside, meet the crew, walk and talk, security gates, seaplane. This is the walk and talk. The three of them cross the forecourt past the fountain and the keyboard busker, go down the market row, and end at the red SECURITY sign.
 
 Written to work either way: as a playable walk (lines fire from trigger volumes along the route, and pause if Gabe stops or wanders off) or as a camera-led walk. Which one is still Jordan's call.

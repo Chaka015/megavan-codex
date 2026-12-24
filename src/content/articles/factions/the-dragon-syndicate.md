@@ -18,7 +18,7 @@ The dragon syndicate is the black market for refined magic, and that is its hold
 Its membership includes every race, but [[Orcs|orcs]] rule it and are the muscle, and it is where orcs hold real power.
 
 ## The dragon
-Its dragon symbol is tied to the old orc empire and comes from the orcs' origin myth: in the myth the orcs are a mythical dragon. Jordan's reference point for the loyalty split is modern Zionism. Loyalists stay with the dragon story and the syndicate; rejecters see it as an enemy, an embarrassment and something they quietly depend on.
+Its dragon symbol is tied to the old orc empire and comes from orc mythology. The syndicate is "the dragons"; the orc faith is a separate thing and isn't about a dragon, though the gang can hide behind a church as a front (Jordan, Dec 23). Jordan's reference point for the loyalty split is modern Zionism. Loyalists stay with the dragon story and the syndicate; rejecters see it as an enemy, an embarrassment and something they quietly depend on.
 
 ## Hold on people
 It has a hold on people through debt ([[Wren]] owes it a loan), and [[Brannock]] has had a deal with it since before the old betrayal. What the dragons got, and whether the betrayal was his idea or theirs, is open; his idea is the working answer. The syndicate catches wild lightning strikes on the islands, so a storm night is a production night; it suspects lightning is the key.

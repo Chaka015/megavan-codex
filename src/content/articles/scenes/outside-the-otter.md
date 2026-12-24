@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** This meeting now happens inside the bar, in a booth. Wren has been watching Gabe, and Gabe hadn't seen Lu. The window line is about the driver. See [[Prologue story]].
+
 Beat 3. Straight after [[The Flying Otter: Declan's pitch]]. Wren and Lu have been waiting on the pier by the window (pro.01). Lu and Gabe start in on each other at once. Gabe pokes at the new shooter, then at the window story, and Wren looks to Declan before she answers. Declan's look tells her to go along with it, and she does. Then Declan says goodbye, before the checkpoint, and stays behind.
 
 This is the scene that plants the lie. Wren's look is the only tell, and it has to read.

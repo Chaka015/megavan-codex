@@ -40,6 +40,8 @@ gallery:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** They arrive here from the wrecked truck, and Lu has the case. After the trailer shots and the name comes a new scene: Declan answers the phone at the bar. See [[Prologue story]].
+
 Beats 13 and 14. The boat escape (Jordan, Dec 17, replacing the Nov 29 car). The container sits at the far end of the docks, so the way out is the water: a Pacific Crown Security patrol boat, SEA SEC, is tied up at the end of the quay, and Ray knows its keys are always left behind the sun visor. Warden cars can follow a car, but nobody can follow a boat. The crew takes it across the inlet and into one of Mega Van's canals. The camera pans up off the boat to the megabuildings, then the demo fades to a short "scenes from" montage and ends.
 
 ## Script

@@ -2,81 +2,150 @@
 title: "Prologue story"
 type: "gdd"
 canon: "Canon"
-summary: "The demo prologue, locked by Jordan on Nov 26, 2026, told start to finish as a story. It runs from the bar in Victoria to a boat on the water off Mega Van. Each scene carries the concept art that sits closest to it. All..."
+summary: "The prologue from start to finish, reworked by Jordan on Dec 23, 2026: the bar and the booth, the split crew in the yard, Ray and Duff, the truck and the unhurried container reveal, the headlights, the boat, and Declan's phone call."
 tags: ["design"]
 fields: {"doc": "GDD", "area": "Prologue", "order": 3, "updated": "2026-12-21"}
 source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
 source_url: "https://docs.google.com/document/d/17E7kZk4WmpV5gS60_D2hTgfhzmJfWWYGZn08m8cS7Is/edit"
 aliases: ["Megavan GDD: Prologue Story"]
-decisions: [{"date": "2026-12-23", "text": "The crew's plane is settled. Gabe sits up front beside the pilot, with Wren and Lu behind. One wide sliding door on the left and a small glass-panelled pilot's door. Faded cream over deep sea green with one orange stripe. A tired, salt-stained body with one mismatched panel and patched seats, but well-kept engines. It is called Slack Tide, hand-painted under the pilot's window, with no company name.", "quote": "Approved"}, {"date": "2026-12-23", "text": "The crew flies to Mega Van in a different seaplane: the elf pilot's own one-person charter with no Pacific Crown marks, on floats, two big engines on a high wing, about 10 m long, and a windshield that wraps down to the pilot's feet. We film from behind the pilot, with the city and the Pacific Crown spire filling the glass.", "quote": "Yes to all"}, {"date": "2026-12-22", "text": "The Pacific Crown seaplane stays, but only as a prop on the pier. The flight gets a different seaplane with a large wraparound front windshield.", "quote": "i do like this pacific crown seaplane. And I'd like to keep it - but as a prop in the pier. For the flight from vic to van, i want it to be a different seaplane."}, {"date": "2026-11-26", "text": "Seaplane A approved as the crew's plane.", "superseded": true}]
+decisions: [{"date": "2026-12-23", "text": "The container reveal is never rushed. The crew has time to look; the alarm comes after it.", "quote": "them being rushed during their discovery doesn't work. they need time to look at the container for this reveal."}, {"date": "2026-12-23", "text": "The job is to drive a loaded truck out of the docks. It waits at an open-air loading dock, not inside a building. They check inside because the tape has been sliced. Then security opens fire, a tyre blows and they abandon it.", "quote": "it's very evident immediately, like, well, we're not getting out with this, and they just have to abandon the entire thing. None of that part would have been planned."}, {"date": "2026-12-23", "text": "The truck stands in a lane of containers that isn't lit. When its headlights come on, soldiers are standing there.", "quote": "when the lights go on, you just see a bunch of soldiers sitting there"}, {"date": "2026-12-23", "text": "The crew never walks the lane where the soldiers appear. They are diverted, come up on the back of the truck first, and only get into the cab near the end. Then the lights come on, they are fired upon, and they run back and out.", "quote": "I don't think you should walk through where the soldiers appear from later. I think we should be diverted from that. And we end up coming up the back"}, {"date": "2026-12-23", "text": "The crew argues over the doses and the player chooses what Gabe says. Either way they end up in the truck, and get away with a single case that Lu is holding.", "quote": "they have an argument, and no matter what, you still end up in the car, and you end up with a single case."}, {"date": "2026-12-23", "text": "Lu snaps the case shut and keeps it as they close the truck. Told he can't take it, he says it fell off the truck.", "quote": "And he'll say, it fell off the truck. Or something along those lines."}, {"date": "2026-12-23", "text": "The crew splits up in the yard. Wren goes high on the containers as a sniper while Gabe and Lu stay on the ground, and play jumps between them, with her voice on the comms.", "quote": "you can be the sniper, take the person out around the corner, and then you jump back"}, {"date": "2026-12-23", "text": "Lu gets Wren past the searchlight by reprogramming its path, not by switching it off. Her rifle has a silencer.", "quote": "Lou hacks into the security and just reprograms the lights too. Just slow down a little bit, go a different little route"}, {"date": "2026-12-23", "text": "If the crew goes loud at the first gate, Lu jams the radios so the fight stays there. The pinned-down moment moves to the truck, with a swap to Wren.", "quote": "For the gaps left, I totally agree."}, {"date": "2026-12-23", "text": "The crew mistakes Ray for the contact they were told to meet, and finds out at the truck that he isn't. Nobody learns who the contact was.", "quote": "you then mistakenly think Ray's the guy who's supposed to help you"}, {"date": "2026-12-23", "text": "Brannock is secretly robbing the dragons, and Gabe is set up to take the blame. He chose Gabe, Lu and Wren because all three have a history with the dragons.", "quote": "for number 2, approved."}, {"date": "2026-12-23", "text": "The dead man in Declan's cover story is the driver, not a decker. Declan warns Gabe to keep his nose out of the back.", "quote": "keep your nose out of the back if you know it's good for you. Keep it clean and get it done sort of idea. I do like the idea of the dead man being the driver."}, {"date": "2026-12-23", "text": "Gabe meets the team inside the Otter. Wren and Lu are in a booth; Wren has been watching him the whole time and he didn't notice Lu.", "quote": "That way, we're able to have all the interaction in the bar beforehand, and we can go outside from that scene and more cleanly be allowed to explore."}, {"date": "2026-12-23", "text": "From the Otter to the security gates the player has some control and exploration, as playable as we can make it, with some cinematic moments.", "quote": "there will be a slight amount of control and exploration. Up until the security"}, {"date": "2026-12-23", "text": "The demo ends on the trailer shots and the name, then an after-credits scene: Declan answers the phone at the bar, the yelling starts, his face drops, cut to black.", "quote": "ring, ring, cut to Declan at the bar, picks up the phone. Hey kid, how'd it go? And yelling starts, his face drops, cut to black."}, {"date": "2026-12-23", "text": "The crew's plane is settled. Gabe sits up front beside the pilot, with Wren and Lu behind. One wide sliding door on the left and a small glass-panelled pilot's door. Faded cream over deep sea green with one orange stripe. A tired, salt-stained body with one mismatched panel and patched seats, but well-kept engines. It is called Slack Tide, hand-painted under the pilot's window, with no company name.", "quote": "Approved"}, {"date": "2026-12-23", "text": "The crew flies to Mega Van in a different seaplane: the elf pilot's own one-person charter with no Pacific Crown marks, on floats, two big engines on a high wing, about 10 m long, and a windshield that wraps down to the pilot's feet. We film from behind the pilot, with the city and the Pacific Crown spire filling the glass.", "quote": "Yes to all"}, {"date": "2026-12-22", "text": "The Pacific Crown seaplane stays, but only as a prop on the pier. The flight gets a different seaplane with a large wraparound front windshield.", "quote": "i do like this pacific crown seaplane. And I'd like to keep it - but as a prop in the pier. For the flight from vic to van, i want it to be a different seaplane."}, {"date": "2026-11-26", "text": "Seaplane A approved as the crew's plane.", "superseded": true}]
 gallery: [{"src": "/images/prologue-story/image1.jpg", "caption": "Fishing boat over a deep trench, glowing cracks far below", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image2.jpg", "caption": "Victoria inner harbour at night with corporate towers behind", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image3.jpg", "caption": "Painted night map of Megavan, the Strait of Georgia, the Gulf Islands and Victoria", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image4.jpg", "caption": "Rooftop helipad with the elf pilot", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image5.jpg", "caption": "The port, neon", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image6.jpg", "caption": "The port, dark red", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image7.jpg", "caption": "Syndicate refinery, neon", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image8.jpg", "caption": "Scavengers harvesting glowing cracks in a shallow cove", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image9.jpg", "caption": "Corpo island compound lowering a submersible inside a buoy cordon", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image10.jpg", "caption": "Megavan from the water at night", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image11.jpg", "caption": "Mountain-scale troll in a misty valley with a tiny helicopter", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image12.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image13.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image14.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image15.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image16.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image17.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image18.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image19.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image20.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}, {"src": "/images/prologue-story/image21.jpg", "caption": "", "kind": "concept", "status": "Working", "date": "2026-11-26", "source": "Megavan GDD: Prologue Story (Google Doc)"}]
 ---
 *Moved here from the Google Doc [Megavan GDD: Prologue Story](https://docs.google.com/document/d/17E7kZk4WmpV5gS60_D2hTgfhzmJfWWYGZn08m8cS7Is/edit) on Dec 21, 2026. This page is the master now; the Doc is frozen history.*
 
-The demo prologue, locked by Jordan on Nov 26, 2026, told start to finish as a story. It runs from the bar in Victoria to a boat on the water off Mega Van. Each scene carries the concept art that sits closest to it. All of the art is Gemini placeholder work, made to pin down mood ahead of a real concept artist, so treat it as a feel for the scene and not as a storyboard frame. Where an older note disagrees with this page (the ore refiner, the Marlowe manifest, Gabe's memory spark, Wren already knowing Ray), this page wins. How it plays moment to moment is in Megavan GDD: Gameplay Design, and the world behind it is in Megavan GDD: World Bible.
+The demo prologue, told start to finish as a story. Jordan locked the first version on Nov 26, 2026 and reworked it from start to finish on Dec 23, 2026; this page is the Dec 23 version. Where an older page or script disagrees, this page wins. All of the art is Gemini placeholder work, made to pin down mood, so treat it as a feel for the scene and not as a storyboard frame. How it plays is in [[Demo plan: Beat map]], and the scripts are in the two missions, [[Prologue: the pier]] and [[Prologue: the docks]]. **The scripts were written before Dec 23 and don't match these beats yet.**
 
-## The short version
-Declan turns up at Gabe's low point with a rushed job and a story about a decker who fell out of a window. The crew flies to Mega Van and reaches the megacorp docks, where orcs with glowing yellow eyes carry shipping containers by hand. A dock orc named Ray, who has had enough, gets them through. The container holds cases of glowing injectors marked with the dragon syndicate's logo, in a megacorp container, and the manifest points to a nearby island. The dragons and the megacorp are working together, and the crew reluctantly has to find out more. They escape by boat down a canal into the city, and the camera rises to the megabuildings (Dec 17).
+## The idea
+Everyone takes the job for the money, everyone is hiding something, and the open container is where it stops being about money. That is why the reveal needs quiet: it hits all of them, differently, and the player needs time to look.
 
-## 1\. The Flying Otter
-The demo opens on black water. Far below the surface, cracks glow pearl-white with a jade edge, too deep for anyone to reach. Then we cut to a TV in The Flying Otter, an independent waterfront bar in Victoria, where the news is reporting the discovery of the ore on the seafloor, and we stay on the report for a moment. Gabe is at the bar, at rock bottom, drinking.  
-Declan walks in and comes up to Gabe, and the TV drops to background noise. Brunhold stout, the bar's house beer, gets a mention in their dialogue (Dec 1; it was Gravik stout until Dec 21). It has been a long time and Gabe feels it. He tells Declan it is great to see him, but it has been a long time and this is a little weird. Declan keeps it casual, then pulls in closer: “fair enough, listen up.” He pitches a job and says why it has to happen fast. They had someone lined up, a decker, and an hour ago that person fell out of a window and died. Wren saw it happen and told him, which is why he came to Gabe. Gabe is a tough sell, because they have not been on the friendliest terms, and a story about being in a pinch is easier to buy than the truth. The story is a cover and it is not true. Behind the scenes, the truth is a ploy by Brannock.  
-Dec 17 (Jordan): the bar scene gets padded out, not shrunk. Before Declan arrives the player walks the bar as Gabe. Jordan's Dec 5 writers session set the pitch's beats and many of its lines. The scene-by-scene script is in the Codex (mission Prologue: the pier) and the plan in Megavan GDD: Prologue Demo Plan.  
-![Fishing boat over a deep trench, glowing cracks far below](/images/prologue-story/image1.jpg)  
+| | What they want | What they hide | What the container does to them |
+| :-- | :-- | :-- | :-- |
+| [[Gabe]] | Money, and to matter again | How far he has let things slide, his daughter most of all | He's onto something big, and he has to find out more |
+| [[Lu]] | To get paid | That he never forgot what Gabe did for him | He keeps a case: "it fell off the truck" |
+| [[Wren]] | To pay off a debt | That the window story is a lie, and who she owes | She's robbing the people she owes, and tells nobody |
+| [[Ray Drake]] | To get home to his family | Nothing | He learns what he has been fed, and by whom |
+| [[Declan]] | To protect his family | Nearly everything | He isn't there. He hears about it on the phone |
+
+## What is really going on
+The crew and the player never learn this in the prologue.
+
+> [!secret] [[Brannock]] is stealing from his own partners, and Gabe is set up to take the blame (Jordan approved, Dec 23). He is hooked on magic and wants a private supply of doses for his secret troll plan. He has a deal with the dragons, so he can't be seen robbing them. He threatens Declan's family to make Declan hire the crew. He didn't pick a crew, he picked three suspects: the dragons know Gabe's face from the beating he took years ago, Lu botched that same job, and Wren owes them money. If it works he gets a truckload. If it fails, the dragons go after Gabe.
+
+> [!secret] The inside man is [[Duff]], Ray's boss, who works for the dragons. He loaded the truck, sliced the security tape to check the shipment was in there, and was on his way to open the gate for the crew when Ray punched him.
+
+## 1. The glow and the news
+The demo opens on black water. Far below, cracks glow pearl-white with a jade edge, too deep for anyone to reach. Then we cut to a TV in The Flying Otter, an independent waterfront bar in Victoria, where the news is reporting the discovery on the seafloor.
+![Fishing boat over a deep trench, glowing cracks far below](/images/prologue-story/image1.jpg)
 *The opening shot: the glow far below a fishing boat. Concept art (First sighting of the glow).*
 
-## 2\. Outside, and the flight
-Wren and Lu are waiting outside. Wren is new to Gabe, and Lu is not thrilled to see him and just wants to get paid, so he and Gabe start in on each other right away. Gabe brings up the guy who fell out of the window. Wren looks at Declan, and Declan gives her a stern look that says go along with it. She does. Her debt to the dragons and her position mean she feels she has to go along no matter what, and because she boards the plane with Gabe she never gets to ask Declan what is going on. It stays with her, and she wants to find out what it was really about.  
-Dec 17 (Jordan): the order in Victoria is bar scene, go outside, meet the crew, walk and talk, security gates, seaplane. The crew walks and talks its way across the pier to the Pacific Crown seaplane checkpoint, where goblin guards scan their sealed case.  
-The crew takes a seaplane to Mega Van, flown by the elf pilot, who is only the ride in and is gone after. The plane is the pilot's own small charter, with no Pacific Crown marks (Jordan, Dec 23). It sits on floats, with two big engines on a high wing and a windshield that wraps down to the pilot's feet, and we see Mega Van arrive through that glass from behind the pilot. Its name is Slack Tide, the still water between tides, when you can slip in quietly. Gabe sits up front beside the pilot, with Wren and Lu behind. Declan stays behind in Victoria. He stands on the dock and watches the plane take off and shrink into the distance.  
-![Victoria inner harbour at night with corporate towers behind](/images/prologue-story/image2.jpg)  
-*Victoria's inner harbour at night, floatplanes and all. Concept art (Victoria at night).*  
-*![Painted night map of Megavan, the Strait of Georgia, the Gulf Islands and Victoria](/images/prologue-story/image3.jpg)*  
-*The route: Victoria on the island, Mega Van across the strait. Concept art (Region map).*  
-*![Rooftop helipad with the elf pilot](/images/prologue-story/image4.jpg)*  
+## 2. The Flying Otter
+The player walks the bar as Gabe. He is known, liked, broke and drinking. He gets sober over the course of the story, not before it.
+
+Declan comes in, and the TV drops to background noise. It has been a long time and Gabe feels it. Declan keeps it casual, then pulls in closer: "fair enough, listen up." The player picks the questions. What Declan says:
+
+- **The job:** a truck on the Pacific Crown docks, loaded and ready to go. Drive it out. The cargo is prototype cyberware, next-generation neural jacks.
+- **Why tonight:** the driver he had lined up fell out of a window and died. This is a cover story and it isn't true. The dead man is the driver, not a decker, because Lu is already on the job.
+- **Who does what:** Lu gets them through the gates and clears the truck through the exit, where every truck leaving is checked against the system. Wren is the lookout on the way in and the gun in the passenger seat on the way out. Gabe drives and makes the calls.
+- **Who meets them:** somebody down there will meet them. No name.
+- **Where it goes:** an address in the city. Park it, leave the keys, walk away.
+- **The warning:** something like "keep your nose out of the back, if you know what's good for you. Keep it clean and get it done."
+
+Gabe says yes for the money. Declan says great, let's go and meet the team, and **they are already in the bar, sitting in a booth.** Wren has been watching Gabe the whole time. Lu was in the booth too, but hidden from where Gabe was sitting. Lu isn't thrilled to see him, and they start in on each other right away. Gabe brings up the man who fell out of the window. Wren looks at Declan, and Declan gives her a stern look that says go along with it. She does, and she never gets to ask him what is going on.
+
+## 3. The walk, the checkpoint and the flight
+All the talk with Declan happens inside, so when they step outside the player is free. From the Otter to the security gates there is some control and exploration, as playable as we can make it, with some cinematic moments. Then the crew goes through the Pacific Crown seaplane checkpoint, where goblin guards scan their sealed case.
+
+The crew flies to Mega Van in the elf pilot's own small charter, Slack Tide, with no Pacific Crown marks (Jordan, Dec 23). Gabe sits up front, with Wren and Lu behind, and Mega Van arrives through the big windshield. The pilot is only the ride in. Declan stays behind and watches the plane shrink into the distance.
+![Victoria inner harbour at night with corporate towers behind](/images/prologue-story/image2.jpg)
+*Victoria's inner harbour at night, floatplanes and all. Concept art (Victoria at night).*
+![Painted night map of Megavan, the Strait of Georgia, the Gulf Islands and Victoria](/images/prologue-story/image3.jpg)
+*The route: Victoria on the island, Mega Van across the strait. Concept art (Region map).*
+![Rooftop helipad with the elf pilot](/images/prologue-story/image4.jpg)
 *The elf pilot, shown here at a helipad rather than in the seaplane. Concept art (Rooftop helipad).*
 
-## 3\. The landing
-A short cutscene. The seaplane comes down near the megacorp docks, cuts its lights, and pulls into a small dock. Everybody jumps out.
+## 4. The landing and the walk in
+The seaplane comes down near the docks, cuts its lights and pulls into a small float. Everybody jumps out. The walk starts as banter among half strangers and old wounds, then turns into business as the docks get close, and Gabe lays out the plan.
 
-## 4\. The walk to the docks
-Nobody explains the job on the way in, because explaining it was Declan's part and he stayed in Victoria. The walk starts as get-to-know-you banter among half strangers and old wounds. As the docks get close it turns into business, and Gabe lays out the plan and how they need to prepare.
+## 5. The first gate
+Wren scouts through her rifle scope, then passes the rifle around. Two orcs are carrying a whole shipping container between them. Their eyes glow yellow and always look sad or angry, because the dosing hurts. Nobody understands it and nobody explains it.
 
-## 5\. The first gate
-At the first gate Wren scouts through her rifle scope, then passes the rifle around so everyone can look through it. Two orcs are carrying a whole shipping container between them, and more are doing the same along the quay. Their eyes glow yellow and always look sad or angry, because the dosing hurts. Nobody understands what they are looking at, and nobody explains it. The crew just reacts: they are blown away, they comment on the eyes, and they realise they have this to deal with too.  
-Then it is the player's call. Loud: Wren takes a sharpshooter position to pick off a guard, and the crew goes in guns blazing. Quiet: Lu hacks the gate so they can walk through.  
-![The port, neon](/images/prologue-story/image5.jpg)  
-*The orc-run port, container canyons and all. Concept art (The port, neon).*  
-*![The port, dark red](/images/prologue-story/image6.jpg)*  
+Then it is the player's call. Loud: Wren picks off a guard and they go in shooting. Quiet: Lu hacks the gate. **If they go loud, Lu jams the guards' radios, so the fight stays at the gate and nobody deeper in the yard knows.**
+![The port, neon](/images/prologue-story/image5.jpg)
+*The orc-run port, container canyons and all. Concept art (The port, neon).*
+![The port, dark red](/images/prologue-story/image6.jpg)
 *The same view in the darker red-and-black look. Concept art (The port, dark red).*
 
-## 6\. The secondary gate and Ray
-Near the end of the docks, with the prize in sight, there is an extra layer of security the crew did not know about: a second gate they cannot get through. An orc is sitting a little way off, and they catch the end of his phone call. He is very tired, and he is telling his wife he has to work some extra hours but will be home soon. When he hangs up, he starts ranting to himself about how much he hates his job and how awful the people he works for are.  
-Lu is the one who goes over. Elves are calm and patient, and he is soft-spoken, so an orc will take it from him better than from Wren, who has already had her moment with the scope. He asks whether the guy wants to make some real cash. The orc is surprised and says he will call security. Lu says they are not looking for trouble, they just want to get through, and they can make it worth his while. The orc says that if he tries anything he will get caught and lose his job.  
-That is when his boss comes around the corner and demands to know what the hell is going on and what Ray has done. Ray knows he is in trouble no matter what now, so he punches his boss in the face and knocks him out. “God, that felt good.” Then he says fuck it, tells the crew they had better make this worth his while, and kicks straight through the security gate. All of this happens on one side of the fence. The camera pulls back to the far side of the gate, looking at the crew as they get ready to step through, and then they do.
+## 6. The yard: the crew splits up
+Wren climbs onto the containers. Gabe and Lu stay on the ground, with her voice on the comms, and play jumps back and forth:
 
-## 7\. The container
-Security is alerted, so from here it is a dash. The crew runs to the container, rips it open, and gets inside. It is full of boxes and cases, and in the cases are glowing injectors, each marked with the dragon syndicate's logo. Ray says that is what they have been feeding us so we can work longer, harder hours. The shipping manifest shows it came from an island nearby.  
-That is the hook out of the prologue. A megacorp container is carrying the dragons' product, so the dragons and the megacorp are obviously working together. The crew reluctantly has to learn more, and the next trip is a recon mission to that island.  
-![Syndicate refinery, neon](/images/prologue-story/image7.jpg)  
-*Where refined doses come from: the dragon syndicate's refinery, with vials and the dragon banner. Concept art (Syndicate refinery). The prologue no longer has a refiner in the container.*  
-*![Scavengers harvesting glowing cracks in a shallow cove](/images/prologue-story/image8.jpg)*  
-*A taste of where the manifest points: a hidden cove with the claw mark sprayed on a rock. Concept art (The shallow pocket).*  
-*![Corpo island compound lowering a submersible inside a buoy cordon](/images/prologue-story/image9.jpg)*  
+1. They split up.
+2. On the ground, Gabe and Lu reach a guard they can't get around.
+3. Up high, the player is Wren. She finds the angle and shoots him with her silenced rifle.
+4. Back on the ground, they pass the guard she dropped and catch her shape in the shadows, jumping between containers.
+5. Then Wren is the one who's stuck, behind a searchlight. She could shoot it out, but everyone would notice. Lu hacks in and reprograms it to slow down and take a slightly different path, so security doesn't notice and she has time to get from A to B.
+
+Normally there are at least two ways to deal with a guard. In moments that teach the game, some of them just have to be shot.
+
+## 7. The second gate: Ray and Duff
+The gate that should be open is locked, and nobody is there to meet them. An orc is sitting a little way off, and they catch the end of his phone call: he is very tired, telling his wife he has to work extra hours but will be home soon. When he hangs up he rants to himself about his job and the people he works for.
+
+**They take him for the man who is supposed to help them. He isn't.** Lu goes over and offers real money, and the two of them have two different conversations. Ray threatens to call security, and says that if he tries anything he'll get caught and lose his job. Wren, still up on the containers, warns them that someone is coming, then jumps down and joins them during the scene.
+
+It is his boss, Duff: what the hell is going on here, what have you done, Ray? Ray knows he is in trouble no matter what, so he punches him out cold. "God, that felt good." Then fuck it, they had better make this worth his while, and he kicks straight through the gate. The camera watches from the far side as the crew steps through.
+
+**There is no alarm here.** The gate isn't wired to anything, so the yard stays quiet.
+
+## 8. The truck and the container
+The lane in front of the truck is where the soldiers will be later, so **the crew never walks through it.** They are turned away from it, go round another way and come up on the back of the truck first: "oh, this is the one." It is backed up to an open-air loading dock, and the trailer floor lines up with the platform, so they can walk straight in. Nobody is there.
+
+Ray doesn't know which truck is theirs, or what they're talking about, and they realise he was never their man. So who loaded it? And the tape across the doors has been sliced. They need to know they have the right truck, so they open it.
+
+**Nothing rushes them here.** They walk in and open a case. It is full of glowing injectors, each marked with the dragon syndicate's claw, in a Pacific Crown container. Ray says that is what they have been feeding us so we can work longer, harder hours. The manifest shows it came from an island nearby. The dragons and the megacorp are working together.
+
+Then they argue. Wren wants to walk away and won't say why. Lu says they were paid to drive a truck. Ray wants it gone, because his friends are being fed this. **The player picks what Gabe says**, the money or keeping it away from people. Either way they are taking the truck. As they close it up, Lu, the last one near the open case, snaps it shut and holds it by his side. Someone tells him he can't take that. "It fell off the truck."
+![Syndicate refinery, neon](/images/prologue-story/image7.jpg)
+*Where refined doses come from: the dragon syndicate's refinery, with vials and the dragon banner. Concept art (Syndicate refinery).*
+![Scavengers harvesting glowing cracks in a shallow cove](/images/prologue-story/image8.jpg)
+*A taste of where the manifest points: a hidden cove with the claw mark sprayed on a rock. Concept art (The shallow pocket).*
+![Corpo island compound lowering a submersible inside a buoy cordon](/images/prologue-story/image9.jpg)
 *The other side of the island coin: a megacorp compound holding a cordon over the glow. Concept art (The blockade).*
 
-## 8\. The boat
-They grab a case of injectors and run to the end of the quay, where a Pacific Crown Security boat is moored. Ray knows its keys are always left behind the sun visor (Jordan, Dec 22, replacing the boss's keys and work launch). The container sits at the end of the docks, and a car can be followed by the Wardens but a boat can't (Jordan, Dec 17, settling the Dec 1 boat-or-car question). The crew crosses the inlet and goes down one of Mega Van's canals into the city, and the camera pans up from the boat to the megabuildings. Then the demo fades to a quick "scenes from" cut that closes it: the crew, the city, the dragon and Open Source marks, and a flash of a troll, all built from concept art.  
-![Megavan from the water at night](/images/prologue-story/image10.jpg)  
-*The pull-back: Mega Van from the water at night. Concept art (Megavan establishing shot).*  
-*![Mountain-scale troll in a misty valley with a tiny helicopter](/images/prologue-story/image11.jpg)*  
+## 9. The headlights
+Duff wakes up and raises the alarm to save himself. Getting into the cab is one of the last things that happens. Gabe starts the engine. **The truck's own headlights come on down the unlit lane, and a line of soldiers is standing in it.** They open fire. The cab is hit, a tyre blows, and the truck isn't going anywhere. They run back and out. None of this was planned.
+
+Gabe is pinned down behind the cab, and the player swaps to Wren at the back of the trailer to get him out. This is the fight every player gets, even one who was quiet all the way in.
+
+## 10. The boat
+They run for the end of the quay with the one case Lu is holding. A Pacific Crown Security boat is moored there, and Ray knows its keys are always left behind the sun visor (Jordan, Dec 22). A car can be followed by the Wardens but a boat can't (Jordan, Dec 17). They cross the inlet and go down one of Mega Van's canals into the city, and the camera pans up to the megabuildings.
+![Megavan from the water at night](/images/prologue-story/image10.jpg)
+*The pull-back: Mega Van from the water at night. Concept art (Megavan establishing shot).*
+
+## 11. The end, and one more scene
+The demo fades to a quick trailer of shots: the crew, the city, the dragon and Open Source marks, and a flash of a troll. Then the name.
+
+After that, like an after-credits scene: a phone rings. We cut to Declan at the bar, and he picks it up. "Hey kid, how'd it go?" The yelling starts. His face drops. Cut to black.
+![Mountain-scale troll in a misty valley with a tiny helicopter](/images/prologue-story/image11.jpg)
 *The troll flash for the trailer. Concept art (The troll).*
 
+## Threads we plant and don't explain
+Jordan was shown this list on Dec 23 and didn't object, but hasn't confirmed each item. Treat them as proposed.
+
+- **Gabe's daughter:** we hold on his face when Ray says "Kiss the kids for me" on the phone.
+- **Wren's debt:** she is the one who tells Lu he can't take the case.
+- **Lu and Gabe's first job:** one line on the walk in.
+- **Declan's lie:** the look, and answers that are a bit too neat.
+- **Duff:** nobody works out who loaded the truck.
+- **Ray's faith:** he says a few quiet words over the open case.
+- **The island:** the name on the manifest.
+
+Also proposed and not confirmed: Duff sold the dragons out to Brannock, which is how he can work for one and help the other; a simple roof over the loading dock; and each stretch of banter getting its own job (Gabe and Wren on the walk outside the Otter, Gabe and Lu's history on the walk in at the docks).
+
 ## What this replaced
-Earlier versions put an ore refiner in the container, a manifest naming Marlowe, and a memory that sparked for Gabe. All three are out of the prologue. Marlowe is still the old crew's money man, and his thread comes later. Ray used to be Wren's contact, who let the crew through after a failed credentials check, and now the crew finds him by chance at the secondary gate.
+- **Dec 23:** the alarm no longer goes off at Ray's gate and there is no dash to the container. The crew no longer takes a few cases on foot: the job was always to drive the whole load out. The dead man was a decker. Wren and Lu used to wait outside the bar.
+- **Nov 26:** an ore refiner in the container, a manifest naming Marlowe, a memory that sparked for Gabe, and Ray as Wren's contact are all out of the prologue. Marlowe is still the old crew's money man, and his thread comes later.
 
 ## Still open
-Which island the manifest points to and what the recon there looks like. Where Marlowe re-enters the story. The exact shots in the closing "scenes from" cut. Settled Dec 17: Ray doesn't hulk out in the prologue.
+Which island the manifest points to and what the recon there looks like. Where Marlowe re-enters the story. The exact shots in the closing trailer. Settled Dec 17: Ray doesn't hulk out in the prologue.
 
 ## More art
 The images above come from the original [Concept Art](https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg/edit) doc, which holds many more, and the [Concept Art index](https://docs.google.com/document/d/1bpA7WjxUFp_35B8HGcXK9BNhLx01Fo0xuqoMglxRTBQ/edit) catalogues all of it. The [prologue props options](https://docs.google.com/document/d/1hCsxLo7yA4fg_AAZAXsvarXRicwYR2JP1DZcZ8z6Ep4/edit) doc has the seaplane and float dock, the pass card and gate, car-lot vehicles and the claw and O-S marks, none of them locked yet (its container section is superseded by this page). The [Brand Bible](https://docs.google.com/document/d/1QHlHCjRbOSCH54vRCj-wzq21ikvVQHDcZM2PEQgsA1A/edit) holds the in-world logos and marks. A few loose sheets live in the Drive folder: the [elf pilot sheet](https://drive.google.com/file/d/1Zfp5bzJXbWv-WOGE0HfR72cQM5CAjJZi/view), the [vampire elf front and back](https://drive.google.com/file/d/1UAYJK5qaD1E9bmZc4SQQ35hrmD1NZ0aU/view), and the [claw mark](https://drive.google.com/file/d/1Ik2ZdOondy5c-j5R9AX0u6vIlo-zktWa/view). For the current locked looks of the cast, the [Art Bible](https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760/edit) is the authority, and the earlier sheets may predate it.  
@@ -103,7 +172,7 @@ Claw mark B: freehand brush, dark red with drips. The best as a decal.
 Claw mark C: scratched and carved. The best as a physical in-world mark.  
 ![](/images/prologue-story/image21.jpg)
 
-Nov 28 meeting beats (proposed, not locked)
+## Nov 28 meeting beats (history, replaced by the Dec 23 version above)
 
 From Jordan's meeting with Tony on Nov 28\. Everything in this section is a proposal except where it says otherwise. The locked Nov 26 flow above stands until Jordan confirms a change. The recording was transcribed without speaker labels, so who proposed what is inferred.
 
