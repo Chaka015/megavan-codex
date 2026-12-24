@@ -5,10 +5,10 @@ canon: "Proposed"
 summary: "Storyboards and shot list for the four cutscenes before the player gets control: the glow and the late news, Declan's pitch, the booth, and Declan's goodbye outside the Otter. 35 boards with every bar and pier camera at a real position in the level. Waiting on Jordan."
 aliases: ["Pier storyboards", "Opening shot list", "Booth sightline"]
 tags: ["production", "cinematics", "cameras", "storyboards", "prologue"]
-fields: {"area": "Prologue: the pier", "level": "LVL_MV_Prologue_Pier", "status": "Boards drawn, waiting on Jordan. Timed cut v1 made with rough voices. Rough Unreal camera pass written, not built", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-23"}
+fields: {"area": "Prologue: the pier", "level": "LVL_MV_Prologue_Pier", "status": "Boards drawn, waiting on Jordan. Timed cut v2 made with rough voices and six Unreal pictures. Unreal camera pass 1 built with stand-ins; pass 2 written, not run", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-24"}
 related: ["The glow and the late news", "The Flying Otter: Declan's pitch", "The Flying Otter: the booth", "Outside the Otter", "Prologue story", "Conversation player build"]
-unreal: {"level": "LVL_MV_Prologue_Pier", "notes": "The camera pass will make new assets only, in /Game/Cinematics/Prologue. HB_Cam_* cameras and the Otter's seating stay as they are."}
-gallery: [{"src": "/images/opening-pier-storyboards/glow-and-late-news.jpg", "caption": "Storyboards: the glow and the late news, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/declans-pitch.jpg", "caption": "Storyboards: Declan's pitch, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/the-booth.jpg", "caption": "Storyboards: the booth, 13 boards, with a floor plan of the sightline.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/outside-the-otter.jpg", "caption": "Storyboards: outside the Otter, 6 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}]
+unreal: {"level": "LVL_MV_Prologue_Pier", "notes": "The camera pass has its own assets only, in /Game/Cinematics/Prologue: 31 shots and 4 masters. Nothing is placed in the level. HB_Cam_* cameras and the Otter's seating stay as they are."}
+gallery: [{"src": "/images/opening-pier-storyboards/glow-and-late-news.jpg", "caption": "Storyboards: the glow and the late news, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/declans-pitch.jpg", "caption": "Storyboards: Declan's pitch, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/the-booth.jpg", "caption": "Storyboards: the booth, 13 boards, with a floor plan of the sightline.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/outside-the-otter.jpg", "caption": "Storyboards: outside the Otter, 6 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/unreal-pass-1.jpg", "caption": "Six shots from the first Unreal camera pass, with stand-in people.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/pier-storyboards/unreal-jobs/02-results/shots/"}]
 ---
 On Miro: [the four storyboard frames](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694233974064), to the right of the prologue beat map.
 
@@ -33,7 +33,7 @@ Proposed: the last booth on the street side before the glass screen, `Bar_BoothT
 - Declan stays under the Otter's lamp, and the frame opens to the market row and the red SECURITY sign.
 
 ## Timed cut
-`pier-storyboards/animatic/opening-animatic-v1.mp4` in the project files plays the boards against the rough voice tracks, with the lines as subtitles. It runs 5 minutes 20 seconds: the glow and the news 0:49, the pitch 2:25 with four questions asked, the booth 1:36, outside 0:30. Pauses are guesses and the voices are temporary.
+`pier-storyboards/animatic/opening-animatic-v2.mp4` in the project files plays the opening against the rough voice tracks, with the lines as subtitles. Six wide shots (NWS 030, FOB 030, OUT 010, 040, 050 and 060) are real Unreal pictures and the rest are boards. It runs 5 minutes 20 seconds: the glow and the news 0:49, the pitch 2:25 with four questions asked, the booth 1:36, outside 0:30. Pauses are guesses and the voices are temporary.
 
 The lengths below are the total time each shot is on screen in that cut. In the pitch and the booth, most shots are used more than once. OTR 035 was added after the cut showed that one angle on Declan had to carry over a minute of talk.
 
@@ -101,7 +101,9 @@ Scene: [[Outside the Otter]]. Declan stays under the lamp. The frame opens to th
 
 ## Still open
 - Jordan's notes on the boards. Tony directs the cameras, so Tony should see them too.
-- NWS 010 needs a small seafloor set or an effects shot, and the TV needs its news picture.
-- NWS 050 depends on the bar window reflecting Gabe. That has not been tested in the level.
+- NWS 010 needs a small seafloor set or an effects shot. The Otter's TVs show a placeholder newsreader, so the seafloor news picture still has to be made; pass 2 uses a stand-in.
+- NWS 050: tested, and the window behind the bar does not reflect Gabe. Pass 2 fakes it with a dim mirrored stand-in behind the glass. The finished shot needs a proper answer.
+- FOB 120 and OUT 010 need the street door open, but its leaves are part of one mesh with the front window frames.
 - Lengths are guesses from the draft lines. They change when the lines do.
-- Rough camera pass: the script is in the project files at `pier-storyboards/unreal-jobs/02-rough-camera-pass/`. It makes one sequence per shot and one master per scene, with coloured stand-ins, and adds nothing to the level. OTR 035 and the timed lengths are not in it yet.
+- Unreal camera pass 1 is built: `LS_PRO_<Scene>_SH####` and one `LS_PRO_<Scene>_Master` per scene. The framing matches the boards. The seated stand-ins sit about 25 cm too far back, and the standing ones have no front.
+- Unreal camera pass 2 fixes those, adds OTR 035 and the timed lengths, and renders moving shots for the next cut. It is in the project files at `pier-storyboards/unreal-jobs/03-camera-pass-v2/` and has not been run.
