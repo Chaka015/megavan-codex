@@ -16,7 +16,7 @@ A reusable set of digital advert formats for dispersal through the game. They be
 | Format | Size | Picture shape | Texture to author | Read distance and copy | Brightness cap (x Otter sign) | Where |
 |---|---|---|---|---|---|---|
 | 1 Wall board (was the CRT video wall) | One lamp board, 1.8 x 1.4 m, 192 x 144 small lamps (about 9 mm each), in a steel weather cabinet with a rain hood | 4:3 | 1536 x 1152 | 5-40 m: picture, word, short line | 0.3 | Walls, frames, platforms |
-| 2 Column | One tall lamp board on a post, 0.5 x 1.2 m, 72 x 162 small lamps | 4:9 (same as the Fairfield screens, so the art is shared) | 1024 x 2304 | 5-15 m: picture plus one word | 0.3 | Posts, platforms, gates |
+| 2 Column | One tall lamp board on a post, 0.5 x 1.2 m, 72 x 162 small lamps | 4:9 | 1024 x 2304 | 5-15 m: picture plus one word | 0.3 | Posts, platforms, gates |
 | 3 Single tube | 20-inch CRT in a steel hood | 4:3 | 800 x 600 | 1-8 m: picture, a line, small print | 0.2 | Kiosks, booths, shelters, canteens |
 | 4 LED message strip | Dot matrix, 2.88 x 0.18 m | 16:1, text only | One line of copy as 1-bit dots | 2-30 m: one line, about 24 letters, scrolling | 0.25 | Kiosk tops, platforms, other bars (never the Flying Otter) |
 | 5 Video board | Lamp-cell board, 6 x 4.5 m, on a steel frame | 4:3 (shares the tube art) | 1536 x 1152 | 30-120 m: picture plus one word | 0.3, judged by area too | A rare landmark: one or two hero spots, on a wall with no windows to cover or on the roof of a low street building |
@@ -46,7 +46,7 @@ One campaign is two pictures (4:3 and 4:9), one line of copy and the logo.
 | [[Second Shift]] column | The kerb of the pier market | Hot noodles, beside the food stalls |
 | [[Brunhold]] message strip and small TV | A market wagon two along from REPAIRS | Sells what the wagon pours |
 
-## Fairlead's two spots (approved Dec 23, not placed yet)
+## Fairlead's two spots (approved and placed in the pier level Dec 23)
 | Advert | Where | Why there |
 |---|---|---|
 | [[Fairlead]] small TV | A bracket on the side of the newsstand by the Otter | People buy cigarettes and papers here |
@@ -59,4 +59,3 @@ The screens and housings are in Unreal under `/Game/Megavan/Props/AdScreens`. Th
 ## Open
 - The finer wall board is in Unreal but not placed. In a test at 10 m it shows a grid of darker squares (moiré); fix that before placing one, without smoothing the dots up close.
 - Animating the billboards: what moves, and how many frames. Jordan wants this later.
-- The Gravik Metals ad for the Fairfield screen still needs artwork; it uses the 4:9 shape.

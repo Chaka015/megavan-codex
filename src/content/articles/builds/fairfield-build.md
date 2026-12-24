@@ -24,6 +24,9 @@ Built, imported and saved on Dec 10 (bucket 2 of the overnight buildup), not com
 - To repaint: make_lights.py, then g.repaint() in fairfield_test.py with a **blank level open** (importing with the pier open has crashed the editor). g.undo() puts the old look back. Files, pictures and plan: project files fairfield-test/.
 - Known weakness: the lowest part of the towers is still faint from the deck, where the haze is thickest.
 
+## Screen adverts (Dec 23)
+Approved; the package for Unreal is ready but hasn't run. Each screen (HB_VSK_SB_Screen_T3 on the left from the pier, _T2 on the right) gets its own material in slot 1: MI_AdPair_Fairfield_T3 and _T2 in Props/AdScreens. Both screens share MI_VSK_SB_Screen, so never edit that one. The boards are 110 x 250 lamps, one every 20 cm, and swap adverts every 20 seconds. Files: project files fairfield-ads/ and ad-screens/for-unreal-r2/ (place_ads_fairfield.py).
+
 ## Layout
 Unreal-local origin at world (414, -980, 0) m, mirrored Y. Towers along the line (yaw 204) at s 0, 72, 140 and 214 with heights 168, 242, 206 and 182 m and 30 m faces. Bridge soffit 162 - 0.00133(s-106)^2, a 9.6 m section, spans in the gaps only. Screens 22 x 50 m, z 104-154, centred on the fronts of T2 and T3 and mirrored about s 106. Podium 258 x 60 x 34 m. Station hall s 76-136, z 84-99.
 
@@ -33,4 +36,4 @@ Skytrain contract: beam z 93-96 through portals; car and hanger 6.5 m at most; p
 skyline-plan/skybridge-model/ (brief with AD changes, material intent, import log, build_skybridge.py, preview_skybridge.py, sheet-elevation.png, AD reviews, in-level captures); skyline-plan/centrepieces/skybridge-r2/ (screen-pair-b.png, ad-note-screens.md). Record Saved/HarbourBlockin/skybridge_model_touched.json.
 
 ## Open
-Matched or independent screen content (Lead Writer); an optional peaked crown cap (+13.5 m).
+An optional peaked crown cap (+13.5 m).
