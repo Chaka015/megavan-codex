@@ -61,7 +61,7 @@ Tony's MissionCharts plugin already has Conversation Choice, Say and Play Level 
 Follows the design on Tony's card: replies on the right (warm, neutral, hard), questions on the left, always in the same place. A tag on the choice in the script picks the spoke; untagged choices fill in order. Picking works like the command wheel: hold E or L1, look, release (Tony, Dec 20, for now). When a choice belongs to someone other than the character being played, the spoke shows their name.
 
 ## Cameras
-- Tony makes the shots in Sequencer. The script calls one by its number, for example `# shot: OTR_010`. Several scenes already carry shot numbers.
+- Tony makes the shots in Sequencer. The script calls one by its number, for example `# shot: OTR_010`. Several scenes already carry shot numbers. Shot names start with the scene's voice code: see [[TDD: Where things live in the Unreal project]].
 - A shot is built around the place the conversation happens, so moving the table moves its cameras.
 - A line with no shot gets a simple automatic one (two-shot, or over the shoulder of whoever is listening), so every scene can be watched before its shots exist.
 - Big moments can hand over to a full cutscene and come back.

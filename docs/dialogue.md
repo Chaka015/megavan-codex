@@ -57,6 +57,7 @@ It names the line's wav, face animation and subtitle in Unreal.
   Sounds and notes in (brackets) are not lines and get no ID.
 - One ID is one written line. A line that several voices share (the shared guard barks, "any of the three",
   "GABE and LU") has one ID, so its recordings need a suffix per voice. How to name those isn't decided.
+- Shots use the same scene code: `# shot: GT1_010` in the scene whose voice code is `GT1`.
 - Tests: `npm test`.
 
 ## For the game
