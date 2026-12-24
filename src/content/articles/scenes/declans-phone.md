@@ -26,7 +26,7 @@ Beat 18. The demo has ended on the trailer shots and the name. Then, like an aft
 INT. THE FLYING OTTER - NIGHT
 The bar, late and nearly empty. The phone at the end of it is ringing. DECLAN sits beside it, as if he has been sitting beside it for hours.
 He lets it ring once more. He puts the smile on. He picks up.
-DECLAN: Hey, kid. How'd it go? DEC_PHN_001 # vo: DEC_PHN_001
+DECLAN: Hey, kid. How'd it go? # vo: DEC_PHN_001
 (Yelling. It bursts out of the receiver, too loud and too broken up to follow.)
 Declan's face drops. All of it, at once: the charm, the smile, the ease.
 He doesn't say anything. The yelling doesn't stop.

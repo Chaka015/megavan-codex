@@ -28,34 +28,34 @@ Written to survive interruption. Lines marked [trim] can go if the walk is short
 EXT. THE PAC DOCKS, BEYOND THE SECOND GATE - NIGHT
 
 They step over the fallen gate. Rain on steel. Behind them, Duff hasn't moved.
-RAY: I hit my boss. RAY_QUI_001 # vo: RAY_QUI_001
-GABE: You did. GAB_QUI_001 # vo: GAB_QUI_001
-RAY: I hit him pretty good. RAY_QUI_002 # vo: RAY_QUI_002
-WREN: You really did. WRN_QUI_001 # vo: WRN_QUI_001
-RAY: He's gonna be so mad. RAY_QUI_003 # vo: RAY_QUI_003
+RAY: I hit my boss. # vo: RAY_QUI_001
+GABE: You did. # vo: GAB_QUI_001
+RAY: I hit him pretty good. # vo: RAY_QUI_002
+WREN: You really did. # vo: WRN_QUI_001
+RAY: He's gonna be so mad. # vo: RAY_QUI_003
 Ahead, a dark lane runs along the front of the trucks. Gabe starts toward it.
-RAY: Not that way. They shut the lane at night. RAY_QUI_004 # vo: RAY_QUI_004
-GABE: Which way's the loading dock? GAB_QUI_002 # vo: GAB_QUI_002
-RAY: Round the back. Come on. RAY_QUI_005 # vo: RAY_QUI_005
-LU (low, to Gabe): He knows his way around. That's something. LU_QUI_001 # vo: LU_QUI_001
-GABE (low): Told you he was our guy. GAB_QUI_003 # vo: GAB_QUI_003
+RAY: Not that way. They shut the lane at night. # vo: RAY_QUI_004
+GABE: Which way's the loading dock? # vo: GAB_QUI_002
+RAY: Round the back. Come on. # vo: RAY_QUI_005
+LU (low, to Gabe): He knows his way around. That's something. # vo: LU_QUI_001
+GABE (low): Told you he was our guy. # vo: GAB_QUI_003
 They turn away from the lane, along the blind side of the shed. Only the rain, and the cranes.
-RAY: I'm Ray, by the way. RAY_QUI_006 # vo: RAY_QUI_006
-GABE: Yeah. We heard. GAB_QUI_004 # vo: GAB_QUI_004
+RAY: I'm Ray, by the way. # vo: RAY_QUI_006
+GABE: Yeah. We heard. # vo: GAB_QUI_004
 Ray waits for the rest of it. Nobody gives him a name.
-RAY: So what do you people do? [trim] RAY_QUI_007 # vo: RAY_QUI_007
-LU: We move things. [trim] LU_QUI_002 # vo: LU_QUI_002
-RAY: I move things. [trim] RAY_QUI_008 # vo: RAY_QUI_008
-LU: Then we're practically colleagues. [trim] LU_QUI_003 # vo: LU_QUI_003
+RAY: So what do you people do? [trim] # vo: RAY_QUI_007
+LU: We move things. [trim] # vo: LU_QUI_002
+RAY: I move things. [trim] # vo: RAY_QUI_008
+LU: Then we're practically colleagues. [trim] # vo: LU_QUI_003
 A few steps of nothing.
-RAY: My wife's gonna kill me. RAY_QUI_009 # vo: RAY_QUI_009
-WREN: She sounded nice. WRN_QUI_002 # vo: WRN_QUI_002
-RAY: She is nice. That's what makes it bad. RAY_QUI_010 # vo: RAY_QUI_010
-RAY (to Gabe): You got kids? RAY_QUI_011 # vo: RAY_QUI_011
+RAY: My wife's gonna kill me. # vo: RAY_QUI_009
+WREN: She sounded nice. # vo: WRN_QUI_002
+RAY: She is nice. That's what makes it bad. # vo: RAY_QUI_010
+RAY (to Gabe): You got kids? # vo: RAY_QUI_011
 Gabe looks at the shed. At his boots. Anywhere else.
-GABE: How far's this dock? GAB_QUI_005 # vo: GAB_QUI_005
-RAY: It's right there. RAY_QUI_012 # vo: RAY_QUI_012
-GABE: Good. GAB_QUI_006 # vo: GAB_QUI_006
+GABE: How far's this dock? # vo: GAB_QUI_005
+RAY: It's right there. # vo: RAY_QUI_012
+GABE: Good. # vo: GAB_QUI_006
 Lu has heard all of that. He doesn't say a word about it.
 Steps lead up to the back of the platform. Beyond them, a row of trailers, doors shut.
 ```
@@ -64,8 +64,8 @@ Steps lead up to the back of the platform. Beyond them, a row of trailers, doors
 
 | Trigger | Speaker | Variants |
 |---|---|---|
-| Heads for the truck lane | Ray | "Lane's shut. Round the back." # vo: RAY_QUI_013 RAY_QUI_013 / "Not that way. This way." # vo: RAY_QUI_014 RAY_QUI_014 |
-| Stands still | Ray | "You coming?" # vo: RAY_QUI_015 RAY_QUI_015 / "We shouldn't stand here." # vo: RAY_QUI_016 RAY_QUI_016 |
+| Heads for the truck lane | Ray | "Lane's shut. Round the back." # vo: RAY_QUI_013 / "Not that way. This way." # vo: RAY_QUI_014 |
+| Stands still | Ray | "You coming?" # vo: RAY_QUI_015 / "We shouldn't stand here." # vo: RAY_QUI_016 |
 
 ## Writer notes
 

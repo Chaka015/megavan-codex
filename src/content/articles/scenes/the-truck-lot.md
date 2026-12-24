@@ -28,11 +28,11 @@ One goblin, alone, talking to himself. Quick, jumpy, bored. He should be funny b
 
 | Trigger | Speaker | Variants |
 |---|---|---|
-| Walking his loop, to himself | Goblin | "Check the lot, they said. Check it for what?" # vo: GOB_TRU_001 GOB_TRU_001 / "Truck. Truck. Truck. All here." # vo: GOB_TRU_002 GOB_TRU_002 / "Who steals a truck? Nobody. Nobody steals a truck." # vo: GOB_TRU_003 GOB_TRU_003 |
-| Hears something | Goblin | "Hello? Is that a cat?" # vo: GOB_TRU_004 GOB_TRU_004 / "I heard that. Did I hear that?" # vo: GOB_TRU_005 GOB_TRU_005 |
-| Sees something | Goblin | "Hey. Hey! Who's that?" # vo: GOB_TRU_006 GOB_TRU_006 / "Lot's closed! Is somebody there?" # vo: GOB_TRU_007 GOB_TRU_007 |
-| Walks up and finds Gabe | Goblin | "You a driver? You don't look like a driver." # vo: GOB_TRU_008 GOB_TRU_008 / "You can't be in here. Can you? No. You can't." # vo: GOB_TRU_009 GOB_TRU_009 |
-| Finds nothing, goes back to his loop | Goblin | "Nothing. I'm talking to trucks." # vo: GOB_TRU_010 GOB_TRU_010 / "It was a cat. Good. I like cats." # vo: GOB_TRU_011 GOB_TRU_011 |
+| Walking his loop, to himself | Goblin | "Check the lot, they said. Check it for what?" # vo: GOB_TRU_001 / "Truck. Truck. Truck. All here." # vo: GOB_TRU_002 / "Who steals a truck? Nobody. Nobody steals a truck." # vo: GOB_TRU_003 |
+| Hears something | Goblin | "Hello? Is that a cat?" # vo: GOB_TRU_004 / "I heard that. Did I hear that?" # vo: GOB_TRU_005 |
+| Sees something | Goblin | "Hey. Hey! Who's that?" # vo: GOB_TRU_006 / "Lot's closed! Is somebody there?" # vo: GOB_TRU_007 |
+| Walks up and finds Gabe | Goblin | "You a driver? You don't look like a driver." # vo: GOB_TRU_008 / "You can't be in here. Can you? No. You can't." # vo: GOB_TRU_009 |
+| Finds nothing, goes back to his loop | Goblin | "Nothing. I'm talking to trucks." # vo: GOB_TRU_010 / "It was a cat. Good. I like cats." # vo: GOB_TRU_011 |
 
 ## The crew
 
@@ -40,16 +40,16 @@ The first four play once. The rest depend on what the player does.
 
 | Trigger | Speaker | Variants |
 |---|---|---|
-| His torch comes off the post | Wren | "Torch. One guard, coming this way." # vo: WRN_TRU_001 WRN_TRU_001 |
-| Straight after | Gabe | "Between the trucks. Get down." # vo: GAB_TRU_001 GAB_TRU_001 |
-| Hidden, he is on his loop | Lu | "He'll walk right past us, if we let him." # vo: LU_TRU_001 LU_TRU_001 |
-| Hidden, a moment later | Wren | "Or get behind him. Stay low, and he won't hear you." # vo: WRN_TRU_002 WRN_TRU_002 |
-| Player stands in the open too long | Wren | "Gabe. Down." # vo: WRN_TRU_003 WRN_TRU_003 / "He's going to see you." # vo: WRN_TRU_004 WRN_TRU_004 |
-| He is walking over to look | Lu | "He's only curious. Slip away, and he'll lose interest." # vo: LU_TRU_002 LU_TRU_002 |
-| Gabe knocks him out | Wren | "Out cold. Nice." # vo: WRN_TRU_005 WRN_TRU_005 |
-| Gabe knocks him out, a beat later | Lu | "You've still got the hands, then." # vo: LU_TRU_003 LU_TRU_003 |
-| He passes and they slip away | Lu | "There. Nobody hurt, nobody the wiser." # vo: LU_TRU_004 LU_TRU_004 |
-| Clear, either way | Gabe | "One down here. There'll be more inside." # vo: GAB_TRU_002 GAB_TRU_002 |
+| His torch comes off the post | Wren | "Torch. One guard, coming this way." # vo: WRN_TRU_001 |
+| Straight after | Gabe | "Between the trucks. Get down." # vo: GAB_TRU_001 |
+| Hidden, he is on his loop | Lu | "He'll walk right past us, if we let him." # vo: LU_TRU_001 |
+| Hidden, a moment later | Wren | "Or get behind him. Stay low, and he won't hear you." # vo: WRN_TRU_002 |
+| Player stands in the open too long | Wren | "Gabe. Down." # vo: WRN_TRU_003 / "He's going to see you." # vo: WRN_TRU_004 |
+| He is walking over to look | Lu | "He's only curious. Slip away, and he'll lose interest." # vo: LU_TRU_002 |
+| Gabe knocks him out | Wren | "Out cold. Nice." # vo: WRN_TRU_005 |
+| Gabe knocks him out, a beat later | Lu | "You've still got the hands, then." # vo: LU_TRU_003 |
+| He passes and they slip away | Lu | "There. Nobody hurt, nobody the wiser." # vo: LU_TRU_004 |
+| Clear, either way | Gabe | "One down here. There'll be more inside." # vo: GAB_TRU_002 |
 
 ## Writer notes
 
