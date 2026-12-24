@@ -3,7 +3,7 @@ title: "Yard and harbour vehicles build"
 type: "build"
 canon: "Canon"
 summary: "The docks forklift and yard tractor, the civilian hatchback in four paints and the work boat: approved designs and finished models. All are placed and saved in the pier and docks levels."
-aliases: ["Forklift", "Yard forklift", "Yard tractor", "Terminal tractor", "Hatchback", "Civilian car", "Work boat", "Kettle"]
+aliases: ["Crane truck", "Reach stacker", "Forklift", "Yard forklift", "Yard tractor", "Terminal tractor", "Hatchback", "Civilian car", "Work boat", "Kettle"]
 tags: ["production", "docks", "pier", "vehicles", "harbour", "prologue"]
 fields: {"area": "The docks, the pier and the harbour", "level": "LVL_MV_Prologue_Pier, LVL_MV_Prologue_Docks", "status": "Placed in both levels; guard paths near the docks machines not tested", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
 related: ["Prologue vehicles build", "Docks greybox build", "Harbour boats build", "Pacific Crown"]
@@ -15,6 +15,9 @@ decisions:
   - date: 2026-12-23
     text: "Approved placing the hatchbacks and work boat in the pier level, and the forklifts and yard tractors in the docks level."
     quote: "Pier and docks (picked on a card)"
+  - date: 2026-12-24
+    text: "Approved building the container crane truck in Blender from its mockup, in place of the grey reach stacker, and swapping the grey straddle carrier for one of our finished trailers."
+    quote: "yes"
 gallery:
   - src: /images/yard-harbour-vehicles/forklift-sheet.jpg
     caption: "The yard forklift mockup sheet: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
@@ -40,6 +43,12 @@ gallery:
     status: "Approved"
     date: 2026-12-23
     source: "project-files/vehicles/work-boat/work-boat-mockup-1.jpg"
+  - src: /images/yard-harbour-vehicles/crane-truck-sheet.jpg
+    caption: "The container crane truck mockup sheet: the approved design the model is built from. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-24
+    source: "project-files/vehicles/reach-stacker/reach-stacker-mockup-1.jpg"
   - src: /images/yard-harbour-vehicles/models.jpg
     caption: "The four finished models: forklift, yard tractor, hatchback and work boat."
     kind: "model"
@@ -87,6 +96,15 @@ Four working vehicles that replace grey stand-ins and low-detail pieces in the d
 - The coupling plate is what a trailer locks onto. The yard tractor has no trailer.
 - The work boat's height 0 is the waterline.
 - Each lamp material has a Glow setting; keep it near 1 at night.
+
+## The crane truck (Dec 24)
+The container crane truck, or reach stacker, replaces the grey blocks (`Veh_ReachStacker_01`) the crew hides behind on the way to Gate 2. We owned nothing like it and Fab had nothing free.
+
+- Harbour blue and cream, Pacific Crown crown and PCC. Fleet number R31 is a placeholder.
+- 13.4 m long and 7.2 m high with the arm raised. It holds a painted Salish Star container over the stack in front.
+- The tall grey straddle carrier (`Veh_StraddleCarrier_01`), seen only through a fence, comes out. A finished trailer with two containers is parked there instead.
+- **State:** the game model is built. It is not in Unreal yet. The first try in the docks is unsaved, to check that it still works as cover and the guards still walk their paths.
+- Files: `/mnt/project-files/docks-kit/crane-truck/` and `/mnt/project-files/vehicles/reach-stacker/`
 
 ## In the levels
 Placed and saved on Dec 23. The old pieces are hidden, not deleted. Not yet in Diversion.
