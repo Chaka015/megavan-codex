@@ -60,7 +60,7 @@ Approved by Jordan on Dec 24, from the sheet in the gallery.
 - Nobody finds a body in a dark corner.
 - Found knocked out, his friend wakes him and they start looking. Found dead, it is called in at once.
 
-Being spotted is trouble you can get out of. It never restarts the mission.
+Being spotted is trouble you can get out of. It never restarts the mission. What the alarm brings is a separate proposal: [[Demo plan: More guards on the alarm (Dec 24)]].
 
 ## Learning it
 

@@ -1,0 +1,72 @@
+---
+title: "Demo plan: More guards on the alarm (Dec 24)"
+type: "gdd"
+canon: "Proposed"
+summary: "A proposal for what the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through Gate 1 behind you, search the open ground and leave. A grey test level is written and hasn't run in Unreal."
+aliases: ["Reinforcements", "Response clock", "Alarm countdown"]
+tags: ["design", "gameplay", "prologue"]
+fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-24"}
+related: ["Demo plan: Docks stealth and hacking (Dec 23)", "Gameplay design: In-game screens (Dec 24)", "Docks stealth test build", "Docks frame time"]
+source: "Proposal by Claude, Dec 24, 2026, from Jordan's Dec 1 decisions on missions, enemies and combat"
+gallery: [{"src": "/images/demo-plan-more-guards-dec-24/more-guards.jpg", "caption": "What the alarm counts down to, in the grey test yard.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-more-guards/"}]
+---
+The alarm strip Jordan approved on Dec 24 counts down to more guards, but nothing in the docks sends any. This is how it could work. **All of it is a proposal**, for a grey test level only. It goes in the docks only after Jordan has seen it and said yes.
+
+## Already decided
+From Jordan's answers of Dec 1 ([[Gameplay design: Changes]], section 15), unless dated otherwise:
+- Reinforcements really arrive when the response clock runs out.
+- A guard found dead starts the clock. One found knocked out only raises suspicion.
+- Killing shortens the clock and brings tougher guards.
+- A guard taken down while he is calling never reports.
+- Being spotted is trouble you can get out of. It never restarts the mission (Dec 24).
+
+## The clock
+| What happens | What the clock does |
+|---|---|
+| A camera or the searchlight has you | It starts at once, from 45 seconds |
+| A guard is sure of you | It starts after 2 seconds on his radio. Take him down first and nobody hears |
+| You're out of sight for 3 seconds | It stops, and the strip says SEARCHING |
+| You're seen again | It carries on from where it stopped |
+| You stay hidden about 20 seconds more, and nobody is still looking | Quiet. It is full again |
+| A guard is found dead | 30 seconds at most, and hiding doesn't stop it |
+| A guard is found knocked out | Nothing. His friend wakes him and they look, as now |
+| An orc worker gets through on the phone | The nearest guard comes, as now. If the clock has already started, it loses 15 seconds |
+
+## The two guards
+- Two, never more. They come in through Gate 1, behind you, the way the crew came. In the second half of the yard they would come through Lu's gate, which is open by then. Gate 2 and the lane where the soldiers wait stay out of it.
+- They never step into view. If you're watching the gate or within 12 m of it, they wait until you aren't.
+- One runs to where you were last seen, the other to the open spot nearest to it. Then they walk between open spots nearby.
+- They don't search the dark hiding places, or climb the containers. If that is where you were seen, they go to the open spot beside it.
+- After 40 seconds without seeing you they walk out. Be seen again and the same two can come back.
+- Beat both and nobody else comes. The strip then says ALARM with no countdown.
+- The scene at Gate 2 has no alarm in the story, so reaching Gate 2 should end one. Not in the test.
+- A death restarts at the last gate, with a full clock and both guards back outside.
+
+## What the rehearsal showed
+The logic ran outside Unreal with the real text of our patrol and caller Blueprints, and stand-ins for eyes, ears and walking. All 22 checks pass. Six ways of playing the first yard, 12 starts each:
+
+| Way of playing | Time seen | The two guards came |
+|---|---|---|
+| Walk, and hide when seen | 5 to 8 s | 0 of 24 |
+| Jog or sprint through, never hide | 3 to 15 s | 0 of 36 |
+| Stop where you're seen | 43 s | 10 of 12, after about 56 s |
+
+- Once they are in, hiding got back to quiet in about 90 seconds, and running on reached Lu's box in 26. At most two guards were on the player at once. That is one starting situation, tried 8 times for each.
+- **It doesn't stop rushing.** A 30 second clock gave the same result, because the first yard takes 35 to 50 seconds to run through. If rushing is too cheap, the fix is in the yard, not in this clock.
+
+Nobody has judged how it feels.
+
+## Cost
+The two guards stand asleep outside the gate until they're needed, with their bodies and brains switched off, because a figure that is only hidden still costs time ([[Docks frame time]]). The test measures them asleep, waking and hunting.
+
+## Still open
+- **Tougher guards after a kill.** Decided on Dec 1, but it needs dwarf guards from Tony. For now the same two come sooner.
+- **Shooting.** Guards in our tests only say they would shoot. Once they do, a limit on how many shoot at once belongs in Tony's guard brain.
+- **The docks have two callers,** one for each half of the yard. The test level has one.
+- The strip still has to read this clock. "Build the in-game screens" adds that after its own first run in Unreal.
+
+## The test level
+`LVL_MV_GB_MoreGuards`, a copy of the grey yard, with `BP_MV_GB_MoreGuards`. Written on Dec 24, not run in Unreal yet. Tony's guards are placed copies, unchanged, and none of our other Blueprints is edited. Every number is on the placed `GB_MoreGuards`.
+
+## Files
+Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README) and `dev/` (the logic's source, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build.py`, which writes the ZIP).

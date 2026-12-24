@@ -62,7 +62,7 @@ They match the state lamps on the security cameras and searchlights. Colour is n
 | Crew health | Bottom left. Ten segments each, the character you play on top | Someone is hurt, a gun is out, or a guard is near |
 | Guard awareness | Over the guard's head. Five segments | He sees or hears something. Matches Idle, Suspect and Alert |
 | A guard you can't see | The same meter bent on a ring around the centre (new) | As above |
-| Searching, then alarm | Top centre | Searching runs down to quiet. Alarm runs down to more guards |
+| Searching, then alarm | Top centre | Searching runs down to quiet. Alarm runs down to more guards: see [[Demo plan: More guards on the alarm (Dec 24)]] (proposed) |
 | Last seen | Gabe's outline in the world | While guards search |
 | Prompts | Beside the object | Within reach. The button matches the pad or keyboard in use |
 | Hurt | A red mark toward whoever hit you, and red screen edges | On a hit |
