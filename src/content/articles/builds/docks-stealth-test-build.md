@@ -8,7 +8,7 @@ tags: ["production", "gameplay", "prologue"]
 fields: {"area": "Docks, and grey test levels", "level": "LVL_MV_GB_Searchlight, LVL_MV_GB_Camera, LVL_MV_GB_Patrol, LVL_MV_GB_Yard, LVL_MV_Prologue_Docks_Stealth", "status": "Playable grey tests", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Demo plan: Docks stealth and hacking (Dec 23)", "Docks kit build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Stealth"]}
-gallery: [{"src": "/images/docks-stealth-test-build/guard-hands-stretched.jpg", "caption": "For Tony: the guard's hands stretch into spikes that meet on the floor between his feet.", "kind": "capture", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/rules-results/"}, {"src": "/images/docks-stealth-test-build/yard-dark-corner.jpg", "caption": "Joined yard: in a dark corner on the quay while the light passes.", "kind": "capture", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/yard-results/"}, {"src": "/images/docks-stealth-test-build/yard-lus-box.jpg", "caption": "Joined yard: Lu's box and the gate.", "kind": "capture", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/yard-results/"}, {"src": "/images/docks-stealth-test-build/patrol-behind-guard.jpg", "caption": "Patrol test: Gabe behind Guard A.", "kind": "capture", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/patrol-results/"}, {"src": "/images/docks-stealth-test-build/patrol-body-in-dark.jpg", "caption": "Patrol test: a body in the dark, and Guard B walking past.", "kind": "capture", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/patrol-results/"}, {"src": "/images/docks-stealth-test-build/camera-zap.jpg", "caption": "Camera test: zapping a camera.", "kind": "capture", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/camera-results/"}, {"src": "/images/docks-stealth-test-build/searchlight-beam.jpg", "caption": "Searchlight test, with its beam.", "kind": "capture", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/patrol-results/"}]
+gallery: [{"src": "/images/docks-stealth-test-build/first-guard.jpg", "caption": "The first guard in the truck lot has seen Gabe and walks over with his torch.", "kind": "capture", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/first-guard-results/v2-saved/"}, {"src": "/images/docks-stealth-test-build/guard-hands-stretched.jpg", "caption": "For Tony: the guard's hands stretch into spikes that meet on the floor between his feet.", "kind": "capture", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/rules-results/"}, {"src": "/images/docks-stealth-test-build/yard-dark-corner.jpg", "caption": "Joined yard: in a dark corner on the quay while the light passes.", "kind": "capture", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/yard-results/"}, {"src": "/images/docks-stealth-test-build/yard-lus-box.jpg", "caption": "Joined yard: Lu's box and the gate.", "kind": "capture", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/yard-results/"}, {"src": "/images/docks-stealth-test-build/patrol-behind-guard.jpg", "caption": "Patrol test: Gabe behind Guard A.", "kind": "capture", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/patrol-results/"}, {"src": "/images/docks-stealth-test-build/patrol-body-in-dark.jpg", "caption": "Patrol test: a body in the dark, and Guard B walking past.", "kind": "capture", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/patrol-results/"}, {"src": "/images/docks-stealth-test-build/camera-zap.jpg", "caption": "Camera test: zapping a camera.", "kind": "capture", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/camera-results/"}, {"src": "/images/docks-stealth-test-build/searchlight-beam.jpg", "caption": "Searchlight test, with its beam.", "kind": "capture", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/patrol-results/"}]
 ---
 Small grey levels to try the stealth in [[Demo plan: Docks stealth and hacking (Dec 23)]], one mechanic at a time, and the same pieces placed in the docks. No feedback from Jordan yet. Every rule and number is a proposal.
 
@@ -34,8 +34,24 @@ It copies the part of the port plan between Gate 1 and Lu's gate at full size. J
 - If the nearest guard is knocked out, the next one goes.
 
 ## In the docks
-Placed and saved on Dec 24, after Jordan approved the layout and the placing. It is its own sublevel, `LVL_MV_Prologue_Docks_Stealth`, attached to the docks: four guards, four cameras, two searchlights and eleven dark places. The docks Play test passes 7 of 7.
+Placed and saved on Dec 24, after Jordan approved the layout and the placing. It is its own sublevel, `LVL_MV_Prologue_Docks_Stealth`, attached to the docks: five guards, four cameras, two searchlights and fourteen dark places. The docks Play test passes 7 of 7.
 
+**How to play it.** Open `LVL_MV_Prologue_Docks` and press Play.
+1. **Truck lot.** Follow the road from the landing. One guard with a torch crosses to the parked trucks. Crouch between the trucks until he passes, or crouch up behind him and tap F.
+2. **Gate 1** opens by itself when Gabe reaches it.
+3. **The yard.** Go west past the searchlight, two cameras and a guard to the box with the blue glow. Hold L for 4 seconds to open Lu's gate.
+4. **Behind Lu's gate.** A second searchlight, two more cameras and more guards, then Gate 2, which falls as Gabe reaches it.
+
+| Key | Does |
+|---|---|
+| C | Crouch, or take cover at a wall |
+| F | Tap behind a guard to knock him out, keep holding to kill |
+| Hold H, 2 seconds | Zap a camera |
+| U | Pretend silencer on or off, for shots at cameras |
+| Hold L at the box, 4 seconds | Open Lu's gate |
+| Tab | Swap character |
+
+- **The first guard**, in the truck lot before Gate 1, passes 9 of 9. He waits at the post until Gabe is about 75 m away, then walks a loop round the trucks. If he sees Gabe he calls out and walks over. He never raises an alarm and gives up when Gabe hides. He costs about 0.1 ms on the graphics card with his torch.
 - Holding L at Lu's box opens Lu's gate, as a stand-in for his hack.
 - Cameras One and Two and the quay searchlight catch Gabe, and Guard One comes. So do Cameras Three and Four and the crossing light.
 - Wren and Lu follow through Gate 2, Lu's gate and truck gate 2, there and back. At Gate 2 they go one after the other, and both are through within 0.8 seconds of Gabe stopping. All 42 checks at the three gates pass, and 14 of 14 at Gate 2 with the kicked door on the ground.
@@ -43,7 +59,8 @@ Placed and saved on Dec 24, after Jordan approved the layout and the placing. It
 - `LVL_MV_GB_DocksRules` tests the rules made for the docks (7 of 7 pass): guards who stand still, one who never leaves his spot, one who can't be taken down, and seeing through chain-link.
 
 ## Next
-- **One easy guard before Gate 1.** Approved by Jordan on Dec 24. Written, not in the docks yet.
+- **Only the character you're playing gives you away (Proposed, waiting for its Unreal test).** Today every guard except the first, and every camera and searchlight, also looks for Wren and Lu. In a test with all three crouched by Guard One's patrol, Gabe was hidden in the dark but Wren and Lu stood just outside it, and the guard was sure within 11 seconds. The player can't steer where they stand, so that is unfair. One switch, `CrewCounts`, brings the old rule back.
+- **The white beam behind the truck lot (Proposed).** `PacPrecinct_Waterfront_Beam` reads as a solid white pipe, and a light that sweeps but can't catch you teaches the wrong thing beside the first guard. The proposal is to hide it; the red beams on the far towers stay.
 - **Lu's hacking.** Jordan chose riding the cameras on Dec 24. Mockups are with Jordan; nothing is built.
 
 Saved in the docks on Dec 24: the searchlights now stand on the new crane and their beams read as light, the crew can follow from the landing to Gate 1, and three orc workers run to a phone and report you if you point a gun at them (stand-in figures).
@@ -70,6 +87,8 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - Send a guard to the ground under a camera, not to the camera, or he stands still.
 - **How a gate opens a path.** The docks' own nav mesh is set to Dynamic Modifiers Only, so nothing is rebuilt in Play. `BP_MV_GB_GateNav` markers close each gateway while something solid stands there and open it once it's clear, whatever opened the gate. The gate leaves themselves must not affect navigation. A navigation link is too narrow for this: two companions block each other at its single point. `BP_MV_GB_GateLink` is no longer used. Opening Gate 2 causes no slow frame of its own: with only a frame recorder running, the worst frame was 25 ms in the second before and 39 ms in the two seconds after, and that one came more than a second after the door opened. The 46 to 48 ms frames seen earlier were with the test script running.
 - **Taking turns at a door.** At Gate 2 the same Blueprint makes the second companion wait, the way Tony's CompanionTick does at a climb. It sets `NextPathTime`, `LastPathTime` and `StuckTime` on the running component, in Play only. Tony's Blueprints aren't changed.
+- To ask who a guard sees, ask his senses about each person. Tony's `NearestSeenCrew` gives the nearest one and `InvestigateSpot` the first one, so comparing them makes a "noise" out of nothing when two of the crew are in view.
+- To take a guard down, crouch before you come close. Standing close behind him, he hears you and turns.
 - The Blueprint text format has no `vec` or `array ObjectTypeQuery1`: use MakeVector and a variable.
 - The yard's nav mesh was empty after its first build and fine after a second.
 
@@ -84,5 +103,5 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - Climbing the yard walls wasn't tried.
 
 ## Files
-Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip, DocksGates.zip, DocksFirstGuard.zip and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/ and docks-results-b/.
+Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip, DocksGates.zip, DocksFirstGuard.zip, DocksCrewHide.zip and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/ and docks-results-b/.
 The logic text in the results folders is what runs in Unreal; it is newer than the ZIPs.
