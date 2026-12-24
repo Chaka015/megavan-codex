@@ -38,12 +38,11 @@ Placed and saved on Dec 24, after Jordan approved the layout and the placing. It
 
 - Holding L at Lu's box opens Lu's gate, as a stand-in for his hack.
 - Cameras One and Two and the quay searchlight catch Gabe, and Guard One comes. So do Cameras Three and Four and the crossing light.
-- Wren and Lu follow through Gate 2 once it opens.
+- Wren and Lu follow through Gate 2, Lu's gate and truck gate 2, there and back. At Gate 2 they go one after the other, and both are through within 0.8 seconds of Gabe stopping. All 42 checks at the three gates pass, and 14 of 14 at Gate 2 with the kicked door on the ground.
 - Lu's gate is solid sheet metal, so Camera One only watches the ground in front of it until it opens.
 - `LVL_MV_GB_DocksRules` tests the rules made for the docks (7 of 7 pass): guards who stand still, one who never leaves his spot, one who can't be taken down, and seeing through chain-link.
 
 ## Next
-- **Wren and Lu jam at Gate 2.** They stand in front of it for up to 13 seconds, because the navigation link is a single point. The fix replaces the links with navigation markers across each gateway. Three versions were stopped by their own checks and undone; version 4 hasn't run yet.
 - **One easy guard before Gate 1.** Approved by Jordan on Dec 24. Written, not in the docks yet.
 - **Lu's hacking.** Jordan chose riding the cameras on Dec 24. Mockups are with Jordan; nothing is built.
 
@@ -55,7 +54,7 @@ Saved in the docks on Dec 24: the searchlights now stand on the new crane and th
 - The silencer is a switch on the camera, not on the gun. Only the pistol was tried.
 
 ## How it is built
-Everything is ours and in `/Game/Megavan/Greybox/Stealth`: `BP_MV_GB_Searchlight`, `BP_MV_GB_Camera`, `BP_MV_GB_Patrol`, `BP_MV_GB_Caller` (makes the others call each other), `BP_MV_GB_GateLink`, and the materials `M_MV_GB_Beam` and `M_MV_GB_DarkFloor`. The guards are placed copies of Tony's `BP_Megavan_NPC_Guard_02`, unchanged. The patrol calls Tony's Brain during Play only. To remove the tests, delete the folder.
+Everything is ours and in `/Game/Megavan/Greybox/Stealth`: `BP_MV_GB_Searchlight`, `BP_MV_GB_Camera`, `BP_MV_GB_Patrol`, `BP_MV_GB_Caller` (makes the others call each other), `BP_MV_GB_GateNav` (opens and closes the path at a gate), and the materials `M_MV_GB_Beam` and `M_MV_GB_DarkFloor`. The guards are placed copies of Tony's `BP_Megavan_NPC_Guard_02`, unchanged. The patrol calls Tony's Brain during Play only. To remove the tests, delete the folder.
 
 Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees you only within 2 m, and a body there is never found.
 
@@ -69,7 +68,8 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - A Nav Modifier keeps the size its Blueprint registered with. A box size set on a placed one is ignored, so a wide gateway needs several of the default size.
 - In Python, move a placed actor's part with `set_relative_location`. `set_editor_property` is lost on reload.
 - Send a guard to the ground under a camera, not to the camera, or he stands still.
-- The docks' navigation is Static, so a gate that opens in play doesn't open a path by itself. `BP_MV_GB_GateLink` is a navigation link in each gateway that is on only while nothing solid stands there. No rebuild is needed, and it works whatever opens the gate.
+- **How a gate opens a path.** The docks' own nav mesh is set to Dynamic Modifiers Only, so nothing is rebuilt in Play. `BP_MV_GB_GateNav` markers close each gateway while something solid stands there and open it once it's clear, whatever opened the gate. The gate leaves themselves must not affect navigation. A navigation link is too narrow for this: two companions block each other at its single point. `BP_MV_GB_GateLink` is no longer used.
+- **Taking turns at a door.** At Gate 2 the same Blueprint makes the second companion wait, the way Tony's CompanionTick does at a climb. It sets `NextPathTime`, `LastPathTime` and `StuckTime` on the running component, in Play only. Tony's Blueprints aren't changed.
 - The Blueprint text format has no `vec` or `array ObjectTypeQuery1`: use MakeVector and a variable.
 - The yard's nav mesh was empty after its first build and fine after a second.
 
@@ -82,7 +82,8 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - Standing up at Lu's box, both guards can see you. The dark only hides you when you crouch.
 - Jogging straight through the searchlight yard gets you caught, but by the outside check never reaches the 3 second alarm. It may be too forgiving.
 - Climbing the yard walls wasn't tried.
+- Opening a gate gives one or two frames of 46 to 48 ms, against 24 to 28 normally. The test may cause it itself; it needs a reading without the test running.
 
 ## Files
-Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/ and docks-results-b/.
+Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip, DocksGates.zip, DocksFirstGuard.zip and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/ and docks-results-b/.
 The logic text in the results folders is what runs in Unreal; it is newer than the ZIPs.
