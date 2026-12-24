@@ -5,11 +5,11 @@ canon: "Proposed"
 summary: "Which assets to try in Meshy before the plan ends, which stay in Blender, what the credits and rights are, and whether Tripo is worth paying for."
 aliases: ["Meshy", "Tripo", "Image to 3D", "AI 3D"]
 tags: ["studio", "art", "props", "tools", "claude"]
-fields: {"topic": "AI model generators", "applies_to": "Props and set dressing; not characters", "updated": "2026-12-24"}
+fields: {"topic": "AI model generators", "applies_to": "High-priority pieces, and the orc workers and guard", "updated": "2026-12-24"}
 related: ["AI build process: ideas to trial", "Hero zone and poly budgets", "TDD: Toolchain and who drives what", "Character tech: Heads"]
-decisions: [{"date": "2026-12-24", "text": "The orc dock workers and the checkpoint orc guard can be built with Meshy, once Jordan approves Gemini concepts of them.", "quote": "I'm okay with workers a guards being built but i want to approve concepts first that are to our vision thru gemini before we use meshy"}, {"date": "2026-12-24", "text": "Meshy credits go on high-priority pieces, not small props such as rope.", "quote": "A rope is not worth meshy credits. That should be high prio stuff, not the smallest props"}, {"date": "2026-12-24", "text": "Check Fab for something we can use before creating a new item, in Meshy or in Blender.", "quote": "Use fab to see what we can use that’s available there before we create new items"}, {"date": "2026-12-23", "text": "The Meshy plan ends at the end of December. Until then, use it as well as we can instead of making everything in Blender. Whether to take up Tripo is open.", "quote": "let's make sure that we're using them as effectively as possible instead of having you have to do everything in Blender"}]
+decisions: [{"date": "2026-12-24", "text": "Orc look approved: three dock workers in their own clothes and a guard in the black uniform with clear eyes. Their plain views may be uploaded to Meshy.", "quote": "Chose \"Own clothes, uniformed guard\" on a decision card"}, {"date": "2026-12-24", "text": "The orc dock workers and the checkpoint orc guard can be built with Meshy, once Jordan approves Gemini concepts of them.", "quote": "I'm okay with workers a guards being built but i want to approve concepts first that are to our vision thru gemini before we use meshy"}, {"date": "2026-12-24", "text": "Meshy credits go on high-priority pieces, not small props such as rope.", "quote": "A rope is not worth meshy credits. That should be high prio stuff, not the smallest props"}, {"date": "2026-12-24", "text": "Check Fab for something we can use before creating a new item, in Meshy or in Blender.", "quote": "Use fab to see what we can use that’s available there before we create new items"}, {"date": "2026-12-23", "text": "The Meshy plan ends at the end of December. Until then, use it as well as we can instead of making everything in Blender. Whether to take up Tripo is open.", "quote": "let's make sure that we're using them as effectively as possible instead of having you have to do everything in Blender"}]
 ---
-The decisions above are Jordan's. Everything below is Claude's proposal. No prop has been made in Meshy yet, so the split is a judgement until a trial is run.
+The decisions above are Jordan's. Everything below is Claude's proposal. The three orc workers are the only pieces made in Meshy so far.
 
 ## What goes where
 | Try in Meshy | Keep in Blender |
@@ -28,7 +28,24 @@ Why: our mockup-to-Blender route already matches an approved picture closely on 
 
 Start with one piece. If it misses the bar after cleanup, stop there.
 
-**First pieces (Jordan, Dec 24):** the orc dock workers, which are cylinders in the docks level, and the orc guard at the seaplane checkpoint. Jordan approves Gemini concepts before anything goes to Meshy; the first set is waiting on that approval. Characters are Tony's, so Tony checks the skeletons.
+## The orc workers (built Dec 24, 2026)
+They replace the cylinders in the docks. Fab had no free orc in work clothes or uniform. Pictures are on [[Orcs]].
+
+| | State |
+|---|---|
+| Older man (WorkerA) | Art Director passed him for a test in Unreal |
+| Woman (WorkerB), young man (WorkerC) | Passed for a test, with fixes. Her face still reads masculine and his reads older than 25 |
+| Guard | Not built. He stands close to the player, so only his body comes from Meshy; armour, belt, radio and weapons are built by hand |
+
+- **Cost:** 35 credits each (30 for the textured model, 5 for the skeleton). 998 credits were left on Dec 24.
+- **Size:** 72,864 triangles for B and C, 2K textures, 30 bones, walk and run included. That is hero budget, so check the frame rate before using many.
+- **What Meshy gets right:** clothes, folds, boots and colour, close to the approved picture.
+- **What it doesn't:** eyes and tusks are only painted on, hands have no finger bones, jackets tear at the armpit when the arms move, and faces drift older and angrier than the picture.
+- **Clean up in this order:** weld the raw mesh first, or reducing it opens the seams. Then new UVs, bake the maps, repaint the eyes, model the tusks, smooth the shoulder weights and add finger bones.
+- **In Unreal:** meant for `/Game/Megavan/Characters/Orcs/WorkerA`, `WorkerB` and `WorkerC`. Not imported or tested yet.
+- **Still to do:** the clip-on work pass, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons.
+
+Files and scripts: `/mnt/project-files/orc-concepts/` (`log.md`, `meshy/`, `meshy/worker1/tools/`, `unreal/`).
 
 ## What Fab has for the first three props (checked Dec 24, 2026)
 Found with a search inside the Unreal editor. All are free Quixel scans under both Fab licences. All three were tried in an empty test level on Dec 24; nothing is placed.
