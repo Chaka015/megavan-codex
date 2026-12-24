@@ -6,7 +6,7 @@ summary: "Which assets to try in Meshy before the plan ends, which stay in Blend
 aliases: ["Meshy", "Tripo", "Image to 3D", "AI 3D"]
 tags: ["studio", "art", "props", "tools", "claude"]
 fields: {"topic": "AI model generators", "applies_to": "Props and set dressing; not characters", "updated": "2026-12-23"}
-related: ["Hero zone and poly budgets", "TDD: Toolchain and who drives what", "Character tech: Heads"]
+related: ["AI build process: ideas to trial", "Hero zone and poly budgets", "TDD: Toolchain and who drives what", "Character tech: Heads"]
 decisions: [{"date": "2026-12-23", "text": "The Meshy plan ends at the end of December. Until then, use it as well as we can instead of making everything in Blender. Whether to take up Tripo is open.", "quote": "let's make sure that we're using them as effectively as possible instead of having you have to do everything in Blender"}]
 ---
 The decision above is Jordan's. Everything below is Claude's proposal. No prop has been made in Meshy yet, so the split is a judgement until a trial is run.
@@ -35,7 +35,8 @@ Start with three. If they miss the bar after cleanup, stop there.
 - **Rights after the plan ends:** models made private on a paid plan stay private and ours. New ones after that are CC BY 4.0. ([licence](https://help.meshy.ai/en/articles/9992023-if-i-cancel-my-subscription-will-all-my-models-revert-to-a-cc-by-4-0-license))
 - **Files:** paid-plan models stay downloadable, but the [terms](https://www.meshy.ai/terms-of-use) allow deletion from inactive accounts. Download everything, the head models included, before the plan ends.
 - **Training:** the terms let Meshy train on what non-Enterprise customers upload and make, unless they email support to opt out. Send nothing unreleased without Jordan's yes.
-- **API:** Pro and higher can create a key, which would let Claude run it without a browser. API downloads expire after three days. Whether the API draws on the plan's monthly credits is not confirmed.
+- **API:** Pro and higher can create a key, which would let Claude run it without a browser. API downloads expire after three days. The plan's monthly credits pay for it ([pricing](https://docs.meshy.ai/api/pricing.md)).
+- **Connector:** Meshy can be added to Claude as a custom connector (`https://mcp.meshy.ai/mcp`), signed in with the Meshy account. It spends the same credits and can check the balance. It can build from two to four pictures of one object, for 30 to 35 credits textured ([connector](https://docs.meshy.ai/en/api/remote-mcp)). See [[AI build process: ideas to trial]] for how to draw them.
 
 ## Tripo facts (checked Dec 23, 2026)
 - **Price:** Professional is US$20 a month (US$13 billed yearly) for 3,000 credits. Its newest detailed model costs 30 credits before texturing. ([pricing](https://www.tripo3d.ai/product-doc/studio/getting-started/pricing-credits))
