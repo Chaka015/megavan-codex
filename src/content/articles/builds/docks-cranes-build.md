@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "The three new docks cranes as finished 3D models with a working climb. In Unreal as new assets and tested in an empty level; placing waits for the docks route."
 aliases: ["Dock crane model", "Crane model", "DockCranes"]
 tags: ["production", "docks", "prologue"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Imported and tested in an empty level; first update sent; not placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Imported and tested in an empty level; not placed, waits for the docks route", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
 related: ["Demo plan: Docks cranes (Dec 23)", "Docks kit build", "Docks greybox build"]
 source: "Thread \"Review the docks cranes\" (Dec 23)"
 decisions:
@@ -13,18 +13,24 @@ decisions:
     text: "Approved the finished docks crane model and importing it into Unreal as new assets. The docks level stays unchanged until the route is settled."
     quote: "Approve, bring into Unreal (picked on a card)"
 gallery:
+  - src: /images/docks-cranes/unreal-walkway.jpg
+    caption: "In Unreal: the 12 m walkway with the added caged lamps, in an empty test level. The lamps have since been set brighter."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-cranes/captures/unreal-test-update1/"
   - src: /images/docks-cranes/unreal-whole.jpg
-    caption: "First Unreal test: the climbable crane from 130 m in an empty level, before the first update."
+    caption: "In Unreal: the climbable crane from 130 m, in an empty test level."
     kind: "capture"
     status: "Working"
     date: 2026-12-24
-    source: "project-files/docks-cranes/captures/unreal-test-dec23/"
+    source: "project-files/docks-cranes/captures/unreal-test-update1/"
   - src: /images/docks-cranes/unreal-stair.jpg
-    caption: "First Unreal test: looking up the stair, before the spotty yellow paint was fixed."
+    caption: "In Unreal: the stair gate with the repainted yellow, in an empty test level."
     kind: "capture"
     status: "Working"
     date: 2026-12-24
-    source: "project-files/docks-cranes/captures/unreal-test-dec23/"
+    source: "project-files/docks-cranes/captures/unreal-test-update1/"
   - src: /images/docks-cranes/model-hero.jpg
     caption: "The finished model: the first crane from the quay, looking toward Gate 2. The containers, ship and figure are stand-ins."
     kind: "model"
@@ -72,11 +78,11 @@ Why there are three cranes, where they stand and what they do in play is on [[De
 
 ## State
 
-- **In Unreal (Dec 23):** all 14 pieces came in on the first run, in `/Game/Megavan/Props/DockCranes`. Collision and materials held after a reload. Nothing is placed and the docks level is unchanged.
-- **Walk test in Play:** Gabe's pawn went up all four flights and once round the walkway with no snag or fall.
-- **Frame cost, one crane with its lights:** about 0.4 ms from 130 m and 0.7 ms on the walkway, in an empty level.
+- **In Unreal (Dec 23):** all 15 pieces are in, in `/Game/Megavan/Props/DockCranes`. Collision and materials held after a reload. Nothing is placed and the docks level is unchanged.
+- **Walk test in Play:** Gabe's pawn went up all four flights, round the walkway and back down with no snag or fall, and the corner rails held when pushed.
+- **Frame cost, one crane with its lights:** about 0.4 ms from 130 m (before update 1) and 0.71 ms on the walkway (0.44 lights, 0.27 meshes), in an empty level.
 - **Art check of the Unreal pictures:** a separate Art Director pass said lock with fixes.
-- **Update 1, sent and not yet confirmed in Unreal:** calmer yellow paint, eight caged lamps so the walkway floor can be seen at night (a new 15th piece), and softer floodlight shadows. The lamps are an addition to the approved model and Jordan hasn't seen them yet.
+- **Update 1, in Unreal:** calmer yellow paint, eight caged lamps so the walkway floor can be seen at night (a new 15th piece), and softer floodlight shadows. The lamps are an addition to the approved model and Jordan hasn't approved them yet. In the test the floor was still dim between lamps, so they are now set to 60 cd instead of 22 in `assembly.json`; that value is not tested.
 - **Checked outside Unreal with update 1:** every file re-imports at its right size, triangles and materials. A body as wide as Ray walks the whole climb, with 2.19 m of headroom under the lamps.
 
 ## Files
@@ -114,7 +120,9 @@ The climbable crane is about 497,000 triangles in all, with Nanite on everything
 
 ## Open
 
-- Still to test in Unreal: update 1, shimmer on the walkway grating (the first film was too small to judge), walking down, and the crew following up the stair.
+- Still to test in Unreal: the crew following up the stair.
+- The walkway grating flickers slightly when walking forward (1.6% of lit pixels at 1080p), and its far bars break into dashes. The arm is steady (0.1%). Look again in the docks level.
+- Ground shadows from the 14 m floodlights still have small stair steps close up.
 - Three cranes carry about 87 lights between them, so check the frame cost of the lights first when they are placed.
 - Final brightness, wet ground and guard visibility can only be judged in the docks level.
 - Crane numbers are for the graphic designer.
