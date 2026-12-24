@@ -11,7 +11,7 @@ unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/Block7"], "actor
 decisions: [{"date": "2026-12-23", "text": "Target painting approved as the look for the new model: look only, today's sizes stay. The model is shown to Jordan before it goes in the level. Picked on a decision card."}, {"date": "2026-12-23", "text": "Take the extruding pods off Block 7: a very modern design on a very classical building, and they take away from what could be a more magnificent one. The idea may suit another type of building.", "quote": "These extruding sections from this building are not working for me"}, {"date": "2026-12-23", "text": "Block 7 and the Dunsmore Exchange get the Fairfield's night light and window setup next: light and windows only, and Block 7 keeps its amber light; new models still get a mockup first. Picked on a decision card."}, {"date": "2026-12-10", "text": "Megablock: the AD's pick, A massing with B's building-scale screen, in Pac gunmetal and concrete."}]
 ---
 ## Target painting (Dec 23)
-Approved; it is in the gallery of [[Pacific Crown Residences, Block 7]] and at project files skyline-light/target-art/block7-hero-r3.png. It sets the look, not the sizes. No raised corner pylons, no boxes on the walls. Not to copy: uneven bays, lower lamps that start mid-wall, the one cyan window. The screen stays blank until its Residences advert.
+Approved; it is in the gallery of [[Pacific Crown Residences, Block 7]] and at project files skyline-light/target-art/block7-hero-r3.png. It sets the look, not the sizes. No raised corner pylons, no boxes on the walls. Not to copy: uneven bays, lower lamps that start mid-wall, the one cyan window. The screen shows the approved HOME advert for Pacific Crown Residences, in the pier level since Dec 23.
 
 ## Now
 Modelled and in the level since Dec 10 (bucket 4a), saved, not committed. Codex gallery filed. Night light and windows added Dec 23.
@@ -21,7 +21,7 @@ In the pier level, saved, shown to Jordan, waiting on a look. Art Director: lock
 - **Pods hidden**, not deleted (HB_VSK_B7_Pods), from Jordan's note. The level now uses SM_VSK_B7_Shell_v3 (Skyline/Block7): the `_v2` mesh without its bolted metal plates, which read as missing windows once the pods were gone.
 - The skytrain scripts lay_tracks.py and place_line.py still name `_v2`; running them again brings the plates back.
 - One amber lamp (2600 K) in every bay between the fins at 100, 140 and 170 m, nothing at 52 m. Same method as the [[Fairfield build]]: painted light (T_VSK_B7_Wash), M_VSK_WindowRooms, no real floods. The 18 old orange floods are at 0. No measurable frame cost.
-- 15% of windows lit. The glow grows up to 2.1 times between 300 and 650 m, for the Otter deck. Farm glass, shopfronts, station hall and the blank screen are untouched.
+- 15% of windows lit. The glow grows up to 2.1 times between 300 and 650 m, for the Otter deck. Farm glass, shopfronts, station hall and the screen are untouched.
 - To change it: skyline_light.py, paint_light.py, make_lamps.py and look.json in project files skyline-light/for-unreal/. Import with a **blank level open**. `g.undo("B7")` puts the old look back.
 
 ## Layout
@@ -31,4 +31,4 @@ Centre world (-430, -485) m, yaw -15. Tiers: 0-52 m 124 x 92; 52-100 m 108 x 82;
 skyline-plan/centrepieces/megablock-r2/ (brief, AD reviews, bases, Gemini images, design sheet with modelling spec) and skyline-plan/block7-model/ (build_block7.py, preview_block7.py, build_report.json, AD reviews, in-level captures). Gemini chat a3a559da5f10cc91. Record Saved/HarbourBlockin/block7_model_touched.json.
 
 ## Open
-Cap the S2 infill near Block 7 at about 150 m (a dark tower behind it steals dominance); warm-only shop signs; the screen picture (Lead Writer).
+Cap the S2 infill near Block 7 at about 150 m (a dark tower behind it steals dominance); warm-only shop signs.
