@@ -39,11 +39,12 @@ Found with a search inside the Unreal editor. All are free Quixel scans under bo
 
 **Test result (Art Director, Dec 24):** background use only. Each is 4,500 to 6,200 triangles and 21 to 24 MB. Nothing is in a real level.
 - **Use our wet materials.** The Fab meshes still carry their own dry ones, so put ours on every placed copy: `MI_MV_Sandbag_Wet`, `MI_MV_RopeCoil_Wet` and `MI_MV_PalletTarp_Wet`, in `/Game/Megavan/Materials/FabWet`. Check them again in the docks with rain on.
-- **Sandbags:** lock with fixes. The tops still look like waxed leather, so they're being made duller and darker. One row is 59 cm high; cover needs a full second row, about 1 m. Turn the piles so the repeats and one jagged hole don't show.
+- **Sandbags:** lock. One row is 59 cm high; cover needs a full second row, about 1 m. Turn the piles so the repeats and one jagged hole don't show.
 - **Rope:** lock, at real size only and seen from about 2 m or more. Enlarged 2.5 times, the loops look angular, so a large mooring coil still needs making.
-- **Pallet:** lock with fixes. Turn the open fold on its left end away from the player.
+- **Pallet:** lock with fixes. Turn the open fold on its left end away from the player. The strap still reads dark brown up close.
+- **Not tested:** collision, and the look in the real docks light.
 
-Pictures: `/mnt/project-files/meshy-trial/fab-wet-dec24/` (final look) and `fab-test-dec24/` (as downloaded).
+Pictures: `/mnt/project-files/meshy-trial/fab-wet-dec24/tuning/` (final look, with the material script) and `fab-test-dec24/` (as downloaded).
 
 Also free: Quixel's [Tarped Crate](https://www.fab.com/listings/8aa1f000-e6b2-48dc-b33d-e233fdf59956), and [Free Fishing Harbor Essentials](https://www.fab.com/listings/9d59365c-c397-4ba8-9b21-fafa742f7681) (pots, buoys, a fish tote). We already own rubbish bag groups and a good worn crate (`SM_Shack_Crate`). No free fishing net pile turned up. The full list is in `/mnt/project-files/fab-search-dec24/1_meshy/list.md`.
 
