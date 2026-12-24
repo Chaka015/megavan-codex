@@ -146,7 +146,7 @@ The climbable crane is about 497,000 triangles in all, with Nanite on everything
 ## Open
 
 - Small white triangles of light show on the braces under the top deck, seen from the water by the boat ladder.
-- The moving searchlights on crane A work, but use a plain stand-in shape. Our own design is drawn, and Jordan has a card: build it, buy one on Fab, or change it. The lamps hang at (6576, 1020), 11.5 m up, and (5230, 2895), 13.2 m up, in yard cm.
+- The moving searchlights on crane A work, but use a plain stand-in shape. The new design, a pair with the security camera, is on [[Docks camera and spotlight build]].
 - The walkway grating flickers slightly when walking forward (1.6% of lit pixels at 1080p), and its far bars break into dashes. The arm is steady (0.1%). Look again in the docks level.
 - Ground shadows from the 14 m floodlights still have small stair steps close up.
 - The eight walkway lamps are glowing meshes without lights, since nobody walks there.
