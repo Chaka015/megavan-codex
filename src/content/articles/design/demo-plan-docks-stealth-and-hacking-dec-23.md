@@ -4,10 +4,10 @@ type: "gdd"
 canon: "Proposed"
 summary: "A proposal for how searchlights, cameras, patrols, takedowns and Lu's hacking play in the docks: Lu rides from camera to camera while the others guard his body. Waiting on Jordan."
 tags: ["design", "prologue"]
-fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 340, "updated": "2026-12-23"}
+fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 340, "updated": "2026-12-24"}
 related: ["Docks stealth test build", "Demo plan: Docks route options (Dec 22)", "Demo plan: Docks research and four spaces (Dec 23)", "Demo plan: Beat map"]
 source: "Jordan's Dec 23, 2026 message on spotlights, hacking, patrols and cameras; proposal by Claude"
-gallery: [{"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/lus-gate.jpg", "caption": "The gate only Lu can open, moment by moment, and what he can reach.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/seen-heard-hidden.jpg", "caption": "Being seen, heard and hidden: the searchlight, a camera, a guard.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/three-ways-through.jpg", "caption": "One test yard played three ways, and what already works. Not the docks layout.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}]
+gallery: [{"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/first-lesson.jpg", "caption": "A first lesson in the truck lot, then one new thing at a time, and a gentler start to the truck cab fight.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/first-lesson.jpg"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/lus-gate.jpg", "caption": "The gate only Lu can open, moment by moment, and what he can reach.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/seen-heard-hidden.jpg", "caption": "Being seen, heard and hidden: the searchlight, a camera, a guard.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/three-ways-through.jpg", "caption": "One test yard played three ways, and what already works. Not the docks layout.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}]
 ---
 On Dec 23 Jordan asked for moving searchlights with corners to hide in, patrol guards that can be killed or knocked out, cameras that Lu can zap or anyone can shoot, and hacking moments where Lu gets the crew past impossible gates. Jordan called hacking underdeveloped. Jordan also said climbing the cranes is "too much", so nobody does.
 
@@ -39,6 +39,14 @@ Without a box he can still zap a camera or lamp in sight. That takes about two s
 - **Camera:** zap it, shoot it, go under it or have Lu freeze it. A shot without a silencer brings every guard nearby.
 - **Guard:** takedowns are from behind only. Tap knocks him out, hold kills him. A body left in the dark isn't found. A guard found knocked out is woken and they start looking. A guard found dead is called in at once.
 - Being spotted never restarts the mission.
+
+## Learning it
+
+On Dec 24 Jordan approved the level review's fixes for the docks ("Approved fixes to both"). One was that too much is new at once. How to fix it, below, is a proposal.
+
+- **A first lesson before Gate 1.** On the walk in, one guard leaves the Pac post with a torch and checks the truck lot. The crew hide between the parked trucks, then let him pass or knock him out. If he sees them, he only comes to look. No alarm.
+- **Then one new thing at a time:** the spotlight in the first yard (the patrol there is already familiar), cameras and Lu's hack at his gate, then swapping to Wren for the shot.
+- **The truck cab fight starts gently for a quiet player.** The first few soldiers are surprised and hit the cab, Wren's first shot is free, and the rest come once those are down. A loud player meets the whole line at once. Same place and ending for both.
 
 ## What works today
 

@@ -26,7 +26,7 @@ The checks show that the rules work. Nobody has judged how they feel yet.
 Saved in Unreal, not in Diversion.
 
 ## The joined yard
-It copies the part of the port plan between Gate 1 and Lu's gate at full size. Jordan hasn't approved that plan.
+It copies the part of the port plan between Gate 1 and Lu's gate at full size. Jordan approved that plan on Dec 24. Nothing from these tests is in the docks level.
 
 - The searchlight's or a camera's alarm sends the nearest free guard to where you were.
 - A silenced shot or a zap sends the nearest guard to check the camera. A loud shot brings every guard within 25 m to where you stood.
@@ -34,7 +34,8 @@ It copies the part of the port plan between Gate 1 and Lu's gate at full size. J
 - If the nearest guard is knocked out, the next one goes.
 
 ## Next
-Waiting for Jordan to play it. Lu's junction boxes and riding the cameras also wait, for Jordan's answer on how hacking should play.
+- **Into the docks.** Jordan approved the docks layout and the level review's fixes on Dec 24, so the guards, cameras and searchlights are packed for the approved positions as their own sublevel, `LVL_MV_Prologue_Docks_Stealth`. Not run in Unreal yet. It goes into the docks only after the containers have moved. Checked outside Unreal: both ways to Lu's box can be walked unseen, and nobody gets through his gate until the guard and the cameras are dealt with.
+- Lu's junction boxes and riding the cameras wait for Jordan's answer on how hacking should play.
 
 ## What is only pretend
 - "Killed" is a flag and a line of text. Guards say they would shoot; they don't.
@@ -63,5 +64,5 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - Climbing the yard walls wasn't tried.
 
 ## Files
-Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip and GBYard_test.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/ and yard-results/.
+Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip and DocksStealth.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/ and yard-results/.
 The logic text in the results folders is what runs in Unreal; it is newer than the ZIPs.
