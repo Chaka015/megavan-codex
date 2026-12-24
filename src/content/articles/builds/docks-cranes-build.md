@@ -2,10 +2,10 @@
 title: "Docks cranes build"
 type: "build"
 canon: "Canon"
-summary: "The three new docks cranes as finished 3D models with a working climb. Approved by Jordan Dec 23 to go into Unreal as new assets; placing waits for the docks route."
+summary: "The three new docks cranes as finished 3D models with a working climb. In Unreal as new assets and tested in an empty level; placing waits for the docks route."
 aliases: ["Dock crane model", "Crane model", "DockCranes"]
 tags: ["production", "docks", "prologue"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Model approved; Unreal import requested, not confirmed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Imported and tested in an empty level; first update sent; not placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
 related: ["Demo plan: Docks cranes (Dec 23)", "Docks kit build", "Docks greybox build"]
 source: "Thread \"Review the docks cranes\" (Dec 23)"
 decisions:
@@ -13,6 +13,18 @@ decisions:
     text: "Approved the finished docks crane model and importing it into Unreal as new assets. The docks level stays unchanged until the route is settled."
     quote: "Approve, bring into Unreal (picked on a card)"
 gallery:
+  - src: /images/docks-cranes/unreal-whole.jpg
+    caption: "First Unreal test: the climbable crane from 130 m in an empty level, before the first update."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-cranes/captures/unreal-test-dec23/"
+  - src: /images/docks-cranes/unreal-stair.jpg
+    caption: "First Unreal test: looking up the stair, before the spotty yellow paint was fixed."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-cranes/captures/unreal-test-dec23/"
   - src: /images/docks-cranes/model-hero.jpg
     caption: "The finished model: the first crane from the quay, looking toward Gate 2. The containers, ship and figure are stand-ins."
     kind: "model"
@@ -60,10 +72,12 @@ Why there are three cranes, where they stand and what they do in play is on [[De
 
 ## State
 
-- **Modelled and textured:** 14 pieces that build all three cranes.
-- **Checked outside Unreal:** every file was re-imported and matches its size, triangles and materials. A body as wide as Ray was walked through the collision from the quay to the 12 m walkway and all the way round. Lowest headroom is 2.43 m.
-- **Art check:** a separate Art Director pass said lock with fixes. The fixes are made, and were checked by the maker, not by a second full review.
-- **Not done:** the import has been requested but not confirmed, and nothing is placed. Placing waits for the docks route.
+- **In Unreal (Dec 23):** all 14 pieces came in on the first run, in `/Game/Megavan/Props/DockCranes`. Collision and materials held after a reload. Nothing is placed and the docks level is unchanged.
+- **Walk test in Play:** Gabe's pawn went up all four flights and once round the walkway with no snag or fall.
+- **Frame cost, one crane with its lights:** about 0.4 ms from 130 m and 0.7 ms on the walkway, in an empty level.
+- **Art check of the Unreal pictures:** a separate Art Director pass said lock with fixes.
+- **Update 1, sent and not yet confirmed in Unreal:** calmer yellow paint, eight caged lamps so the walkway floor can be seen at night (a new 15th piece), and softer floodlight shadows. The lamps are an addition to the approved model and Jordan hasn't seen them yet.
+- **Checked outside Unreal with update 1:** every file re-imports at its right size, triangles and materials. A body as wide as Ray walks the whole climb, with 2.19 m of headroom under the lamps.
 
 ## Files
 
@@ -84,18 +98,23 @@ Why there are three cranes, where they stand and what they do in play is on [[De
 | Foot | 34,996 | Wheels, balance beam, buffers, motor, rail clamp (four per crane) |
 | Block, Trolley, Rope | 9,884 | The hook set; the rope is 1 m and stretches |
 | Rail | 5,596 | 12 m of quay rail, tiles end to end |
+| DeckLamp | 1,664 | Caged walkway lamp (eight, first crane only, in update 1) |
 | Knee, Flood, Gate | 4,392 | Braces for the two cranes without a climb, the flood lamp, the stair gate |
 
-The climbable crane is about 483,000 triangles in all, with Nanite on everything but the glass.
+The climbable crane is about 497,000 triangles in all, with Nanite on everything but the glass.
 
 ## Gotchas
 
 - Paint is shared and tiles every 4 m. Knocked edges and grime come from vertex colour, so the import must keep vertex colours.
 - The cranes differ only by the `Arm` material and the flood lamp colour.
 - The top and arm have no collision, because nobody can reach them.
+- The yellow material has its own `WearCut` (0.555) and `EdgeWear` (0.75). At the shared values the wear covers over half of each thin rail and reads as spots.
+- Floodlights need a source radius of about 22 cm. Without it the stair treads throw hard rings onto the handrails.
 - The gate is its own piece with the pivot on its hinge, so it can be locked or swung.
 
 ## Open
 
-- Still to test in Unreal: the look at night, the walkway grating at a distance (thin bars can shimmer), and the crew following up the stair.
+- Still to test in Unreal: update 1, shimmer on the walkway grating (the first film was too small to judge), walking down, and the crew following up the stair.
+- Three cranes carry about 87 lights between them, so check the frame cost of the lights first when they are placed.
+- Final brightness, wet ground and guard visibility can only be judged in the docks level.
 - Crane numbers are for the graphic designer.
