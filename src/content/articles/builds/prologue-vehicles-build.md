@@ -2,7 +2,7 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes and the HARBOUR 11 news van are in the pier level; the other road vehicles are not placed yet. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The news van stands in the pier car park, set up for a live report."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes and the HARBOUR 11 news van are in the pier level; the other road vehicles are not placed yet. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The news van stands in the pier car park, set up for a live report with a TV camera, umbrella and work light beside it."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "News van", "HARBOUR 11 news van", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
 fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes and news van)", "status": "In Unreal, seaplanes and news van placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
@@ -57,9 +57,36 @@ decisions:
   - date: 2026-12-23
     text: "Where the finished road vehicles go. Along the pier walk: the generic delivery van, the Warden car and a Salish Star van. At the docks: the patrol rover, a Salish Star van and both trucks."
     quote: "that split works - the salish star van also at the pier - it's like a generic delivery service."
+  - date: 2026-12-23
+    text: "Approved building the live-report equipment beside the news van from mockup 2: TV camera on a tripod, station umbrella, work light, case with a microphone and cables. Picked on a decision card."
+    quote: "Build it as drawn"
 gallery:
+  - src: /images/prologue-vehicles/live-report-camera.jpg
+    caption: "The live-report equipment beside the news van, in the pier car park."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec24-live-report-update1/"
+  - src: /images/prologue-vehicles/live-report-near.jpg
+    caption: "The van and its live-report equipment from over the hedge."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec24-live-report-update1/"
+  - src: /images/prologue-vehicles/live-report-plaza-zoom.jpg
+    caption: "The live report from the plaza at eye height, zoomed in about three times."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec24-live-report-update1/"
+  - src: /images/prologue-vehicles/live-report-sheet.jpg
+    caption: "The live-report equipment mockup sheet 2: the approved design. The line saying nothing is built in Blender is out of date."
+    kind: "sheet"
+    status: "Approved"
+    date: 2026-12-23
+    source: "project-files/vehicles/news-van/live-props/live-props-sheet-2.jpg"
   - src: /images/prologue-vehicles/news-van-placed-near.jpg
-    caption: "The news van placed in the pier car park, after its lights were softened. No reporter or camera crew yet."
+    caption: "The news van placed in the pier car park, after its lights were softened. The live-report equipment came after this picture."
     kind: "capture"
     status: "Working"
     date: 2026-12-23
@@ -262,6 +289,10 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 - **Placed (Dec 23):** `HB_NewsVan_Live` at (-9700, 9040, 12), nose south (yaw -90), at the market end of the car park. The open door faces the plaza. It boxes in the red hatchback, as a crew in a hurry would. The wheels press 1 cm into the tarmac.
 - **Lights on the placed van:** camera light 90 cd at 5000 K, cabin 3.3 cd, beacon 1.5 cd, screens 1.5 cd. The Flying Otter stays the brightest thing in the wide view.
 - **Orange from Wharf Street:** the car park lamp `HB_WF_FA_L_Lot_E` (2000 K, 40 cd) is 4 m away and turns the white van orange from the street side, and the ground under it red. It is part of the car park's lighting, so it was left alone.
+- **Live-report equipment (placed and saved Dec 23, 9:05 PM PT):** one actor, `HB_NewsVan_LiveReport` (`BP_LiveReport`, in `/Game/Megavan/Props/Vehicles/LiveReport`), at the van's own place and turn on ground 13. A TV camera on a tripod in a clear rain cover, a HARBOUR 11 umbrella clamped to the tripod, a work light on a stand, two sets of sandbags, a dented case with the stick microphone, headphones and running order on it, and cables running into the van. About 51,000 triangles; textures one 4096 and the rest 2048 or smaller. Not in Diversion.
+- **Work light:** 60 cd, aimed at the empty spot where a reporter would stand. The Flying Otter stays brightest. The lamp and the camera's red light are separate glowing materials.
+- **From the plaza:** the umbrella's 11, the camera and the lit lamp show over the hedge, small. Up close is only for a player who walks into the car park.
+- **Art Director, on the equipment:** lock with fixes. Update 1 cleaned the umbrella, thickened the rain cover, flattened the sandbags and rounded the cables; it has not had a second review. The rain cover is still faint, and the sandbag straps look ragged from very close.
 - **People:** the `BP_CrowdStander` figures already on the pier are plain silhouettes and look like cut-outs this close, so none were added. A reporter and camera operator are character work.
 - **Update 1 fixes:** a tape deck that had turned inside out and vanished, whole front panels glowing instead of just screens and meters, the stool's sunken base, dark spikes under the sills, and lamps that lit nothing. Update 2 stopped the new lights shining through the roof and floor. Update 3 smoothed the raised mast cable and the roof cooling box, and swapped the cabin light for a downward spot, so the lamp's housing no longer throws a black band on the ceiling.
 - **From the generic van:** body shape, cab, doors, glass, moving points and collision. Its wheels and steering wheel are the generic van's own meshes, so that van must be in the project.
@@ -272,7 +303,7 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 - **Textures:** outside 4096; cabin, equipment and roof gear 2048 each.
 - **Art Director (Dec 23), on the placed van:** keep the spot, lock with fixes. The lights and tyres are done; the car park lamp's orange is not.
 - **Small leftovers:** the shadow edges of the mirror and door handle look jagged up close, and the tyres have no raised lettering, the same as on the generic van.
-- **Files:** `vehicles/news-van/` (pictures, tools) and `vehicles/models/blend/NewsVan/`. In the Blender file, frame 1 is driving and frame 90 is live.
+- **Files:** `vehicles/news-van/` (pictures, tools; the equipment's mockup is in `live-props/`, its scripts are `livegame.py` and `prepl.sh` in `tools/gm/`) and `vehicles/models/blend/NewsVan/`. In the Blender file, frame 1 is driving and frame 90 is live.
 
 ## Placeholders
 The news van's plate CV 1104, other plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
