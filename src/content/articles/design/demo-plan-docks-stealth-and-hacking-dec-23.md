@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "A proposal for how searchlights, cameras, patrols, takedowns and Lu's hacking play in the docks: Lu rides from camera to camera while the others guard his body. Waiting on Jordan."
 tags: ["design", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 340, "updated": "2026-12-23"}
-related: ["Demo plan: Docks route options (Dec 22)", "Demo plan: Docks research and four spaces (Dec 23)", "Demo plan: Beat map"]
+related: ["Docks stealth test build", "Demo plan: Docks route options (Dec 22)", "Demo plan: Docks research and four spaces (Dec 23)", "Demo plan: Beat map"]
 source: "Jordan's Dec 23, 2026 message on spotlights, hacking, patrols and cameras; proposal by Claude"
 gallery: [{"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/lus-gate.jpg", "caption": "The gate only Lu can open, moment by moment, and what he can reach.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/seen-heard-hidden.jpg", "caption": "Being seen, heard and hidden: the searchlight, a camera, a guard.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/three-ways-through.jpg", "caption": "One test yard played three ways, and what already works. Not the docks layout.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}]
 ---
@@ -45,8 +45,9 @@ Without a box he can still zap a camera or lamp in sight. That takes about two s
 From the Dec 23 read-out of Tony's Blueprints and notes. These work in Tony's test maps, not yet in the docks.
 
 - **Works:** guards that see, hear, investigate, give up and fight from cover; knocking a guard out from behind, or ordering the crew to; Lu opening locks and terminals on a timer; swapping between all three.
-- **Agreed, not built:** a searchlight that detects you, holding to kill, found bodies, guards calling it in, gunshots alerting guards, silencers.
-- **New:** cameras that detect, riding cameras, zapping, phones, tone matching, bodies hidden by the dark.
+- **Grey tests, playable:** the searchlight, cameras you can zap or shoot, patrol loops, holding to kill, found bodies and dark places. They are our own stand-ins in small test levels: see [[Docks stealth test build]].
+- **Agreed, not in Tony's systems:** a searchlight that detects you, holding to kill, found bodies, guards calling it in, gunshots alerting guards, silencers.
+- **New to the game:** cameras that detect, riding cameras, zapping, phones, tone matching, bodies hidden by the dark.
 
 ## What this would need from Tony
 
