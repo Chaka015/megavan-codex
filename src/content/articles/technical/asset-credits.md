@@ -4,7 +4,7 @@ type: "tdd"
 canon: "Canon"
 summary: "Moved from the Claude Project (claude/megavan-asset-credits.md) on Dec 5, 2026. This Codex page is now the master: add credits here."
 tags: ["technical"]
-fields: {"doc": "TDD", "area": "Licensing", "order": 14, "updated": "2026-12-21"}
+fields: {"doc": "TDD", "area": "Licensing", "order": 14, "updated": "2026-12-24"}
 source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
 source_url: "https://docs.google.com/document/d/1mmA2YjkDVQudlLq6kvTKC_w0oMN5oVMpc469CdtGoFY/edit"
 aliases: ["Megavan Asset Credits"]
@@ -34,6 +34,9 @@ Third-party assets whose licence requires attribution. Add a line when a CC-BY (
 | Victoria Harbour (photo, 1919\) | Harry Upperton Knight | British Library, Canadian Copyright Collection HS85/10/36238, https\://commons.wikimedia.org/wiki/File:Victoria\_Harbour\_(HS85-10-36238).jpg | Public domain (no credit required, listed for the record) | Framed print in the Flying Otter | Placed Dec 8 |
 | Harbour of Victoria, B.C. (photo, 1912\) | L. Frank | British Library, Canadian Copyright Collection HS85/10/25335, https\://commons.wikimedia.org/wiki/File:Harbour\_of\_Victoria,\_BC\_(HS85-10-25335).jpg | Public domain (no credit required, listed for the record) | Framed panorama print in the Flying Otter, caption cropped | Placed Dec 8 |
 | Portion of the Canadian Sealing Fleet, Victoria Harbor, 1894 (photo) | Charles Haskins Townsend | UW Freshwater and Marine Image Bank 48361, https\://commons.wikimedia.org/wiki/File:FMIB\_48361\_Portion\_of\_the\_Canadian\_Sealing\_Fleet,\_Victoria\_Harbor,\_1894.jpeg | Public domain (no credit required, listed for the record) | Framed print in the Flying Otter | Placed Dec 8 |
+| Realistic Fire Extinguisher | RED2000 | Fab, [https\://www\.fab.com/listings/eb018466-9bb6-46d9-9e43-04f5c9d10b2c](https://www.fab.com/listings/eb018466-9bb6-46d9-9e43-04f5c9d10b2c) | CC-BY | Extinguisher in the pier security room (/Game/Fab/Realistic\_Fire\_Extinguisher) | Placed Dec 24 |
+| Rusty Cash box | Gorzi | Fab, [https\://www\.fab.com/listings/62763ace-ac77-4c48-a895-0170c4026a9d](https://www.fab.com/listings/62763ace-ac77-4c48-a895-0170c4026a9d) | CC-BY | Cash box on the confiscated goods shelf in the pier security room (/Game/Fab/Rusty\_Cash\_box) | Placed Dec 24 |
+| Birdcage-Freepoly.org | Freepoly | Fab, [https\://www\.fab.com/listings/05ed9079-36cb-4284-8085-afee2187dcb8](https://www.fab.com/listings/05ed9079-36cb-4284-8085-afee2187dcb8) | CC-BY | Nothing: 208,684 triangles, too heavy for a shelf prop | Installed Dec 24, not used; credit needed only if it ships |
 
 ## Licence watch
 
