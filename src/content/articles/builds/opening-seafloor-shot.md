@@ -2,20 +2,23 @@
 title: "Opening seafloor shot"
 type: "build"
 canon: "Proposed"
-summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Waiting on Jordan's pick before anything is built."
+summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Jordan picked the long crack on Dec 24; the set is being built."
 aliases: ["Seafloor set", "NWS 010", "The sink", "Cold open"]
 tags: ["production", "cinematics", "vfx", "prologue"]
-fields: {"area": "Prologue: the pier", "level": "None yet; proposed as its own small level", "status": "Mockups ready, waiting on Jordan. Nothing built", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-24"}
+fields: {"area": "Prologue: the pier", "level": "None yet; proposed as its own small level", "status": "Look picked, set in the works. Nothing in Unreal yet", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-24"}
 related: ["The glow and the late news", "Opening pier storyboards", "The glow", "Prologue story", "Harbour boats build"]
+decisions:
+  - date: 2026-12-24
+    text: "The seafloor is one long crack: a winding line with a single bright heart, running off into the dark. Picked over cracks bursting from one point. Approves building it as a film-only set."
 gallery:
   - src: /images/opening-seafloor-shot/look-long-crack.jpg
-    caption: "Proposed final frame, the long crack, at the top of its swell."
+    caption: "The picked look, the long crack, at the top of its swell."
     kind: concept
     status: Working
     date: 2026-12-24
     source: "project-files/seafloor-shot/mockups/"
   - src: /images/opening-seafloor-shot/look-burst.jpg
-    caption: "Alternative final frame, the burst: cracks spreading from one point, closest to the approved concept picture."
+    caption: "Not picked: the burst, cracks spreading from one point."
     kind: concept
     status: Working
     date: 2026-12-24
@@ -45,18 +48,26 @@ One shot, 18 seconds, no cuts. The camera drops straight down and tilts one way 
 The set is about 95 m deep and stands in for something much deeper. The dark stretch around 0:07 hides that, and can be made longer without building more.
 
 ## Waiting on Jordan
-- **Which seafloor.** Proposed: the long crack, one winding line with a single bright heart, running off into the dark. The alternative is the burst, which is closer to the approved picture on [[The glow]] but reads more like lightning. A third look, broken plates of rock, was dropped because it read as lava.
 - **The fishing line.** The boards had an anchor line reaching the glow. Here it is a fishing line that runs out long before the bottom, to show the glow is out of reach.
 
 - **Wording in the script.** The scene says the TV pictures are "shot from below", and [[The glow]] says it is "visible only from below". This shot takes both to mean from under the water, looking down.
 
-## What to build
-1. The underside of one fishing boat. We own the boats ([[Harbour boats build]]); their undersides haven't been checked.
-2. The sea surface from below, as a flat card with moving ripples, rain rings and two lamp glows.
-3. A line, a few hooks and a lead weight.
-4. Seafloor about 120 by 170 m, detailed only within 40 m of the crack. Rock walls either side as silhouettes.
-5. The glow: the lit floor of the crack, light standing in the water above it, and fill lights along it.
-6. Thin drifting specks.
+## What it's made from
+Settled Dec 24 from what we own and what is free on Fab. Nothing is bought.
+
+| Part | Made from |
+|---|---|
+| Boat overhead | Our Fishing Boat (/Game/Fab/Fishing_Boat/boat_model, CC-BY, already in [[Asset credits]]). Its underside is fully modelled: planks, keel, propeller and worn red paint. A newly placed one is plain white until our two paint materials are set on it by hand |
+| Seafloor and crack | Our own mesh, about 120 by 170 m, detailed only within 40 m of the crack. No pack has a crack that would match the TV picture |
+| Rock skin on the seafloor | [Rough Rock Cliff](https://www.fab.com/listings/e004dfd2-3282-4aef-9d4c-2d2fc6af7e3e), free, 4 x 4 m. Our Sand_Damp texture for silt in the hollows |
+| Loose rocks | Four grey ones we own: SM_rock_01 and 02 (/Game/Fab/Levels/Alien_Portal/Meshes), SM_Stone_01 and 04 (/Game/OWD_Plants_Pack/Add_Props/Stones/Meshes). Scaled down for rubble |
+| Rock walls at the sides | [Huge Icelandic Lava Cliff](https://www.fab.com/listings/e16b2143-5512-4460-bd0c-9270c4c6df51) for ledges and [Sharp Cliff](https://www.fab.com/listings/975dd55b-a53f-4ce7-84f6-94a096250631) for tall shapes, both free. They are only silhouettes, so Sharp Cliff's warm brown is darkened |
+| Sea surface from below | Our own flat card: moving ripples, rain rings and two lamp glows |
+| Line, hooks and lead weight | Our own small mesh |
+| The glow | Our own: the lit floor of the crack, light standing in the water above it, and fill lights along it |
+| Drifting specks | Our own small effect; Fab only has snow |
+
+Passed over: the trawler (its underside is much simpler than the fishing boat's), Hawaiian Lava Stone and Icelandic Cracked Rock (their own cracks would compete with ours), the small Icelandic rubble (a few pixels wide from this height, so our own rocks do), and a ready-made bomb crack (a blast hole, not a fissure).
 
 Leave out fish, plants, wrecks and creatures: nothing in the Codex says any are there.
 
