@@ -2,15 +2,15 @@
 title: "Docks placeholder sound build"
 type: "build"
 canon: "Proposed"
-summary: "Rough placeholder sound for the docks, from the landing float to the getaway boat: 25 looping sounds in their own sublevel, and 25 event files for guards, lights, cameras and the alarm. Tested in Unreal, not in the level yet."
+summary: "Rough placeholder sound for the docks, from the landing float to the getaway boat: 25 looping sounds in their own sublevel, and 25 event files for guards, lights, cameras and the alarm. Saved in the level."
 aliases: ["Docks sound", "Docks ambience", "Placeholder docks sound"]
 tags: ["production", "prologue", "docks", "audio"]
-fields: {"area": "The docks, from the landing float to the getaway boat", "level": "LVL_MV_Prologue_Docks", "status": "Tested in Unreal on Dec 24; the docks level doesn't load it yet, waiting on Jordan", "lead": "Audio Lead", "updated": "2026-12-24"}
+fields: {"area": "The docks, from the landing float to the getaway boat", "level": "LVL_MV_Prologue_Docks", "status": "Saved in the level on Dec 24, not in Diversion; waiting for Jordan's notes on the sound", "lead": "Audio Lead", "updated": "2026-12-24"}
 related: ["Pier placeholder sound build", "Docks greybox build", "Docks stealth test build", "Sound shot list"]
 source: "Thread \"Give the pier and docks placeholder sound\" (Dec 24)"
 ---
 
-One of the level review's docks fixes, which Jordan approved on Dec 24. Jordan directs the audio, so every sound, level and spot here is a proposal.
+One of the level review's docks fixes, which Jordan approved on Dec 24. On Dec 24 Jordan heard a recording and chose to keep it as a placeholder. Jordan directs the audio, so every sound, level and spot here is still a proposal.
 
 ## What plays by itself
 
@@ -50,7 +50,8 @@ Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own foot
 - Every sound in reach was playing at each of 12 stops, at most 8 at once. Frame time doesn't change.
 - Switched off, it is completely silent.
 - Worked out from the files, a guard's radio stands clear of the rain to about 20 m. A guard's sight is 16 m.
-- The horn can be heard over the water but is much quieter than the searchlight alarm. It should come up.
+- The horn was much quieter than the searchlight alarm in the recording, so it was raised by 6 dB before saving. The louder horn hasn't been played in the level.
+- After a reload, all 25 sounds and 25 event files are there with the right settings.
 
 ## Gotchas
 
@@ -59,7 +60,6 @@ Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own foot
 
 ## Not done
 
-- Jordan's answer on keeping it.
 - The two crane hums sit at the cranes' places today. Move them when the cranes move.
 - Nothing plays the event files in the game yet.
 
