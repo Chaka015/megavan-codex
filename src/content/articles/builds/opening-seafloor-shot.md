@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Jordan picked the long crack on Dec 24; the set is being built."
 aliases: ["Seafloor set", "NWS 010", "The sink", "Cold open"]
 tags: ["production", "cinematics", "vfx", "prologue"]
-fields: {"area": "Prologue: the pier", "level": "None yet; proposed as its own small level", "status": "Look picked, set in the works. Nothing in Unreal yet", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-24"}
+fields: {"area": "Prologue: the pier", "level": "None yet; proposed as its own small level", "status": "Set built offline and packed for Unreal. Nothing in Unreal yet", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-24"}
 related: ["The glow and the late news", "Opening pier storyboards", "The glow", "Prologue story", "Harbour boats build"]
 decisions:
   - date: 2026-12-24
@@ -17,6 +17,12 @@ gallery:
     status: Working
     date: 2026-12-24
     source: "project-files/seafloor-shot/mockups/"
+  - src: /images/opening-seafloor-shot/set-preview-r2.jpg
+    caption: "The built set at the top of the swell, previewed offline with the meshes and textures that go to Unreal."
+    kind: concept
+    status: Working
+    date: 2026-12-24
+    source: "project-files/seafloor-shot/build/preview-r2/"
   - src: /images/opening-seafloor-shot/look-burst.jpg
     caption: "Not picked: the burst, cracks spreading from one point."
     kind: concept
@@ -61,19 +67,21 @@ Settled Dec 24 from what we own and what is free on Fab. Nothing is bought.
 | Seafloor and crack | Our own mesh, about 120 by 170 m, detailed only within 40 m of the crack. No pack has a crack that would match the TV picture |
 | Rock skin on the seafloor | [Rough Rock Cliff](https://www.fab.com/listings/e004dfd2-3282-4aef-9d4c-2d2fc6af7e3e), free, 4 x 4 m. Our Sand_Damp texture for silt in the hollows |
 | Loose rocks | Four grey ones we own: SM_rock_01 and 02 (/Game/Fab/Levels/Alien_Portal/Meshes), SM_Stone_01 and 04 (/Game/OWD_Plants_Pack/Add_Props/Stones/Meshes). Scaled down for rubble |
-| Rock walls at the sides | [Huge Icelandic Lava Cliff](https://www.fab.com/listings/e16b2143-5512-4460-bd0c-9270c4c6df51) for ledges and [Sharp Cliff](https://www.fab.com/listings/975dd55b-a53f-4ce7-84f6-94a096250631) for tall shapes, both free. They are only silhouettes, so Sharp Cliff's warm brown is darkened |
+| Rock walls at the sides | Part of our seafloor mesh. They sit almost in the dark, so the two Fab cliffs we shortlisted aren't needed |
 | Sea surface from below | Our own flat card: moving ripples, rain rings and two lamp glows |
 | Line, hooks and lead weight | Our own small mesh |
-| The glow | Our own: the lit floor of the crack, light standing in the water above it, and fill lights along it |
-| Drifting specks | Our own small effect; Fab only has snow |
+| The glow | Our own: the lit floor of the crack, its light baked onto the rock, and 16 thin layers of light standing in the water above it |
+| Drifting specks | Our own mesh of tiny grains; Fab only has snow |
 
 Passed over: the trawler (its underside is much simpler than the fishing boat's), Hawaiian Lava Stone and Icelandic Cracked Rock (their own cracks would compete with ours), the small Icelandic rubble (a few pixels wide from this height, so our own rocks do), and a ready-made bomb crack (a blast hole, not a fissure).
 
 Leave out fish, plants, wrecks and creatures: nothing in the Codex says any are there.
 
 ## Technical notes
-- Epic's volumetric fog is [off at Low and Medium quality](https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine), and we develop at Medium. [Local fog volumes](https://dev.epicgames.com/documentation/en-us/unreal-engine/local-fog-volumes-in-unreal-engine) work at every quality level and can give off their own light, so use a chain of those along the crack. They are spheres only and cost more where they overlap: few and large.
-- Drive the crack, the fog and the fill lights from one 0 to 1 value keyed in Sequencer, so the swell stays in step.
+- Everything except the boat is unlit. The crack's light was baked onto the seafloor offline, so the picture doesn't depend on Lumen, fog or quality level. This replaces the earlier plan for local fog volumes and fill lights.
+- One value, `Swell` in `MPC_SF`, drives the crack, the lit rock and the light in the water together, keyed in Sequencer. The look numbers (rock light, crack, haze, lamps) sit beside it and can be changed without rebuilding.
+- The water's colour and haze are one post process material on the shot's camera. Exposure is fixed, so nothing else can brighten or darken the shot.
+- The offline preview runs the same shader text as the Unreal materials (`build/package/hlsl/`), so a look change can be tried in seconds with `build/tools/prev.py`.
 - The TV picture in NWS 020 should be a second render of the same set, cropped to 4:3 and degraded, so the shape matches across the cut. The HARBOUR 11 graphic goes on top and isn't made yet.
 
 ## For the real build (Art Director, Dec 24)
@@ -83,4 +91,6 @@ Leave out fish, plants, wrecks and creatures: nothing in the Codex says any are 
 - Grime along the boat's waterline, softer rain rings, no large specks.
 
 ## Files
+Unreal package: `seafloor-shot/build/Seafloor_Dec24_job1_v1.zip`, with a README. It makes new assets only, in `/Game/Megavan/Cinematics/Prologue/Seafloor`, and has an undo.
+
 Project files, `seafloor-shot/`: `mockups/` (with a 21-second rough moving version, `sink-rough-v1.mp4`), `shot-plan.md`, `fab-shortlist.md`, the two Art Director reviews, and `source/` with the drawing code. The camera path is `source/path.py`.
