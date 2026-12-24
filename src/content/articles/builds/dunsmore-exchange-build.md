@@ -10,6 +10,13 @@ related: ["Victoria skyline build", "The Dunsmore Exchange", "Harbour Line build
 unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/Central"], "actors": ["HB_VSK_S3_CentralTower*"], "location": {"x": -34000, "y": 2000, "z": 0}}
 decisions: [{"date": "2026-12-23", "text": "Target painting approved as the look for the new model: look only, today's sizes stay. The model is shown to Jordan before it goes in the level. Picked on a decision card."}, {"date": "2026-12-23", "text": "Light the Dunsmore more like the Empire State Building at night, in columns of light that stress its height.", "quote": "columns of light that help accentuate the verticality of the building"}, {"date": "2026-12-23", "text": "Dunsmore Exchange and Block 7 get the Fairfield's night light and window setup next: light and windows only, tuned per building; new models still get a mockup first. Picked on a decision card."}, {"date": "2026-12-08", "text": "Clock as drawn: stays on tier 3 at 237-253 m. Design sheet locked."}, {"date": "2026-12-08", "text": "Hybrid picked: option A's Gothic stone body, B's copper setback cornices and B's wide white digit clock panel on the top stage."}, {"date": "2026-12-08", "text": "Owner is old money, not the Pac; no elven hand; heritage copper crown; signature is a digital clock, \"Big Ben meets Empire State Building\"; photographic sheet."}, {"date": "2026-12-08", "text": "The Central station tower is the first centrepiece."}]
 ---
+## New model (Dec 23)
+Built in Blender from the approved painting, waiting for Jordan's yes before it goes in the level. Not tested in Unreal.
+- SM_VSK_Central_Body_v3 (78,532 triangles) and SM_VSK_Central_Roof24_v3 (1,020). Same tiers, floors, clock, mast and train opening as the `_v2` body, with deeper stone piers, pointed arches, round windows and copper cornices. New slot: Gunmetal.
+- Painted light (T_VSK_DX_Wash): hot at the foot of each pier, fading up; nothing on the clock frame or inside the train opening.
+- Check with the station kit in: the two filled arches above the train opening may look like leftovers.
+- Files: project files skyline-light/models/dunsmore/ (build_dunsmore.py, paint_light.py, dunsmore-model.jpg).
+
 ## Target painting (Dec 23)
 Approved; it is in the gallery of [[The Dunsmore Exchange]] and at project files skyline-light/target-art/dunsmore-hero-r2.png. It sets the look, not the sizes. No corner pinnacles. Not to copy: painted window counts, the green glow on the roof, the neighbouring towers.
 
