@@ -68,7 +68,7 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - A Nav Modifier keeps the size its Blueprint registered with. A box size set on a placed one is ignored, so a wide gateway needs several of the default size.
 - In Python, move a placed actor's part with `set_relative_location`. `set_editor_property` is lost on reload.
 - Send a guard to the ground under a camera, not to the camera, or he stands still.
-- **How a gate opens a path.** The docks' own nav mesh is set to Dynamic Modifiers Only, so nothing is rebuilt in Play. `BP_MV_GB_GateNav` markers close each gateway while something solid stands there and open it once it's clear, whatever opened the gate. The gate leaves themselves must not affect navigation. A navigation link is too narrow for this: two companions block each other at its single point. `BP_MV_GB_GateLink` is no longer used.
+- **How a gate opens a path.** The docks' own nav mesh is set to Dynamic Modifiers Only, so nothing is rebuilt in Play. `BP_MV_GB_GateNav` markers close each gateway while something solid stands there and open it once it's clear, whatever opened the gate. The gate leaves themselves must not affect navigation. A navigation link is too narrow for this: two companions block each other at its single point. `BP_MV_GB_GateLink` is no longer used. Opening Gate 2 causes no slow frame of its own: with only a frame recorder running, the worst frame was 25 ms in the second before and 39 ms in the two seconds after, and that one came more than a second after the door opened. The 46 to 48 ms frames seen earlier were with the test script running.
 - **Taking turns at a door.** At Gate 2 the same Blueprint makes the second companion wait, the way Tony's CompanionTick does at a climb. It sets `NextPathTime`, `LastPathTime` and `StuckTime` on the running component, in Play only. Tony's Blueprints aren't changed.
 - The Blueprint text format has no `vec` or `array ObjectTypeQuery1`: use MakeVector and a variable.
 - The yard's nav mesh was empty after its first build and fine after a second.
@@ -82,7 +82,6 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - Standing up at Lu's box, both guards can see you. The dark only hides you when you crouch.
 - Jogging straight through the searchlight yard gets you caught, but by the outside check never reaches the 3 second alarm. It may be too forgiving.
 - Climbing the yard walls wasn't tried.
-- Opening a gate gives one or two frames of 46 to 48 ms, against 24 to 28 normally. The test may cause it itself; it needs a reading without the test running.
 
 ## Files
 Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip, DocksGates.zip, DocksFirstGuard.zip and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/ and docks-results-b/.
