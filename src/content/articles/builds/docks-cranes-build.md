@@ -2,10 +2,10 @@
 title: "Docks cranes build"
 type: "build"
 canon: "Canon"
-summary: "The new docks cranes as finished 3D models with a stair that is now scenery only. In Unreal as new assets and tested in an empty level; placing waits for the docks route."
+summary: "The new docks cranes as finished 3D models with a stair that is now scenery only. Placed and saved in the docks level on Dec 24; a lamp update is waiting to run."
 aliases: ["Dock crane model", "Crane model", "DockCranes"]
 tags: ["production", "docks", "prologue"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Imported and tested in an empty level; not placed, waits for the docks route", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Placed and saved in the docks level; lamp update waiting to run", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
 related: ["Demo plan: Docks cranes (Dec 23)", "Docks kit build", "Docks greybox build"]
 source: "Thread \"Review the docks cranes\" (Dec 23)"
 decisions:
@@ -13,6 +13,12 @@ decisions:
     text: "Approved the finished docks crane model and importing it into Unreal as new assets. The docks level stays unchanged until the route is settled."
     quote: "Approve, bring into Unreal (picked on a card)"
 gallery:
+  - src: /images/docks-cranes/placed-first-crane.jpg
+    caption: "The first crane in the docks level at night, before its tower lamps are made brighter."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-stealth/docks-fix1-results/"
   - src: /images/docks-cranes/unreal-walkway.jpg
     caption: "In Unreal: the 12 m walkway with the added caged lamps, in an empty test level. The lamps have since been set brighter."
     kind: "capture"
@@ -76,11 +82,21 @@ gallery:
 ---
 Two cranes go in the docks: the one with the stair (A) and the one at the far end (C). Jordan dropped the middle one (B) on Dec 23, so pictures here that show three are out of date on the count. Where they stand and what they do in play is on [[Demo plan: Docks cranes (Dec 23)]]. This page is the state of the model. Jordan approved the look it was built from on Dec 23, and approved the finished model the same evening.
 
-## State
+## In the docks level (Dec 24)
 
-- **No climbing (Jordan, Dec 23):** "i'm not sure about anyone climbing the cranes. that's too much." The model stays as it is. The stair gate stays shut, and the stair foot needs a blocking volume so nobody can vault the rails. The climb works if it is ever wanted.
+- **Placed and saved** in `LVL_MV_Prologue_Docks`, folder `Docks/RailCranes`, every actor tagged `RailCrane_placed`. Navigation was rebuilt afterwards.
+- **Positions** (yard cm: s along the quay, east positive; d inland): crane A at s 5480 and crane C at s -11400, both centred at d 1920. In level coordinates that is (35899, 22287) and (20601, 15153), yaw 25. A was planned at s 5600 and moved because the new inner fence crossed its feet. The rails run the whole quay at d 1020 and 2820.
+- **Hidden, not deleted:** the three old cranes, the two grey ones and eight lamps from the old legs. Four of those lamps stay lit, each on a quay lamp post. The old crane meshes are also in Tony's test maps, so never change those.
+- **The stair can't be entered:** in Play, Gabe was stopped walking and jumping at it from all four sides.
+- **Frame cost:** about 3.1 ms for both cranes and their 53 lights, seen from Gate 1. That is too much. The waiting update cuts 49 shadow-casting lamps to 9 and measures lights and meshes separately.
+- **Art check:** a separate Art Director pass said lock with fixes. The same update makes the towers brighter and moves an old searchlight pole off the rail.
+- **Script:** `/mnt/project-files/docks-cranes/placement/` (check, place, undo, save). The lamp update is in its `lamps/` folder.
 
-- **In Unreal (Dec 23):** all 15 pieces are in, in `/Game/Megavan/Props/DockCranes`. Collision and materials held after a reload. Nothing is placed and the docks level is unchanged.
+## State before placing
+
+- **No climbing (Jordan, Dec 23):** "i'm not sure about anyone climbing the cranes. that's too much." The model stays as it is. The stair gate stays shut, and an unseen block round the stair foot stops anyone vaulting the rails. The climb works if it is ever wanted.
+
+- **In Unreal (Dec 23):** all 15 pieces are in, in `/Game/Megavan/Props/DockCranes`. Collision and materials held after a reload. 
 - **Walk test in Play:** Gabe's pawn went up all four flights, round the walkway and back down with no snag or fall, and the corner rails held when pushed.
 - **Frame cost, one crane with its lights:** about 0.4 ms from 130 m (before update 1) and 0.71 ms on the walkway (0.44 lights, 0.27 meshes), in an empty level.
 - **Art check of the Unreal pictures:** a separate Art Director pass said lock with fixes.
@@ -118,13 +134,14 @@ The climbable crane is about 497,000 triangles in all, with Nanite on everything
 - The top and arm have no collision, because nobody can reach them.
 - The yellow material has its own `WearCut` (0.555) and `EdgeWear` (0.75). At the shared values the wear covers over half of each thin rail and reads as spots.
 - Floodlights need a source radius of about 22 cm. Without it the stair treads throw hard rings onto the handrails.
-- The gate is its own piece with the pivot on its hinge, so it can be locked or swung.
+- The gate is its own piece with the pivot on its hinge, so it can be locked or swung. It is shut at yaw 90 from (700, 995) and open at yaw -2.
+- Place `Power` with scale X -1. The other way round, its cable runs into the fence and the fish tubs.
 
 ## Open
 
-- A moving searchlight that bolts onto crane A is wanted for the new docks layout. It gets a mockup once the layout has a position for it.
+- The moving searchlights on crane A work, but use a plain stand-in shape. Our own design is drawn, and Jordan has a card: build it, buy one on Fab, or change it. The lamps hang at (6576, 1020), 11.5 m up, and (5230, 2895), 13.2 m up, in yard cm.
 - The walkway grating flickers slightly when walking forward (1.6% of lit pixels at 1080p), and its far bars break into dashes. The arm is steady (0.1%). Look again in the docks level.
 - Ground shadows from the 14 m floodlights still have small stair steps close up.
-- The eight walkway lamps are placed as glowing meshes without their lights, since nobody walks there. The two cranes then carry about 53 lights between them, so check the frame cost of the lights first when they are placed.
+- The eight walkway lamps are glowing meshes without lights, since nobody walks there.
 - Final brightness, wet ground and guard visibility can only be judged in the docks level.
 - Crane numbers are for the graphic designer.
