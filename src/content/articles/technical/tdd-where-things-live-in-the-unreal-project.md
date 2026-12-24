@@ -8,11 +8,11 @@ fields: {"doc": "TDD", "area": "Whole game", "part_of": "[[Technical design (TDD
 related: ["Technical design (TDD)", "Conversation player build", "Gameplay systems: MissionCharts first"]
 source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
 source_url: "https://docs.google.com/document/d/1O3lnee7PM_bGEEbpJZRB64psoq0_ldZAyd2hBJpfX0Q/edit"
-decisions: [{"date": "2026-12-24", "text": "Each mission gets one folder, inside a Missions folder beside its map, for everything made only for that mission. Anything two missions could share goes in a common folder. Maps and their sublevels stay where they are.", "source": "Tony's proposal of Dec 23; Jordan picked \"Yes, with the three fixes\" on Dec 24. Tony hasn't answered the fixes yet."}, {"date": "2026-12-24", "text": "Voice lines go in one common folder by scene code, /Game/Megavan/Dialogue/Voice/<scene code>/, with each line's face animation and subtitle beside it.", "source": "Tony's proposal of Dec 23; Jordan picked \"Yes, with the three fixes\" on Dec 24. Tony hasn't answered the fixes yet."}, {"date": "2026-12-24", "text": "Shots are named with their scene's voice code. The first gate's shots change from GATE to GT1, and Declan's pitch changes from DP to OTR once, when it moves.", "source": "Tony's proposal of Dec 23; Jordan picked \"Yes, with the three fixes\" on Dec 24. Tony hasn't answered the fixes yet."}, {"date": "2026-12-24", "text": "A mission that crosses maps goes under the map it starts on.", "source": "Tony's proposal of Dec 23; Jordan picked \"Yes, with the three fixes\" on Dec 24. Tony hasn't answered the fixes yet."}]
+decisions: [{"date": "2026-12-24", "text": "Each mission gets one folder, inside a Missions folder beside its map, for everything made only for that mission. Anything two missions could share goes in a common folder. Maps and their sublevels stay where they are.", "source": "Tony's proposal of Dec 23; Jordan picked \"Yes, with the three fixes\" on Dec 24. Tony agreed to all of it the same day."}, {"date": "2026-12-24", "text": "Voice lines go in one common folder by scene code, /Game/Megavan/Dialogue/Voice/<scene code>/, with each line's face animation and subtitle beside it.", "source": "Tony's proposal of Dec 23; Jordan picked \"Yes, with the three fixes\" on Dec 24. Tony agreed to all of it the same day."}, {"date": "2026-12-24", "text": "Shots are named with their scene's voice code. The first gate's shots change from GATE to GT1, and Declan's pitch changes from DP to OTR once, when it moves.", "source": "Tony's proposal of Dec 23; Jordan picked \"Yes, with the three fixes\" on Dec 24. Tony agreed to all of it the same day."}, {"date": "2026-12-24", "text": "A mission that crosses maps goes under the map it starts on.", "source": "Tony's proposal of Dec 23; Jordan picked \"Yes, with the three fixes\" on Dec 24. Tony agreed to all of it the same day."}]
 ---
 ## Mission content (Dec 24)
 
-Tony proposed this layout and Jordan agreed to it with three fixes. Tony hasn't answered the fixes yet.
+Agreed by both sides on Dec 24: Tony proposed this layout, Jordan accepted it with three fixes, and Tony agreed to the fixes.
 
 Everything made only for one mission goes in that mission's folder. Anything two missions could share goes in a common folder.
 
@@ -40,6 +40,7 @@ Everything made only for one mission goes in that mission's folder. Anything two
 | What | Where |
 |---|---|
 | Voice lines | `/Game/Megavan/Dialogue/Voice/<scene code>/`, such as `Voice/OTR/`. Each line's face animation and subtitle sit beside it |
+| Dialogue tools any conversation can use, such as `BP_ChartDialogue` | `/Game/Megavan/Dialogue/` (Tony, Dec 24) |
 | Gameplay used by one mission, such as the pier walk | That mission's `Blueprints` and `Charts` |
 | Gameplay any mission could use: guards, cameras, searchlights | A common folder, `/Game/Megavan/Gameplay/` |
 | Docks sublevels (gameplay, guards, sound) | Where they are now |
@@ -48,7 +49,7 @@ Everything made only for one mission goes in that mission's folder. Anything two
 
 **Shot names** start with the scene's voice code, the middle part of its voice IDs: `OTR` for Declan's pitch, `GT1` for the first gate. The code is `voice.code` at the top of each scene's file. Tony sets the numbers after it.
 
-**When things move:** new missions start in this layout. Older content moves only when someone is working on it, inside the Unreal editor, with nobody else editing it. Declan's pitch is Tony's to move, out of Tony's Developer folder. Our rough prologue cameras in `/Game/Cinematics/Prologue` and `/Game/Megavan/Cinematics/Prologue` stay there until they're replaced.
+**When things move:** new missions start in this layout. Older content moves only when someone is working on it, inside the Unreal editor, with nobody else editing it. Tony is moving Declan's pitch out of Tony's Developer folder now that our work is in Diversion (commit 100). Until Tony says it's done, nobody on our side touches `Developers/tdw12/DeclanPitch` or `Developers/Tony/Tutorial`. Our rough prologue cameras in `/Game/Cinematics/Prologue` and `/Game/Megavan/Cinematics/Prologue` stay there until they're replaced.
 
 **Worth knowing** (Claude's notes):
 
