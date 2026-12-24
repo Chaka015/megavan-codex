@@ -9,7 +9,7 @@ fields: {"topic": "AI model generators", "applies_to": "High-priority pieces, an
 related: ["AI build process: ideas to trial", "Hero zone and poly budgets", "TDD: Toolchain and who drives what", "Character tech: Heads"]
 decisions: [{"date": "2026-12-24", "text": "Orc look approved: three dock workers in their own clothes and a guard in the black uniform with clear eyes. Their plain views may be uploaded to Meshy.", "quote": "Chose \"Own clothes, uniformed guard\" on a decision card"}, {"date": "2026-12-24", "text": "The orc dock workers and the checkpoint orc guard can be built with Meshy, once Jordan approves Gemini concepts of them.", "quote": "I'm okay with workers a guards being built but i want to approve concepts first that are to our vision thru gemini before we use meshy"}, {"date": "2026-12-24", "text": "Meshy credits go on high-priority pieces, not small props such as rope.", "quote": "A rope is not worth meshy credits. That should be high prio stuff, not the smallest props"}, {"date": "2026-12-24", "text": "Check Fab for something we can use before creating a new item, in Meshy or in Blender.", "quote": "Use fab to see what we can use that’s available there before we create new items"}, {"date": "2026-12-23", "text": "The Meshy plan ends at the end of December. Until then, use it as well as we can instead of making everything in Blender. Whether to take up Tripo is open.", "quote": "let's make sure that we're using them as effectively as possible instead of having you have to do everything in Blender"}]
 ---
-The decisions above are Jordan's. Everything below is Claude's proposal. The three orc workers are the only pieces made in Meshy so far.
+The decisions above are Jordan's. Everything below is Claude's proposal. The three orc workers and the orc guard's body are the only pieces made in Meshy so far.
 
 ## What goes where
 | Try in Meshy | Keep in Blender |
@@ -28,22 +28,24 @@ Why: our mockup-to-Blender route already matches an approved picture closely on 
 
 Start with one piece. If it misses the bar after cleanup, stop there.
 
-## The orc workers (built Dec 24, 2026)
-They replace the cylinders in the docks. Fab had no free orc in work clothes or uniform. Pictures are on [[Orcs]].
+## The orc workers and guard (built Dec 24, 2026)
+The workers replace the cylinders in the docks. Fab had no free orc in work clothes or uniform. Pictures are on [[Orcs]].
 
 | | State |
 |---|---|
 | Older man (WorkerA) | Art Director passed him for a test in Unreal |
 | Woman (WorkerB), young man (WorkerC) | Passed for a test, with fixes. Her face still reads masculine and his reads older than 25 |
-| Guard | Not built. He stands close to the player, so only his body comes from Meshy; armour, belt, radio and weapons are built by hand |
+| Guard (Guard) | Built. Body from Meshy; vest, forearm guards, belt, radio, baton, pistol, handcuffs and gloves modelled by hand. Art Director passed him for a test with fixes; those fixes are made but not re-reviewed |
 
-- **Cost:** 35 credits each (30 for the textured model, 5 for the skeleton). 998 credits were left on Dec 24.
+- **Cost:** 35 credits each (30 for the textured model, 5 for the skeleton). 963 credits were left on Dec 24, after all four.
 - **Size:** 72,864 triangles for B and C, 2K textures, 30 bones, walk and run included. That is hero budget, so check the frame rate before using many.
+- **The guard:** 119,774 triangles, 52 bones with separate fingers, and three animations: standing, holding out a hand, walking. Four material slots: body, tusks, gear and the radio's red lamp. Place him at scale 1.12 (about 2.13 m).
+- **Close to the player:** use Meshy for the body and cloth only. Hard gear built separately looks sharper and can be changed on its own. Meshy's fingers come fused, so ours were rebuilt from the knuckles.
 - **What Meshy gets right:** clothes, folds, boots and colour, close to the approved picture.
 - **What it doesn't:** eyes and tusks are only painted on, hands have no finger bones, jackets tear at the armpit when the arms move, and faces drift older and angrier than the picture.
 - **Clean up in this order:** weld the raw mesh first, or reducing it opens the seams. Then new UVs, bake the maps, repaint the eyes, model the tusks, smooth the shoulder weights and add finger bones.
-- **In Unreal:** meant for `/Game/Megavan/Characters/Orcs/WorkerA`, `WorkerB` and `WorkerC`. Not imported or tested yet.
-- **Still to do:** the clip-on work pass, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons.
+- **In Unreal:** meant for `/Game/Megavan/Characters/Orcs/WorkerA`, `WorkerB`, `WorkerC` and `Guard`. Not imported or tested yet.
+- **Still to do:** the clip-on work pass, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons. For the guard: closer skin detail, a sharper holster, and a more angular vest like the concept's.
 
 Files and scripts: `/mnt/project-files/orc-concepts/` (`log.md`, `meshy/`, `meshy/worker1/tools/`, `unreal/`).
 
