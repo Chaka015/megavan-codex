@@ -109,10 +109,14 @@ Textures near the stalls want 545 of the 600 MB limit (Dec 24), down from 589 be
 
 Approved by Jordan on Dec 24. The words on the signs are placeholders.
 
-- **Small changes, in the level and saved:** the coffee cart faces the player, the bench grain runs along the slats, one lamp pole stands 2 m aside at (-8520, 8610), and the Salish Star van is 1 m further north. The bench wood is too light at night and gets darker in the next package.
-- **Seaplane float, being built:** a lamp mast by the plane, low edge lamps, and a timber-piled harbour wall in place of the flat concrete. The wall and float edge are modelled.
-- **Security room, being built:** instruction and forbidden-items boards, a shelf of confiscated things, working screens and a wider scanner arch (120 cm clear, was 97). The boards, screens and arch are modelled.
-- The everyday props, such as the shelf, phone and crates, wait for a search of our library and Fab.
+- **Small changes, in the level and saved:** the coffee cart faces the player, the bench grain runs along the slats, one lamp pole stands 2 m aside at (-8520, 8610), and the Salish Star van is 1 m further north. The bench wood is darker than the first try, but still too orange.
+- **Seaplane float, in the level and saved Dec 24:** a lamp mast by the plane at (-3430, 16310), low edge lamps every 8 m, timber kerbs with a gap where people board, a timber-piled harbour wall in place of the flat concrete, berth boards 1 to 3, crates, a drum and a life ring.
+- **Security room, in the level and saved Dec 24:** instruction and forbidden-items boards, a shelf of confiscated things, a wall phone, working ceiling screens, trays, two hanging lamps and a wider scanner arch (120 cm clear, was 97).
+- **Being fixed:** a harbour wall lamp under the room's floor lights the room orange, the wall outshines the Otter from the deck, and the mast prints its moon shadow on the plane's tail.
+
+The automatic play still passes the arch and boards the plane. Textures want at most 359 MB at the float and 235 MB in the room, of 600 (Dec 24).
+
+Seven props are free Fab downloads: life ring, rope coil, clock, step stool, extinguisher, cash box and hanging lamp. They sit in `/Game/Fab`, outside Diversion, with textures limited to 1024. The extinguisher and the cash box need a credit: see [[Asset credits]]. The other pieces are ours.
 
 ## Still to do
 
@@ -121,6 +125,8 @@ Approved by Jordan on Dec 24. The words on the signs are placeholders.
 
 ## Gotchas
 
+- Lamps without shadows shine through floors and walls. Check what is above and behind each one within its reach.
+- Fab props come at any scale, so fit them by measured size, never by scale 1.
 - Only six data layers start with Play: `DL_HB_Roads`, `Buildings`, `Marinas`, `Waterfront`, `Skyline` and `SkylineNightRig`. Things only on `DL_Pier_OldLayout` or `DL_Pier_PackStage` show in the editor but not in the game, such as the blocky pickup and the red ROCKET signs.
 - The grey ramp and steps are turned off, not deleted. `PW_FootRailN` and `PW_FootRailS` stay solid but unseen, because they stop the player walking round the orc.
 - Pier lamps mostly cast no shadows, so each stall has a baked contact shadow on the ground.
