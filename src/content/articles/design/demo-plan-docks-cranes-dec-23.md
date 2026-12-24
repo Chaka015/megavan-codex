@@ -2,7 +2,7 @@
 title: "Demo plan: Docks cranes (Dec 23)"
 type: "gdd"
 canon: "Proposed"
-summary: "The docks get two big cranes on one pair of quay rails in place of today's five (Jordan, Dec 23). Nobody climbs them for now: they are scenery, and a mount for searchlights. Exact positions wait for the docks route; the rest of the page is proposed."
+summary: "The docks get two big cranes on one pair of quay rails in place of today's five (Jordan, Dec 23). Nobody climbs them for now: they are scenery, and a mount for searchlights. They were placed in the level on Dec 24; the rest of the page is proposed."
 aliases: ["Docks cranes", "Dock cranes", "Quay cranes"]
 tags: ["design", "prologue", "docks"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 330, "updated": "2026-12-23"}
@@ -33,7 +33,7 @@ The rails run 10.2 and 28.2 m from the quay edge. The cranes can slide along the
 
 | Crane | Position | What it does in play |
 | :-- | :-- | :-- |
-| A, in the run | +56 | Nearly fits in view from the perch (104 m). The water side and the stacks pass it. It can carry a moving searchlight. |
+| A, in the run | +54.8 | Nearly fits in view from the perch (104 m). The water side and the stacks pass it. It can carry a moving searchlight. |
 | C, at the end | -114 | Its arm swings inland over the goal container, with a warm lamp on the hook. It leads the dash. |
 
 Crane B, the dropped one, stood at -3 just behind Gate 2. It had no job in play, and it was only 59 m from A while each arm is 69 m long. Without it there is a gap of about 170 m between A and C. If the yard feels bare once they are in, B can come back from the same kit.
