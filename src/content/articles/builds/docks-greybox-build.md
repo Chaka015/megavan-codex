@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "The approved docks gameplay route (Dec 18) and its greybox sublevel: gates, checkpoints, guard pockets, the getaway boat, timings and what's still open."
 aliases: ["Docks route", "Docks blockout", "Docks route survey"]
 tags: ["production", "docks", "prologue", "gameplay"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks (+ LVL_MV_Prologue_Docks_Gameplay)", "status": "Blockout", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-23"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks (+ LVL_MV_Prologue_Docks_Gameplay)", "status": "Blockout", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-24"}
 related: ["Prologue demo blockout", "Container liveries build", "Container paint build", "Docks kit build", "SEA SEC boat build"]
 source: "Route written into TDD: Environment and GDD: Gameplay Design section 16 (Dec 18)"
 source_url: "https://docs.google.com/document/d/1CKhwt20tsQaDL0g99PBu49N7Sho7AffYSxnxfpbo3a0/edit"
@@ -33,3 +33,16 @@ On Jordan's PC: Saved/PrologueDemo/route_survey/ (route_plan.md, open_questions.
 
 ## Open
 AD notes: light the gate 1 opening, tighter magenta, brighter cover at the second gate.
+
+## Level review, Dec 24
+
+The full team review of the docks, from 19 usable game-camera pictures in Play, plus the new port layout on paper. Everything here is a proposal. Pictures and ranked list: Miro frame "Level review 2: the docks, Dec 24".
+
+1. The yard's guards and orc workers are cylinders that don't move.
+2. Ground between lamps is black, and much of the light is the temporary `GB_Light_*` guide lights.
+3. `PacPost_01` to `03` line the walk in from the landing. One guard is under 10 m from the first talk trigger.
+4. The new layout teaches spotlights, patrols, hacking, swapping and sniping in about 200 m.
+5. Old story is still in place: `Shot05_Seaplane` is a Pacific Crown plane, not Slack Tide, and `Shot08_Wren`, `Shot08_Lu` and `Shot08_Ray` show in Play. Five docks scenes date from Dec 17.
+6. 33 of 34 sound players are empty.
+
+Measured: 16 to 18 ms a frame in the editor, graphics card about 5 ms, textures at most 403 MB of 600.
