@@ -52,7 +52,7 @@ Only Jordan's ask above is settled. Everything below is a proposal.
 
 ## The look
 
-- Same worn off-white casting, ribs, round joints, black cables and lit collar as the [[Docks camera and spotlight build]], but about 3.4 m tall on a turntable.
+- Same worn off-white casting, ribs, round joints, black cables and lit collar as the [[Docks camera and spotlight build]], but about 3 m tall on a turntable.
 - A camera eye sits in the middle of one huge stepped lens. The approved camera's long snout rides on top as a spotter.
 - Eight armoured shutters. Shut, only the eye watches. Open, they stand round the lamp like a collar.
 
