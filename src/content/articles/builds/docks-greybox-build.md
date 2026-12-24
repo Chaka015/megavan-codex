@@ -49,8 +49,10 @@ The full team review of the docks, from 19 usable game-camera pictures in Play, 
 
 - 1 and 4: with the stealth and hacking work ([[Demo plan: Docks stealth and hacking (Dec 23)]]). Moving guards go in once the containers are where the new layout has them.
 - 2: floodlight spots are drawn, not approved or placed: nine 14 m masts and two low lamps, on the new layout, with every hiding corner and the soldiers' lane kept dark. Drawing `level-review/lights/docks-floodlights-1.jpg`, spots `level-review/lights/tools/masts.json` (yard cm: s along the quay, d inland, lamp height, half beam angle).
-- 3 and 5, in the level: `ReviewFixes_docks_dec24.zip` hides `PacPost_03_*`, the three `Shot08` doubles and `Shot05_Seaplane`, and moors `BP_SlackTide` at the landing as `Docks_SlackTide`. Sent for the Unreal editor, not yet confirmed. Nothing is deleted.
+- 3 and 5, in the level: `ReviewFixes_docks_dec24.zip` hides `PacPost_03_*`, the three `Shot08` doubles and `Shot05_Seaplane`, and moors `BP_SlackTide` at the landing as `Docks_SlackTide`. **Saved in the level Dec 24** and right after a reload; nothing is deleted. The plane is at (57557, 31726, -300), yaw 180, 40 cm off the float. Navigation was left as it was, so guards walk around the old booth until the next rebuild. Not in Diversion.
 - 5, the scripts: all five scenes redrafted, unreviewed.
 - 6: with the placeholder sound work, after the pier.
+
+Still to do, found while fixing: the invisible walls round the landing float (`GB_FloatEdge_*`) stop the camera as well as the player, so it jams into Gabe near the edge; make them ignore the camera. Slack Tide is nearly black from the float. Textures wanted 547 of 600 MB there. No 14 m floodlight mast exists in our packs or free on Fab, so the plan is our own `SM_MV_DockCrane_Flood` heads on a plain pole.
 
 Measured: 16 to 18 ms a frame in the editor, graphics card about 5 ms, textures at most 403 MB of 600.

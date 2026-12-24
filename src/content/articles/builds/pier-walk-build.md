@@ -83,7 +83,7 @@ The full team review of the pier, from 20 game-camera pictures in Play. Everythi
 5. The float is the darkest spot on the walk, with a blank concrete wall behind the plane.
 6. The security room is bare for the time spent in it.
 
-**Approved by Jordan, Dec 24** ("Approved fixes to both"). Where each fix stands: 1 is Tony's, with the list below. 2 is approved and being saved. 3 was shortened in version 3. 4 is withdrawn. 5 and 6 are approved as drawn and being built with the rest of the close-up art pass. Six old chairs buried inside the Otter's benches are being hidden (`ReviewFixes_pier_dec24.zip`, not yet confirmed in the level).
+**Approved by Jordan, Dec 24** ("Approved fixes to both"). Where each fix stands: 1 is Tony's, with the list below. 2 is approved and being saved. 3 was shortened in version 3. 4 is withdrawn. 5 and 6 are approved as drawn and being built with the rest of the close-up art pass. Six old chairs buried inside the Otter's benches are hidden and saved in the level (`ReviewFixes_pier_dec24.zip`). The small tables there still cut through the bench seats.
 
 ### Crowd figures near the walk, for Tony
 
