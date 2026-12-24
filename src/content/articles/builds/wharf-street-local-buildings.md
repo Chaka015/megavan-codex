@@ -39,7 +39,7 @@ gallery:
 ## Now
 All fourteen Wharf St buildings are in the pier level and saved: Broughton, Pandora, To Let, Yates, Cormorant, Kingston, Beacon Hill, Harbour Video, Wharf St Pawn, View St Drugs, Langley, Trounce Alley, Oak Harbour and Broad St. The last tidy-up (Langley's hanging sign redrawn, overlapping posters separated, newer shop doors on Cormorant, Kingston and Harbour Video) was imported and checked in the pier on Dec 23. The row is finished apart from the open points below. Not committed to Diversion.
 
-The [heritage lane](/wiki/heritage-lane-buildings/) comes next and has a mockup. The back row and Belleville follow.
+The [heritage lane](/wiki/heritage-lane-buildings/), the back row and Belleville are parked until after the demo (Jordan, Dec 23), because their detail can't be seen from the playable area.
 
 ## The View St Drugs light
 `HB_WF_SW_Fill_5`, one of six fill lights along the south lawn and street, bleached this front (the old one too). Switching it off made the white spot disappear. On Dec 23 it moved from (-15000, 1800, 1400) at 380 candela to (-14690, 1467, 1400) at 130. The upper front dropped from 0.39 to 0.17 average linear brightness, and the front no longer stands out against the Otter from the raised lawn view. The lawn and car park beside it are slightly darker. The other five fills are still at 380. To put it back, run `drugs_light.undo()`; the script is in `tools/game/`.
