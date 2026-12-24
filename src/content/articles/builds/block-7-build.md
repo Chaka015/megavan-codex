@@ -10,6 +10,13 @@ related: ["Victoria skyline build", "Pacific Crown Residences, Block 7", "Pacifi
 unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/Block7"], "actors": ["HB_VSK_B7_*"], "location": {"x": -43000, "y": -48500, "z": 0}}
 decisions: [{"date": "2026-12-23", "text": "Target painting approved as the look for the new model: look only, today's sizes stay. The model is shown to Jordan before it goes in the level. Picked on a decision card."}, {"date": "2026-12-23", "text": "Take the extruding pods off Block 7: a very modern design on a very classical building, and they take away from what could be a more magnificent one. The idea may suit another type of building.", "quote": "These extruding sections from this building are not working for me"}, {"date": "2026-12-23", "text": "Block 7 and the Dunsmore Exchange get the Fairfield's night light and window setup next: light and windows only, and Block 7 keeps its amber light; new models still get a mockup first. Picked on a decision card."}, {"date": "2026-12-10", "text": "Megablock: the AD's pick, A massing with B's building-scale screen, in Pac gunmetal and concrete."}]
 ---
+## New model (Dec 23)
+Built in Blender from the approved painting, waiting for Jordan's yes before it goes in the level. Not tested in Unreal.
+- SM_VSK_B7_Shell_v4 (about 69,500 triangles), SM_VSK_B7_Crown_v2 and SM_VSK_B7_Lamps_v2. Same tiers, train opening, farm bands, screen place and mast. Every bay is 7.2 m with four windows between stone piers; cornice and stone railing at each setback; roof colonnade; no boxes on the walls.
+- Painted light (T_VSK_B7_Wash): one amber pool at the foot of each pier, stone left grey above.
+- When it goes in: hide the old shell, crown, lamps and SM_VSK_B7_NightLamps, leave the screen and its HOME advert alone.
+- Files: project files skyline-light/models/block7/ (build_b7.py, paint_b7.py, holes.py, which finds faces that would vanish in Unreal, block7-model.jpg).
+
 ## Target painting (Dec 23)
 Approved; it is in the gallery of [[Pacific Crown Residences, Block 7]] and at project files skyline-light/target-art/block7-hero-r3.png. It sets the look, not the sizes. No raised corner pylons, no boxes on the walls. Not to copy: uneven bays, lower lamps that start mid-wall, the one cyan window. The screen shows the approved HOME advert for Pacific Crown Residences, in the pier level since Dec 23.
 

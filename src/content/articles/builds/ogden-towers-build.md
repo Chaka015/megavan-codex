@@ -17,7 +17,7 @@ Approved; it is in the gallery of [[Ogden Towers]] and at project files skyline-
 Rev 2 imported and saved on Dec 10 (about 7 PM PT), not committed. The Outliner folder package was not saved, so the actors keep their Harbour_Skyline/PodTowers folder only once the level is saved.
 
 ## Night light and windows (Dec 23)
-In the pier level, saved, shown to Jordan, waiting on a look. Art Director: lock with notes. The lamps modelled under each pod now light the shafts: the port tower amber (2700 K), the TV tower white (4800 K), so the two look different. The rust-brown louvres stay dim. Same method as the [[Fairfield build]]; no measurable frame cost. The HARBOUR 11 screen is untouched.
+In the pier level, saved, shown to Jordan, waiting on a look. Art Director: lock with notes. The lamps modelled under each pod now light the shafts: the port tower amber (2700 K), the TV tower white (4800 K), so the two look different. More pod windows are lit since the evening of Dec 23 (LitFraction 2.6 on MI_VSK_OG_PodRooms). The rust-brown louvres stay dim. Same method as the [[Fairfield build]]; no measurable frame cost. The HARBOUR 11 screen is untouched.
 - To change it: skyline_light.py, paint_light.py, make_lamps.py and look.json in project files skyline-light/for-unreal/. Import with a **blank level open**. `g.undo("OG")` puts the old look back.
 
 ## Spec (rev 2)
