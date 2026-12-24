@@ -12,17 +12,20 @@ decisions:
   - date: 2026-12-24
     text: "Build the freight shed, trailers and truck gate in Blender, to the approved docks layout. Placing them in the level needs another yes."
     quote: "Yes"
+  - date: 2026-12-24
+    text: "Approved the lit signs from the mockups: the sign at the end of the lane and the five bay numbers. Covers the models and a trial in Unreal. Saving them in the docks waits for the game pictures. Picked on a decision card."
+    quote: "Both signs and the rovers"
 gallery:
   - src: /images/freight-shed-build/lane-sign.jpg
-    caption: "Proposed: a lit sign at the end of the lane. Mockup drawn in Blender with stand-in containers."
+    caption: "Approved: a lit sign at the end of the lane. Mockup drawn in Blender with stand-in containers."
     kind: "concept"
-    status: "Working"
+    status: "Approved"
     date: 2026-12-24
     source: "project-files/docks-kit/bay-signs/lane-sign.jpg"
   - src: /images/freight-shed-build/bay-numbers.jpg
-    caption: "Proposed: lit numbers on the bays. Mockup drawn over game pictures."
+    caption: "Approved: lit numbers on the bays. Mockup drawn over game pictures."
     kind: "concept"
-    status: "Working"
+    status: "Approved"
     date: 2026-12-24
     source: "project-files/docks-kit/bay-signs/bay-numbers.jpg"
   - src: /images/freight-shed-build/docks-shed.jpg
@@ -163,18 +166,18 @@ Where the crew find the truck. The shed is open on all sides, with five bays; ou
 - **Placing:** Jordan said yes on Dec 24 ([[Demo plan: Docks port layout (Dec 24)]]). Placed and saved in `LVL_MV_Prologue_Docks` and its gameplay sublevel the same morning, with navigation rebuilt. The maps from before are in `Saved/Backups/DocksPort_20261224_074738`, and `STEP = "undo"` in the newest script still puts everything back. The shed stands 1 m nearer the water than the port layout drew it, because its back wall met the fence. 58 containers moved, 30 were added, and the grey blocks, stand-in guards and old story container are hidden, not deleted.
 - **The cargo is the approved one.** The 42 cases, the straps, the open case and the manifest are the story container's own props, moved into this trailer. The container number (PCCU 318452 7) and seal number (770219) match the manifest. The cases stand 2.4 m inside so the crew has room to stand in the container.
 
-## Proposed: lit signs (Dec 24)
+## Lit signs (Dec 24)
 
-Mockups only, waiting on Jordan. Nothing is modelled or placed. They answer the second docks review: the player reaches the shed by the blank end of its office and can't tell where bay 4 is.
+Approved from the mockups. The game models are built (lane sign 4,882 triangles) and packed for a trial in Unreal; nothing is placed yet. Brightness gets picked from the game pictures. They answer the second docks review: the player reaches the shed by the blank end of its office and can't tell where bay 4 is.
 
 - **Sign at the end of the lane:** a lit box, 2.6 x 1.3 m, on its own steel post behind the west end of the container row. It hangs over the lane with 4.4 m of clearance and is first seen from about 19 m. One lit face, looking down the lane. It carries the red crown, NORTH QUAY FREIGHT SHED (the shed's own name today), an arrow and BAYS 1-5. The bays line and the arrow are new words, still placeholder. A sign on the shed itself would have to be about 9 to 10 m up to clear the containers.
 - **Five bay numbers:** the shed's blue number plates as two-sided light boxes, 0.76 x 0.86 m, hung from the back edge of the roof with 5 m of clearance. The faces point along the shed, not at the trucks. Bay 3 is dead, like its roof tube. The painted plates on the truck side stay unlit.
 - **Bay 4 is not singled out:** the lit boxes are meant to look equally bright, and no sign mentions the cargo.
 - **Light:** the faces glow. Use no lights that cast shadows, because the docks are short of shadow memory. Judge the brightness in the game, and keep the soldiers' lane and the hiding places dark.
-- **When building:** the post and its footing need collision and must not narrow the crew's or guards' path. Wear each number box differently. Run the power pipe into the lane sign's box.
+- **As built:** the post, footing and sign box are solid; the number boxes are not. Each number box has its own dirt. The post stands about 2.6 m from the crew's way down the lane, so the navigation needs a rebuild after placing.
 - **What we own:** the steel, pipe and paint are the shed kit's. Our advert boxes are screens, so they don't fit. A quick search of Fab found no clear match; look again before modelling.
 - **Art review:** a separate Art Director pass on Dec 24. The lane sign passed with fixes. The bay numbers were sent back for hiding bay 4 behind bay 3 and for a drawing fault. The fixes were made and not reviewed again.
-- **Files:** `docks-kit/bay-signs/` in the project files, with the drawing scripts in `source/`.
+- **Files:** `docks-kit/bay-signs/` in the project files, with the scripts in `source/`. The Unreal package is `ShedSigns_for_Unreal.zip` there; assets go in `/Game/Megavan/Props/ShedSigns`.
 
 ## Files
 
