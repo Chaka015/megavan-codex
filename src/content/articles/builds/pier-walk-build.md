@@ -6,7 +6,7 @@ summary: "The grey playable walk from the Flying Otter's door to boarding Slack 
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
 fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 2 in the level and playable, not in Diversion", "lead": "Gameplay Lead", "updated": "2026-12-24"}
-related: ["Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
+related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
 
@@ -43,7 +43,7 @@ Automatic plays from the Otter's hall to boarding take about 3 minutes.
 ## Known problems
 
 - Gabe's arm passes through one side of the scanner arch when he walks through off centre. A finished arch should be wider.
-- The gangway and the market steps are grey stand-ins until the finished ones go in.
+- The gangway and the market steps are grey stand-ins until the finished ones go in: see [[Pier stalls, ramp and steps build]].
 
 ## Gotchas
 
