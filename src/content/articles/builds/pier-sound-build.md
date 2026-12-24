@@ -2,10 +2,10 @@
 title: "Pier placeholder sound build"
 type: "build"
 canon: "Proposed"
-summary: "Rough placeholder sound for the pier walk, from the Flying Otter's bar to the seaplane: 36 looping sounds from 23 files, on Unreal's own audio and their own layer. Packaged, not yet in the level."
+summary: "Rough placeholder sound for the pier walk, from the Flying Otter's bar to the seaplane: 36 looping sounds from 23 files, on Unreal's own audio and their own layer. Tested in Unreal, not saved in the level."
 aliases: ["Pier sound", "Pier ambience", "Placeholder pier sound"]
 tags: ["production", "prologue", "pier", "audio"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Packaged on Dec 24, not run in Unreal, waiting on Jordan", "lead": "Audio Lead", "updated": "2026-12-24"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Tested in Unreal on Dec 24 and taken out again, waiting on Jordan", "lead": "Audio Lead", "updated": "2026-12-24"}
 related: ["Pier walk build", "Sound shot list", "Wwise integration build"]
 source: "Thread \"Give the pier placeholder sound\" (Dec 24)"
 ---
@@ -23,7 +23,7 @@ Placeholders so the walk isn't silent in a playtest. Jordan directs the audio an
 | Security | Neon sign, rain on the roof, tube lights, x-ray belt, a two-note chime every 43 seconds |
 | Ramp, float and plane | Rain on water, waves on the float and the plane's floats, rope and dock creaks |
 
-The market fades out behind security, because [[The seaplane checkpoint]] has the noise stop when the door shuts. The scanner arch has no sound, also from the script. The plane's engine is off.
+The market is gone by the top of the ramp, because [[The seaplane checkpoint]] has the noise stop when the door shuts. It fades with distance; the door itself doesn't cut it. The scanner arch has no sound, also from the script. The plane's engine is off.
 
 ## How it's built
 
@@ -36,10 +36,20 @@ The market fades out behind security, because [[The seaplane checkpoint]] has th
 
 Every file was made in code for this project on Dec 24, 2026. There are no recordings, samples or AI-generated audio in them, so there is nothing to credit.
 
+## Measured in Unreal, Dec 24
+
+- The pub's inside sound is silent outside its door, and there is no rain inside the Otter.
+- At most 18 sounds play at once, Gabe's own included, of the 32 allowed. Frame time doesn't change.
+- Gabe already has footsteps on the deck and the paving, from the sample project's foley (`MSS_FoleySound_*`).
+
+## Gotchas
+
+- Turning off `allow_spatialization` on an audio component also turns off its fade with distance, so the sound plays everywhere at full volume. For a flat sound that still fades, leave it on and turn off `spatialize` in the attenuation settings.
+- Unreal 5.9 records its sound only into `Saved/BouncedWavFiles`, and is silent when its window isn't in front.
+
 ## Not done
 
-- Gabe's footsteps: the project has the sample project's foley, and the package checks whether he already uses it.
 - The busker is silent. The music is Jordan's call.
-- Nothing has been listened to or run in Unreal. Levels were measured along a route recorded in Play.
+- The forecourt's outer edges haven't been walked.
 
 Files: `/mnt/project-files/pier-sound/` (`job/` for the scripts and the full list, `tools/` for the scripts that make the sounds and the preview mix).
