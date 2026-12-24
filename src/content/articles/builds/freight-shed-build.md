@@ -2,10 +2,10 @@
 title: "Freight shed build"
 type: "build"
 canon: "Draft"
-summary: "The five truck bays, four trailers and the sliding truck gate for the docks, as finished 3D models. Tested in Unreal in an empty level. Placing them in the docks waits for a yes from Jordan."
+summary: "The five truck bays, four trailers and the sliding truck gate for the docks, as finished 3D models. Tested in Unreal in an empty level. Jordan said yes to placing them in the docks."
 aliases: ["Freight shed", "Loading dock", "Truck bays", "Truck gate", "Trailer model"]
 tags: ["production", "docks", "prologue"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "In Unreal and tested in an empty level, not placed", "lead": "Environment Art Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "In Unreal and tested in an empty level, being placed", "lead": "Environment Art Lead, Art Director", "updated": "2026-12-24"}
 related: ["Demo plan: Docks port layout (Dec 24)", "Docks kit build", "Docks cranes build", "The container"]
 source: "Thread \"Redesign the docks as a real port\" (Dec 24)"
 decisions:
@@ -44,7 +44,7 @@ gallery:
     date: 2026-12-24
     source: "project-files/docks-kit/"
   - src: /images/freight-shed-build/placing-plan.jpg
-    caption: "Proposal, not approved: what changes in the docks level when the layout is placed."
+    caption: "What changes in the docks level when the layout is placed."
     kind: "map"
     status: "Working"
     date: 2026-12-24
@@ -122,9 +122,9 @@ Where the crew find the truck. The shed is open on all sides, with five bays; ou
 
 - **Modelled (Dec 24):** all pieces, with collision, checked by bringing every file back in and testing them against each other. Only the truck's own couplings touch.
 - **In Unreal (Dec 24):** 31 pieces imported without errors, then ten of them again as update 1. Tested in an empty level at the docks' usual exposure. No level was touched.
-- **Art review:** four separate Art Director passes. The last, on the Unreal pictures, says lock with fixes. Two were needed before placing, and both are made in update 2, which isn't imported yet: a softer glow from the open case, and a proper phone in the office.
+- **Art review:** four separate Art Director passes. The last, on the Unreal pictures, says lock with fixes. Two were needed before placing, and both are in Unreal since update 2: a softer glow from the open case, and a proper phone in the office.
 - **Left for later:** patches of rust in the office are too evenly spread, the dock face concrete reads a little like boards, and lock bars cover part of some door lettering.
-- **Placing (waiting on Jordan):** a script and a map are ready. The shed stands 1 m nearer the water than the port layout drew it, because its back wall met the fence. 58 containers move, 30 are added, and the grey blocks, stand-in guards and old story container get hidden, not deleted. The script has been rehearsed offline only.
+- **Placing:** Jordan said yes on Dec 24 ([[Demo plan: Docks port layout (Dec 24)]]). It is being run now. The shed stands 1 m nearer the water than the port layout drew it, because its back wall met the fence. 58 containers move, 30 are added, and the grey blocks, stand-in guards and old story container get hidden, not deleted. The script has been rehearsed offline only.
 - **The cargo is the approved one.** The 42 cases, the straps, the open case and the manifest are the story container's own props, moved into this trailer. The container number (PCCU 318452 7) and seal number (770219) match the manifest. The cases stand 2.4 m inside so the crew has room to stand in the container.
 
 ## Files
@@ -163,6 +163,5 @@ About 48 MB of textures: one 4 m tiling paint, tinted per part, with the letteri
 
 ## Open
 
-- Whether the bay 4 doors start shut (Claude's idea, waiting on Jordan).
 - The gate's movement and Lu's hack are gameplay work.
 - Light levels need judging in the docks.
