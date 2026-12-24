@@ -6,7 +6,7 @@ summary: "The grey playable walk from the Flying Otter's door to boarding Slack 
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
 fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 1 in the level and playable, not in Diversion", "lead": "Gameplay Lead", "updated": "2026-12-24"}
-related: ["Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
+related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
 
@@ -43,7 +43,7 @@ Automatic plays from the Otter's hall to boarding take about 3.5 minutes.
 - Gabe fits through the scanner arch only along a strip about 10 cm wide.
 - The draft lines are small white text over whoever is speaking.
 - The layer's off switch goes back to on when the level is reopened.
-- The gangway needs a mockup and Jordan's yes before a finished model.
+- The gangway and steps are still the grey ones. The finished models are built and wait to go in: see [[Pier stalls, ramp and steps build]].
 
 ## Version 2, not run yet
 
