@@ -52,6 +52,7 @@ Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own foot
 - Worked out from the files, a guard's radio stands clear of the rain to about 20 m. A guard's sight is 16 m.
 - The horn was much quieter than the searchlight alarm in the recording, so it was raised by 6 dB before saving. The louder horn hasn't been played in the level.
 - After a reload, all 25 sounds and 25 event files are there with the right settings.
+- The two crane hums moved to the new cranes, (35899, 22287) and (20601, 15153), on Dec 24, and everything still checks out after a reload.
 
 ## Gotchas
 
@@ -60,7 +61,6 @@ Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own foot
 
 ## Not done
 
-- The two crane hums sit at the old cranes. They move to the new ones, (35899, 22287) and (20601, 15153), once those are saved in the level.
 - Nothing plays the event files in the game yet.
 
 Files: `/mnt/project-files/docks-sound/` (`job/` for the scripts and the full list, `tools/` for the scripts that make the sounds, `results-v2/` for the recording).
