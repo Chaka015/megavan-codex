@@ -11,6 +11,37 @@ fields:
   location: "[[Victoria harbourfront]], the strait, the Pac docks in [[Mega Van]]"
   cast: "[[Gabe]], [[Wren]], [[Lu]], [[Declan]], the elf pilot"
   status: Written
+gallery:
+  - src: /images/takeoff-and-landing/board-020.jpg
+    caption: "Storyboard 020: Slack Tide takes off past the fair. The skyline is the real level; people are stand-ins."
+    kind: concept
+    status: Working
+    date: 2026-12-23
+    source: "project-files/flight-scene/storyboard/"
+  - src: /images/takeoff-and-landing/board-040.jpg
+    caption: "Storyboard 040: Mega Van far off, from between the back seats. The skyline is the real level; people are stand-ins."
+    kind: concept
+    status: Working
+    date: 2026-12-23
+    source: "project-files/flight-scene/storyboard/"
+  - src: /images/takeoff-and-landing/board-080.jpg
+    caption: "Storyboard 080: one small plane against the whole tower. The skyline is the real level; people are stand-ins."
+    kind: concept
+    status: Working
+    date: 2026-12-23
+    source: "project-files/flight-scene/storyboard/"
+  - src: /images/takeoff-and-landing/board-090.jpg
+    caption: "Storyboard 090: Mega Van fills the glass. The skyline is the real level; people are stand-ins."
+    kind: concept
+    status: Working
+    date: 2026-12-23
+    source: "project-files/flight-scene/storyboard/"
+  - src: /images/takeoff-and-landing/board-100.jpg
+    caption: "Storyboard 100: the lights go out on the water. The skyline is the real level; people are stand-ins."
+    kind: concept
+    status: Working
+    date: 2026-12-23
+    source: "project-files/flight-scene/storyboard/"
 ---
 ## Overview
 
@@ -56,4 +87,41 @@ The plane pushes off, dark, and is gone.
 
 ## Production
 
-Status: Written (pass 1). Shots exist for pro.05 (Shot05 set in LVL_MV_Prologue_Docks). Needs takeoff and flight shots (Cinematics Lead), the elf pilot's ears and flight gear (TDD hub, outstanding), and the level transition.
+Status: Written (pass 1). Shots exist for pro.05 (Shot05 set in LVL_MV_Prologue_Docks). Takeoff and flight shots are storyboarded (below) but not built. Needs the elf pilot's ears and flight gear (TDD hub, outstanding), and the level transition.
+
+### Shot plan (Proposed, Dec 23)
+
+Claude's proposal, checked once by the Art Director; its fixes are in but not re-checked. Jordan frames the final cameras, and what the crew say on the flight is not settled. 24 fps, about 49 seconds plus the talk. All eleven boards are on the [Megavan Miro board](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694233657968).
+
+| Shot | Framing | What happens | Length |
+|---|---|---|---|
+| 010 | 20 mm, on the float behind the crew | They walk to the open door while the pilot waits | 4 s |
+| 020 | 23 mm, low on the water, beside the plane | Slack Tide runs past the lit fair and lifts | 5 s |
+| 030 | 33 mm, behind Declan at the rail | The plane shrinks into the dark | 6 s |
+| 040 | 16 mm, between the back seats | Mega Van far off, the tower small behind the bridge | 5 s |
+| 050 | 15 mm, from the dash looking back | All four faces; room for the talk | open |
+| 060 | Same as 040 | The bridge and the first towers | 5 s |
+| 070 | 21 mm, Gabe close, Lu and Wren behind | Room for the talk | open |
+| 080 | 23 mm, outside, still | One small plane against the whole tower | 5 s |
+| 090 | 23 mm, between the back seats | The city fills the glass on the way down | 7 s |
+| 100 | 23 mm, at water level | The floats touch and the plane's lights go out | 6 s |
+| 110 | 23 mm, on the landing float | The crew walk off and the player takes over | 6 s |
+
+- **Not covered by a shot yet:** the weapons case, the pilot's last line, the plane leaving.
+- **Cabin light:** the two warm ceiling lamps already on the Slack Tide model, kept dim, plus the amber dials. The pilot switches them off in 100.
+- **Rough version:** packaged but not run in Unreal yet (`flight-scene/unreal/Flight_Dec23_job2_rough.zip` in the project files). It makes its own sequences in `/Game/Megavan/Cinematics/Prologue/Flight/Rough/`, places nothing in a level, and has an undo step.
+
+### What the city is missing from the plane
+
+Seen in test pictures along the flight path on Dec 23. These are fixes for quick shots; no new buildings are planned.
+
+- The Pacific Crown tower's three blade tips are not lit red, and the blades stand clear above the cloud with no lightning.
+- The guard towers' red caps and beams are brighter than the headquarters.
+- A dark hole downtown on the left, with loose strips of light hanging over it.
+- The right half of the windshield is mostly dark water past the bridge.
+- The water barely reflects the city until the plane is almost down.
+- Large black blocks beside the landing float, probably the unlit rail yard.
+- No rain over Mega Van, though it rains at the pier.
+- A hard red band on the horizon and a white squiggle of lights on the mountain both look like mistakes.
+- Spare buildings parked beside the flight path (`Docks/SkylineStaging`) can be seen. The rough version hides them only while it plays.
+- At the pier, Declan's placed figure (`HB_Declan_Watching`) did not show in the test picture of shot 030, probably because he falls through the deck in Play. That needs a fix before the real shot.
