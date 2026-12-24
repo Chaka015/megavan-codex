@@ -65,7 +65,7 @@ A fresh review of the docks at noon on Dec 24, from 32 pictures in Play along th
 2. Gate 1 was still test blocks, and two glowing test posts stand on the walk in. The finished gate is approved: [[Gate 1 build]].
 3. Block-built machines stood beside finished ones: eight trailers, `Veh_ReachStacker_01` and `Veh_StraddleCarrier_01`. **Trailers fixed Dec 24 with Jordan's yes** and saved: see [[Freight shed build]]. The two machines get a finished crane truck and a parked trailer, approved the same day and not in the level yet: [[Yard and harbour vehicles build]].
 4. The yard floor is one plain surface. The finished floor is approved: [[Docks yard floor build]].
-5. The freight shed was dark when you arrive. **Partly fixed Dec 24 with Jordan's yes:** the roof tubes light the dock now, but from the lane the bays are still very dark, because the parked trailers block the light. The lit signs come next, so judge it with them in.
+5. The freight shed was dark when you arrive. **Partly fixed Dec 24 with Jordan's yes:** the roof tubes light the dock now, on the side the player arrives from. The truck side stays dark, which suits the soldiers' reveal. The lit signs come next; judge the way in with them in.
 
 Measured: 18 to 24 ms a frame standing and 20 to 21 moving, in the editor; graphics card under 5 ms; textures 527 of 600 MB at most. 116 lights stand within 25 m of the review spots and 51 cast shadows. The first review's light counts missed plain point lights, so they are too low. What takes the time: [[Docks frame time]].
 

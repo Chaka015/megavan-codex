@@ -183,7 +183,7 @@ Saved in `LVL_MV_Prologue_Docks` and its gameplay sublevel, and right after a re
 - **Contact shadows:** most docks lights cast no shadow, so tyres looked as if they floated. A soft baked shadow sheet lies under each trailer and tractor. Do the same for any vehicle placed here.
 - **Tram tracks:** real sleepers and gravel replace sleepers whose faces pointed inwards, which showed as black squares. Four lamp posts moved off the rails onto base plates. One now stands between the tracks at (51000, 34050), so people walk round it.
 - **Roof tubes:** bay 1 at 45 candela and bay 4 at 70 cast shadows; bays 2 and 5 stay at 11 without. Bay 3 stays dead.
-- **Still dark:** the bays seen from the lane, and the lot's trucks seen from behind the fence. Judge the bays with the lit signs in before adding a light.
+- **Still dark:** the bays from the truck side, which is where the soldiers wait, so it stays that way; and the lot's trucks seen from behind the fence. Judge the player's way in, behind the bays, with the lit signs in before adding a light.
 - **Files:** `docks-kit/review2/` in the project files (`DocksReview2_run3_for_Unreal.zip`). Its `undo` must run before the port layout's own undo. The maps from before are in `Saved/Backups/DocksReview2_20261224_161003`.
 
 ## Lit signs (Dec 24)
