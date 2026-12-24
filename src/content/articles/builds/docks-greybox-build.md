@@ -57,6 +57,18 @@ Still to do, found while fixing: Slack Tide is nearly black from the float. Text
 
 Measured: 16 to 18 ms a frame in the editor, graphics card about 5 ms, textures at most 403 MB of 600.
 
+## Second level review, Dec 24
+
+A fresh review of the docks at noon on Dec 24, from 32 pictures in Play along the current route. The findings are Claude's proposals, in order of what a player would notice. Pictures and actor names: `level-review/round2/` in the project files.
+
+1. Five old searchlights (`Docks_Searchlight_02`, `_03`, `_04`, `_05`, `_07`) shine like the ones that catch you but do nothing. Hiding them was tried and undone the same day: the boat end stays readable, and the container wall past Gate 2 goes nearly black.
+2. Gate 1 was still test blocks, and two glowing test posts stand on the walk in. The finished gate is approved: [[Gate 1 build]].
+3. Block-built machines stand beside finished ones: eight trailers, `Veh_ReachStacker_01` and `Veh_StraddleCarrier_01`. The trailers can take the finished model on the same footprint, because the dark hiding gaps depend on it. The two machines need a choice from Jordan.
+4. The yard floor is one plain surface. The finished floor is approved: [[Docks yard floor build]].
+5. The freight shed is dark when you arrive. Its four roof tube lights work but are very dim (11 candela), so turn those up instead of adding lights. A lit bay sign would need Jordan's yes.
+
+Measured: 18 to 24 ms a frame standing and 20 to 21 moving, in the editor; graphics card under 5 ms; textures 527 of 600 MB at most. 116 lights stand within 25 m of the review spots and 51 cast shadows. The first review's light counts missed plain point lights, so they are too low.
+
 ## Floodlights, Dec 24
 
 - Eleven lamps light the yard: nine 14 m masts and two low ones, `Floodlight_01` to `_11`, in the main docks map. The poles are ours, `/Game/Megavan/Props/DockMasts`, with dock crane materials and `SM_MV_DockCrane_Flood` heads. Nothing owned or free on Fab fitted.
