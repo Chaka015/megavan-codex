@@ -26,17 +26,17 @@ Then the player's call. Each companion pushes the way that suits them, and the c
 -> recon
 
 == recon ==
-Wren settles on the crates and puts her eye to the scope. # shot: GATE_010
+Wren settles on the crates and puts her eye to the scope. # shot: GT1_010
 WREN: Two on the gate. Goblins. Camera on the post. # vo: WRN_GT1_001
 She goes quiet. She doesn't move.
 WREN: Huh. # vo: WRN_GT1_002
 GABE: What? # vo: GAB_GT1_001
 WREN: Look. # vo: WRN_GT1_003
-She passes the rifle to Gabe. # shot: GATE_020
-In the scope, two orcs walk a full container across the quay between them, steady, like it is a bench. # shot: GATE_030
+She passes the rifle to Gabe. # shot: GT1_020
+In the scope, two orcs walk a full container across the quay between them, steady, like it is a bench. # shot: GT1_030
 GABE: That's a full can. Two of them. They're carrying it. # vo: GAB_GT1_002
-Gabe passes the rifle to Lu. # shot: GATE_040
-In the scope, an orc turns toward the light. His eyes glow yellow. # shot: GATE_050
+Gabe passes the rifle to Lu. # shot: GT1_040
+In the scope, an orc turns toward the light. His eyes glow yellow. # shot: GT1_050
 LU: Look at their eyes. # vo: LU_GT1_001
 WREN: Yellow. All of them. And every one of them looks like he wants to die. # vo: WRN_GT1_004
 LU: Or kill someone. It's hard to tell from here. # vo: LU_GT1_002
