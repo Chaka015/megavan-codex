@@ -1,9 +1,9 @@
 ---
 title: "The docks run: barks"
 type: scene
-voice: {code: BRK, used: {ANY: 1, CRW: 5, DWA: 8, DWK: 13, GAB: 9, GOB: 7, GRD: 47, HUM: 9, LU: 22, WRN: 17}}
+voice: {code: BRK, used: {ANY: 1, CRW: 5, DWA: 8, DWK: 13, GAB: 12, GOB: 7, GRD: 47, HUM: 9, LU: 26, WRN: 22}}
 canon: Proposed
-summary: "Writer pass 1 (Dec 17): the short lines for the gameplay stretch between the first and second gates: goblin, human and dwarf guards, orc dock workers and the crew."
+summary: "Writer pass 2 (Dec 24): the short lines for the yard between the first and second gates: the split crew on comms, the guards, the orc dock workers, and the lines for being pinned at the truck."
 tags: ["prologue"]
 fields:
   mission: "[[Prologue: the docks]]"
@@ -14,7 +14,7 @@ fields:
 ---
 ## Overview
 
-**The story changed on Dec 23 and this script hasn't caught up.** The crew now splits up, with Wren on the containers and the others on the ground, talking on comms. Those lines aren't written. The pinned-down lines move to the truck. See [[Prologue story]].
+**Script pass 2 (Dec 24).** Redrafted to the beats Jordan talked through on Dec 23, after Jordan approved the level review's fixes. Every line is proposed; Jordan will fine-tune them. New in this pass: the comms lines for the split. The guard, worker and command lines are unchanged.
 
 Beat 9, the main gameplay stretch: through the yard from the first gate to the second. These are the short contextual lines it needs, written to the systems in Gameplay Design sections 9 to 15 (guard tiers Idle, Suspect and Alert; found bodies; bystanders who flee and report; the searchlight; pinned down; Lu's hacks). The Gameplay Lead sets real triggers, cooldowns and priorities. Frequent triggers have three variants.
 
@@ -89,7 +89,7 @@ Pacific Crown security at the docks is mostly goblins, with human and dwarf guar
 
 | Trigger | Speaker | Variants |
 |---|---|---|
-| Pinned down | Gabe | "I'm pinned! Wren, I can't move!" # vo: GAB_BRK_001 / "Can't get up! Somebody take him!" # vo: GAB_BRK_002 / "Wren! The one on the stack!" # vo: GAB_BRK_003 |
+| Pinned down behind the cab | Gabe | "I'm pinned! Wren, I can't move!" # vo: GAB_BRK_001 / "Can't get up! Somebody take him!" # vo: GAB_BRK_002 / "Wren! The ones in the lane!" # vo: GAB_BRK_003 |
 | Player swaps to Wren while Gabe is pinned | Wren | "Got him." # vo: WRN_BRK_001 / "I see him." # vo: WRN_BRK_002 / "Keep your head down." # vo: WRN_BRK_003 |
 | Command acknowledged: Move To | Wren / Lu | "Moving." # vo: WRN_BRK_004 / "Going." # vo: WRN_BRK_005 (Wren) · "If I must." # vo: LU_BRK_001 / "On my way." # vo: LU_BRK_002 (Lu) |
 | Command acknowledged: Hold | Wren / Lu | "Holding." # vo: WRN_BRK_006 / "I'm set." # vo: WRN_BRK_007 (Wren) · "I'll be here." # vo: LU_BRK_003 / "Staying." # vo: LU_BRK_004 (Lu) |
@@ -108,9 +108,29 @@ Pacific Crown security at the docks is mostly goblins, with human and dwarf guar
 | Revived | Gabe / Wren / Lu | "I'm good. I'm good." # vo: GAB_BRK_009 (Gabe) · "Thanks." # vo: WRN_BRK_017 (Wren) · "That was unpleasant." # vo: LU_BRK_022 (Lu) |
 | Bled out, out for the mission | any of the three | "He's out. Keep moving." # vo: CRW_BRK_004 / "She's out. Go!" # vo: CRW_BRK_005 |
 
+## The split, on comms
+
+Wren is up on the containers and the others are on the ground. These follow the five beats in [[Prologue story]], section 6, in order. Each plays once.
+
+| Trigger | Speaker | Variants |
+|---|---|---|
+| They split up | Gabe | "Stay up there. Stay on the radio." # vo: GAB_BRK_010 |
+| They split up, answering | Wren | "I can see everything from here. You two look tiny." # vo: WRN_BRK_018 |
+| Gabe and Lu reach a guard they can't get around | Lu | "He isn't moving, and there is no way round him." # vo: LU_BRK_023 |
+| Gabe calls for the shot | Gabe | "Wren. The one in the light. Can you see him?" # vo: GAB_BRK_011 |
+| Player is Wren, looking for the angle | Wren | "Not from here. Let me move." # vo: WRN_BRK_019 |
+| After Wren's shot | Wren | "He's asleep. For good. Go." # vo: WRN_BRK_020 |
+| Gabe and Lu pass the guard, and see her jump between containers | Lu | "Was that her?" # vo: LU_BRK_024 |
+| Gabe, seeing her too | Gabe | "I didn't see anything. That's the idea." # vo: GAB_BRK_012 |
+| Wren is stuck behind the searchlight | Wren | "There's a light on my way across. I could put it out." # vo: WRN_BRK_021 |
+| Lu, answering | Lu | "And everyone would wonder why. Give me a moment." # vo: LU_BRK_025 |
+| Lu has slowed the light | Lu | "It will drag its feet on the left. Go when it does." # vo: LU_BRK_026 |
+| Wren is across | Wren | "I'm over. Lu, that was beautiful." # vo: WRN_BRK_022 |
+
 ## Writer notes
 
 - **Built on:** Gameplay Design sections 9 to 15 (guard tiers, a found unconscious guard raises suspicion, a found dead one raises the alarm, bystander orcs flee and report, pinned down forces a swap to Wren, Lu hacks gates, cameras and spotlights, takedowns are lethal or not).
+- **From Jordan, Dec 23:** the five beats of the split; Wren's silenced shot; Lu slowing the light instead of shooting it out, so nobody notices.
 - **Every line is proposed.** Placeholder numbers in the systems, such as the 4-second hack, are not mentioned in any line, so tuning them won't break the script.
 - **Guard types (Jordan, Dec 17):** goblin Pac guards, plus human and dwarf types, plus a few more orc workers. The jobs given to each type (goblin patrols, human shift leads on the radio, dwarf heavies) are proposed.
 - **The workers' "Another double"** echoes Ray's phone call at the secondary gate, so the player hears it from the yard before they meet him.
@@ -120,4 +140,4 @@ Pacific Crown security at the docks is mostly goblins, with human and dwarf guar
 
 ## Production
 
-Status: Written (pass 1). The Gameplay Lead takes this table as the bark brief once Jordan has signed it off.
+Status: Written (pass 2, Dec 24). The Gameplay Lead takes this table as the bark brief once Jordan has signed it off.

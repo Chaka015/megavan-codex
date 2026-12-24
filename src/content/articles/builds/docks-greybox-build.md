@@ -10,7 +10,7 @@ related: ["Prologue demo blockout", "Container liveries build", "Container paint
 source: "Route written into TDD: Environment and GDD: Gameplay Design section 16 (Dec 18)"
 source_url: "https://docs.google.com/document/d/1CKhwt20tsQaDL0g99PBu49N7Sho7AffYSxnxfpbo3a0/edit"
 unreal: {"level": "LVL_MV_Prologue_Docks", "assets": ["/Game/Megavan/Greybox"], "actors": ["GB_*", "GB_Light_*", "Docks_Gate_Barrier"], "notes": "Everything gameplay is in the sublevel LVL_MV_Prologue_Docks_Gameplay. The docks map is NOT World Partition or One File Per Actor (one .umap)."}
-decisions: [{"date": "2026-12-21", "text": "Yes to uploading the docks greybox screenshots to Miro, and yes to renaming the PACIFICA containers (full PACIFIC CROWN logo)."}, {"date": "2026-12-18", "text": "All 13 route recommendations approved.", "quote": "1-13 yes"}]
+decisions: [{"date": "2026-12-24", "text": "The docks level review's six fixes are approved.", "quote": "Approved fixes to both"}, {"date": "2026-12-21", "text": "Yes to uploading the docks greybox screenshots to Miro, and yes to renaming the PACIFICA containers (full PACIFIC CROWN logo)."}, {"date": "2026-12-18", "text": "All 13 route recommendations approved.", "quote": "1-13 yes"}]
 ---
 ## Now
 Greybox passes 1-3 built Dec 18 and play-tested. Pass 4 (Dec 21): climb markup (Tony's method: LevelBlock_Traversable plus NavLinkProxies about 110 cm each side) and the crew-follow fix (invisible walls round the float, a ramp over the float steps, nav on Wren's perch); the docks map was saved with the nav rebuild. Still open for Tony: the crew sometimes stall coming down the perch stairs. The containers were repainted on Dec 22 with the approved, lived-in brand paint: see Container paint build. Local work is uncommitted.
@@ -44,5 +44,13 @@ The full team review of the docks, from 19 usable game-camera pictures in Play, 
 4. The new layout teaches spotlights, patrols, hacking, swapping and sniping in about 200 m.
 5. Old story is still in place: `Shot05_Seaplane` is a Pacific Crown plane, not Slack Tide, and `Shot08_Wren`, `Shot08_Lu` and `Shot08_Ray` show in Play. Five docks scenes date from Dec 17.
 6. 33 of 34 sound players are empty.
+
+**Approved by Jordan, Dec 24.** Where each fix stands:
+
+- 1 and 4: with the stealth and hacking work ([[Demo plan: Docks stealth and hacking (Dec 23)]]). Moving guards go in once the containers are where the new layout has them.
+- 2: floodlight spots are drawn, not approved or placed: nine 14 m masts and two low lamps, on the new layout, with every hiding corner and the soldiers' lane kept dark. Drawing `level-review/lights/docks-floodlights-1.jpg`, spots `level-review/lights/tools/masts.json` (yard cm: s along the quay, d inland, lamp height, half beam angle).
+- 3 and 5, in the level: `ReviewFixes_docks_dec24.zip` hides `PacPost_03_*`, the three `Shot08` doubles and `Shot05_Seaplane`, and moors `BP_SlackTide` at the landing as `Docks_SlackTide`. Sent for the Unreal editor, not yet confirmed. Nothing is deleted.
+- 5, the scripts: all five scenes redrafted, unreviewed.
+- 6: with the placeholder sound work, after the pier.
 
 Measured: 16 to 18 ms a frame in the editor, graphics card about 5 ms, textures at most 403 MB of 600.

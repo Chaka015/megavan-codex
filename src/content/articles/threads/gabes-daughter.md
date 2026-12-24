@@ -4,7 +4,7 @@ type: "thread"
 canon: "Draft"
 summary: "Gabe's face, held for a second, when Ray tells his wife to kiss the kids for him."
 tags: ["prologue"]
-fields: {"person": "[[Gabe]]", "with": "His daughter", "planted_in": "[[The secondary gate]]", "pays_off": "", "status": "Planned", "order": 1}
+fields: {"person": "[[Gabe]]", "with": "His daughter", "planted_in": "[[The secondary gate]]", "pays_off": "", "status": "Planted", "order": 1}
 related: ["Prologue story", "Ray Drake"]
 source: "Jordan, Dec 23, 2026 (prologue talk-through)"
 decisions: [{"date": "2026-12-23", "text": "The planted threads are key. Keep them visible in the Codex and the scripts, tie each to a core person and a relationship, and track them until they pay off. This is one of the seven.", "quote": "Oh, I definitely liked the take on the proposed ideas for the planted threads. Those are really, really key."}]

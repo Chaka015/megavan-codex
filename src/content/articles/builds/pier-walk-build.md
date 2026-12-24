@@ -83,6 +83,24 @@ The full team review of the pier, from 20 game-camera pictures in Play. Everythi
 5. The float is the darkest spot on the walk, with a blank concrete wall behind the plane.
 6. The security room is bare for the time spent in it.
 
+**Approved by Jordan, Dec 24** ("Approved fixes to both"). Where each fix stands: 1 is Tony's, with the list below. 2 is approved and being saved. 3 was shortened in version 3. 4 is withdrawn. 5 and 6 are approved as drawn and being built with the rest of the close-up art pass. Six old chairs buried inside the Otter's benches are being hidden (`ReviewFixes_pier_dec24.zip`, not yet confirmed in the level).
+
+### Crowd figures near the walk, for Tony
+
+All 39 are `BP_CrowdStander` with `SKM_Manny_Simple`. 20 stand within 6 m of one of the review's camera stops on the walk, and those matter most; the rest can stay as they are for now. Distances are to the nearest stop, so the path itself can pass closer.
+
+| Where | Actors | How many | Within 6 m | Nearest | X range, Y range (cm) |
+|---|---|---|---|---|---|
+| Market stalls | `HB_WF_FA_Crowd_Mkt_*` | 8 | 7 | 2 m | -9890 to -9450, 10480 to 13110 |
+| Coffee cart queue and tables | `HB_WF_FA_Crowd_Coffee_*` | 7 | 4 | 2 m | -7990 to -7430, 10170 to 11060 |
+| Planters | `HB_WF_FA_Crowd_Bed_*` | 4 | 3 | 2 m | -8130 to -7270, 11380 to 12250 |
+| Fountain | `HB_WF_FA_Crowd_Fountain_*` | 7 | 3 | 3 m | -8302 to -7611, 8978 to 9679 |
+| Rail by the security gate | `HB_WF_FA_Crowd_View_*` | 3 | 3 | 5 m | -6960 to -6960, 12950 to 13500 |
+| Busker's audience | `HB_WF_FA_Crowd_Busk_*` | 6 | 0 | 7 m | -10054 to -9802, 11874 to 12464 |
+| Noodle cart | `HB_WF_FA_Crowd_Noodle_*` | 4 | 0 | 11 m | -8170 to -8020, 12560 to 12800 |
+
+The busker, `HB_WF_FA_Busker`, is a plain mannequin 11 m away and has an audience, so it counts as close too. The Otter's 16 patrons are also mannequins (`HB_Otter_Patron_01` to `16`).
+
 Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 342 to 370 MB of 600. Shadow memory overflowed three times. Three benches by the Otter's door and some deck rails have no collision of their own; version 4 made the benches solid, and the rails hold.
 
 Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` to `build-results-v4/` for the test runs).
