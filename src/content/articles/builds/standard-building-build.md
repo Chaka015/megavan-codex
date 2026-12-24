@@ -13,7 +13,7 @@ decisions: [{"date": "2026-12-24", "text": "The detailed glass cascade model goe
 ## Glass cascade: the new building (Dec 24)
 Jordan picked the **glass cascade** painting (target-art/standard-hero-r13-glass-cascade.png), then the detailed model built from it. Both are in the gallery of [[The Standard Building]]. Always show Jordan the whole building, street to mast.
 
-**Status:** Jordan said to put it in the pier level (Dec 24, 5:05 AM PT). The Unreal package is made and waiting for its turn. It has not run in Unreal yet, so the level still shows the Dec 10 building.
+**Status:** Jordan said to put it in the pier level (Dec 24, 5:05 AM PT). It is in the level and saved since Dec 24, at about 0.05 ms, and not committed to Diversion. The Dec 10 building is hidden, not deleted.
 
 Shape:
 - Round brick tower on corner A, the corner nearest the pier: 56 m across, brick to 204 m, a barrel-vaulted glass garden to about 241 m, mast to about 267 m. The [[Dunsmore Exchange]] stays the tallest at 300 m.
@@ -21,10 +21,15 @@ Shape:
 - Two glass steps, 92 to 139 m and 139 to 190 m. Each glass wall curves out at its foot into a barrel over the terrace below, with trees, walkways and lit walls behind it.
 - About one window in five is lit, in groups, never as scattered dots. Lamps stand at the foot of every pier.
 
-Art Director on the detailed model: lock with fixes. The fixes are made, not rechecked. To judge in the level: shimmer on thin bars, brick colour in moonlight, and the glass garden, which must stay dimmer than the Dunsmore's clock.
+Art Director on the level pictures: the shape locks, the surface needs fixes. They are packed as version 9 and have not run in Unreal yet:
+- Brick read slate grey from the pier: its tint was greyed on Dec 10 for the old floodlights. Now (0.36, 0.145, 0.105), with a stronger distance boost and lamps under the round tower's ring.
+- The glass steps outshone the top garden: cut by almost half.
+- White reflection bands on the curved glass, a dark end in the top garden, ball-shaped trees, bars thinner than a pixel, and stone too pale and blue.
+
+Haze lets only about a third of a surface's light through at the pier's distance, so small colour changes don't show there.
 
 In Unreal:
-- Meshes SM_VSK_SC_Body, _Garden and _Plants, about 192,000 triangles, in Skyline/Signature. The actors will be HB_VSK_SIG_Standard, _Garden and _Plants. `g.undo("WG")` puts the old building back.
+- Meshes SM_VSK_SC_Body, _Garden and _Plants, about 192,000 triangles, in Skyline/Signature. The actors are HB_VSK_SIG_Standard, _Garden and _Plants. `g.undo("WG")` puts the old building back.
 - New materials M_VSK_GardenGlow (greenhouse light; strength and height come from the second UV set) and M_VSK_GardenLeaf (two-sided). Brick, stone and windows use the shared painted light and window rooms.
 - Light picture T_VSK_SC1_Wash.
 
@@ -42,7 +47,7 @@ Built in Blender from the first painting. Turned down by Jordan; not in Unreal.
 Approved, then reopened the same evening by Jordan's note on the model; it is in the gallery of [[The Standard Building]] and at project files skyline-light/target-art/standard-hero-r2.png. It sets the look, not the sizes. Follow it for brick, light and glasshouses. The massing stays as on the locked Dec 10 sheet; leave out the podium ledge and the small glasshouse at lower right.
 
 ## Now
-The Dec 10 model is in the level (bucket 3), saved, not committed, until the glass cascade replaces it. The Codex gallery has the sheet and captures.
+The glass cascade is in the level, saved, not committed. The Dec 10 model is still there, hidden. The Codex gallery has the sheet and captures.
 
 ## Night light and windows (Dec 23)
 In the pier level, saved, shown to Jordan, waiting on a look. Art Director: lock with notes. Lamps on each stone band graze up the brick at 3000 K, which brings back its red; 18% of the co-op's windows are lit. The 36 old spot lights are at 0, which saves about 2.5 ms a frame in the view that faces it. Same method as the [[Fairfield build]].
