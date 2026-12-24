@@ -71,6 +71,12 @@ gallery:
     status: Working
     date: 2026-12-24
     source: /mnt/project-files/pier-walk-aaa/pieces/results/
+  - src: /images/pier-stalls-ramp-and-steps-build/level-float-room.jpg
+    caption: Seaplane float and security room in the level, before and after
+    kind: capture
+    status: Working
+    date: 2026-12-24
+    source: /mnt/project-files/pier-walk-aaa/pieces/float-and-room-before-after.jpg
   - src: /images/pier-stalls-ramp-and-steps-build/mockup-sheet-2.jpg
     caption: Second round. The seaplane float, the security room and four small changes
     kind: sheet
@@ -109,12 +115,13 @@ Textures near the stalls want 545 of the 600 MB limit (Dec 24), down from 589 be
 
 Approved by Jordan on Dec 24. The words on the signs are placeholders.
 
-- **Small changes, in the level and saved:** the coffee cart faces the player, the bench grain runs along the slats, one lamp pole stands 2 m aside at (-8520, 8610), and the Salish Star van is 1 m further north. The bench wood is darker than the first try, but still too orange.
+- **Small changes, in the level and saved:** the coffee cart faces the player, the bench grain runs along the slats, one lamp pole stands 2 m aside at (-8520, 8610), and the Salish Star van is 1 m further north. The bench wood was darkened twice.
 - **Seaplane float, in the level and saved Dec 24:** a lamp mast by the plane at (-3430, 16310), low edge lamps every 8 m, timber kerbs with a gap where people board, a timber-piled harbour wall in place of the flat concrete, berth boards 1 to 3, crates, a drum and a life ring.
 - **Security room, in the level and saved Dec 24:** instruction and forbidden-items boards, a shelf of confiscated things, a wall phone, working ceiling screens, trays, two hanging lamps and a wider scanner arch (120 cm clear, was 97).
-- **Being fixed:** a harbour wall lamp under the room's floor lights the room orange, the wall outshines the Otter from the deck, and the mast prints its moon shadow on the plane's tail.
+- **Second pass, saved Dec 24:** the harbour wall lamps are dimmer and point down, so they no longer light the security room from below or outshine the Otter from the deck. The mast, life ring and south wall cast no shadow, because the moon printed their shapes on the plane's tail.
+- **Being fixed:** the mooring lines miss the plane's cleats, and a bench at (-6930, 8400) stands in a lamp post.
 
-The automatic play still passes the arch and boards the plane. Textures want at most 359 MB at the float and 235 MB in the room, of 600 (Dec 24).
+The automatic play still passes the arch and boards the plane. Textures want at most 331 MB at the float and 215 MB in the room, of 600 (Dec 24).
 
 Seven props are free Fab downloads: life ring, rope coil, clock, step stool, extinguisher, cash box and hanging lamp. They sit in `/Game/Fab`, outside Diversion, with textures limited to 1024. The extinguisher and the cash box need a credit: see [[Asset credits]]. The other pieces are ours.
 
