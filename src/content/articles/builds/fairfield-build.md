@@ -10,6 +10,12 @@ related: ["Victoria skyline build", "The Fairfield", "Harbour Line build"]
 unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/SkyBridge"], "actors": ["HB_VSK_SB_*"], "location": {"x": 41400, "y": -98000, "z": 0}}
 decisions: [{"date": "2026-12-23", "text": "Target painting approved as the look for the new model: look only, today's sizes stay. The model is shown to Jordan before it goes in the level. Picked on a decision card."}, {"date": "2026-12-23", "text": "Make the Fairfield brighter from the Otter deck before moving to the other buildings. Picked on a decision card."}, {"date": "2026-12-23", "text": "Fairfield first: a night light and window test on this building before the other signature buildings, with before and after pictures. New models still get a mockup first. Picked on a decision card."}, {"date": "2026-12-10", "text": "Sky-bridge: round-1 option A with B's low copper lantern crowns and the screen pair below the bridge; one AD-locked sheet first to fix the screen centring."}, {"date": "2026-12-09", "text": "Screen pair approved: below the bridge on the tallest inner tower, with a matching screen on the other inner tower, same side, for symmetry.", "quote": "Love them both"}]
 ---
+## New model (Dec 23)
+Built in Blender from the approved painting and shown to Jordan; not in Unreal, waiting on a yes.
+- Eight meshes, 146,720 triangles: SM_VSK_SB_Podium_v2, Tower1_v3 to Tower4_v3, Bridge_v2, Crowns_v2, Station_v3. Same sizes and train openings; both screens stay as they are.
+- When it goes in: hide the lamp boxes HB_VSK_NL_FF_* above the screens (156.6 m), and use the new light picture T_VSK_SB5_Wash with the values in ff_map.json. lay_tracks.py and place_line.py put the old `_v2` meshes back if they are run again.
+- Files: project files skyline-light/models/fairfield/ (build_ff.py, paint_ff.py, fairfield-model.jpg).
+
 ## Target painting (Dec 23)
 Approved; it is in the gallery of [[The Fairfield]] and at project files skyline-light/target-art/fairfield-hero-r1.png. It sets the look, not the sizes. Not to copy: painted window counts, the ironwork under the skytrain beam (keep the existing beam and its clearances).
 

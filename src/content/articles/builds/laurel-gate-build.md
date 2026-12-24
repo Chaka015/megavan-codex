@@ -12,11 +12,11 @@ decisions: [{"date": "2026-12-23", "text": "The Gate becomes glass on real floor
 ---
 ## Now: the glass Gate (Dec 23)
 In the pier level and saved, not committed. Two curved towers of different heights hold the open ring: glass on real floors, cream limestone as the accents, no vines. No measurable frame cost. The old Gate's parts and two low blocks under the new one (HB_VSK_ML_112 and HB_VSK_ML_097) are hidden, not deleted. `g.undo("GT")` in signature_models.py switches back.
-- **Next round** (Art Director: lock with fixes): the stone reads tan at night, the lower legs are faint from the Otter deck, and a sliver of sky shows where the left leg meets the ring.
+- **Passed by the Art Director** after a second round the same evening: paler stone, lower legs that read from the Otter deck, and the gap at the left leg closed. The foot is close to white, so don't brighten it.
 - **Size:** about 240 m to the mast tip (Claude's call, under the 300 m Dunsmore clock) and about 227 m wide with its terraces. It turns 27.8 degrees to face the pier.
 - **Window logic:** one 4 m floor grid across both legs and the upper wall. Always lit: the lobbies, the floors that cross into the ring, the ring gallery, and the top of the higher tower. Other lit rooms come in runs along a floor. Panes are cut to follow the curve, and anything too small for a window is stone.
 - **Stone:** the great arch, the crest line from the lower lantern to the higher one, the edges, the feet, two ribs up each leg, and a belt every five floors.
-- **Model:** SM_VSK_Gate_Towers_v2 and SM_VSK_Gate_Ring_v2, about 55,300 triangles together, standing on the ground at z 0. Painted light (T_VSK_GT2_Wash), stone master M_VSK_GateStone_C.
+- **Model:** SM_VSK_Gate_Towers_v2 and SM_VSK_Gate_Ring_v2, about 55,300 triangles together, standing on the ground at z 0. Painted light (T_VSK_GT3_Wash), stone master M_VSK_GateStone_C.
 - **Avoid:** level balconies (read as a minaret), crosses in window bars, and a blade or point centred on a ring with paired curves (reads as the Sikh Khanda).
 - **Files:** project files skyline-light/models/laurel-gate/ (build_gate.py, paint_gate.py, the FBX files, laurel-gate-model.jpg) and models/for-unreal/ (the import and swap script). Before and after: models/laurel-gate-before-after.jpg. Layout: skyline-light/target-art/bases/laurel-gate-glass.jpg.
 

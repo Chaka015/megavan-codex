@@ -12,7 +12,7 @@ decisions: [{"date": "2026-12-23", "text": "Target painting approved as the look
 ---
 ## New model (Dec 23)
 In the pier level and saved, not committed; built from the approved painting. No measurable frame cost (+0.04 ms). The old body and roof are hidden, not deleted: `g.undo("DX")` in signature_models.py switches back.
-- **Next round** (Art Director: lock with fixes): the copper cornices read olive under the warm light and should match the roof's blue-green. Can wait: a little more fade up the main shaft, and light at the crown.
+- **Passed by the Art Director** after a second round the same evening: the copper cornices are now blue-green like the roof. Can wait: a little more fade up the main shaft, light at the crown, and streaks on the cornice if a trailer shot goes close.
 - SM_VSK_Central_Body_v3 (78,532 triangles) and SM_VSK_Central_Roof24_v3 (1,020). Same tiers, floors, clock, mast and train opening as the `_v2` body, with deeper stone piers, pointed arches, round windows and copper cornices. New slot: Gunmetal.
 - Painted light (T_VSK_DX3_Wash): hot at the foot of each pier, fading up; nothing on the clock frame or inside the train opening.
 - Check with the station kit in: the two filled arches above the train opening may look like leftovers.
