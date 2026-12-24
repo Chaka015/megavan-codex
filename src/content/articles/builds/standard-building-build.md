@@ -8,18 +8,25 @@ tags: ["production", "victoria", "skyline"]
 fields: {"area": "[[The Standard Building]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead; Art Director reviews", "updated": "2026-12-23"}
 related: ["Victoria skyline build", "The Standard Building", "The Victoria Standard"]
 unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/Wedge"], "actors": ["HB_VSK_WG_*"], "location": {"x": -60933, "y": 43667, "z": 0}}
-decisions: [{"date": "2026-12-23", "text": "Target painting approved as the look for the new model: look only, today's sizes stay. The model is shown to Jordan before it goes in the level. Picked on a decision card."}, {"date": "2026-12-23", "text": "Gets the same night light and window setup as the Fairfield, Dunsmore Exchange and Block 7: light and windows only. Picked on a decision card."}, {"date": "2026-12-10", "text": "The Wedge gets one Gemini round-2 sheet and an AD lock, then Blender."}, {"date": "2026-12-09", "text": "The Wedge is a residents' co-op with a brick and glasshouse look (round-1 C body with B's iron glasshouses)."}]
+decisions: [{"date": "2026-12-23", "text": "The new Standard Building model stays out of the level. It gets a new paintover first, because it is too ugly as it is.", "quote": "paintover first. this is too ugly right now"}, {"date": "2026-12-23", "text": "Target painting approved as the look for the new model: look only, today's sizes stay. The model is shown to Jordan before it goes in the level. Picked on a decision card."}, {"date": "2026-12-23", "text": "Gets the same night light and window setup as the Fairfield, Dunsmore Exchange and Block 7: light and windows only. Picked on a decision card."}, {"date": "2026-12-10", "text": "The Wedge gets one Gemini round-2 sheet and an AD lock, then Blender."}, {"date": "2026-12-09", "text": "The Wedge is a residents' co-op with a brick and glasshouse look (round-1 C body with B's iron glasshouses)."}]
 ---
-## New model (Dec 23)
-Built in Blender from the approved painting and shown to Jordan; not in Unreal, waiting on a yes.
+## New paintings (Dec 23)
+Jordan turned down the model below and asked for a paintover first. What let it down: flat walls, an even grid of tiny windows, a squat stepped shape and a weak top. Two new Gemini paintings are with Jordan to pick a direction; neither is approved:
+- **Tall corner tower** (standard-hero-r5-corner-tower.png), the Art Director's pick. It would replace the stepped shape locked on Dec 10.
+- **Same steps, grander** (standard-hero-r4-steps.png).
+
+The pick gets painted again from the pier's real view and on the real plan, for Jordan's yes, before any more modelling. Files: project files skyline-light/target-art/.
+
+## First new model (Dec 23, on hold)
+Built in Blender from the first painting. Turned down by Jordan; not in Unreal.
 - Four meshes, 204,023 triangles: SM_VSK_WG_Podium_v2, Shell_v2, Terraces_v2, Glasshouses_v2. Same plan, tiers and storeys as the Dec 10 model; the mast stays as it is.
 - Detail is only on the two faces the pier sees (the harbour face A-B and the stepped side A-C). The far face B-C keeps the Dec 10 wall.
 - New: brick piers between paired windows, two-storey round-arched windows at the top of each tier, a brick and stone cornice on every step, a glass hall on the roof in place of the plant house, and the A-C greenhouses moved close to the harbour face so the pier sees their lit ends.
 - Light picture: T_VSK_WG2_Wash with the values in wg_map.json, lamps at the foot of the big piers. Art Director: lock with fixes; brick, lamps, window count and glass were retuned but not rechecked. Still to judge in Unreal: stone colour, pale blinds, shimmer, balance beside the Dunsmore.
 - Files: project files skyline-light/models/standard/ (build_wg.py, paint_wg.py, standard-model.jpg).
 
-## Target painting (Dec 23)
-Approved; it is in the gallery of [[The Standard Building]] and at project files skyline-light/target-art/standard-hero-r2.png. It sets the look, not the sizes. Follow it for brick, light and glasshouses. The massing stays as on the locked Dec 10 sheet; leave out the podium ledge and the small glasshouse at lower right.
+## First target painting (Dec 23)
+Approved, then reopened the same evening by Jordan's note on the model; it is in the gallery of [[The Standard Building]] and at project files skyline-light/target-art/standard-hero-r2.png. It sets the look, not the sizes. Follow it for brick, light and glasshouses. The massing stays as on the locked Dec 10 sheet; leave out the podium ledge and the small glasshouse at lower right.
 
 ## Now
 Modelled and in the level since Dec 10 (bucket 3), saved, not committed. The Codex gallery has the sheet and captures.

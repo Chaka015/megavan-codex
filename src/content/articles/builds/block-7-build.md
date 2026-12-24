@@ -12,12 +12,13 @@ decisions: [{"date": "2026-12-23", "text": "The new Block 7 goes in the pier lev
 ---
 ## New model (Dec 23)
 Built in Blender from the approved painting. Jordan said to put it in on Dec 23 (decision card), and it is in the pier level.
-- In the level: SM_VSK_B7_Shell_v4 (about 69,500 triangles), SM_VSK_B7_Crown_v2 and SM_VSK_B7_Lamps_v2. Same tiers, train opening, farm bands, screen place and mast. Every bay is 7.2 m with four windows between stone piers; cornice and stone railing at each setback; roof colonnade; no boxes on the walls.
-- Painted light (T_VSK_B7_Wash): one amber pool at the foot of each pier, stone left grey above.
+- In the level: SM_VSK_B7_Shell_v5 (about 69,500 triangles), SM_VSK_B7_Crown_v2 and SM_VSK_B7_Lamps_v2. Same tiers, train opening, farm bands, screen place and mast. Every bay is 7.2 m with four windows between stone piers; cornice and stone railing at each setback; roof colonnade; no boxes on the walls.
+- Painted light: one amber pool at the foot of each pier, stone left grey above.
 - To swap it: hide the old shell, crown, lamps and SM_VSK_B7_NightLamps, leave the screen and its HOME advert alone.
 - HOME reads the right way round on the new model. Known gap: seen from right beside the screen, its left and right brackets stop about 95 cm short of the wall. It can wait.
 - No measurable frame cost, in alternating old and new pairs. The skytrain runs through the opening.
-- **Next small run, made but not in Unreal yet** (Art Director's fixes): SM_VSK_B7_Shell_v5 and a new light picture. The pier-facing side gets amber light, the front turns less brown, and the empty name plate over each train opening is gone.
+- Second round, in the level and saved Dec 23 (Art Director: lock): SM_VSK_B7_Shell_v5 and light picture T_VSK_B75_Wash. The pier-facing side has amber light, the front is less brown, and the empty name plate over each train opening is gone.
+- From the Otter deck, the new Harbour Regent hotel covers most of the HOME advert.
 - Gotcha: the pier sees the short faces so flat that only the sides of their stone piers show, and those read the wrong part of the light picture. `lean()` in build_b7.py tips their normals towards the face, so each is lit by its own pier's lamp.
 - Files: project files skyline-light/models/block7/ (build_b7.py, paint_b7.py, holes.py, which finds faces that would vanish in Unreal, block7-model.jpg).
 
