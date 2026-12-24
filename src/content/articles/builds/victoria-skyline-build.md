@@ -25,6 +25,20 @@ Jordan picked the Fairfield as the first light and window test (Dec 23); the met
 
 Proposed, not approved: a brightness order for the skyline, wall and crown floods, one light colour per owner, one shared window with depth, art on the three screens, and dressing along the train route. Pictures and mockups are in project files building-review/.
 
+## What the player can see (measured Dec 23)
+Measured from 16 eye-height spots on the Otter deck, the forecourt, the market and the walk to the checkpoint. Height is the share of the screen's height. Don't add detail that can't be seen from where the player walks.
+
+| Building | Seen from | Height on screen |
+|---|---|---|
+| Dunsmore Exchange | all 16 | 43-53% |
+| Standard Building | all 16 | 12-26%, and 18-21% from the Otter |
+| Block 7 | 15 | 9-20% |
+| Laurel Gate | kiosk, car park, north market, rail and early checkpoint walk; hidden or a sliver from the Otter | 17-19% |
+| Fairfield | south end of the upper deck, forecourt and market; hidden from the deck's north end | 13-16% |
+| Ogden Towers | 4, barely | 7-8% |
+
+The new Ogden Towers model waits until after the demo. Of the eight trailer shots only one is at Ogden, and it shows the station mouth and a strip of plain wall.
+
 ## Layout
 District centres in world metres: S3 downtown core with [[Dunsmore Exchange build|the Dunsmore Exchange]] at (-340, 20); S2 [[Block 7 build|Block 7]] at (-430, -485); T [[Standard Building build|the Wedge]] around (-480..-674, 251..629); S4 around (-400, 820); S1 around (-450, -1120); [[Fairfield build|the Fairfield]] sky-bridge cluster at (414, -980); [[Ogden Towers build|Ogden Towers]] at (780, -830); [[Laurel Gate build|the Laurel Gate]] at (652, -305). Keep the Otter-to-fair corridor clear.
 
