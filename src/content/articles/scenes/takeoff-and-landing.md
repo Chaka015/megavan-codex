@@ -109,8 +109,9 @@ Claude's proposal, checked once by the Art Director; its fixes are in but not re
 
 - **Not covered by a shot yet:** the weapons case, the pilot's last line, the plane leaving.
 - **Cabin light:** the two warm ceiling lamps already on the Slack Tide model, kept dim, plus the amber dials. The pilot switches them off in 100.
-- **Rough version:** all eleven shots run in Unreal with stand-in people, as their own sequences in `/Game/Megavan/Cinematics/Prologue/Flight/Rough/`. Nothing is placed in a level, and there is an undo step. Version 3 rendered on Dec 24 (`flight-scene/clip/flight_rough_v3.mp4` in the project files, 65 seconds) and is waiting for Jordan to watch it. The Art Director's check says 100 needs another pass (a white rectangle on the water, a dark plane), with smaller lighting fixes elsewhere and a flickering window frame in 090 whose cause isn't known. The fix list is `flight-scene/next-version.md`.
-- **Mooring:** the plane boards where the playable walk moors her, beside the ramp: see [[Pier walk build]].
+- **Rough version:** all eleven shots run in Unreal with stand-in people, as their own sequences in `/Game/Megavan/Cinematics/Prologue/Flight/Rough/`. Nothing is placed in a level, and there is an undo step. Version 4 rendered on Dec 24 (`flight-scene/clip/flight_rough_v4.mp4` in the project files, 65 seconds), and the Art Director's check found nothing that should hold it back. Known faults: frozen propeller blades in the side windows of 040 and 060, and a dark nose in 100. The fix list is `flight-scene/next-version.md`.
+- **Mooring:** the plane boards where the playable walk moors her, beside the ramp: see [[Pier walk build]]. It lands where the docks level moors her (`Docks_SlackTide`). From there, the 110 camera faces the bridge, with the city and the steps out of frame.
+- **Motion blur is off in the cabin shots:** blur from the spinning propellers smeared over the window frame and made it flicker.
 - **Watch for:** the real Wren and Lu would block the camera between the back seats in 040, 060 and 090, so the rough leaves them out. The Otter's lamp burns out anyone standing at Declan's spot at these camera settings, so his stand-in has its own much weaker copy of it.
 
 ### What the city is missing from the plane
