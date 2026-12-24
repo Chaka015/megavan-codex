@@ -2,10 +2,10 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes and the HARBOUR 11 news van are in the pier level; the other road vehicles are not placed yet. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The news van stands in the pier car park, set up for a live report with a TV camera, umbrella and work light beside it."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes, the HARBOUR 11 news van, a Salish Star van, the Warden car and a generic van are in the pier level; the rover and trucks wait for the new docks layout. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The news van stands in the pier car park, set up for a live report with a TV camera, umbrella and work light beside it."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "News van", "HARBOUR 11 news van", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
-fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes and news van)", "status": "In Unreal, seaplanes and news van placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes, news van, Salish Star van, Warden car, generic van)", "status": "In Unreal, pier vehicles placed, docks vehicles waiting", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
 related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star", "HARBOUR 11"]
 source: "Thread \"Mock up the prologue vehicles\" (Dec 22)"
 decisions:
@@ -61,6 +61,24 @@ decisions:
     text: "Approved building the live-report equipment beside the news van from mockup 2: TV camera on a tripod, station umbrella, work light, case with a microphone and cables. Picked on a decision card."
     quote: "Build it as drawn"
 gallery:
+  - src: /images/prologue-vehicles/pier-salish-van.jpg
+    caption: "The Salish Star van placed in the loading bay by the pier market, delivering stock."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-pier-placed-2/"
+  - src: /images/prologue-vehicles/pier-warden-car.jpg
+    caption: "The Warden car placed beside the service lane at the pier market."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-pier-placed-2/"
+  - src: /images/prologue-vehicles/pier-delivery-van.jpg
+    caption: "The rust generic van placed in the pier car park."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-23
+    source: "project-files/vehicles/unreal-captures/dec23-pier-placed-2/"
   - src: /images/prologue-vehicles/live-report-camera.jpg
     caption: "The live-report equipment beside the news van, in the pier car park."
     kind: "capture"
@@ -224,10 +242,10 @@ gallery:
     date: 2026-12-22
     source: "project-files/vehicles/models/"
 ---
-Seven road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; of the road vehicles only the news van is in a level so far. Spots for three more are chosen (see Where they go).
+Seven road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the news van, the Salish Star van, the Warden car and the rust generic van are in the pier level. The rover, both trucks and a second Salish Star van wait for the new docks layout.
 
 ## Where they go
-Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's, checked by the Art Director as a plan. They are not in the level yet.
+Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's. All three pier vehicles are placed and saved in the pier level (Dec 23), not committed to Diversion. Art Director, on the Unreal pictures: Warden car and generic van lock, Salish Star van lock with one small fix.
 
 | Vehicle | Pier walk spot (cm) | Why it is there |
 |---|---|---|
@@ -236,7 +254,10 @@ Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's
 | Generic van, rust | (-10010, 6815), nose to the plaza | backed into a car park bay, in place of an old blocky sedan |
 
 - The crew's walk from the Otter to the checkpoint stays clear, and all vehicle lamps stay off so the Flying Otter is still the brightest warm thing.
-- `place_pier_vehicles.py` (in `vehicles/models/PierVehicles_Dec23_placing.zip`) places them, takes pictures and can undo it.
+- `place_pier_vehicles.py` (in `vehicles/models/PierVehicles_Dec23_placing_v2.zip`) placed them and can undo it. The actors are tagged `PierVehicles`.
+- **Contact shadows:** most pier lamps cast no shadows, so a parked vehicle looks like it floats. Each one has a flat dark sheet on the road, baked from its own model (`M_ContactShadow` in `/Game/Megavan/Props/Vehicles/Shared/ContactShadow`, strength 0.92). Use the same for any other vehicle parked there; `vehicles/pier-placing/bake_contact.py` bakes the picture.
+- **Later fix:** widen the tyre spots by 10 to 15 cm. Close up, the Salish Star van's back wheel still looks slightly lifted.
+- **Measured (Dec 23):** the walk up the lane to the park gate is clear in Play. Streaming textures use 398 of 600 MB there, plus 657 MB that never streams.
 - The docks spots wait for the new docks layout.
 - **Retired cars:** the blocky pickup, vans and sedans on the layer `DL_Pier_OldLayout` show in the editor, but that layer is not started in Play. Hide it before judging a picture.
 - **Open:** the Warden car's badge says MEGA VAN, and the pier is in Victoria. Does the Wardens' area cover Victoria too, or does the car there need its own badge?
@@ -275,7 +296,7 @@ Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's
 - Unreal folders: `/Game/Megavan/Props/Vehicles/SalishVan`, `UtilityVan`, `PatrolRover`, `WardenCar`, `HumanTruck`, `DwarfTruck` and `PacSeaplane`
 
 ## In Unreal
-All seven were imported Dec 23 with no errors in the import check. The trucks and the seaplane were then updated once with fixes from the Art Director. Only the seaplanes are placed, and nothing is committed.
+All seven were imported Dec 23 with no errors in the import check. The trucks and the seaplane were then updated once with fixes from the Art Director. Nothing is committed to Diversion. See Where they go for what is placed.
 - **Texture memory:** about 68.5 MB per vehicle at full detail, plus about 21 MB for each extra van colour. All four parked within about 10 m needed about 46 MB more. Not measured in the docks yet.
 - **Seaplane:** 82.6 MB of textures. Its height 0 is the waterline, so at the pier it goes at -300; the old planes sat at -250, which left their floats above the water.
 - **Seaplane berths:** both new planes are placed and saved in the pier level (Dec 23): plane A at (-650, 17300, -300), plane B at (950, 17300, -300) with a yaw of -2.5. The old planes are hidden with collision off, not deleted. `place_pacseaplanes.py` in `vehicles/models/pacseaplane-place/` placed them and has an undo. Neither plane has mooring ropes yet.
