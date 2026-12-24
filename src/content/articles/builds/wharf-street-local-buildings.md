@@ -6,7 +6,7 @@ summary: "Replacing the pier's ordinary city buildings, which were stretched cub
 aliases: ["Local buildings", "Wharf St row", "City row rebuild", "Cormorant Diner building", "Kingston building", "Beacon Hill Savings building", "Harbour Video building"]
 tags: ["production", "pier", "buildings", "environment"]
 fields: {"area": "Wharf St city row", "level": "LVL_MV_Prologue_Pier", "status": "All fourteen in engine", "lead": "Environment Art Lead", "updated": "2026-12-23"}
-related: ["Dekogon street props pass", "Hero zone and poly budgets", "Signs and names register"]
+related: ["Heritage lane buildings", "Dekogon street props pass", "Hero zone and poly budgets", "Signs and names register"]
 source: "Thread \"Upgrade the pier's local buildings\" (Dec 23)"
 unreal: {"level": "LVL_MV_Prologue_Pier", "assets": ["/Game/Megavan/Environment/Victoria/Street/LocalBuildings"], "actors": ["HB_LB_*"], "notes": "The 133 old pieces are hidden on DL_Pier_OldLayout, not deleted. Records: Saved/HarbourBlockin/localbuildings_first4.json (undo with place_local_buildings.undo()) and localbuildings_next10.json (undo with place_next_ten.undo())."}
 decisions: [{"date": "2026-12-23", "text": "Move and dim HB_WF_SW_Fill_5, the fill light that washed out the View St Drugs front.", "quote": "Move and dim it"}, {"date": "2026-12-23", "text": "Build the other ten Wharf St buildings the same way as the first four.", "quote": "Build the other ten"}, {"date": "2026-12-23", "text": "Build the first four Wharf St buildings (Cormorant, Kingston, Beacon Hill, Harbour Video) from the approved mockup and show them in Unreal before the other ten.", "quote": "Build four first"}, {"date": "2026-12-23", "text": "Upgrade the pier's local buildings; each should be somewhat unique through clever asset reuse.", "quote": "They look too much like Minecraft. Each should be somewhat unique with clever asset reuse"}]
@@ -39,7 +39,7 @@ gallery:
 ## Now
 All fourteen Wharf St buildings are in the pier level and saved: Broughton, Pandora, To Let, Yates, Cormorant, Kingston, Beacon Hill, Harbour Video, Wharf St Pawn, View St Drugs, Langley, Trounce Alley, Oak Harbour and Broad St. The last tidy-up (Langley's hanging sign redrawn, overlapping posters separated, newer shop doors on Cormorant, Kingston and Harbour Video) was imported and checked in the pier on Dec 23. The row is finished apart from the open points below. Not committed to Diversion.
 
-After this row come the heritage lane, the back row and Belleville, which have no mockup yet.
+The [heritage lane](/wiki/heritage-lane-buildings/) comes next and has a mockup. The back row and Belleville follow.
 
 ## The View St Drugs light
 `HB_WF_SW_Fill_5`, one of six fill lights along the south lawn and street, bleached this front (the old one too). Switching it off made the white spot disappear. On Dec 23 it moved from (-15000, 1800, 1400) at 380 candela to (-14690, 1467, 1400) at 130. The upper front dropped from 0.39 to 0.17 average linear brightness, and the front no longer stands out against the Otter from the raised lawn view. The lawn and car park beside it are slightly darker. The other five fills are still at 380. To put it back, run `drugs_light.undo()`; the script is in `tools/game/`.
