@@ -77,7 +77,7 @@ Nobody can get into the water from the walk: 21 rails, edges and benches were tr
 The full team review of the pier, from 20 game-camera pictures in Play. Everything here is a proposal. Pictures and ranked list: Miro frame "Level review 1: the pier, Dec 24".
 
 1. The market crowd uses the unlit `M_Crowd_Silhouette`, made for distance, and the walk passes a few metres from it.
-2. The level is silent: seven sound players, no sound in any.
+2. The level is silent: seven sound players, no sound in any. A placeholder package is ready: see [[Pier placeholder sound build]].
 3. A player who runs to security waits about 65 seconds for the turnstile, then stands inside for about 40. Version 3 shortened the first wait.
 4. The seaplane neon reads ARBOUR AIR. That is the right name: see [[Arbour Air]], which Jordan picked on Dec 5. No letter is missing.
 5. The float is the darkest spot on the walk, with a blank concrete wall behind the plane.
