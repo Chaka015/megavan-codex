@@ -87,7 +87,7 @@ The plane pushes off, dark, and is gone.
 
 ## Production
 
-Status: Written (pass 1). Shots exist for pro.05 (Shot05 set in LVL_MV_Prologue_Docks). Takeoff and flight shots are storyboarded (below) but not built. Needs the elf pilot's ears and flight gear (TDD hub, outstanding), and the level transition.
+Status: Written (pass 1). Shots exist for pro.05 (Shot05 set in LVL_MV_Prologue_Docks). Takeoff and flight shots are storyboarded and exist as a rough version in Unreal (below). Needs the elf pilot's ears and flight gear (TDD hub, outstanding), and the level transition.
 
 ### Shot plan (Proposed, Dec 23)
 
@@ -95,7 +95,7 @@ Claude's proposal, checked once by the Art Director; its fixes are in but not re
 
 | Shot | Framing | What happens | Length |
 |---|---|---|---|
-| 010 | 20 mm, on the float behind the crew | They walk to the open door while the pilot waits | 4 s |
+| 010 | 18 mm, over the water beside the float | They walk from the foot of the ramp to the open door while the pilot waits | 4 s |
 | 020 | 23 mm, low on the water, beside the plane | Slack Tide runs past the lit fair and lifts | 5 s |
 | 030 | 33 mm, behind Declan at the rail | The plane shrinks into the dark | 6 s |
 | 040 | 16 mm, between the back seats | Mega Van far off, the tower small behind the bridge | 5 s |
@@ -109,7 +109,9 @@ Claude's proposal, checked once by the Art Director; its fixes are in but not re
 
 - **Not covered by a shot yet:** the weapons case, the pilot's last line, the plane leaving.
 - **Cabin light:** the two warm ceiling lamps already on the Slack Tide model, kept dim, plus the amber dials. The pilot switches them off in 100.
-- **Rough version:** packaged but not run in Unreal yet (`flight-scene/unreal/Flight_Dec23_job2_rough.zip` in the project files). It makes its own sequences in `/Game/Megavan/Cinematics/Prologue/Flight/Rough/`, places nothing in a level, and has an undo step.
+- **Rough version:** all eleven shots run in Unreal with stand-in people, as their own sequences in `/Game/Megavan/Cinematics/Prologue/Flight/Rough/`. Nothing is placed in a level, and there is an undo step. Version 2 rendered on Dec 24 (`flight-scene/clip/flight_rough_v2.mp4` in the project files, 65 seconds). The Art Director's check says fix 010, 030 and 100, with smaller fixes elsewhere. Version 3 (`flight-scene/unreal/Flight_Dec24_job4_rough_v3.zip`) holds those fixes and had not run when this was written.
+- **Mooring:** the plane boards where the playable walk moors her, beside the ramp: see [[Pier walk build]].
+- **Watch for:** the real Wren and Lu would block the camera between the back seats in 040, 060 and 090, so the rough leaves them out. The Otter's lamp burns out anyone standing at Declan's spot at these camera settings, so his stand-in has its own much weaker copy of it.
 
 ### What the city is missing from the plane
 
