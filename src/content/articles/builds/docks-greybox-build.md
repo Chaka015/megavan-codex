@@ -10,7 +10,7 @@ related: ["Prologue demo blockout", "Container liveries build", "Container paint
 source: "Route written into TDD: Environment and GDD: Gameplay Design section 16 (Dec 18)"
 source_url: "https://docs.google.com/document/d/1CKhwt20tsQaDL0g99PBu49N7Sho7AffYSxnxfpbo3a0/edit"
 unreal: {"level": "LVL_MV_Prologue_Docks", "assets": ["/Game/Megavan/Greybox"], "actors": ["GB_*", "GB_Light_*", "Docks_Gate_Barrier"], "notes": "Everything gameplay is in the sublevel LVL_MV_Prologue_Docks_Gameplay. The docks map is NOT World Partition or One File Per Actor (one .umap)."}
-decisions: [{"date": "2026-12-24", "text": "The docks yard is lit by nine tall floodlights and two low ones, at the drawn spots.", "quote": "Yes, use these spots"}, {"date": "2026-12-24", "text": "The docks level review's six fixes are approved.", "quote": "Approved fixes to both"}, {"date": "2026-12-21", "text": "Yes to uploading the docks greybox screenshots to Miro, and yes to renaming the PACIFICA containers (full PACIFIC CROWN logo)."}, {"date": "2026-12-18", "text": "All 13 route recommendations approved.", "quote": "1-13 yes"}]
+decisions: [{"date": "2026-12-24", "text": "The nine tall docks floodlights are three times brighter, so the run to the boat can be read.", "quote": "Three times brighter"}, {"date": "2026-12-24", "text": "The docks yard is lit by nine tall floodlights and two low ones, at the drawn spots.", "quote": "Yes, use these spots"}, {"date": "2026-12-24", "text": "The docks level review's six fixes are approved.", "quote": "Approved fixes to both"}, {"date": "2026-12-21", "text": "Yes to uploading the docks greybox screenshots to Miro, and yes to renaming the PACIFICA containers (full PACIFIC CROWN logo)."}, {"date": "2026-12-18", "text": "All 13 route recommendations approved.", "quote": "1-13 yes"}]
 ---
 ## Now
 Greybox passes 1-3 built Dec 18 and play-tested. Pass 4 (Dec 21): climb markup (Tony's method: LevelBlock_Traversable plus NavLinkProxies about 110 cm each side) and the crew-follow fix (invisible walls round the float, a ramp over the float steps, nav on Wren's perch); the docks map was saved with the nav rebuild. Still open for Tony: the crew sometimes stall coming down the perch stairs. The containers were repainted on Dec 22 with the approved, lived-in brand paint: see Container paint build. Local work is uncommitted.
@@ -60,11 +60,11 @@ Measured: 16 to 18 ms a frame in the editor, graphics card about 5 ms, textures 
 ## Floodlights, Dec 24
 
 - Eleven lamps light the yard: nine 14 m masts and two low ones, `Floodlight_01` to `_11`, in the main docks map. The poles are ours, `/Game/Megavan/Props/DockMasts`, with dock crane materials and `SM_MV_DockCrane_Flood` heads. Nothing owned or free on Fab fitted.
-- One warm spotlight per mast, casting shadows: 400 candela on the tall ones, 130 and 75 on the low ones. Brighter tall lamps (two and three times) were tried and are waiting on Jordan; they are not in the level. They added at most 0.1 ms on the graphics card at Medium.
+- One warm spotlight per mast, casting shadows: 1200 candela on the tall ones (Jordan chose three times the first brightness), 130 and 75 on the low ones. Saved in the level and right after a reload. They added at most 0.1 ms on the graphics card at Medium.
 - `Floodlight_WrenRoof`, a small dim lamp on the first roof Wren jumps to, is Claude's addition (Proposed). It wasn't in the drawing Jordan approved.
-- Lu's slot and the box past the second gate stay dark in Unreal, also in the trial at three times the brightness. New lamps must keep off those, and off the gaps between the parked trucks before Gate 1.
+- Lu's slot and the box past the second gate stay dark in Unreal at this brightness, and so do the near boxes just past Gate 2. New lamps must keep off those, and off the gaps between the parked trucks before Gate 1.
 - Fifteen of the grey build's guide lights in the yard are hidden, not deleted. The cool white pools are the older `Practical_Bollard_*` lights.
 - The invisible walls round the landing float (`GB_FloatEdge_*`) now ignore the camera and still stop Gabe.
 - The middle of the run to the boat is still the darkest stretch. Judge it by playing.
-- Package, undo and pictures: `level-review/lights/` in the project files (`DocksFloodlights_fix1.zip`).
+- Package, undo and pictures: `level-review/lights/` in the project files (`DocksFloodlights_fix2.zip`).
 - Gotcha: a box with faces pointing inwards looks right in Blender and vanishes in Unreal. `box()` in the crane kit's `gk.py` makes them when the bevel is 0.8 mm or less.
