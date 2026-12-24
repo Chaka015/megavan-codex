@@ -29,15 +29,15 @@ Why: our mockup-to-Blender route already matches an approved picture closely on 
 Start with three. If they miss the bar after cleanup, stop there.
 
 ## What Fab has for the first three props (checked Dec 24, 2026)
-Read from the listing pages, some of them stored copies from October. Nobody has looked at the models yet, and nothing is downloaded.
+Found with a search inside the Unreal editor. All are free Quixel scans under both Fab licences. They are being tried in an empty test level; nothing is approved yet.
 
-| Prop | On Fab | Verdict |
+| Prop | What we own | Free on Fab |
 |---|---|---|
-| Sandbags | [Sandbag Pile](https://www.fab.com/listings/5bb343d3-f805-4a3b-bced-d3cb7e5692e2), Quixel scan, free, 0.61 x 0.59 x 0.59 m | First pick once seen; repeat and turn it to make a stack |
-| Rope coil | [Bundled Rope Coil](https://www.fab.com/listings/7d418d8c-8daf-4dd0-8fb5-3af2b94bd135), Quixel scan, free, 0.29 x 0.39 x 0.13 m | First pick for small coils once seen; too small for a 1 m mooring coil |
-| Tarped pallet | Nothing free found. For sale: [Warehouse Cloth](https://www.fab.com/listings/ca97f443-b66f-43a4-8ea2-f42636e0820f), 10 scanned covered piles, and [Tarped Crate Pack](https://www.fab.com/listings/73837c0d-7c51-4096-ac6f-bcbb940677ec), 4 crates; prices not shown | Make it, unless Jordan wants to buy |
+| Sandbags | None | [Sandbag Pile](https://www.fab.com/listings/5bb343d3-f805-4a3b-bced-d3cb7e5692e2), 0.61 x 0.59 x 0.59 m; repeat and turn it to make a stack |
+| Rope coil | `SM_OTP_RopeCoil`, too plain for close up; `SM_Quay_Rope`, a hanging line | [Bundled Rope Coil](https://www.fab.com/listings/7d418d8c-8daf-4dd0-8fb5-3af2b94bd135), 0.29 x 0.39 x 0.13 m; may be too small for a mooring coil |
+| Tarped pallet | Bare wooden pallets only | [Industrial Junkyard Storage Pallet Wood Tarp](https://www.fab.com/listings/90893ea5-4909-4694-9e1b-416162109836), 1.01 x 1.5 x 1.04 m |
 
-Also free from Quixel: [Trash Bag](https://www.fab.com/listings/fb92e2f3-efaf-457d-873a-d25eaf6e42b6), [Worn Wooden Crate](https://www.fab.com/listings/72fcaca7-e319-4249-a513-ab222f73e466).
+Also free: Quixel's [Tarped Crate](https://www.fab.com/listings/8aa1f000-e6b2-48dc-b33d-e233fdf59956), and [Free Fishing Harbor Essentials](https://www.fab.com/listings/9d59365c-c397-4ba8-9b21-fafa742f7681) (pots, buoys, a fish tote). We already own rubbish bag groups and a good worn crate (`SM_Shack_Crate`). No free fishing net pile turned up. The full list is in `/mnt/project-files/fab-search-dec24/1_meshy/list.md`.
 
 - **Licence:** Fab's Personal tier is for people who made US$100,000 or less in the last 12 months ([Epic](https://dev.epicgames.com/documentation/en-us/fab/licenses-and-pricing-in-fab)).
 - **AI labels:** some listings say "Generated with AI: Yes". Others say "Allows usage with AI: No" (the Sandbag Pile does), so never feed those to Meshy or Tripo.
