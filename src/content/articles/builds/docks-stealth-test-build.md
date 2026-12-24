@@ -5,7 +5,7 @@ canon: "Draft"
 summary: "Grey test levels for the docks stealth: a searchlight, security cameras and patrol guards you can knock out or kill. All are playable, one yard joins them, and the same pieces now stand in the docks."
 aliases: ["Stealth test levels", "Grey stealth tests"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and grey test levels", "level": "LVL_MV_GB_Searchlight, LVL_MV_GB_Camera, LVL_MV_GB_Patrol, LVL_MV_GB_Yard, LVL_MV_Prologue_Docks_Stealth", "status": "Playable grey tests", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Docks, and grey test levels", "level": "LVL_MV_GB_Searchlight, LVL_MV_GB_Camera, LVL_MV_GB_Patrol, LVL_MV_GB_Yard, LVL_MV_GB_LuBox, LVL_MV_Prologue_Docks_Stealth", "status": "Playable grey tests", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Demo plan: Docks stealth and hacking (Dec 23)", "Docks kit build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Stealth"]}
 decisions: [{"date": "2026-12-24", "text": "Save the tidied docks lights: hide the five old searchlights and two glowing posts, darken two hiding places, add two warm floodlights.", "quote": "Save the tidied lights"}]
@@ -21,6 +21,7 @@ Small grey levels to try the stealth in [[Demo plan: Docks stealth and hacking (
 | LVL_MV_GB_Camera | Get past two cameras. Hold H to zap, shoot, or go under. U turns a pretend silencer on. | 5 of 5 pass, and zap and shots with simulated input |
 | LVL_MV_GB_Patrol | Tap F behind a guard to knock him out, keep holding to kill him. Leave him in the dark or in the open. | 4 of 4 pass, and the F key with simulated input |
 | LVL_MV_GB_Yard | All of it together. Get to the box with the blue glow, hold L for 4 seconds to open the gate, reach the green light. C crouches. | 5 of 5 pass, and the hack, shots, zap and a jog with simulated input |
+| LVL_MV_GB_LuBox | The yard with Wren, Lu and a third guard. As Lu, press L at the blue box: the cameras freeze and the light swings out over the water. Tab to Wren and cross. | 7 of 7 pass, and the whole crossing with simulated input |
 
 The checks show that the rules work. Nobody has judged how they feel yet.
 
@@ -40,29 +41,31 @@ Placed and saved on Dec 24, after Jordan approved the layout and the placing. It
 **How to play it.** Open `LVL_MV_Prologue_Docks` and press Play.
 1. **Truck lot.** Follow the road from the landing. One guard with a torch crosses to the parked trucks. Crouch between the trucks until he passes, or crouch up behind him and tap F.
 2. **Gate 1** opens by itself when Gabe reaches it.
-3. **The yard.** Go west past the searchlight, two cameras and a guard to the box with the blue glow. Hold L for 4 seconds to open Lu's gate.
+3. **The yard.** Go west past the searchlight, two cameras and a guard to the box with the blue glow. Tab to Lu and hold L for 4 seconds to open his gate.
 4. **Behind Lu's gate.** A second searchlight, two more cameras and more guards, then Gate 2, which falls as Gabe reaches it.
 
 | Key | Does |
 |---|---|
 | C | Crouch, or take cover at a wall |
 | F | Tap behind a guard to knock him out, keep holding to kill |
-| Hold H, 2 seconds | Zap a camera |
-| U | Pretend silencer on or off, for shots at cameras |
-| Hold L at the box, 4 seconds | Open Lu's gate |
+| Hold H as Lu, 2 seconds | Zap a camera |
+| U | Pretend silencer on or off |
+| Hold L as Lu at the box, 4 seconds | Open Lu's gate |
 | Tab | Swap character |
 
 - **The first guard**, in the truck lot before Gate 1, passes 9 of 9. He waits at the post until Gabe is about 75 m away, then walks a loop round the trucks. If he sees Gabe he calls out and walks over. He never raises an alarm and gives up when Gabe hides. He costs about 0.1 ms on the graphics card with his torch.
-- Holding L at Lu's box opens Lu's gate, as a stand-in for his hack.
+- Lu holding L at his box opens the gate, as a stand-in for his hack. Anyone else sees a line that the box needs Lu.
 - Cameras One and Two and the quay searchlight catch Gabe, and Guard One comes. So do Cameras Three and Four and the crossing light.
 - Wren and Lu follow through Gate 2, Lu's gate and truck gate 2, there and back. At Gate 2 they go one after the other, and both are through within 0.8 seconds of Gabe stopping. All 42 checks at the three gates pass, and 14 of 14 at Gate 2 with the kicked door on the ground.
 - Lu's gate is solid sheet metal, so Camera One only watches the ground in front of it until it opens.
 - **Only the character you're playing gives you away.** In the docks and saved, Dec 24. Guards, cameras and searchlights look for that one character; swap to Wren and they look for Wren. All the older tests still pass, plus seven new checks and a real swap with Tab. This is Claude's test rule, and Jordan hasn't chosen it. Before it, with all three crouched by Guard One's patrol, Gabe was hidden but Wren and Lu stood just outside the dark, and the guard was sure within 11 seconds. The player can't steer where they stand. One switch, `CrewCounts`, brings the old rule back.
 - `LVL_MV_GB_DocksRules` tests the rules made for the docks (7 of 7 pass): guards who stand still, one who never leaves his spot, one who can't be taken down, and seeing through chain-link.
+- **The approved rules, completed.** Saved Dec 24 after Jordan's yes to the rules. Only Lu can zap a camera or open his gate. A guard who is shot counts as a body. A loud shot brings the guards within 25 m, a silenced one brings nobody until he is found. A guard found dead is called in to every free guard in that half of the yard. Both searchlights take 10 seconds across and back. All 26 old checks and 7 new ones pass, and so do the docks tests (crew hide 7, first guard 9, docks 7).
+- **Wren on the containers can be seen.** Guards see somebody standing on a two-high stack. By an outside check of her planned route, only Guard One can: along about 22 of 97 m, and at any spot for at most a quarter of his 36 second loop, including where she takes the shot. Crouching helps little. So she waits until he walks away. The crossing searchlight also sweeps about 10 m of her route, which is where Lu is meant to bend it. Not played yet.
 - **Tidied lights.** Saved Dec 24 on Jordan's yes. Five old searchlights that caught nobody (`Docks_Searchlight_02`, `_03`, `_04`, `_05`, `_07`) and the two glowing posts on the walk in are hidden, not deleted. The hiding places by Lu's second box and on the quay are dark now: `Practical_Bollard_11` and `_13` shone into them, so both cast shadows, and `_13` moved 5 m to the front of the stack beside the gap. Two more 8 m floodlights stand on the walk-in road (`Floodlight_12_Walk_In`, 390 candela) and past Gate 2 (`Floodlight_13_Past_Gate2`, 600). About 13 m of road before the first one stays dark. No measurable change in graphics cost. The docks test passes 7 of 7.
 
 ## Next
-- **The approved rules that are still missing.** Written, not run in Unreal yet (`DocksApprovedRules.zip`): Lu freezing a camera and giving the searchlight a new path from a box, zapping and Lu's gate for Lu only, a guard who is shot counting as a body, a loud shot bringing guards, a dead guard called in to everybody, and the docks searchlights at 10 seconds instead of 14.
+- **Lu's box in the docks.** Lu freezing cameras and bending the light work in the test level `LVL_MV_GB_LuBox` only. They go into the docks with the camera riding, once Jordan has answered its mockup.
 - **The white beam behind the truck lot (Proposed).** `PacPrecinct_Waterfront_Beam` reads as a solid white pipe, and a light that sweeps but can't catch you teaches the wrong thing beside the first guard. The proposal is to hide it; the red beams on the far towers stay.
 - **Lu's hacking.** Jordan chose riding the cameras on Dec 24. Mockups are with Jordan; nothing is built.
 
@@ -70,7 +73,7 @@ Saved in the docks on Dec 24: the searchlights now stand on the new crane and th
 
 ## What is only pretend
 - "Killed" is a flag and a line of text. Guards say they would shoot; they don't.
-- Any character can zap or open the gate. In the game it would be Lu. Holding L stands in for his whole hack.
+- Holding L stands in for Lu's whole hack. In the older test levels any character can still zap and open the gate.
 - The silencer is a switch on the camera, not on the gun. Only the pistol was tried.
 
 ## How it is built
@@ -91,6 +94,7 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - **How a gate opens a path.** The docks' own nav mesh is set to Dynamic Modifiers Only, so nothing is rebuilt in Play. `BP_MV_GB_GateNav` markers close each gateway while something solid stands there and open it once it's clear, whatever opened the gate. The gate leaves themselves must not affect navigation. A navigation link is too narrow for this: two companions block each other at its single point. `BP_MV_GB_GateLink` is no longer used. Opening Gate 2 causes no slow frame of its own: with only a frame recorder running, the worst frame was 25 ms in the second before and 39 ms in the two seconds after, and that one came more than a second after the door opened. The 46 to 48 ms frames seen earlier were with the test script running.
 - **Taking turns at a door.** At Gate 2 the same Blueprint makes the second companion wait, the way Tony's CompanionTick does at a climb. It sets `NextPathTime`, `LastPathTime` and `StuckTime` on the running component, in Play only. Tony's Blueprints aren't changed.
 - To ask who a guard sees, ask his senses about each person. Tony's `NearestSeenCrew` gives the nearest one and `InvestigateSpot` the first one, so comparing them makes a "noise" out of nothing when two of the crew are in view.
+- Tabbing away from a character gives him the follow order again, so Lu walked off his box after Wren. The box sets `CrewHold` on his companion component during Play, the same order the crew wheel gives.
 - To take a guard down, crouch before you come close. Standing close behind him, he hears you and turns.
 - The Blueprint text format has no `vec` or `array ObjectTypeQuery1`: use MakeVector and a variable.
 - The yard's nav mesh was empty after its first build and fine after a second.
@@ -106,5 +110,5 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - Climbing the yard walls wasn't tried.
 
 ## Files
-Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip, DocksGates.zip, DocksFirstGuard.zip, DocksCrewHide.zip and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/, docks-results-b/ and crew-hide-results/. The tidied lights are DocksTidy_v2.zip, with results in tidy-results/; its undo() puts the old lights back.
+Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip, DocksGates.zip, DocksFirstGuard.zip, DocksCrewHide.zip, DocksApprovedRules.zip (results in approved-results/) and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/, docks-results-b/ and crew-hide-results/. The tidied lights are DocksTidy_v2.zip, with results in tidy-results/; its undo() puts the old lights back.
 The logic text in the results folders is what runs in Unreal; it is newer than the ZIPs.
