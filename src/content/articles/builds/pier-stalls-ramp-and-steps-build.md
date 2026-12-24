@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "Three finished market stalls (tapes and paperbacks, luck and charms, fresh fish), the ramp and rail down to the seaplane float, and the steps from the promenade to the boardwalk, plus five small fixes along the pier walk."
 aliases: ["Pier walk art pass", "Tapes and paperbacks stall", "Luck and charms stall", "Fresh fish stall", "Seaplane ramp", "Promenade steps"]
 tags: ["production", "prologue", "pier", "props"]
-fields: {"area": "The market lane, the promenade edge and the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "In the level and saved; lighting and texture tuning queued", "lead": "Environment Art Lead, Props and Vehicles Lead", "updated": "2026-12-24"}
+fields: {"area": "The market lane, the promenade edge and the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "In the level and tuned; one light trim queued", "lead": "Environment Art Lead, Props and Vehicles Lead", "updated": "2026-12-24"}
 related: ["Pier walk build", "Booth and cart upgrade", "Otter forecourt build", "Pac checkpoint build", "Prologue vehicles build"]
 source: "Thread \"Bring the pier walk to AAA\" (Dec 23)"
 unreal: {"level": "LVL_MV_Prologue_Pier", "assets": ["/Game/Megavan/Environment/Harbour/Waterfront/PierWalk"], "actors": ["HB_PierWalk_*"], "notes": "On the same data layer as the forecourt hedges, DL_HB_Waterfront. Not in Diversion."}
@@ -101,7 +101,9 @@ The gap in the checkpoint ceiling is closed, three dark globe lamps are lit, the
 
 The three stalls, the ramp and the steps went into the pier level on Dec 24 and are saved there, not in Diversion. The automatic play still walks through to boarding, and nothing catches on the ramp or steps.
 
-A tuning pass is queued: calmer stall lamps, lit name signs, lower lamps on the steps, ramp boards that match the wet deck, and smaller texture limits. Textures near the stalls wanted 597 of the 600 MB limit, so check that number before adding more there.
+A tuning pass on Dec 24 calmed the stall lamps, lit the name signs, lowered the lamps on the steps, matched the ramp boards to the wet deck and set smaller texture limits. From the lane beside them, the charms and tapes stalls are still brighter than the Otter, so one more light trim is queued.
+
+Textures near the stalls want 589 of the 600 MB limit, and smaller textures on these pieces barely changed that. Find out what fills it before adding more there.
 
 ## Proposed second round
 
