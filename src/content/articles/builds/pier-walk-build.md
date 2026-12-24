@@ -29,8 +29,8 @@ Automatic plays from the Otter's hall to boarding take 2 to 3 minutes.
 - The draft lines show as large text at the bottom of the screen (`BP_PW_Subtitles`). It steps aside if the game sets its own subtitle display.
 - Seven mission charts run it: the walk, the wait at the gate, the checkpoint and four groups of passing remarks. Each speaking box is named after its line's voice ID.
 - The finished market steps and gangway have replaced the grey ones: see [[Pier stalls, ramp and steps build]].
-- The turnstiles, the scanner arch and one invisible wall stop being solid only during Play. Two hidden posts stand in for the arch's sides, 114 cm apart. Nothing of Tony's was changed.
-- Invisible blocks make the three benches by the Otter's door solid. When Wren and Lu hurry, they run round them by two markers each.
+- The turnstiles, the scanner arch and one invisible wall stop being solid only during Play. Two hidden posts stand in for the arch's sides, 134 cm apart since the wider arch went in on Dec 24. If the arch moves, move `PW_ArchPostW` and `PW_ArchPostE` with it. Nothing of Tony's was changed.
+- Invisible blocks make the three benches by the Otter's door solid. If a bench moves, its `PW_BenchBlock_*` has to move too. When Wren and Lu hurry, they run round them by two markers each.
 - "At the gate" counts only within 220 cm of their gate point. If a walk fails, they are sent again.
 - An invisible floor holds up `HB_Declan_Watching`, because the deck under that figure has no collision.
 
@@ -59,7 +59,7 @@ Nobody can get into the water from the walk: 21 rails, edges and benches were tr
 
 - When Gabe runs straight to the gate, Wren and Lu are already 8 m along the forecourt when they start to hurry. They turn back for about 2 seconds before running round the benches.
 
-- Gabe's arm passes through one side of the scanner arch when he walks through off centre. A finished arch should be wider.
+- Before the scanner arch was widened on Dec 24, Gabe's arm passed through one side of it when he walked through off centre. Not checked again with the wider arch.
 
 ## Gotchas
 
