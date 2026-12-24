@@ -8,8 +8,11 @@ tags: ["production", "victoria", "skyline"]
 fields: {"area": "[[Ogden Towers]]", "level": "LVL_MV_Prologue_Pier", "status": "In engine", "lead": "Environment Art Lead; Art Director reviews", "updated": "2026-12-23"}
 related: ["Victoria skyline build", "Ogden Towers", "HARBOUR 11", "Harbour Line build"]
 unreal: {"assets": ["/Game/Megavan/Environment/Victoria/Skyline/PodTowers"], "actors": ["HB_VSK_PT_*"], "location": {"x": 78000, "y": -83000, "z": 0}}
-decisions: [{"date": "2026-12-23", "text": "Gets the same night light and window setup as the Fairfield, Dunsmore Exchange and Block 7: light and windows only. Picked on a decision card."}, {"date": "2026-12-10", "text": "Import rev 2."}, {"date": "2026-12-10", "text": "Bigger top pods, prominent."}, {"date": "2026-12-10", "text": "Pod tower layout locked: get modelling. Free but light downloads are fine; check what we own first.", "quote": "free but light downloads are fine - check what we already own as well."}]
+decisions: [{"date": "2026-12-23", "text": "Target painting approved as the look for the new model: look only, today's sizes stay. The model is shown to Jordan before it goes in the level. Picked on a decision card."}, {"date": "2026-12-23", "text": "Gets the same night light and window setup as the Fairfield, Dunsmore Exchange and Block 7: light and windows only. Picked on a decision card."}, {"date": "2026-12-10", "text": "Import rev 2."}, {"date": "2026-12-10", "text": "Bigger top pods, prominent."}, {"date": "2026-12-10", "text": "Pod tower layout locked: get modelling. Free but light downloads are fine; check what we own first.", "quote": "free but light downloads are fine - check what we already own as well."}]
 ---
+## Target painting (Dec 23)
+Approved; it is in the gallery of [[Ogden Towers]] and at project files skyline-light/target-art/ogden-hero-r2.png. It sets the look, not the sizes. Not to copy: the painted window grid, the bridge brackets, the plinth stairs.
+
 ## Now
 Rev 2 imported and saved on Dec 10 (about 7 PM PT), not committed. The Outliner folder package was not saved, so the actors keep their Harbour_Skyline/PodTowers folder only once the level is saved.
 
