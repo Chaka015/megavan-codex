@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes and the HARBOUR 11 news van are in the pier level; the other road vehicles are not placed yet. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The news van stands in the pier car park, set up for a live report."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "News van", "HARBOUR 11 news van", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
-fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes and news van)", "status": "In Unreal, seaplanes and news van placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
+fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes and news van)", "status": "In Unreal, seaplanes and news van placed", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
 related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star", "HARBOUR 11"]
 source: "Thread \"Mock up the prologue vehicles\" (Dec 22)"
 decisions:
@@ -54,6 +54,9 @@ decisions:
   - date: 2026-12-23
     text: "The HARBOUR 11 news van goes in the pier car park, set up for a live report on the glow, instead of parked on Wharf Street. Picked on a decision card."
     quote: "Car park, live report"
+  - date: 2026-12-23
+    text: "Where the finished road vehicles go. Along the pier walk: the generic delivery van, the Warden car and a Salish Star van. At the docks: the patrol rover, a Salish Star van and both trucks."
+    quote: "that split works - the salish star van also at the pier - it's like a generic delivery service."
 gallery:
   - src: /images/prologue-vehicles/news-van-placed-near.jpg
     caption: "The news van placed in the pier car park, after its lights were softened. No reporter or camera crew yet."
@@ -194,7 +197,22 @@ gallery:
     date: 2026-12-22
     source: "project-files/vehicles/models/"
 ---
-Seven road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the road vehicles are not placed yet.
+Seven road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; of the road vehicles only the news van is in a level so far. Spots for three more are chosen (see Where they go).
+
+## Where they go
+Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's, checked by the Art Director as a plan. They are not in the level yet.
+
+| Vehicle | Pier walk spot (cm) | Why it is there |
+|---|---|---|
+| Salish Star van | (-9240, 13110), nose north, one back door open | the loading bay at the north end of the service lane, dropping stock for the market |
+| Warden car | (-8880, 10640), nose north | the east side of the service lane, keeping an eye on the market |
+| Generic van, rust | (-10010, 6815), nose to the plaza | backed into a car park bay, in place of an old blocky sedan |
+
+- The crew's walk from the Otter to the checkpoint stays clear, and all vehicle lamps stay off so the Flying Otter is still the brightest warm thing.
+- `place_pier_vehicles.py` (in `vehicles/models/PierVehicles_Dec23_placing.zip`) places them, takes pictures and can undo it.
+- The docks spots wait for the new docks layout.
+- **Retired cars:** the blocky pickup, vans and sedans on the layer `DL_Pier_OldLayout` show in the editor, but that layer is not started in Play. Hide it before judging a picture.
+- **Open:** the Warden car's badge says MEGA VAN, and the pier is in Victoria. Does the Wardens' area cover Victoria too, or does the car there need its own badge?
 
 ## The models
 
