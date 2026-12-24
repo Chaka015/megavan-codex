@@ -9,7 +9,7 @@ fields: {"area": "The market lane, the promenade edge and the seaplane float", "
 related: ["Pier walk build", "Booth and cart upgrade", "Otter forecourt build", "Pac checkpoint build", "Prologue vehicles build"]
 source: "Thread \"Bring the pier walk to AAA\" (Dec 23)"
 unreal: {"level": "LVL_MV_Prologue_Pier", "assets": ["/Game/Megavan/Environment/Harbour/Waterfront/PierWalk"], "actors": ["HB_PierWalk_*"], "notes": "On the same data layer as the forecourt hedges, DL_HB_Waterfront. Not in Diversion."}
-decisions: [{"date": "2026-12-23", "text": "Build all six pieces from the mockup sheet and apply the five small fixes along the walk.", "quote": "Build all and apply fixes"}]
+decisions: [{"date": "2026-12-23", "text": "Build all six pieces from the mockup sheet and apply the five small fixes along the walk.", "quote": "Build all and apply fixes"}, {"date": "2026-12-24", "text": "Second round approved: build the seaplane float and the security room as drawn, and make the four small changes. The yes covers the look, not the wording on the signs.", "quote": "Build both, make small changes"}, {"date": "2026-12-24", "text": "Before making a new prop, check Fab for one that is already available.", "quote": "Use fab to see what we can use that's available there before we create new items"}]
 gallery:
   - src: /images/pier-stalls-ramp-and-steps-build/mockup-sheet.jpg
     caption: The approved mockup sheet, with a map of where each piece goes
@@ -72,9 +72,9 @@ gallery:
     date: 2026-12-24
     source: /mnt/project-files/pier-walk-aaa/pieces/results/
   - src: /images/pier-stalls-ramp-and-steps-build/mockup-sheet-2.jpg
-    caption: Second round, waiting for Jordan. The seaplane float, the security room and four small changes
+    caption: Second round. The seaplane float, the security room and four small changes
     kind: sheet
-    status: Working
+    status: Approved
     date: 2026-12-24
     source: /mnt/project-files/pier-walk-aaa/mockups/pier-walk-mockup-2.jpg
 ---
@@ -105,13 +105,14 @@ A tuning pass on Dec 24 calmed the stall lamps, lit the name signs, lowered the 
 
 Textures near the stalls want 545 of the 600 MB limit (Dec 24), down from 589 before our sign textures were trimmed: see [[Environment tech: Harbour signs (Dec 5-6)]]. Keep new pieces there small.
 
-## Proposed second round
+## Second round
 
-Proposed by Claude from the team review of the pier. Not approved or built.
+Approved by Jordan on Dec 24. The words on the signs are placeholders.
 
-- **Seaplane float:** a lamp mast by the plane, low edge lamps, and a timber-piled harbour wall in place of the flat concrete.
-- **Security room:** instruction and forbidden-items boards, a shelf of confiscated things, working screens and a wider scanner arch.
-- **Small changes:** turn the coffee cart to face the player, run the bench grain along the slats, move one lamp pole 2 m aside, and move the Salish Star van 1 m north.
+- **Small changes, in the level and saved:** the coffee cart faces the player, the bench grain runs along the slats, one lamp pole stands 2 m aside at (-8520, 8610), and the Salish Star van is 1 m further north. The bench wood is too light at night and gets darker in the next package.
+- **Seaplane float, being built:** a lamp mast by the plane, low edge lamps, and a timber-piled harbour wall in place of the flat concrete. The wall and float edge are modelled.
+- **Security room, being built:** instruction and forbidden-items boards, a shelf of confiscated things, working screens and a wider scanner arch (120 cm clear, was 97). The boards, screens and arch are modelled.
+- The everyday props, such as the shelf, phone and crates, wait for a search of our library and Fab.
 
 ## Still to do
 
