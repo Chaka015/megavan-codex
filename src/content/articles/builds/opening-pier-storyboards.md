@@ -1,14 +1,15 @@
 ---
 title: "Opening pier storyboards"
 type: "build"
-canon: "Proposed"
-summary: "Storyboards and shot list for the four cutscenes before the player gets control: the glow and the late news, Declan's pitch, the booth, and Declan's goodbye outside the Otter. 35 boards with every bar and pier camera at a real position in the level. Waiting on Jordan."
+canon: "Draft"
+summary: "Storyboards and shot list for the four cutscenes before the player gets control: the glow and the late news, Declan's pitch, the booth, and Declan's goodbye outside the Otter. 35 boards with every bar and pier camera at a real position in the level. Jordan approved the structure on Dec 24; Tony tightens the pacing in Sequencer."
 aliases: ["Pier storyboards", "Opening shot list", "Booth sightline"]
 tags: ["production", "cinematics", "cameras", "storyboards", "prologue"]
-fields: {"area": "Prologue: the pier", "level": "LVL_MV_Prologue_Pier", "status": "Boards drawn, waiting on Jordan. Timed cut v3 made from the moving Unreal shots with rough voices. On hold until Jordan has watched it", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-24"}
+fields: {"area": "Prologue: the pier", "level": "LVL_MV_Prologue_Pier", "status": "Structure approved by Jordan on Dec 24. Timed cut v3 is the reference. Next: Tony tunes the scenes and makes them quicker in Sequencer", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-24"}
 related: ["The glow and the late news", "The Flying Otter: Declan's pitch", "The Flying Otter: the booth", "Outside the Otter", "Prologue story", "Conversation player build"]
 unreal: {"level": "LVL_MV_Prologue_Pier", "notes": "The camera pass has its own assets only, in /Game/Cinematics/Prologue: 32 shots and 4 masters. Nothing is placed in the level. HB_Cam_* cameras and the Otter's seating stay as they are."}
 gallery: [{"src": "/images/opening-pier-storyboards/glow-and-late-news.jpg", "caption": "Storyboards: the glow and the late news, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/declans-pitch.jpg", "caption": "Storyboards: Declan's pitch, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/the-booth.jpg", "caption": "Storyboards: the booth, 13 boards, with a floor plan of the sightline.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/outside-the-otter.jpg", "caption": "Storyboards: outside the Otter, 6 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/unreal-pass-2.jpg", "caption": "Six shots from the second Unreal camera pass, with stand-in people.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/pier-storyboards/unreal-jobs/03-results/middle/"}]
+decisions: [{"date": "2026-12-24", "text": "The structure of the opening is approved as it stands in timed cut version 3. It runs a bit long, which is a pacing matter: Tony fine-tunes the scenes in Sequencer and makes them quicker.", "quote": "th eopening is defintely a bit long but i think that's pacing and solved in the sequencer. ultimately tony will be fine tuning those scenes and making them quicker so the structure and whatnot is great rn."}]
 ---
 On Miro: [the four storyboard frames](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694233974064), to the right of the prologue beat map.
 
@@ -36,6 +37,16 @@ Proposed: the last booth on the street side before the glass screen, `Bar_BoothT
 `pier-storyboards/animatic/opening-animatic-v3.mp4` in the project files plays the opening against the rough voice tracks, with the lines as subtitles. It uses moving Unreal shots with stand-in people, except NWS 010A to C and NWS 050, which are still boards. It runs 5 minutes 19 seconds: the glow and the news 0:49, the pitch 2:25 with four questions asked, the booth 1:36, outside 0:30. Pauses are guesses and the voices are temporary.
 
 The lengths below are the total time each shot is on screen in that cut. In the pitch and the booth, most shots are used more than once. OTR 035 was added after the cut showed that one angle on Declan had to carry over a minute of talk.
+
+## For Tony: tuning it in Sequencer
+- **Where:** `/Game/Cinematics/Prologue/`. `Glow`, `Pitch`, `Booth` and `Outside` each hold one `LS_PRO_<Scene>_Master` and its shots, `LS_PRO_<Scene>_SH####`. Play a master to see a scene in order.
+- **Declan's pitch is already staged by Tony,** as a chart playing Level Sequences ([[Conversation player build]]). Tony's version is the one to build on. Ours only offers camera positions that work in the real Otter.
+- **New work goes in the mission folder layout** ([[TDD: Where things live in the Unreal project]]). These rough cameras stay where they are until they're replaced.
+- **They aren't in Diversion yet.** They exist only in Jordan's copy of the project until they are committed.
+- **The masters aren't the timed cut.** A master plays each shot once, for at most 12 seconds, with no sound. The timed cut reuses shots to follow the talk, so use the video for the order and rhythm.
+- **Where the time is:** the pitch 2:25, the booth 1:36, the glow and news 0:49, outside 0:30. The pauses between lines are guesses, so they are the first place to cut.
+- **Safe to change:** everything in that folder. Cameras and stand-in people live inside the sequences, and nothing is placed in the level. The build script won't replace a sequence that exists, and its undo step stops if a file has been changed by hand.
+- **Not settled:** the lines are still unreviewed drafts, so don't lock a cut to the rough voices.
 
 ## Shot list
 Lenses are full-frame. The project's Cine Camera back is 23.76 x 13.365 mm, so multiply by 0.66 for the number to type in Unreal. Positions are Unreal centimetres.
@@ -100,11 +111,10 @@ Scene: [[Outside the Otter]]. Declan stays under the lamp. The frame opens to th
 | OUT 060 | Behind Gabe, game camera | Settles into the player's camera | 24 mm | The sign ahead, Wren and Lu in front of him. The player has control. | 3 s | (-5965, 8590, 282) to (-6250, 11200, 265) |
 
 ## Still open
-- Jordan's notes on the boards. Tony directs the cameras, so Tony should see them too.
 - NWS 010 needs a small seafloor set or an effects shot. The Otter's TVs show a placeholder newsreader, so the seafloor news picture still has to be made; pass 2 uses a stand-in, and the frame cuts off the last 1 of HARBOUR 11.
 - NWS 050: tested, and the window behind the bar does not reflect Gabe. A dim mirrored stand-in behind the glass was tried in pass 2 and can't be read either. The shot needs a proper answer.
 - FOB 120 and OUT 010 need the street door open, but its leaves are part of one mesh with the front window frames.
 - Lengths are guesses from the draft lines. They change when the lines do.
 - Unreal camera pass 2 is built, with every shot rendered as a clip: `LS_PRO_<Scene>_SH####` and one `LS_PRO_<Scene>_Master` per scene. The script is in the project files at `pier-storyboards/unreal-jobs/03-camera-pass-v2/` and the clips in `03-results/`.
-- To fix after Jordan has watched the cut: OUT 010 hides Declan behind Wren; FOB 030 misses Wren's head; heads sit low in FOB 040, 080A and 110; FOB 050 is too dark to read Gabe stopping; the tab in OTR 050 is a blank strip. OUT 020 and OUT 030 need real animation for the passes and the hand on the shoulder.
+- Known faults: OUT 010 hides Declan behind Wren; FOB 030 misses Wren's head; heads sit low in FOB 040, 080A and 110; FOB 050 is too dark to read Gabe stopping; the tab in OTR 050 is a blank strip. OUT 020 and OUT 030 need real animation for the passes and the hand on the shoulder.
 - Seated stand-ins: the patrons' seated idle needs to go 10 cm forward from its root to sit properly on the Otter's booths and stools.
