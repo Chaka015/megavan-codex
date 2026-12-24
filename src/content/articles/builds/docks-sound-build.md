@@ -10,7 +10,7 @@ related: ["Pier placeholder sound build", "Docks greybox build", "Docks stealth 
 source: "Thread \"Give the pier and docks placeholder sound\" (Dec 24)"
 ---
 
-One of the level review's docks fixes, which Jordan approved on Dec 24. On Dec 24 Jordan heard a recording and chose to keep it as a placeholder. Jordan directs the audio, so every sound, level and spot here is still a proposal.
+One of the level review's docks fixes, which Jordan approved on Dec 24. On Dec 24 Jordan was sent a recording from the game and chose to keep the sound as a placeholder. Jordan directs the audio, so every sound, level and spot here is still a proposal.
 
 ## What plays by itself
 
@@ -60,7 +60,7 @@ Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own foot
 
 ## Not done
 
-- The two crane hums sit at the cranes' places today. Move them when the cranes move.
+- The two crane hums sit at the old cranes. They move to the new ones, (35899, 22287) and (20601, 15153), once those are saved in the level.
 - Nothing plays the event files in the game yet.
 
 Files: `/mnt/project-files/docks-sound/` (`job/` for the scripts and the full list, `tools/` for the scripts that make the sounds, `results-v2/` for the recording).
