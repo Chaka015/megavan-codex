@@ -312,7 +312,7 @@ The news van's plate CV 1104, other plates, the van's number 27, the rover's num
 - **State (Dec 23):** the model is in Unreal with no errors in the import check, from `vehicles/models/SlackTide_Dec23_for_Unreal.zip`. It is not placed. Textures use 95.8 MB. Pictures: `vehicles/unreal-captures/dec23-slack-tide/`.
 - **Unreal folder:** `/Game/Megavan/Props/Vehicles/SlackTide`, with `BP_SlackTide`. Height 0 is the waterline, so at the pier it goes at -300.
 - **Flight camera:** from (-10, 0, 214) looking at (320, 0, 202) in the plane's own space, 72 degrees wide.
-- **For the flight scene:** the cabin is almost black at night with only the dials lit, so the scene needs its own cabin light.
+- **For the flight scene:** the cabin is almost black at night with only the dials lit, so the scene needs its own cabin light. The proposal is to use the model's own ceiling lamps, dimmed: see [[Takeoff and landing]].
 - **Fixes in Unreal (Dec 23):** weather strips behind the door gaps, smoother windshield rubber, engine covers with a true curve, and no more speckle on the Pacific Crown seaplane's cabin windows. Pictures: `vehicles/unreal-captures/dec23-seaplane-fixes/`.
 - **To check in the level:** grainy, ragged shadow edges on the left side. They vanish with the test sun's shadows off, so they come from the test level. A small dark speckle on the engine cover where the sunlight fades looks like the same thing, but wasn't tested. The plane hasn't been seen under the pier's own lights yet.
 - **Possible later polish (Art Director):** finer seat leather with a seam, less cloudy wall lining, wear on the door pockets, sharper rivets.
