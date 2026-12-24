@@ -67,7 +67,7 @@ A fresh review of the docks at noon on Dec 24, from 32 pictures in Play along th
 4. The yard floor is one plain surface. The finished floor is approved: [[Docks yard floor build]].
 5. The freight shed is dark when you arrive. Its four roof tube lights work but are very dim (11 candela), so turn those up instead of adding lights. A lit bay sign would need Jordan's yes.
 
-Measured: 18 to 24 ms a frame standing and 20 to 21 moving, in the editor; graphics card under 5 ms; textures 527 of 600 MB at most. 116 lights stand within 25 m of the review spots and 51 cast shadows. The first review's light counts missed plain point lights, so they are too low.
+Measured: 18 to 24 ms a frame standing and 20 to 21 moving, in the editor; graphics card under 5 ms; textures 527 of 600 MB at most. 116 lights stand within 25 m of the review spots and 51 cast shadows. The first review's light counts missed plain point lights, so they are too low. What takes the time: [[Docks frame time]].
 
 ## Floodlights, Dec 24
 
