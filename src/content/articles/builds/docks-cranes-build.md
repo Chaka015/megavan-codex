@@ -2,7 +2,7 @@
 title: "Docks cranes build"
 type: "build"
 canon: "Canon"
-summary: "The three new docks cranes as finished 3D models with a working climb. In Unreal as new assets and tested in an empty level; placing waits for the docks route."
+summary: "The new docks cranes as finished 3D models with a working climb. In Unreal as new assets and tested in an empty level; placing waits for the docks route."
 aliases: ["Dock crane model", "Crane model", "DockCranes"]
 tags: ["production", "docks", "prologue"]
 fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Imported and tested in an empty level; not placed, waits for the docks route", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
@@ -38,7 +38,7 @@ gallery:
     date: 2026-12-24
     source: "project-files/docks-cranes/model/"
   - src: /images/docks-cranes/model-boat.jpg
-    caption: "The finished model: all three cranes from the escape boat. The containers, ship and figure are stand-ins."
+    caption: "The finished model: three cranes from the escape boat, before the middle one was dropped. The containers, ship and figure are stand-ins."
     kind: "model"
     status: "Approved"
     date: 2026-12-24
@@ -74,7 +74,7 @@ gallery:
     date: 2026-12-24
     source: "project-files/docks-cranes/model/"
 ---
-Why there are three cranes, where they stand and what they do in play is on [[Demo plan: Docks cranes (Dec 23)]]. This page is the state of the model. Jordan approved the look it was built from on Dec 23, and approved the finished model the same evening.
+Two cranes go in the docks: the climbable one (A) and the one at the far end (C). Jordan dropped the middle one (B) on Dec 23, so pictures here that show three are out of date on the count. Where they stand and what they do in play is on [[Demo plan: Docks cranes (Dec 23)]]. This page is the state of the model. Jordan approved the look it was built from on Dec 23, and approved the finished model the same evening.
 
 ## State
 
@@ -105,7 +105,7 @@ Why there are three cranes, where they stand and what they do in play is on [[De
 | Block, Trolley, Rope | 9,884 | The hook set; the rope is 1 m and stretches |
 | Rail | 5,596 | 12 m of quay rail, tiles end to end |
 | DeckLamp | 1,664 | Caged walkway lamp (eight, first crane only, in update 1) |
-| Knee, Flood, Gate | 4,392 | Braces for the two cranes without a climb, the flood lamp, the stair gate |
+| Knee, Flood, Gate | 4,392 | Braces for a crane without a climb, the flood lamp, the stair gate |
 
 The climbable crane is about 497,000 triangles in all, with Nanite on everything but the glass.
 
@@ -123,6 +123,6 @@ The climbable crane is about 497,000 triangles in all, with Nanite on everything
 - Still to test in Unreal: the crew following up the stair.
 - The walkway grating flickers slightly when walking forward (1.6% of lit pixels at 1080p), and its far bars break into dashes. The arm is steady (0.1%). Look again in the docks level.
 - Ground shadows from the 14 m floodlights still have small stair steps close up.
-- Three cranes carry about 87 lights between them, so check the frame cost of the lights first when they are placed.
+- The two cranes carry about 61 lights between them, so check the frame cost of the lights first when they are placed.
 - Final brightness, wet ground and guard visibility can only be judged in the docks level.
 - Crane numbers are for the graphic designer.

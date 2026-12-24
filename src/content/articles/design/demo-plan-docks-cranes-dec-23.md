@@ -2,16 +2,16 @@
 title: "Demo plan: Docks cranes (Dec 23)"
 type: "gdd"
 canon: "Proposed"
-summary: "The docks get three big cranes on one pair of quay rails in place of today's five, and the player can climb one (Jordan, Dec 23). Exact positions wait for the docks route; the rest of the page is proposed."
+summary: "The docks get two big cranes on one pair of quay rails in place of today's five, and the player can climb one (Jordan, Dec 23). Exact positions wait for the docks route; the rest of the page is proposed."
 aliases: ["Docks cranes", "Dock cranes", "Quay cranes"]
 tags: ["design", "prologue", "docks"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 330, "updated": "2026-12-23"}
 related: ["Docks cranes build", "Demo plan: Docks route options (Dec 22)", "Docks greybox build", "Docks kit build", "The injector container"]
-decisions: [{"date": "2026-12-23", "text": "The docks cranes become three on one pair of rails, one of them climbable. Direction only: nothing moves in the level until the route is settled, and the new crane look gets a mockup first."}, {"date": "2026-12-23", "text": "Look mockup 1 of the docks cranes is approved, and the 3D model can be built now. Placing it waits for the docks route."}]
+decisions: [{"date": "2026-12-23", "text": "Two docks cranes, not three: the middle one is dropped. The climbable crane before Gate 2 and the crane at the far end stay.", "quote": "i'm good with 2. makes more sense."}, {"date": "2026-12-23", "text": "The docks cranes become three on one pair of rails, one of them climbable. Direction only: nothing moves in the level until the route is settled, and the new crane look gets a mockup first.", "superseded": true}, {"date": "2026-12-23", "text": "Look mockup 1 of the docks cranes is approved, and the 3D model can be built now. Placing it waits for the docks route."}]
 source: "Jordan's Dec 23, 2026 request for a review of the docks cranes; proposal by Claude after a separate art and gameplay check"
 gallery: [{"src": "/images/docks-cranes/look-hero.jpg", "caption": "Look mockup 1: the first crane from the quay, looking toward Gate 2.", "kind": "concept", "status": "Approved", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/look-mockup/"}, {"src": "/images/docks-cranes/look-boat.jpg", "caption": "Look mockup 1: all three cranes from the escape boat.", "kind": "concept", "status": "Approved", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/look-mockup/"}, {"src": "/images/docks-cranes/look-foot.jpg", "caption": "Look mockup 1: wheels, power cable reel and control box at the foot.", "kind": "concept", "status": "Approved", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/look-mockup/"}, {"src": "/images/docks-cranes/look-climb.jpg", "caption": "Look mockup 1: the stair up the first crane.", "kind": "concept", "status": "Approved", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/look-mockup/"}, {"src": "/images/docks-cranes/look-walk.jpg", "caption": "Look mockup 1: Gate 2 and the yard behind it from the 12 m walkway.", "kind": "concept", "status": "Approved", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/look-mockup/"}, {"src": "/images/docks-cranes/look-elev.jpg", "caption": "Look mockup 1: side on, 72 m tall.", "kind": "concept", "status": "Approved", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/look-mockup/"}, {"src": "/images/docks-cranes/look-base.jpg", "caption": "Look mockup 1: the stair and walkway from the yard side.", "kind": "concept", "status": "Approved", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/look-mockup/"}, {"src": "/images/docks-cranes/placement.jpg", "caption": "Today's five cranes, and three on one pair of rails. Play runs right to left.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}, {"src": "/images/docks-cranes/player-views.jpg", "caption": "What the player sees, today and proposed. Simple shapes, for size and position only.", "kind": "reference", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}, {"src": "/images/docks-cranes/size.jpg", "caption": "Crane size against the stacks, the ship and a person.", "kind": "reference", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-cranes/"}]
 ---
-Jordan asked on Dec 23 for a review: "I like epic cranes but we need to consider size and final placement and how that plays into our playthru of the area". On Dec 23 Jordan picked the direction: **three cranes on one pair of rails, one to climb.** Exact positions, the walkway rule and the lamps below are still proposed. Nothing moves in the level until the docks route is settled. Jordan approved the look on Dec 23, and the 3D model is finished: see [[Docks cranes build]].
+Jordan asked on Dec 23 for a review: "I like epic cranes but we need to consider size and final placement and how that plays into our playthru of the area". On Dec 23 Jordan picked the direction: **cranes on one pair of rails, one to climb.** It began as three; later that day Jordan cut it to **two**, dropping the middle one. Pictures and captions on this page that show three are from before that. Exact positions, the walkway rule and the lamps below are still proposed. Nothing moves in the level until the docks route is settled. Jordan approved the look on Dec 23, and the 3D model is finished: see [[Docks cranes build]].
 
 ## What is there today
 
@@ -27,15 +27,16 @@ Jordan asked on Dec 23 for a review: "I like epic cranes but we need to consider
 - The legs stay 18 m apart. Turned square to the quay, they stand either side of the first stack (12.0 to 26.4 m from the quay). The quay lane stays open.
 - Detail belongs in the bottom 14 m, where the player walks past.
 
-## Placement: three on one pair of rails
+## Placement: two on one pair of rails
 
 The rails run 10.2 and 28.2 m from the quay edge. The cranes can slide along them to match whatever route Jordan settles on, except through the Gate 2 fence. Positions are metres along the quay, east positive, with Gate 2 at +18.
 
 | Crane | Position | What it does in play |
 | :-- | :-- | :-- |
 | A, in the run | +56 | Nearly fits in view from the perch (104 m). The water side and the stacks pass it. The player can climb it. |
-| B, behind Gate 2 | -3 | Fills the sky behind the door Ray kicks in. |
 | C, at the end | -114 | Its arm swings inland over the goal container, with a warm lamp on the hook. It leads the dash. |
+
+Crane B, the dropped one, stood at -3 just behind Gate 2. It had no job in play, and it was only 59 m from A while each arm is 69 m long. Without it there is a gap of about 170 m between A and C. If the yard feels bare once they are in, B can come back from the same kit.
 
 ## Height and line of sight
 
@@ -64,7 +65,7 @@ It could replace quiet moment G (the view from the boxes) in [[Demo plan: Docks 
 ## The look (mockup 1, approved by Jordan Dec 23)
 
 - **Body:** blue-green box-section towers with yellow bands, stairs and buffers. The arm is an open steel lattice held by cables from the 72 m peak.
-- **Each crane differs by arm colour and light:** A cream with white lamps, B blue-grey with cool, sparse lamps, C ochre with warm lamps and a bright hook lamp over the goal area.
+- **Each crane differs by arm colour and light:** A cream with white lamps, C ochre with warm lamps and a bright hook lamp over the goal area.
 - **Up close:** four wheels per corner on the rail, striped buffers, a power cable reel, a control cabinet and patched cables.
 - **The climb:** four flights, 1.3 m wide, hung from the crane so nothing touches the quay. The gate has 2.6 m of clearance and the walkway about 2.4 m, so a 2.3 m orc fits.
 - **Lamps:** every light on the cranes comes from a modelled fitting. Red is only on the aircraft lights.
@@ -82,4 +83,4 @@ It could replace quiet moment G (the view from the boxes) in [[Demo plan: Docks 
 
 - Nothing was tried in Unreal. Sizes and positions come from the Dec 22 level export and a read-only check of the level on Dec 23, and the crane shapes in the pictures are stand-ins.
 - Whether the crew can follow up the crane. They already stall on the perch stairs.
-- How the first crane past Gate 2 sits in the shot of Ray kicking the door.
+- What fills the sky behind the door Ray kicks in, now that no crane stands behind Gate 2.
