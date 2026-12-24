@@ -37,15 +37,17 @@ It copies the part of the port plan between Gate 1 and Lu's gate at full size. J
 Placed and saved on Dec 24, after Jordan approved the layout and the placing. It is its own sublevel, `LVL_MV_Prologue_Docks_Stealth`, attached to the docks: four guards, four cameras, two searchlights and eleven dark places. The docks Play test passes 7 of 7.
 
 - Holding L at Lu's box opens Lu's gate, as a stand-in for his hack.
-- Cameras One and Two and the quay searchlight catch Gabe, and Guard One comes. Cameras Three and Four and the crossing light haven't been tried on Gabe yet.
+- Cameras One and Two and the quay searchlight catch Gabe, and Guard One comes. So do Cameras Three and Four and the crossing light.
 - Wren and Lu follow through Gate 2 once it opens.
 - Lu's gate is solid sheet metal, so Camera One only watches the ground in front of it until it opens.
 - `LVL_MV_GB_DocksRules` tests the rules made for the docks (7 of 7 pass): guards who stand still, one who never leaves his spot, one who can't be taken down, and seeing through chain-link.
 
 ## Next
-- **A small fix is written, not run yet.** Both searchlights stand 1.2 m too far east of the new crane, and their beams read as solid cones. It also checks the path from the landing to Gate 1, which the last check couldn't find.
-- **Three orc workers in the yard.** Approved by Jordan on Dec 24: "If you point a gun at them, they run to a phone and report you." Written with stand-in figures, not in the docks yet.
-- Lu's junction boxes and riding the cameras wait for Jordan's answer on how hacking should play.
+- **Wren and Lu jam at Gate 2.** They stand in front of it for up to 13 seconds, because the navigation link is a single point. The fix replaces the links with navigation markers across each gateway. Three versions were stopped by their own checks and undone; version 4 hasn't run yet.
+- **One easy guard before Gate 1.** Approved by Jordan on Dec 24. Written, not in the docks yet.
+- **Lu's hacking.** Jordan chose riding the cameras on Dec 24. Mockups are with Jordan; nothing is built.
+
+Saved in the docks on Dec 24: the searchlights now stand on the new crane and their beams read as light, the crew can follow from the landing to Gate 1, and three orc workers run to a phone and report you if you point a gun at them (stand-in figures).
 
 ## What is only pretend
 - "Killed" is a flag and a line of text. Guards say they would shoot; they don't.
@@ -64,6 +66,8 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - Player shots reach an actor through the `MegavanVitalsSet` health, not Unreal's own damage event.
 
 - J can't be a test key: it is already a debug key and a teleport.
+- A Nav Modifier keeps the size its Blueprint registered with. A box size set on a placed one is ignored, so a wide gateway needs several of the default size.
+- In Python, move a placed actor's part with `set_relative_location`. `set_editor_property` is lost on reload.
 - Send a guard to the ground under a camera, not to the camera, or he stands still.
 - The docks' navigation is Static, so a gate that opens in play doesn't open a path by itself. `BP_MV_GB_GateLink` is a navigation link in each gateway that is on only while nothing solid stands there. No rebuild is needed, and it works whatever opens the gate.
 - The Blueprint text format has no `vec` or `array ObjectTypeQuery1`: use MakeVector and a variable.

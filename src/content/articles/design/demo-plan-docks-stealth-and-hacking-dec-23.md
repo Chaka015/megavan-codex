@@ -2,16 +2,19 @@
 title: "Demo plan: Docks stealth and hacking (Dec 23)"
 type: "gdd"
 canon: "Proposed"
-summary: "A proposal for how searchlights, cameras, patrols, takedowns and Lu's hacking play in the docks: Lu rides from camera to camera while the others guard his body. Waiting on Jordan."
+summary: "A proposal for how searchlights, cameras, patrols, takedowns and Lu's hacking play in the docks: Lu rides from camera to camera while the others guard his body. Jordan chose riding the cameras and one easy guard before Gate 1; the details are proposals."
 tags: ["design", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 340, "updated": "2026-12-24"}
 related: ["Docks stealth test build", "Demo plan: Docks route options (Dec 22)", "Demo plan: Docks research and four spaces (Dec 23)", "Demo plan: Beat map"]
 source: "Jordan's Dec 23, 2026 message on spotlights, hacking, patrols and cameras; proposal by Claude"
-gallery: [{"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/first-lesson.jpg", "caption": "A first lesson in the truck lot, then one new thing at a time, and a gentler start to the truck cab fight.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/first-lesson.jpg"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/lus-gate.jpg", "caption": "The gate only Lu can open, moment by moment, and what he can reach.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/seen-heard-hidden.jpg", "caption": "Being seen, heard and hidden: the searchlight, a camera, a guard.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/three-ways-through.jpg", "caption": "One test yard played three ways, and what already works. Not the docks layout.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}]
+decisions: [{"date": "2026-12-24", "text": "Riding the security cameras is the heart of Lu's hacking. Someone has to guard his body meanwhile. Mockups come before any build.", "quote": "Yes, ride the cameras"}, {"date": "2026-12-24", "text": "One easy guard comes before the first docks gate, as a first lesson in the truck lot. This covers the guard only, not the gentler truck cab fight.", "quote": "Yes, add the guard"}]
+gallery: [{"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/ride-the-cameras.jpg", "caption": "Mockup of Lu's hack at the first gate: plugging in, riding two cameras, reaching the motor, guarding Lu, the gate open.", "kind": "concept", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/ride-the-cameras/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/first-lesson.jpg", "caption": "A first lesson in the truck lot, then one new thing at a time, and a gentler start to the truck cab fight.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/first-lesson.jpg"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/lus-gate.jpg", "caption": "The gate only Lu can open, moment by moment, and what he can reach.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/seen-heard-hidden.jpg", "caption": "Being seen, heard and hidden: the searchlight, a camera, a guard.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/three-ways-through.jpg", "caption": "One test yard played three ways, and what already works. Not the docks layout.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}]
 ---
 On Dec 23 Jordan asked for moving searchlights with corners to hide in, patrol guards that can be killed or knocked out, cameras that Lu can zap or anyone can shoot, and hacking moments where Lu gets the crew past impossible gates. Jordan called hacking underdeveloped. Jordan also said climbing the cranes is "too much", so nobody does.
 
-**Everything below that isn't in that list is a proposal.** Every number is a starting point for Jordan to change. Positions belong to the docks layout, not this page.
+On Dec 24 Jordan chose riding the cameras as the heart of Lu's hacking, and one easy guard before Gate 1.
+
+**Everything else below is a proposal.** Every number is a starting point for Jordan to change. Positions belong to the docks layout, not this page.
 
 ## Lu's gate
 
@@ -19,9 +22,11 @@ A gate with no handle and no lock, too high to climb, with its motor on the far 
 
 1. Lu finds a junction box in a dark corner and clips on. His body can't move from here.
 2. He sees through the first camera in blue wireframe, and can jump to anything that camera sees.
-3. From the second camera he rings a phone, so the guard walks away from the motor.
-4. A patrol comes up on Lu, who can't see it. The player swaps to Gabe and deals with him. Lu keeps his place.
-5. Back as Lu, the player matches the deck's tone to the motor's and the gate rolls.
+3. From the second camera he can see the gate motor. The player turns the stick until the deck's tone lines up with the motor's, and holds.
+4. A patrol comes up on Lu, who can see it only through a camera. The player swaps to Gabe and deals with him. Lu keeps his place.
+5. Back as Lu, the player finishes the tone and the gate rolls. The others go through, then Lu unplugs and follows.
+
+The mockup of Dec 24 draws this from the real docks and is waiting for Jordan. Ringing a phone isn't needed at this gate; it is kept for later boxes.
 
 | Lu can reach | What it does | How long |
 |---|---|---|
@@ -42,7 +47,7 @@ Without a box he can still zap a camera or lamp in sight. That takes about two s
 
 ## Learning it
 
-On Dec 24 Jordan approved the level review's fixes for the docks ("Approved fixes to both"). One was that too much is new at once. How to fix it, below, is a proposal.
+On Dec 24 Jordan approved the level review's fixes for the docks ("Approved fixes to both"). One was that too much is new at once. Jordan chose the first lesson below the same day. The other two points are proposals.
 
 - **A first lesson before Gate 1.** On the walk in, one guard leaves the Pac post with a torch and checks the truck lot. The crew hide between the parked trucks, then let him pass or knock him out. If he sees them, he only comes to look. No alarm.
 - **Then one new thing at a time:** the spotlight in the first yard (the patrol there is already familiar), cameras and Lu's hack at his gate, then swapping to Wren for the shot.
