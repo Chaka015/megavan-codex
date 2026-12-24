@@ -1,9 +1,9 @@
 ---
 title: "The getaway"
 type: scene
-voice: {code: GET, used: {GAB: 6, LU: 1, RAY: 6, WRN: 1}}
+voice: {code: GET, used: {GAB: 7, LU: 2, RAY: 6, WRN: 1}}
 canon: Proposed
-summary: "Writer pass 3 (Dec 22): a stolen Pacific Crown Security boat with its keys behind the sun visor, off the end of the north quay and into a city canal while the Wardens pile up on the dock. The camera rises to the megabuildings, then the \"scenes from\" montage ends the demo."
+summary: "Writer pass 4 (Dec 24): out of the wrecked truck with the one case Lu kept. A stolen Pacific Crown Security boat with its keys behind the sun visor, off the end of the north quay and into a city canal while the Wardens pile up on the dock. The camera rises to the megabuildings, then the \"scenes from\" montage ends the demo."
 tags: ["prologue"]
 fields:
   mission: "[[Prologue: the docks]]"
@@ -40,16 +40,16 @@ gallery:
 ---
 ## Overview
 
-**The story changed on Dec 23 and this script hasn't caught up.** They arrive here from the wrecked truck, and Lu has the case. After the trailer shots and the name comes a new scene: Declan answers the phone at the bar. See [[Prologue story]].
+**Script pass 4 (Dec 24).** Brought in line with Jordan's Dec 23 story: they arrive on foot from the wrecked truck, and Lu has the case, not Gabe. Every line is proposed; Jordan will rewrite them. After the name comes [[Declan's phone]].
 
-Beats 13 and 14. The boat escape (Jordan, Dec 17, replacing the Nov 29 car). The container sits at the far end of the docks, so the way out is the water: a Pacific Crown Security patrol boat, SEA SEC, is tied up at the end of the quay, and Ray knows its keys are always left behind the sun visor. Warden cars can follow a car, but nobody can follow a boat. The crew takes it across the inlet and into one of Mega Van's canals. The camera pans up off the boat to the megabuildings, then the demo fades to a short "scenes from" montage and ends.
+Beats 16 and 17. The boat escape (Jordan, Dec 17, replacing the Nov 29 car). The truck is wrecked in [[The headlights]] and the quay runs out, so the way out is the water: a Pacific Crown Security patrol boat, SEA SEC, is tied up at the end of the quay, and Ray knows its keys are always left behind the sun visor. Warden cars can follow a car, but nobody can follow a boat. The crew takes it across the inlet and into one of Mega Van's canals. The camera pans up off the boat to the megabuildings, then the demo fades to a short "scenes from" montage and the name.
 
 ## Script
 
 ```script
 EXT. THE NORTH QUAY, THE END OF THE DOCKS - NIGHT
 
-The crew runs the last stretch of the quay, Gabe hauling the case. Behind them the alarm lights turn and the klaxon howls.
+The four of them run the last stretch of the quay, out of breath. Lu has the case under his arm. Behind them the alarm lights turn and the klaxon howls.
 The quay just stops. Black water. Rain on it.
 GABE: Where's the car? # vo: GAB_GET_001
 RAY: What car? # vo: RAY_GET_001
@@ -61,7 +61,7 @@ RAY: That's our best chance. # vo: RAY_GET_002
 LU: Even better. Nobody follows you on water. # vo: LU_GET_001
 They scramble down the ladder.
 INT. THE WHEELHOUSE - CONTINUOUS
-Radar glow. Rain on the glass. Wren takes the bench with the case on her lap. Ray squeezes in behind the wheel.
+Radar glow. Rain on the glass. Lu sits on the bench with the case on his knees. Wren takes the spot furthest from it. Ray squeezes in behind the wheel.
 GABE: Keys? # vo: GAB_GET_006
 Ray flips down the sun visor. A key ring drops into his palm.
 RAY: They always leave them in here. # vo: RAY_GET_006
@@ -77,9 +77,12 @@ Goblin guards run to the edge and stop. A searchlight swings out over the water 
 EXT. THE INLET - MOVING - NIGHT
 The boat cuts across the black inlet. The city wall ahead, all lit windows.
 Ray's hands are tight on the wheel.
+GABE: That was a whole truck. We've got one case. # vo: GAB_GET_007
+LU: It fell off the truck. [trim] # vo: LU_GET_002
+Lu lays a hand flat on the lid. The glow leaks out around the seal, between his fingers.
+Wren sees it. She turns to the window and stays that way.
 RAY: Somebody want to tell me who you people are? # vo: RAY_GET_005
 GABE: Later. # vo: GAB_GET_005
-Wren looks down at the case. The glow leaks out around the lid seal.
 EXT. A CANAL MOUTH, MEGA VAN - NIGHT
 The boat slides in under a stone bridge and into a canal.
 Water taxis, moored houseboats, a barge selling noodles under a string of bulbs. Neon on the water.
@@ -88,7 +91,7 @@ The camera rises off the boat. Up past the bridges, the rooftops, the towers.
 The megabuildings fill the sky. Above them all, the Pacific Crown spire, its three blades in the cloud. Lightning flickers on the blade tips.
 (Fade to black.)
 SCENES FROM MEGAVAN
-(A quick-cut montage: the crew, the city, the dragon and Open Source marks, a flash of a troll. Then the end card.)
+(A quick-cut montage: the crew, the city, the dragon and Open Source marks, a flash of a troll. Then the name: MEGAVAN.)
 ```
 
 ## Writer notes
@@ -97,11 +100,12 @@ SCENES FROM MEGAVAN
 - **Canals are new canon (Jordan, Dec 17):** Mega Van gets canals. His reference is Venice's Grand Canal. Everything about how they look here (stone bridges, water taxis, houseboats, a noodle barge) is proposed.
 - **How Ray knows:** his old line "I've only ever washed it" now does that job. He cleans the boat, so he has seen where they leave the keys.
 - **"Where's the car?"** is Gabe saying Jordan's own question out loud, and it lets Ray and Lu explain the boat in two lines.
+- **New in pass 4:** Lu has the case, Gabe's hands are free, and Wren keeps away from it ([[Wren's debt]]). Two new lines on the water say what the night cost them. Lu repeats "It fell off the truck", this time as an answer to Gabe. The rest of the wording is unchanged.
 - **Proposed, needs Jordan's yes:** every line, including Wren's "That's a cop boat" and Ray's two new ones, the Wardens arriving too late, the searchlight missing, and the "SCENES FROM MEGAVAN" card wording.
 - **The last spoken line is still a joke on purpose:** Ray, who has just thrown his life away, asking who these people even are.
 
 ## Production
 
-Status: Written (pass 3). Planned as a cutscene, so no boat-driving system is needed. Needs: the SEA SEC boat (built, see [[SEA SEC boat build]]), a sun visor and key ring for its wheelhouse (modelled, on the same page), a quay ladder, Warden and Pac vehicles at the quay edge, one canal mouth with a bridge, and the rise to the skyline. The "scenes from" montage is its own sequence, built from concept art and existing shots (Cinematics Lead). The canal set only needs to exist for this one camera move in the demo.
+Status: Written (pass 4, Dec 24). Planned as a cutscene, so no boat-driving system is needed. Needs: the SEA SEC boat (built, see [[SEA SEC boat build]]), a sun visor and key ring for its wheelhouse (modelled, on the same page), a quay ladder, Warden and Pac vehicles at the quay edge, one canal mouth with a bridge, and the rise to the skyline. The "scenes from" montage is its own sequence, built from concept art and existing shots (Cinematics Lead). The canal set only needs to exist for this one camera move in the demo.
 
 **Canal, parked Dec 22.** Jordan likes the look (pictures above) and wants it for quick shots only, so there is no playable canal kit. Open question: where it sits. Proposed (Claude): build only what this camera sees, as a small shot-only set in its own level, and cut to it from the docks. The canal mouth stays on the south shore across the inlet, west of the yard, as in the approved docks route, so the boat still leaves the docks in the right direction.

@@ -1,7 +1,7 @@
 ---
 title: "The docks run: barks"
 type: scene
-voice: {code: BRK, used: {ANY: 1, CRW: 5, DWA: 8, DWK: 13, GAB: 12, GOB: 7, GRD: 47, HUM: 9, LU: 26, WRN: 22}}
+voice: {code: BRK, used: {ANY: 1, CRW: 5, DWA: 8, DWK: 23, GAB: 12, GOB: 7, GRD: 49, HUM: 9, LU: 28, WRN: 25}}
 canon: Proposed
 summary: "Writer pass 2 (Dec 24): the short lines for the yard between the first and second gates: the split crew on comms, the guards, the orc dock workers, and the lines for being pinned at the truck."
 tags: ["prologue"]
@@ -14,7 +14,9 @@ fields:
 ---
 ## Overview
 
-**Script pass 2 (Dec 24).** Redrafted to the beats Jordan talked through on Dec 23, after Jordan approved the level review's fixes. Every line is proposed; Jordan will fine-tune them. New in this pass: the comms lines for the split. The guard, worker and command lines are unchanged.
+**Script pass 2 (Dec 24).** Redrafted to the beats Jordan talked through on Dec 23, after Jordan approved the level review's fixes. Every line is proposed; Jordan will fine-tune them. New in this pass: the comms lines for the split, and the orc workers calling it in. The guard and command lines are unchanged.
+
+The guard before the first gate has his own page, [[The truck lot]]. Lu's gate is [[Riding the cameras]]. The fight at the truck and the run are in [[The headlights]].
 
 Beat 9, the main gameplay stretch: through the yard from the first gate to the second. These are the short contextual lines it needs, written to the systems in Gameplay Design sections 9 to 15 (guard tiers Idle, Suspect and Alert; found bodies; bystanders who flee and report; the searchlight; pinned down; Lu's hacks). The Gameplay Lead sets real triggers, cooldowns and priorities. Frequent triggers have three variants.
 
@@ -85,6 +87,27 @@ Pacific Crown security at the docks is mostly goblins, with human and dwarf guar
 | Idle, to each other | "Another double." # vo: DWK_BRK_009 / "They said two hours. Two." # vo: DWK_BRK_010 / "My kid asked what I do. I said lift." # vo: DWK_BRK_011 |
 | Idle, at a break, slow and dosed | "...What were we doing?" # vo: DWK_BRK_012 / "Is it still Tuesday?" # vo: DWK_BRK_013 / (a long stare at nothing) |
 
+## Dock workers, calling it in
+
+New on Dec 24. Three orc workers in the yard aren't fighters. Point a gun at one and he runs to a yard phone and reports you (Jordan approved the rule, Dec 24). Lowering the gun doesn't stop him once he runs.
+
+| Trigger | Variants |
+|---|---|
+| A gun is pointed at him | "Whoa. Whoa. I just lift." # vo: DWK_BRK_014 / "Don't. I got a shift to finish." # vo: DWK_BRK_015 / "Okay. Okay. Okay." # vo: DWK_BRK_016 |
+| Running to the phone | "The phone. Where's the phone?" # vo: DWK_BRK_017 / "Not paid for this. Not paid for this!" # vo: DWK_BRK_018 |
+| On the phone | "Security? There's people. In the yard. With guns." # vo: DWK_BRK_019 / "He pointed it at me. Right at me. Come quick." # vo: DWK_BRK_020 / "I don't know who. I don't know! Just come." # vo: DWK_BRK_021 |
+| Afterwards, staying by the phone | "I called. I did what they said." # vo: DWK_BRK_022 / "Can I go home now?" # vo: DWK_BRK_023 |
+
+## After a worker's call
+
+| Trigger | Speaker | Variants |
+|---|---|---|
+| The nearest guard is sent to look | Guards | "Control says one of the lifters saw a gun." # vo: GRD_BRK_048 / "Going to look. Lifters see all sorts." # vo: GRD_BRK_049 |
+| Player points a gun at a worker | Wren | "He's not a guard, Gabe." # vo: WRN_BRK_023 |
+| Player points a gun at a worker | Lu | "He carries boxes. Put it away." # vo: LU_BRK_027 |
+| The worker runs | Wren | "He's going for a phone!" # vo: WRN_BRK_024 / "He's running. He'll call it in." # vo: WRN_BRK_025 |
+| The call has gone through | Lu | "He's told them where we were. Let's not be there." # vo: LU_BRK_028 |
+
 ## Crew
 
 | Trigger | Speaker | Variants |
@@ -135,6 +158,7 @@ Wren is up on the containers and the others are on the ground. These follow the 
 - **Guard types (Jordan, Dec 17):** goblin Pac guards, plus human and dwarf types, plus a few more orc workers. The jobs given to each type (goblin patrols, human shift leads on the radio, dwarf heavies) are proposed.
 - **The workers' "Another double"** echoes Ray's phone call at the secondary gate, so the player hears it from the yard before they meet him.
 - **The guards run on Tony's NPC brain** (Jordan, Dec 17). The Idle and Suspect lines can be tested first, when his brain slice 1 (noticing, confronting, restricted areas) lands. The Alert and combat lines wait for his later slices.
+- **"Lifters"** is what the guards call the orc workers. It is a proposed bit of slang, not settled lore.
 - **Open:** whether the orc workers are Pac staff or contract labour.
 - **Not every trigger exists yet.** Searchlights, cameras, reinforcements, the radio call and wake-up are designed but not built. Their lines wait until the systems do.
 

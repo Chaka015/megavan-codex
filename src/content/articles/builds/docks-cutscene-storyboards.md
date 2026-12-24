@@ -15,9 +15,10 @@ The boards follow the current drafts of the scenes, which nobody has reviewed. T
 
 They were drawn over a 3D copy of the docks made from the actor list saved on Dec 24 and our own models. A camera on this list can be placed in Unreal at the position given and will see the same containers, gate, truck and boat.
 
-## Two gaps in the scripts
-- **The headlights has no script.** [[Prologue story]] section 9 describes it, so it is boarded without words.
-- **The getaway script is out of date.** It still has Gabe hauling the case and the crew arriving from the container. The boards follow the newer story: they arrive from the wrecked truck, and Lu has the case.
+## Script changes since the boards
+Both gaps the boards found were drafted on Dec 24, after the boards and the timed cut were made.
+- **[[The headlights]] now has a script.** It follows the nine boards in order, which were drawn without words, and adds a few short lines.
+- **[[The getaway]] now matches the boards:** they arrive from the wrecked truck, and Lu has the case. The lines the boards cover haven't changed.
 
 ## Where the cutscenes hand over to play
 Agreed on Dec 24 with the work on the last run in grey.
@@ -115,7 +116,7 @@ Scene: [[The container]]. Nothing rushes them. We see the glow on their faces be
 | CTN 075 | From inside, facing the doors | Still | 21 mm | Ray swings the doors shut and the light narrows to nothing. | 3 s | (22963, 23432, 372) to (22669, 23259, 278) |
 
 ### The headlights
-Told without words. The truck shows Gabe what is waiting for them. There is no script for this scene yet.
+Scene: [[The headlights]]. The truck shows Gabe what is waiting for them. Boarded without words, before the script was drafted.
 
 | Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
 |---|---|---|---|---|---|---|

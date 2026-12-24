@@ -4,7 +4,7 @@ type: "thread"
 canon: "Draft"
 summary: "The stern look Declan gives Wren, and answers that come a little too neatly."
 tags: ["prologue"]
-fields: {"person": "[[Declan]]", "with": "[[Gabe]]", "planted_in": "[[The Flying Otter: Declan's pitch]], [[The Flying Otter: the booth]]", "pays_off": "", "status": "Planted", "order": 4}
+fields: {"person": "[[Declan]]", "with": "[[Gabe]]", "planted_in": "[[The Flying Otter: Declan's pitch]], [[The Flying Otter: the booth]], [[Declan's phone]]", "pays_off": "", "status": "Planted", "order": 4}
 related: ["Prologue story", "Wren", "Brannock"]
 source: "Jordan, Dec 23, 2026 (prologue talk-through)"
 decisions: [{"date": "2026-12-23", "text": "The planted threads are key. Keep them visible in the Codex and the scripts, tie each to a core person and a relationship, and track them until they pay off. This is one of the seven.", "quote": "Oh, I definitely liked the take on the proposed ideas for the planted threads. Those are really, really key."}]

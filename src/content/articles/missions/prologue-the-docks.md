@@ -2,7 +2,7 @@
 title: "Prologue: the docks"
 type: mission
 canon: Draft
-summary: "The Mega Van half of the prologue: land dark beside the Pac docks, split up through the yard, mistake Ray for the inside man, open the truck, lose it under fire, and get out on a stolen Pac security boat. Beats updated Dec 23; five scripts redrafted to them on Dec 24."
+summary: "The Mega Van half of the prologue: land dark beside the Pac docks, split up through the yard, mistake Ray for the inside man, open the truck, lose it under fire, and get out on a stolen Pac security boat. Beats updated Dec 23; every beat has a draft script since Dec 24."
 tags: ["prologue"]
 fields:
   act: Prologue
@@ -25,19 +25,19 @@ This is the playable heart of the demo (Gameplay Design, section 6).
 
 ## Beats
 
-Updated Dec 23 ([[Prologue story]]). The walk in, both gates, the yard barks and the container were redrafted to these beats on Dec 24. The getaway is older, and the headlights and the phone call have no script.
+Updated Dec 23 ([[Prologue story]]). The walk in, both gates, the yard barks and the container were redrafted to these beats on Dec 24. Later the same day the missing scripts were drafted: the truck lot, riding the cameras, the quiet walk, the headlights and Declan's phone, and the getaway was brought in line. Nobody has reviewed any of them.
 
 8. **Landing** (cutscene). Script: [[Takeoff and landing]].
-9. **The walk in** (playable walk-and-talk, as Gabe). Script: [[The walk in]].
+9. **The walk in** (playable walk-and-talk, as Gabe). Script: [[The walk in]]. One easy guard on the way: [[The truck lot]].
 10. **The first gate** (interactive). The scope, the dosed orcs, then loud or quiet. If loud, Lu jams the radios so the fight stays there. Script: [[The first gate]].
-11. **The yard: the crew splits up** (gameplay). Wren on the containers, Gabe and Lu on the ground, and play jumps between them. Barks and the comms lines: [[The docks run: barks]].
+11. **The yard: the crew splits up** (gameplay). Wren on the containers, Gabe and Lu on the ground, and play jumps between them. Lu's gate: [[Riding the cameras]]. Barks and the comms lines: [[The docks run: barks]].
 12. **The second gate** (cutscene). They mistake Ray for their contact. He knocks out [[Duff]] and kicks the gate in. No alarm. Script: [[The secondary gate]].
-13. **The quiet walk to the truck** (gameplay). They are turned away from the lane in front of the truck, go round, and come up on the back of it at an open-air loading dock. No script yet.
+13. **The quiet walk to the truck** (gameplay). They are turned away from the lane in front of the truck, go round, and come up on the back of it at an open-air loading dock. Script: [[The quiet walk]].
 14. **The truck and the container.** The sliced tape, the unhurried reveal, the argument, and Lu's "it fell off the truck". Script: [[The container]].
-15. **The headlights** (gameplay). Duff raises the alarm, and when Gabe starts the engine the headlights show soldiers in the lane ahead. Gabe is pinned at the cab, swap to Wren, then run. No script yet.
+15. **The headlights** (gameplay). Duff raises the alarm, and when Gabe starts the engine the headlights show soldiers in the lane ahead. Gabe is pinned at the cab, swap to Wren, then run. Script: [[The headlights]].
 16. **The getaway** (cutscene). The security boat, the canal, the megabuildings. Script: [[The getaway]].
 17. **Scenes from Megavan** (cutscene), then the name.
-18. **Declan's phone** (after-credits scene). No script yet.
+18. **Declan's phone** (after-credits scene). Script: [[Declan's phone]].
 
 ## Crew
 
