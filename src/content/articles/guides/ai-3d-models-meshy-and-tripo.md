@@ -7,7 +7,7 @@ aliases: ["Meshy", "Tripo", "Image to 3D", "AI 3D"]
 tags: ["studio", "art", "props", "tools", "claude"]
 fields: {"topic": "AI model generators", "applies_to": "Props and set dressing; not characters", "updated": "2026-12-24"}
 related: ["AI build process: ideas to trial", "Hero zone and poly budgets", "TDD: Toolchain and who drives what", "Character tech: Heads"]
-decisions: [{"date": "2026-12-24", "text": "Meshy credits go on high-priority pieces, not small props such as rope.", "quote": "A rope is not worth meshy credits. That should be high prio stuff, not the smallest props"}, {"date": "2026-12-24", "text": "Check Fab for something we can use before creating a new item, in Meshy or in Blender.", "quote": "Use fab to see what we can use that’s available there before we create new items"}, {"date": "2026-12-23", "text": "The Meshy plan ends at the end of December. Until then, use it as well as we can instead of making everything in Blender. Whether to take up Tripo is open.", "quote": "let's make sure that we're using them as effectively as possible instead of having you have to do everything in Blender"}]
+decisions: [{"date": "2026-12-24", "text": "The orc dock workers and the checkpoint orc guard can be built with Meshy, once Jordan approves Gemini concepts of them.", "quote": "I'm okay with workers a guards being built but i want to approve concepts first that are to our vision thru gemini before we use meshy"}, {"date": "2026-12-24", "text": "Meshy credits go on high-priority pieces, not small props such as rope.", "quote": "A rope is not worth meshy credits. That should be high prio stuff, not the smallest props"}, {"date": "2026-12-24", "text": "Check Fab for something we can use before creating a new item, in Meshy or in Blender.", "quote": "Use fab to see what we can use that’s available there before we create new items"}, {"date": "2026-12-23", "text": "The Meshy plan ends at the end of December. Until then, use it as well as we can instead of making everything in Blender. Whether to take up Tripo is open.", "quote": "let's make sure that we're using them as effectively as possible instead of having you have to do everything in Blender"}]
 ---
 The decisions above are Jordan's. Everything below is Claude's proposal. No prop has been made in Meshy yet, so the split is a judgement until a trial is run.
 
@@ -28,7 +28,7 @@ Why: our mockup-to-Blender route already matches an approved picture closely on 
 
 Start with one piece. If it misses the bar after cleanup, stop there.
 
-**Proposed first piece (Dec 24, waiting on Jordan):** the orc dock workers and the checkpoint's orc guard. The workers are cylinders in the docks level. Characters are Tony's, so this needs Jordan's OK first. The other candidate is the seafloor set for the opening shot.
+**First pieces (Jordan, Dec 24):** the orc dock workers, which are cylinders in the docks level, and the orc guard at the seaplane checkpoint. Jordan approves Gemini concepts before anything goes to Meshy; the first set is waiting on that approval. Characters are Tony's, so Tony checks the skeletons.
 
 ## What Fab has for the first three props (checked Dec 24, 2026)
 Found with a search inside the Unreal editor. All are free Quixel scans under both Fab licences. All three were tried in an empty test level on Dec 24; nothing is placed.
