@@ -14,6 +14,8 @@ decisions: [{"date": "2026-12-21", "text": "Forget the schedule for now; it gets
 ## Now
 Tony merged MissionCharts into main (Diversion commit 49, Dec 20): guards notice, confront at the checkpoint, police restricted areas, and draw, aim and fire. Not yet: Idle/Suspect/Alert tiers, cover and repositioning, search. The docks greybox is built ([[Docks greybox build]]). Script pass 1 is merged into the Codex (PR 10) as unreviewed drafts; Jordan reviews and rewrites it. The full beat map in play order is [[Demo plan: Beat map]], with a review for Jordan at [[Demo plan: Beat map review (Dec 21)]]. The schedule is on hold until Jordan and Tony redo it.
 
+What plays today, piece by piece, and a proposed way to run it all in one Play: [[Prologue link: pier to boat in one Play]].
+
 ## Scope (proposed for Jan 1)
 The whole prologue playable in grey; cutscenes as title cards; Lu's panel at the first gate; Ray follows; gunfights in; guards as far as Tony's work allows. Victoria order: bar, outside, meet the crew, walk and talk, security gates, seaplane.
 
