@@ -2,7 +2,7 @@
 title: "Demo plan: Docks port layout (Dec 24)"
 type: "gdd"
 canon: "Canon"
-summary: "The docks laid out as a working port: a five-bay freight shed with our truck in bay 4, an inner fence with a gate only Lu can open, moving searchlights, patrols and cameras. Approved by Jordan, and being placed in the level."
+summary: "The docks laid out as a working port: a five-bay freight shed with our truck in bay 4, an inner fence with a gate only Lu can open, moving searchlights, patrols and cameras. Approved by Jordan, and placed in the level on Dec 24."
 tags: ["design", "prologue", "docks"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-24"}
 related: ["Prologue story", "Demo plan: Beat map", "Demo plan: Docks stealth and hacking (Dec 23)", "Demo plan: Docks cranes (Dec 23)", "Docks kit build"]
@@ -88,7 +88,7 @@ This is where things stand in the yard. How stealth and hacking play is on [[Dem
 | The guard Wren shoots | (48, 54), shot from (78, 40) | Plays as Wren |
 | A dwarf guard | (25, 52), facing east | Goes round behind |
 
-Exact positions, paths and hiding corners are in `project-files/docks-kit/port-layout/scripts/plan7.json`, with small corrections in `project-files/docks-kit/placement/port-dec24/` (the shed stands 1 m nearer the water). They pass an offline check of paths and sight lines against the Dec 24 level export. **None of it has been tried in Unreal.**
+Exact positions, paths and hiding corners are in `project-files/docks-kit/port-layout/scripts/plan7.json`, with small corrections in `project-files/docks-kit/placement/port-dec24/` (the shed stands 1 m nearer the water). They pass an offline check of paths and sight lines against the Dec 24 level export. The layout is placed in Unreal; the guards, cameras and spotlights are not in yet, so none of the stealth has been played there.
 
 ## The walk in
 
@@ -104,7 +104,7 @@ All the trailers start with their doors shut. Bay 4's seal tape is already cut, 
 
 ## Vehicles
 
-Jordan agreed on Dec 23 that the patrol rover, a Salish Star van and both finished trucks belong at the docks. They aren't placed yet, but they are in the placing plan.
+Jordan agreed on Dec 23 that the patrol rover, a Salish Star van and both finished trucks belong at the docks. They were placed with the layout on Dec 24.
 
 ## Added since, not approved
 

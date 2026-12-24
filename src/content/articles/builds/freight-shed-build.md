@@ -2,10 +2,10 @@
 title: "Freight shed build"
 type: "build"
 canon: "Draft"
-summary: "The five truck bays, four trailers and the sliding truck gate for the docks, as finished 3D models. Tested in Unreal in an empty level. Jordan said yes to placing them in the docks."
+summary: "The five truck bays, four trailers and the sliding truck gate for the docks, as finished 3D models. Placed and saved in the docks level."
 aliases: ["Freight shed", "Loading dock", "Truck bays", "Truck gate", "Trailer model"]
 tags: ["production", "docks", "prologue"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "In Unreal and tested in an empty level, being placed", "lead": "Environment Art Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Placed and saved in the docks level", "lead": "Environment Art Lead, Art Director", "updated": "2026-12-24"}
 related: ["Demo plan: Docks port layout (Dec 24)", "Docks kit build", "Docks cranes build", "The container"]
 source: "Thread \"Redesign the docks as a real port\" (Dec 24)"
 decisions:
@@ -13,6 +13,30 @@ decisions:
     text: "Build the freight shed, trailers and truck gate in Blender, to the approved docks layout. Placing them in the level needs another yes."
     quote: "Yes"
 gallery:
+  - src: /images/freight-shed-build/docks-shed.jpg
+    caption: "The freight shed standing in the docks level, from the way in. Unreal."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/unreal-captures/docks-port-placed/"
+  - src: /images/freight-shed-build/docks-bay4-open.jpg
+    caption: "Bay 4 open in the docks level, as the crew will find it. Unreal."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/unreal-captures/docks-port-placed/"
+  - src: /images/freight-shed-build/docks-gate2.jpg
+    caption: "Gate 2 and its fence in the docks level, from the crew side. Unreal."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/unreal-captures/docks-port-placed/"
+  - src: /images/freight-shed-build/docks-lus-gate.jpg
+    caption: "The gate only Lu can open, in the new inner fence. Unreal."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/unreal-captures/docks-port-placed/"
   - src: /images/freight-shed-build/unreal-bays.jpg
     caption: "In Unreal: the five bays from the steps. Empty test level, second version."
     kind: "capture"
@@ -44,7 +68,7 @@ gallery:
     date: 2026-12-24
     source: "project-files/docks-kit/"
   - src: /images/freight-shed-build/placing-plan.jpg
-    caption: "What changes in the docks level when the layout is placed."
+    caption: "What changed in the docks level when the layout was placed."
     kind: "map"
     status: "Working"
     date: 2026-12-24
@@ -124,7 +148,7 @@ Where the crew find the truck. The shed is open on all sides, with five bays; ou
 - **In Unreal (Dec 24):** 31 pieces imported without errors, then ten of them again as update 1. Tested in an empty level at the docks' usual exposure. No level was touched.
 - **Art review:** four separate Art Director passes. The last, on the Unreal pictures, says lock with fixes. Two were needed before placing, and both are in Unreal since update 2: a softer glow from the open case, and a proper phone in the office.
 - **Left for later:** patches of rust in the office are too evenly spread, the dock face concrete reads a little like boards, and lock bars cover part of some door lettering.
-- **Placing:** Jordan said yes on Dec 24 ([[Demo plan: Docks port layout (Dec 24)]]). It is being run now. The shed stands 1 m nearer the water than the port layout drew it, because its back wall met the fence. 58 containers move, 30 are added, and the grey blocks, stand-in guards and old story container get hidden, not deleted. The script has been rehearsed offline only.
+- **Placing:** Jordan said yes on Dec 24 ([[Demo plan: Docks port layout (Dec 24)]]). Placed and saved in `LVL_MV_Prologue_Docks` and its gameplay sublevel the same morning, with navigation rebuilt. The maps from before are in `Saved/Backups/DocksPort_20261224_074738`, and `STEP = "undo"` in the newest script still puts everything back. The shed stands 1 m nearer the water than the port layout drew it, because its back wall met the fence. 58 containers moved, 30 were added, and the grey blocks, stand-in guards and old story container are hidden, not deleted.
 - **The cargo is the approved one.** The 42 cases, the straps, the open case and the manifest are the story container's own props, moved into this trailer. The container number (PCCU 318452 7) and seal number (770219) match the manifest. The cases stand 2.4 m inside so the crew has room to stand in the container.
 
 ## Files
@@ -164,4 +188,6 @@ About 48 MB of textures: one 4 m tiling paint, tinted per part, with the letteri
 ## Open
 
 - The gate's movement and Lu's hack are gameplay work.
-- Light levels need judging in the docks.
+- The yard is still dark in places: the run to the boat and the container tops wait for the floodlight plan.
+- The gates don't open yet. The swap to the kicked Gate 2 door isn't wired, and nobody has walked over the fallen door in Play.
+- Shut gates cut the docks navigation into separate areas, and it is Static. The stealth package adds navigation links at the gates.
