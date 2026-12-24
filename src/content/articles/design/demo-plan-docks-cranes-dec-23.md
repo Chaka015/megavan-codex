@@ -17,14 +17,14 @@ Jordan asked on Dec 23 for a review: "I like epic cranes but we need to consider
 
 - **Three big cranes**, 72 m tall with an arm about 72 m long, on four-legged towers 47 m high.
 - **Two grey stand-ins** made of plain blocks, about 45 m tall, with their legs 1.5 m from the quay edge.
-- **Four legs stand inside containers.** The big cranes are turned 25 degrees off the yard and stand 23 to 31 m from the quay, each at a different distance.
+- **Three legs stand inside containers,** one per crane. The big cranes are turned 25 degrees off the yard and stand 23 to 31 m from the quay, each at a different distance.
 - **The first crane is too close.** It is 40 to 49 m from Gate 1 and the perch, so the player sees legs. The top is cut off.
 
 ## Size: keep it
 
 - [Liebherr's dockside cranes](https://www.liebherr.com/en-ca/maritime-cranes/products/port-equipment/portal-cranes/portal-slewing-cranes-8694968) reach 35 to 66 m, so ours are already at the big end.
 - With a level camera and a 90 degree view, a 72 m crane only fits on screen from about 125 m away. A taller one would be cut off more often.
-- The legs go from 16 to 18 m apart, so they stand either side of the first stack (12.0 to 26.4 m from the quay). The quay lane stays open.
+- The legs stay 18 m apart. Turned square to the quay, they stand either side of the first stack (12.0 to 26.4 m from the quay). The quay lane stays open.
 - Detail belongs in the bottom 14 m, where the player walks past.
 
 ## Placement: three on one pair of rails
@@ -39,7 +39,7 @@ The rails run 10.2 and 28.2 m from the quay edge. The cranes can slide along the
 
 ## Height and line of sight
 
-A walkway on crane A, 12 m up, clears the tallest stack (9.8 m). Share of the yard in sight, counting containers only, from single points:
+A walkway on crane A, 12 m up, clears the tallest stack (9.8 m) and passes under the lowest beams, which start at 14.45 m today. Share of the yard in sight, counting containers only, from single points:
 
 | From | Yard before Gate 2 | Yard past Gate 2 |
 | :-- | :-- | :-- |
@@ -61,8 +61,16 @@ It could replace quiet moment G (the view from the boxes) in [[Demo plan: Docks 
 - The proposed stacks way moves about 5 m inland to clear the rail and feet.
 - The end crane keeps at least 4 m clear of the last leg of the dash, so it stands about 3 m east of where the picture shows it.
 
+## Building it in Unreal
+
+- **New cranes are new assets under new names.** `SM_MV_CranePortal` is also in `Megavan_Stealth_Test`, and `SM_Pac_DockCrane_Head` and `_Hoist` are in `Megavan_Gasp_Combat_Test` and `Megavan_Staging_Test`. Changing those meshes changes Tony's maps.
+- **Collision has to be made for the climb.** The Head and Hoist each have one convex shape around the whole part, so the empty space inside them blocks too.
+- **Clear the leftovers.** Both grey stand-ins have collision on. Three old `SM_Pac_DockCrane_Base` actors are hidden in game but their mesh collision is still on; whether they block anything wasn't tested.
+- No sequence or Blueprint was found that refers to a crane. The level Blueprint's own graph couldn't be checked.
+- Today's meshes: Portal 784 triangles, Head 7,680, Hoist 732, one LOD each, Nanite off.
+
 ## Not checked
 
-- Nothing was tried in Unreal. Sizes and positions come from the Dec 22 level export, and the crane shapes in the pictures are stand-ins.
+- Nothing was tried in Unreal. Sizes and positions come from the Dec 22 level export and a read-only check of the level on Dec 23, and the crane shapes in the pictures are stand-ins.
 - Whether the crew can follow up the crane. They already stall on the perch stairs.
 - How the first crane past Gate 2 sits in the shot of Ray kicking the door.
