@@ -56,11 +56,12 @@ Placed and saved on Dec 24, after Jordan approved the layout and the placing. It
 - Cameras One and Two and the quay searchlight catch Gabe, and Guard One comes. So do Cameras Three and Four and the crossing light.
 - Wren and Lu follow through Gate 2, Lu's gate and truck gate 2, there and back. At Gate 2 they go one after the other, and both are through within 0.8 seconds of Gabe stopping. All 42 checks at the three gates pass, and 14 of 14 at Gate 2 with the kicked door on the ground.
 - Lu's gate is solid sheet metal, so Camera One only watches the ground in front of it until it opens.
+- **Only the character you're playing gives you away.** In the docks and saved, Dec 24. Guards, cameras and searchlights look for that one character; swap to Wren and they look for Wren. All the older tests still pass, plus seven new checks and a real swap with Tab. This is Claude's test rule, and Jordan hasn't chosen it. Before it, with all three crouched by Guard One's patrol, Gabe was hidden but Wren and Lu stood just outside the dark, and the guard was sure within 11 seconds. The player can't steer where they stand. One switch, `CrewCounts`, brings the old rule back.
 - `LVL_MV_GB_DocksRules` tests the rules made for the docks (7 of 7 pass): guards who stand still, one who never leaves his spot, one who can't be taken down, and seeing through chain-link.
 
 ## Next
-- **Only the character you're playing gives you away (Proposed, waiting for its Unreal test).** Today every guard except the first, and every camera and searchlight, also looks for Wren and Lu. In a test with all three crouched by Guard One's patrol, Gabe was hidden in the dark but Wren and Lu stood just outside it, and the guard was sure within 11 seconds. The player can't steer where they stand, so that is unfair. One switch, `CrewCounts`, brings the old rule back.
 - **The white beam behind the truck lot (Proposed).** `PacPrecinct_Waterfront_Beam` reads as a solid white pipe, and a light that sweeps but can't catch you teaches the wrong thing beside the first guard. The proposal is to hide it; the red beams on the far towers stay.
+- **Some hiding places may look lit (being checked).** The one by Lu's second box is bright in a Dec 24 picture. The likely cause is `Practical_Bollard_11_Light`, a small lamp that seems to shine through the container. Guards go by the dark areas, not the light on screen, so the player is hidden there but can't tell.
 - **Lu's hacking.** Jordan chose riding the cameras on Dec 24. Mockups are with Jordan; nothing is built.
 
 Saved in the docks on Dec 24: the searchlights now stand on the new crane and their beams read as light, the crew can follow from the landing to Gate 1, and three orc workers run to a phone and report you if you point a gun at them (stand-in figures).
@@ -103,5 +104,5 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - Climbing the yard walls wasn't tried.
 
 ## Files
-Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip, DocksGates.zip, DocksFirstGuard.zip, DocksCrewHide.zip and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/ and docks-results-b/.
+Project files docks-stealth/: GBSearchlight_test.zip, GBCamera_test.zip, GBPatrol_test.zip, GBYard_test.zip, DocksStealth.zip, DocksRules_test.zip, DocksStealth_PartB.zip, DocksStealth_fix1.zip, DocksGates.zip, DocksFirstGuard.zip, DocksCrewHide.zip and DocksWorkersAndSounds.zip (scripts, logic as text, README), and the results in searchlight-results/, camera-results/, patrol-results/, yard-results/, docks-results/, rules-results/, docks-results-b/ and crew-hide-results/.
 The logic text in the results folders is what runs in Unreal; it is newer than the ZIPs.
