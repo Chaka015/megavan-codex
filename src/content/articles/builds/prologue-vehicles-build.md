@@ -60,6 +60,9 @@ decisions:
   - date: 2026-12-23
     text: "Approved building the live-report equipment beside the news van from mockup 2: TV camera on a tripod, station umbrella, work light, case with a microphone and cables. Picked on a decision card."
     quote: "Build it as drawn"
+  - date: 2026-12-24
+    text: "Approved the look of the HARBOUR 11 reporter and camera operator for the live report by the news van (mockup 2)."
+    quote: "Yeah these work."
 gallery:
   - src: /images/prologue-vehicles/pier-salish-van.jpg
     caption: "The Salish Star van placed in the loading bay by the pier market, delivering stock."
@@ -79,6 +82,12 @@ gallery:
     status: "Working"
     date: 2026-12-23
     source: "project-files/vehicles/unreal-captures/dec23-pier-placed-2/"
+  - src: /images/prologue-vehicles/news-crew-sheet.jpg
+    caption: "The HARBOUR 11 reporter and camera operator: the approved mockup, painted over the real car park. The note about buying the coat is out of date."
+    kind: sheet
+    status: Approved
+    date: 2026-12-24
+    source: "project-files/vehicles/news-van/crew/news-crew-mockup-2.jpg"
   - src: /images/prologue-vehicles/live-report-camera.jpg
     caption: "The live-report equipment beside the news van, in the pier car park."
     kind: "capture"
@@ -315,7 +324,7 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 - **Work light:** 60 cd, aimed at the empty spot where a reporter would stand. The Flying Otter stays brightest. The lamp and the camera's red light are separate glowing materials.
 - **From the plaza:** the umbrella's 11, the camera and the lit lamp show over the hedge, small. Up close is only for a player who walks into the car park.
 - **Art Director, on the equipment:** lock with fixes. Update 1 cleaned the umbrella, thickened the rain cover, flattened the sandbags and rounded the cables; it has not had a second review. The rain cover is still faint, and the sandbag straps look ragged from very close.
-- **People:** the `BP_CrowdStander` figures already on the pier are plain silhouettes and look like cut-outs this close, so none were added. A reporter and camera operator are character work.
+- **People:** a reporter and a camera operator, look approved Dec 24, being made; not in the level yet. The reporter has honey-blonde blow-dried hair, a long belted tan trench coat and a stick microphone with a navy 11 cube. The operator is a heavy-set man in his fifties with a greying moustache, dark cap, wired headphones and a navy work jacket with a worn 11 on the back. They are built from free MetaHuman presets and clothes we own; the coat is still to be settled. The microphone and headphones now on the case would move to them. The pier's `BP_CrowdStander` figures are plain silhouettes and look like cut-outs this close.
 - **Update 1 fixes:** a tape deck that had turned inside out and vanished, whole front panels glowing instead of just screens and meters, the stool's sunken base, dark spikes under the sills, and lamps that lit nothing. Update 2 stopped the new lights shining through the roof and floor. Update 3 smoothed the raised mast cable and the roof cooling box, and swapped the cabin light for a downward spot, so the lamp's housing no longer throws a black band on the ceiling.
 - **From the generic van:** body shape, cab, doors, glass, moving points and collision. Its wheels and steering wheel are the generic van's own meshes, so that van must be in the project.
 - **New:** steel panels in place of the rear side windows, the livery, a roof rack with a folding mast and dish, a camera light, a beacon, sockets behind the kerb-side door, and racks of tape decks, monitors and sound gear.
