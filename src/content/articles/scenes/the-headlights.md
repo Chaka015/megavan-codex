@@ -25,7 +25,7 @@ The cutscene is nearly silent on purpose. The reveal is the light, not a line. I
 ```script
 EXT. THE SECOND GATE, THE GUARD SHACK - NIGHT
 
-The wall phone's cord, pulled tight. DUFF is on the ground at the end of it, hard hat gone, blood on his lip.
+DUFF is back on his feet, just about, one hand on the shack wall. Hard hat gone, blood on his lip. He has the wall phone Ray was using.
 DUFF (into the phone): Control, it's Duff. I've been hit. There's people in the yard. DUF_HDL_001 # vo: DUF_HDL_001
 DUFF (into the phone): No. No, I didn't see who. DUF_HDL_002 # vo: DUF_HDL_002
 He looks at the broken gate. He shuts his eyes.
