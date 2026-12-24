@@ -7,7 +7,7 @@ aliases: ["Docks storyboards", "Docks shot list", "Docks timed cut"]
 tags: ["production", "cinematics", "cameras", "storyboards", "prologue", "docks"]
 fields: {"area": "Prologue: the docks", "level": "LVL_MV_Prologue_Docks", "status": "Boards drawn and timed, waiting on Jordan. Scripts are not reviewed yet", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-24"}
 related: ["The first gate", "The secondary gate", "The container", "The getaway", "Prologue story", "Opening pier storyboards"]
-unreal: {"level": "LVL_MV_Prologue_Docks", "notes": "Nothing has been added to the level or the project. The boards were drawn outside Unreal from the saved actor list."}
+unreal: {"level": "LVL_MV_Prologue_Docks", "notes": "Nothing has been added to the level. A rough camera pass for the first gate, Ray at Gate 2 and the container is packaged but not yet run in Unreal."}
 gallery: [{"src": "/images/docks-cutscene-storyboards/the-first-gate.jpg", "caption": "Storyboards: The first gate, 11 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}, {"src": "/images/docks-cutscene-storyboards/ray-at-gate-2.jpg", "caption": "Storyboards: Ray at the second gate, 22 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}, {"src": "/images/docks-cutscene-storyboards/the-container.jpg", "caption": "Storyboards: The container at bay 4, 19 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}, {"src": "/images/docks-cutscene-storyboards/the-headlights.jpg", "caption": "Storyboards: The headlights, 9 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}, {"src": "/images/docks-cutscene-storyboards/the-boat.jpg", "caption": "Storyboards: The boat, 9 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}]
 ---
 ## What this is
@@ -41,6 +41,14 @@ Agreed on Dec 24 with the work on the last run in grey.
 The subtitles are read straight from the scene pages. After a line is reworded, `docks-storyboards/source/cut2.py` makes the cut again with the new words.
 
 The lengths below are the total time each shot is on screen in that cut. Several shots are used more than once.
+
+## Rough cameras in Unreal
+A package with 52 of these shots was finished on Dec 24 and **has not been run in Unreal yet**: the first gate, Ray at Gate 2 and the container. The headlights and the boat wait for the last-run plan and the story calls about their scripts.
+
+- **Where it will be:** `/Game/Megavan/Levels/LVL_MV_Prologue_Docks_Content/Missions/PrologueDocks/Sequences/`, following [[TDD: Where things live in the Unreal project]]. Each scene has a `Rough` folder, such as `GT2/Rough/LS_GT2_Rough_Master`, with one sequence per shot under `Shots`. Shot numbers are the boards' own; Tony sets the final ones.
+- **What is in a shot:** its own camera, and each person as a separate temporary figure posed as in the board, so either can be moved or swapped alone. In five shots people walk, using the game's mannequin.
+- **What it leaves alone:** both docks maps and Tony's files. A shot shows or hides level pieces, such as bay 4's open doors, only while it plays.
+- **Files:** `docks-storyboards/unreal-jobs/DocksCameras_v1.zip` in the project files, with the run steps inside. It has been rehearsed outside Unreal only.
 
 ## Shot list
 Lenses are full-frame. The project's Cine Camera back is 23.76 x 13.365 mm, so multiply by 0.66 for the number to type in Unreal. Positions are Unreal centimetres.
