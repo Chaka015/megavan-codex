@@ -65,8 +65,8 @@ gallery:
     caption: "The Salish Star van placed in the loading bay by the pier market, delivering stock."
     kind: "capture"
     status: "Working"
-    date: 2026-12-23
-    source: "project-files/vehicles/unreal-captures/dec23-pier-placed-2/"
+    date: 2026-12-24
+    source: "project-files/vehicles/unreal-captures/dec24-pier-van-move/"
   - src: /images/prologue-vehicles/pier-warden-car.jpg
     caption: "The Warden car placed beside the service lane at the pier market."
     kind: "capture"
@@ -245,18 +245,19 @@ gallery:
 Seven road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the news van, the Salish Star van, the Warden car and the rust generic van are in the pier level. The rover, both trucks and a second Salish Star van wait for the new docks layout.
 
 ## Where they go
-Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's. All three pier vehicles are placed and saved in the pier level (Dec 23), not committed to Diversion. Art Director, on the Unreal pictures: Warden car and generic van lock, Salish Star van lock with one small fix.
+Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's. All three pier vehicles are placed and saved in the pier level (Dec 23), not committed to Diversion. Art Director, on the Unreal pictures: Warden car and generic van lock, Salish Star van lock with one small fix, since made.
 
 | Vehicle | Pier walk spot (cm) | Why it is there |
 |---|---|---|
-| Salish Star van | (-9240, 13110), nose north, one back door open | the loading bay at the north end of the service lane, dropping stock for the market |
+| Salish Star van | (-9215, 13210), nose north, one back door open | the loading bay at the north end of the service lane, dropping stock for the market |
 | Warden car | (-8880, 10640), nose north | the east side of the service lane, keeping an eye on the market |
 | Generic van, rust | (-10010, 6815), nose to the plaza | backed into a car park bay, in place of an old blocky sedan |
 
 - The crew's walk from the Otter to the checkpoint stays clear, and all vehicle lamps stay off so the Flying Otter is still the brightest warm thing.
 - `place_pier_vehicles.py` (in `vehicles/models/PierVehicles_Dec23_placing_v2.zip`) placed them and can undo it. The actors are tagged `PierVehicles`.
 - **Contact shadows:** most pier lamps cast no shadows, so a parked vehicle looks like it floats. Each one has a flat dark sheet on the road, baked from its own model (`M_ContactShadow` in `/Game/Megavan/Props/Vehicles/Shared/ContactShadow`, strength 0.92). Use the same for any other vehicle parked there; `vehicles/pier-placing/bake_contact.py` bakes the picture.
-- **Later fix:** widen the tyre spots by 10 to 15 cm. Close up, the Salish Star van's back wheel still looks slightly lifted.
+- **Update 1 (Dec 24):** the Salish Star van moved 1 m north and 25 cm east from (-9240, 13110), one of the small pier changes Jordan approved, to open the view back towards the Otter. All three shadows got wider tyre spots, so the van's back wheel no longer looks lifted. `PierVehicles_Dec24_update1.zip`; `g.move(back=True)` puts the van back.
+- **Gotcha:** after the shadow pictures are imported again, the sheets don't draw until their material instances or the level are reloaded.
 - **Measured (Dec 23):** the walk up the lane to the park gate is clear in Play. Streaming textures use 398 of 600 MB there, plus 657 MB that never streams.
 - The docks spots wait for the new docks layout.
 - **Retired cars:** the blocky pickup, vans and sedans on the layer `DL_Pier_OldLayout` show in the editor, but that layer is not started in Play. Hide it before judging a picture.
