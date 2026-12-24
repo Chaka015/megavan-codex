@@ -26,7 +26,7 @@ The checks show that the rules work. Nobody has judged how they feel yet.
 Saved in Unreal, not in Diversion.
 
 ## The joined yard
-It copies the part of the port plan between Gate 1 and Lu's gate at full size. Jordan hasn't approved that plan.
+It copies the part of the port plan between Gate 1 and Lu's gate at full size. Jordan approved that plan on Dec 24. Nothing from these tests is in the docks level.
 
 - The searchlight's or a camera's alarm sends the nearest free guard to where you were.
 - A silenced shot or a zap sends the nearest guard to check the camera. A loud shot brings every guard within 25 m to where you stood.
