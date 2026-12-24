@@ -101,6 +101,15 @@ All 39 are `BP_CrowdStander` with `SKM_Manny_Simple`. 20 stand within 6 m of one
 
 The busker, `HB_WF_FA_Busker`, is a plain mannequin 11 m away and has an audience, so it counts as close too. The Otter's 16 patrons are also mannequins (`HB_Otter_Patron_01` to `16`).
 
-Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 342 to 370 MB of 600. Shadow memory overflowed three times. Three benches by the Otter's door and some deck rails have no collision of their own; version 4 made the benches solid, and the rails hold.
+Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 342 to 370 MB of 600. Shadow memory overflowed three times: see the lamp test below. Three benches by the Otter's door and some deck rails have no collision of their own; version 4 made the benches solid, and the rails hold.
+
+### Leftovers, Dec 24
+
+- **Now solid, saved in the level, not in Diversion:** the noticeboard, both gate piers, the hedge at Y 14950 and its two end piers, the lamp post `HB_WF_PG_Lamp_01` and `HB_Pac_CameraPole_1`. The automatic walk still boards the plane.
+- **Lamp shadows stay on.** Nine groups of lamps were tried in Play without shadows. Taking them off the Otter's 14 window pendants saved nothing (-0.03 ms from the hall, 0.17 ms from the bar stool, middle of three readings each). The groups by the front, end wall, fountain and kiosk showed no gain either. The booth lamps leak bright spots onto the deck outside without their shadows. Shadow memory still overflows now and then by 28 to 49 pages, so some shadows can go missing.
+- **Time frame rates more than once.** The first reading after Play starts can be about 3 ms too slow.
+- **The park beside the market stands twice.** 97 pieces of a first draft from Dec 10 are still inside the finished park (`HB_WF_PG_*`), and 27 of them differ from it. Whether to remove them is waiting on Jordan. Until then, a change to one of these pieces has to be made to both copies.
+
+Files for these: `/mnt/project-files/pier-leftovers/`.
 
 Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` to `build-results-v4/` for the test runs).
