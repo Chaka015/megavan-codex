@@ -10,6 +10,16 @@ related: ["Docks greybox build", "Container paint build", "The secondary gate"]
 source: "Thread \"Mock up the docks cover and gates\" (Dec 21-22)"
 decisions: [{"date": "2026-12-24", "text": "The docks kit is placed as part of the new port layout. See [[Demo plan: Docks port layout (Dec 24)]].", "quote": "Place it, with my additions (picked on a card)"}, {"date": "2026-12-22", "text": "The shack noticeboard is approved.", "quote": "approved on the noticeboard."}, {"date": "2026-12-22", "text": "The placement is on hold. The docks route is being reworked for exploration and variety as part of Jordan's beat review, so cover positions will change. See [[Demo plan: Docks route options (Dec 22)]].", "quote": "i don't like the lack of exploration and variety. we're not using the space well at all currently.", "superseded": true}, {"date": "2026-12-22", "text": "Place the docks kit in the level as the plan picture shows it.", "superseded": true}, {"date": "2026-12-22", "text": "The quay ladder gets the wider hand rails, 95 cm apart, so Ray fits between them."}, {"date": "2026-12-22", "text": "The low cover, guard shack, fence, quay edge and ladder are approved to build in Blender, at AAA quality.", "quote": "everything else is awesome and approved so start building it in blender and make sure that it's AAA quality"}, {"date": "2026-12-22", "text": "Gate 2 is a door, not a gate as wide as a container. Ray kicks it: it buckles, bends and falls flat, hard.", "quote": "I was thinking of it just being more of a door, but I really like the dented and aspect"}, {"date": "2026-12-22", "text": "The door keeps the container metal, has a heavy metal frame and structure, and is chain-link you can see through.", "quote": "It should be a door more befitting of heavy metals around the frame and structure, but it's still a chain link fence that you can see through."}, {"date": "2026-12-22", "text": "The finished low cover, guard shack, fence and quay models are approved, and so is the redrawn door (heavy steel frame, container metal below, chain-link above).", "quote": "all of this is approved. all of it works."}, {"date": "2026-12-22", "text": "New Blender models get a mockup first, and nothing is built until Jordan approves it.", "quote": "well i want to see mockups before we build them."}]
 gallery:
+  - src: /images/docks-kit-build/unreal-gate2-shut.jpg
+    caption: "Gate 2 shut, in the docks level. Unreal."
+    kind: capture
+    date: 2026-12-24
+    source: "/mnt/project-files/docks-kit/unreal-captures/docks-port-placed/fix3-saved/gate2_before.jpg"
+  - src: /images/docks-kit-build/unreal-gate2-kicked.jpg
+    caption: "Gate 2 after the kick, with the door flat on the ground. Unreal."
+    kind: capture
+    date: 2026-12-24
+    source: "/mnt/project-files/docks-kit/unreal-captures/docks-port-placed/fix3-saved/gate2_after_kick.jpg"
   - src: /images/docks-kit-build/shack-night.jpg
     caption: "Guard shack mockup: the approach at night. The wide gate at the right edge was replaced by a door"
     kind: concept
@@ -103,7 +113,7 @@ gallery:
 ---
 ## Now
 - **Modelled and textured in Blender:** low cover, guard shack, fence, quay edge, ladder and the Gate 2 door.
-- **Gate 2:** the door is modelled, standing and kicked flat, from the approved picture.
+- **Gate 2:** the door is modelled, standing and kicked flat, from the approved picture. In the docks level the standing door swaps for the kicked one when the player reaches it (`OpenGate2` in `BP_MV_GB_Logic`), as a stand-in until the Ray cutscene. Gabe walks over the fallen door both ways, and Wren and Lu follow. Saved Dec 24. Ray hasn't been tried in Play.
 - **Unreal:** all 34 pieces are imported with their collision, about 290 MB of textures. Update 4 is imported: it stops the kicked door frame cutting through the fence post beside it, and improves the noticeboard, phone, fish tubs, billets and fence posts.
 - **Checked in Unreal:** all six cover pieces hide a crouching Gabe, the whole crew gets to the top of the ladder, and Ray fits through the kicked door with 28 cm to spare on each side.
 - **Placed (Dec 24):** as part of the new port layout, see [[Freight shed build]] and [[Demo plan: Docks port layout (Dec 24)]].
