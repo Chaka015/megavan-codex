@@ -29,13 +29,21 @@ Why: our mockup-to-Blender route already matches an approved picture closely on 
 Start with three. If they miss the bar after cleanup, stop there.
 
 ## What Fab has for the first three props (checked Dec 24, 2026)
-Found with a search inside the Unreal editor. All are free Quixel scans under both Fab licences. They are being tried in an empty test level; nothing is approved yet.
+Found with a search inside the Unreal editor. All are free Quixel scans under both Fab licences. All three were tried in an empty test level on Dec 24; nothing is placed.
 
 | Prop | What we own | Free on Fab |
 |---|---|---|
 | Sandbags | None | [Sandbag Pile](https://www.fab.com/listings/5bb343d3-f805-4a3b-bced-d3cb7e5692e2), 0.61 x 0.59 x 0.59 m; repeat and turn it to make a stack |
 | Rope coil | `SM_OTP_RopeCoil`, too plain for close up; `SM_Quay_Rope`, a hanging line | [Bundled Rope Coil](https://www.fab.com/listings/7d418d8c-8daf-4dd0-8fb5-3af2b94bd135), 0.29 x 0.39 x 0.13 m; may be too small for a mooring coil |
 | Tarped pallet | Bare wooden pallets only | [Industrial Junkyard Storage Pallet Wood Tarp](https://www.fab.com/listings/90893ea5-4909-4694-9e1b-416162109836), 1.01 x 1.5 x 1.04 m |
+
+**Test result (Art Director, Dec 24):** all three are lock with fixes, for background use only. Each is 4,500 to 6,200 triangles and 21 to 24 MB.
+- **All:** darken and wet them, because they look dry on wet ground. Check again in the docks with rain on.
+- **Sandbags:** turn or overlap the piles to hide a jagged hole. One row is 59 cm high, so cover needs a second row.
+- **Rope:** use it at real size only, seen from about 2 m or more. Enlarged 2.5 times, the loops look angular, so a large mooring coil still needs making.
+- **Pallet:** fade the bright blue strap, and grey the fresh wood.
+
+Pictures: `/mnt/project-files/meshy-trial/fab-test-dec24/`.
 
 Also free: Quixel's [Tarped Crate](https://www.fab.com/listings/8aa1f000-e6b2-48dc-b33d-e233fdf59956), and [Free Fishing Harbor Essentials](https://www.fab.com/listings/9d59365c-c397-4ba8-9b21-fafa742f7681) (pots, buoys, a fish tote). We already own rubbish bag groups and a good worn crate (`SM_Shack_Crate`). No free fishing net pile turned up. The full list is in `/mnt/project-files/fab-search-dec24/1_meshy/list.md`.
 
