@@ -54,4 +54,17 @@ Automatic plays from the Otter's hall to boarding take about 3 minutes.
 - The nav mesh needed `RebuildNavigation` twice before it gave any paths.
 - Every Play marks Tony's 23 charts as changed. Don't save them; reload them from disk.
 
+## Level review, Dec 24
+
+The full team review of the pier, from 20 game-camera pictures in Play. Everything here is a proposal. Pictures and ranked list: Miro frame "Level review 1: the pier, Dec 24".
+
+1. The market crowd uses the unlit `M_Crowd_Silhouette`, made for distance, and the walk passes a few metres from it.
+2. The level is silent: seven sound players, no sound in any.
+3. A player who runs to security waits about 65 seconds for the turnstile, then stands inside for about 40.
+4. The seaplane neon reads ARBOUR AIR (the H is missing), and Harbour Air is a real seaplane company.
+5. The float is the darkest spot on the walk, with a blank concrete wall behind the plane.
+6. The security room is bare for the time spent in it.
+
+Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 342 to 370 MB of 600. Shadow memory overflowed three times. Three benches by the Otter's door and some deck rails have no collision of their own.
+
 Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` and `build-results-v2/` for the test runs).
