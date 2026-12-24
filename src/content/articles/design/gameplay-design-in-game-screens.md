@@ -1,48 +1,49 @@
 ---
 title: "Gameplay design: In-game screens (Dec 24)"
 type: "gdd"
-canon: "Proposed"
-summary: "What the player sees on screen in the prologue: crew health, rounds, guard awareness, the alarm, objectives, prompts, orders, and the fail screen. One look for all of it, drawn over real captures. Waiting on Jordan."
+canon: "Canon"
+summary: "What the player sees on screen in the prologue: crew health, rounds, guard awareness, the alarm, objectives, prompts, orders, and the fail screen. One look for all of it, drawn over real captures. Approved by Jordan on Dec 24 and being built in a test level."
 aliases: ["HUD", "On-screen display", "In-game UI", "Fail screen", "Awareness meter"]
 tags: ["design", "ui", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Gameplay design]]", "order": 1250, "updated": "2026-12-24"}
 related: ["Gameplay design", "Gameplay systems: HUD, controller, hit flinch and cover (Nov 26)", "Demo plan: Docks stealth and hacking (Dec 23)"]
-source: "Mockups by Claude, Dec 24, 2026, reviewed by the Art Director lead; nothing is built"
+source: "Mockups by Claude, Dec 24, 2026, reviewed by the Art Director lead; approved by Jordan the same day"
+decisions: [{"date": "2026-12-24", "text": "The on-screen displays are approved as drawn and get built in a test level only. A death restarts at the last gate reached, and the swap button goes to the person who is needed.", "quote": "Yes, restart at the last gate"}]
 gallery:
   - src: /images/gameplay-design-in-game-screens/board.jpg
     caption: "Nine moments in the prologue, drawn over real captures from the pier and docks."
     kind: "concept"
-    status: "Exploration"
+    status: "Approved"
     date: 2026-12-24
     source: "project-files/ingame-screens/frames/"
   - src: /images/gameplay-design-in-game-screens/parts.jpg
     caption: "Every part, its states and the colours."
     kind: "sheet"
-    status: "Exploration"
+    status: "Approved"
     date: 2026-12-24
     source: "project-files/ingame-screens/frames/"
   - src: /images/gameplay-design-in-game-screens/alarm.jpg
     caption: "Alarm: the time until more guards come, who can see you, and where they last saw you."
     kind: "concept"
-    status: "Exploration"
+    status: "Approved"
     date: 2026-12-24
     source: "project-files/ingame-screens/frames/"
   - src: /images/gameplay-design-in-game-screens/pinned.jpg
     caption: "Pinned down: no aim ring, and the way out is to swap to Wren."
     kind: "concept"
-    status: "Exploration"
+    status: "Approved"
     date: 2026-12-24
     source: "project-files/ingame-screens/frames/"
   - src: /images/gameplay-design-in-game-screens/orders.jpg
     caption: "Giving orders, on the controls that exist today."
     kind: "concept"
-    status: "Exploration"
+    status: "Approved"
     date: 2026-12-24
     source: "project-files/ingame-screens/frames/"
 ---
 **The idea:** everything that counts is a row of flat segments, like the level meter on a 1989 cassette deck. No glass panels, glow or scanlines. On a quiet walk the screen is empty.
 
-These are mockups. Nothing here is built, and every part marked "new" below is a proposal.
+Jordan approved this look on Dec 24, for a test level first. The docks and the existing display stay as they are until Jordan has played it. Parts marked "new" don't exist in the current game.
 
 ## Colours
 | Colour | Hex | Means |
@@ -73,9 +74,9 @@ They match the state lamps on the security cameras and searchlights. Colour is n
 - YOU DIED in big red letters for two seconds.
 - Pinned down is said in words. The aim ring goes, because you can't shoot back.
 
-## New, for Jordan to decide
-- **Where you restart.** On Nov 26 Jordan said the level restarts from the starting point. The mockup restarts from the last gate reached, using the checkpoints already in the docks greybox.
-- **R1 goes to the right person.** Today it always goes to the next crew member. At something only Lu can open, or when Gabe is pinned, it would go straight to the one named on screen.
+## New, decided by Jordan on Dec 24
+- **Where you restart.** At the last gate you reached. This replaces the Nov 26 rule that restarted the level from the beginning.
+- **R1 goes to the right person.** At something only Lu can open, or when Gabe is pinned, R1 (Tab) goes straight to the one named on screen. The rest of the time it goes to the next crew member, as before.
 
 ## Sizes
 Drawn at 1920 x 1080. No in-game word is under 28 px. Everything fixed to the screen stays 96 px from the sides and 42 px or more from the top and bottom.
