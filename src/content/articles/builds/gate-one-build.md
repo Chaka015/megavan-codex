@@ -2,10 +2,10 @@
 title: "Gate 1 build"
 type: "build"
 canon: "Draft"
-summary: "The finished look of the first docks gate, Lu's card reader and Wren's container perch. Design approved Dec 24; models made, not in the level yet."
+summary: "The finished look of the first docks gate, Lu's card reader and Wren's container perch. Design approved, built and saved in the docks on Dec 24."
 aliases: ["Gate 1", "First docks gate", "Wren's perch", "Lu's card reader"]
 tags: ["production", "docks", "prologue"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Models made, Unreal import next", "lead": "Environment Art Lead, Props Lead, Graphic Designer", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Saved in the docks, lamp polish open", "lead": "Environment Art Lead, Props Lead, Graphic Designer", "updated": "2026-12-24"}
 related: ["The first gate", "Docks kit build", "Freight shed build", "Docks greybox build", "Docks cutscene storyboards"]
 source: "Thread \"Design Gate 1's finished look\" (Dec 24)"
 decisions:
@@ -13,6 +13,36 @@ decisions:
     text: "Build the first docks gate as drawn: make the models and place them over the test blocks, with an undo."
     quote: "Build it"
 gallery:
+  - src: /images/gate-one-build/game-front.jpg
+    caption: "The finished gate in the game, shut, from the lot."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/gate1/in-game/"
+  - src: /images/gate-one-build/game-front-open.jpg
+    caption: "The gate rolled open in the game."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/gate1/in-game/"
+  - src: /images/gate-one-build/game-reader.jpg
+    caption: "Lu's card reader in the game."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/gate1/in-game/"
+  - src: /images/gate-one-build/game-crew-through.jpg
+    caption: "The crew going through the open gate in the game."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/gate1/in-game/"
+  - src: /images/gate-one-build/game-lot.jpg
+    caption: "From across the lot in the game. The ground between the gate and the stairs is still too dark."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-kit/gate1/in-game/"
   - src: /images/gate-one-build/in-game-view.jpg
     caption: "The design drawn over a real capture from the lot. Mockup, nothing is built."
     kind: "concept"
@@ -51,7 +81,7 @@ gallery:
     source: "project-files/docks-kit/gate1/v2/"
 ---
 
-Gate 1 is the first gate the player breaks into. In the level it is still test blocks. Jordan approved the look on Dec 24 (the option "Build it" on a decision card). The models are made and packed for Unreal, with a script that places them over the test blocks and can undo it. **They are not in the level yet.** All sign wording is still placeholder.
+Gate 1 is the first gate the player breaks into. Jordan approved the look on Dec 24 (the option "Build it" on a decision card), and it was **saved in the docks the same day at 2:26 PM Vancouver time**, in `LVL_MV_Prologue_Docks` and `LVL_MV_Prologue_Docks_Gameplay`. It is not in a Diversion commit yet. The maps from before are in `Saved/Backups/Gate1_20261224_142609`. All sign wording is still placeholder.
 
 ## The design
 
@@ -87,19 +117,21 @@ Nothing from Fab is used. A web search on Dec 24 turned up no free gate or stair
 | Stair | 20 steps, 30.5 cm up and 30 cm along, 2.0 m wide |
 | Fence | 32 m long, 3.0 m tall, solid |
 
-- Keep the test blocks' collision and hide only their looks. The new pieces have no collision and don't touch the navigation, so nothing about play changes. Don't rebuild the navigation for them.
-- The test block `GB_Gate1_Panel` still opens the way by vanishing. A small Blueprint of ours, `BP_MV_GB_SlidingGate`, watches it and rolls the finished gate 12 m to the right over 4 seconds, so anything may open the gate. Known gap: the way is free to walk through at once, while the gate is still rolling. Not run in Unreal yet.
+- The test blocks keep their collision and only their looks are hidden. The new models have no collision and don't touch the navigation.
+- **The way through:** the test wall `GB_Gate1_Panel` used to cut the crew's navigation for good, open or shut, so they squeezed through a 40 cm strip beside the guard house and Lu sometimes stayed behind. Now `GB_Gate1_Panel` and `GB_Gate1_Block` don't affect navigation, seven `BP_MV_GB_GateNav` markers (`Gate1_Nav_1` to `_7`) open and shut the way, and an unseen wall (`Gate1_EndWall`) fills the strip. This also means nobody can walk round the shut gate any more.
+- **Tested in Unreal on Dec 24:** 24 of 24 crew walks pass, 8 of them there and back. The way is open in 5 of 5 checks with the gate open and closed in 5 of 5 with it shut.
+- The test block `GB_Gate1_Panel` still opens the way by vanishing. A small Blueprint of ours, `BP_MV_GB_SlidingGate`, watches it and rolls the finished gate 12 m to the right over 4 seconds, so anything may open the gate. Tested in Play. Known gap: the way is free to walk through at once, while the gate is still rolling.
 - The handrails sit just outside the 2.0 m steps and start with no collision. The crew already stall on this stair sometimes, so test a crew walk before giving the rails any.
-- The left gate lamp must stay under the watchtower deck, estimated from a capture at about 4.4 m. Measure it in Unreal first.
-- The lamps must stay off the dark gaps between the parked trucks. Check this in the game.
+- The lamps must stay off the first guard's three hiding places between the parked trucks (level X 46525 to 48225, Y 30500 to 31700).
 - Triangles: gate 24,000, posts and motor 7,600, stair 22,500, each fence sheet 4,200, each container 24,000. About 148,000 for all the new models as placed.
 
 ## Open points
 
 - Storyboards GT1 085 and GT1 090 show the guards through the gate, but in the level the gate is solid and still shut then. Either the guards stand on the lot side or the gate is already open in those shots.
 - Wren's draft line mentions a camera on the post. There is no camera at Gate 1 in the level, so the design has none.
-- The Art Director reviewed the finished models on Dec 24 in a separate pass: pass with fixes. Worn stairs, a chipped red line and flat floor paint were done afterwards and not rechecked. To look at in the game: whether the green lamp reads as "open" while the reader says SHUT, the red lamps' colour, and whether the top steps are too dark.
+- **Lamps:** the Art Director reviewed the in-game pictures on Dec 24 in a separate pass: pass with fixes. The ground and barriers between the gate and Wren's stairs go black, and the lamp on the containers makes a hard white patch. A change to Gate 1's own lamps is being tried in two strengths (`docks-kit/gate1/lamps/`). Proposed, nothing saved.
+- Smaller polish from the same review: light the GATE lettering more from the front, brighten the reader's digits a little, and check a pale sliver at the gate's right edge.
 
 ## Files
 
-`/mnt/project-files/docks-kit/gate1/`: `gate1-sheet.jpg`, `v2/` (pictures), `final/` (the finished models), `Gate1_for_Unreal.zip` (the import package, with a README), `source/` (scripts; they need the freight shed kit in `docks-kit/freight-shed/source`).
+`/mnt/project-files/docks-kit/gate1/`: `gate1-sheet.jpg`, `v2/` (pictures), `final/` (the finished models), `in-game/` (pictures from Unreal), `Gate1_v2_for_Unreal.zip` (the package that is in the level, with a README and an undo), `unreal-results/run2/` (test results), `source/` (scripts; they need the freight shed kit in `docks-kit/freight-shed/source`).
