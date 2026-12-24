@@ -50,7 +50,7 @@ The wall and the column are each one lamp board now, not stacked tubes (Jordan, 
 The art for the four picture ads is also saved in separate layers, ready to animate later.
 
 ## Proposed story, waiting on Jordan
-- A family of [[Orcs]] from Delta with plain, modern names. They reject the dragon faith and want nothing from [[The dragon syndicate|the syndicate]].
+- A family of [[Orcs]] from Delta with plain, modern names. They want nothing to do with the dragon story, or anything from [[The dragon syndicate|the syndicate]].
 - They started with one canteen truck outside the docks fence, selling hot broth at four o'clock, when second shift starts. The cup is that broth, made to carry in.
 - They are independent of [[Pacific Crown]].
 - The kraken comes from the marshes near home.

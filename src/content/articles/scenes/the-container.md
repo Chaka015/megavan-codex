@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** The container is on a truck at an open-air loading dock. Nothing rushes the reveal. They find out Ray isn't their contact, argue, and the player picks what Gabe says. Lu keeps the case: "it fell off the truck". The alarm comes afterwards. See [[Prologue story]].
+
 Beat 12 (concept pro.08), the hook out of the prologue. After the dash across the quay, the crew rips the container open, expecting the prototype cyberware Declan promised. Inside are cases of glowing injectors, each marked with the dragon syndicate's logo, in a Pacific Crown container. Ray says what they are. The manifest shows the shipment came from an island nearby. The dragons and the megacorp are working together, and the crew reluctantly has to find out more (Prologue Story, section 7).
 
 ## Script

@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** The crew now splits up, with Wren on the containers and the others on the ground, talking on comms. Those lines aren't written. The pinned-down lines move to the truck. See [[Prologue story]].
+
 Beat 9, the main gameplay stretch: through the yard from the first gate to the second. These are the short contextual lines it needs, written to the systems in Gameplay Design sections 9 to 15 (guard tiers Idle, Suspect and Alert; found bodies; bystanders who flee and report; the searchlight; pinned down; Lu's hacks). The Gameplay Lead sets real triggers, cooldowns and priorities. Frequent triggers have three variants.
 
 Guards say "Pacific Crown" or "PCC", never "PAC".

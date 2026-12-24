@@ -56,7 +56,7 @@ gallery:
 ## The tell
 A yellow security sticker is stuck across the gap between the doors, and it has already been slit when the crew arrives. That is how they know this is their container out of a yard full of Pacific Crown boxes. The player should be able to spot it too.
 
-**Still open, for Jordan:** who slit it, and how the crew knows to look for it (Declan telling them at the bar would be the simplest answer, but nobody says it in the script yet).
+**Who slit it (Jordan, Dec 23):** [[Duff]], the inside man, to check the shipment was in there. The crew never finds that out. The container is now on a truck at an open-air loading dock, and the cut tape is why they look inside. See [[Prologue story]].
 
 ## The design (approved Dec 22)
 - **Outside:** the approved charcoal Pacific Crown paint, the same box as the rest of the yard. Only the sticker is different.

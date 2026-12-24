@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** The plan is now to find a loaded truck and drive it out. The two questions below, about the decker and the way out, are answered. See [[Prologue story]].
+
 Beat 7. The first stretch the player controls in the docks, as Gabe, walking. Nobody explains the job, because that was Declan's part and he stayed in Victoria. It starts as get-to-know-you talk among half strangers and old wounds, then turns into business as the docks get close, with Gabe laying out the plan (Prologue Story, section 4). It also teaches walking and the camera without a single prompt.
 
 Written to survive interruption: the key lines come first in each exchange, and lines marked [trim] can go if the walk is short.

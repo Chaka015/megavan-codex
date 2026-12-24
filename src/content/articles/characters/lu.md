@@ -16,7 +16,7 @@ Nov 27: Lu (Lucien Vael, provisional) is an Unnamed elf of about 110, sixty year
 
 He grew up with every door open and rejected the wealth and power as evil and wrong, though he still has money and connections and sells secrets to all sides, and he knows it. In Mega Van he watched what wealth does to the lowest classes, and he has since grown cynical about changing anything. He wants to disappear off grid in [[Cascadia]].
 
-[[Gabe]] is the first person he trusted: on their first job together Lu botched it and Gabe took the blame and a beating from the dragon boss who hired them, an unnamed character meant to return later. The dragons have known Gabe's face ever since.
+[[Gabe]] is the first person he trusted: on their first job together Lu botched it and Gabe took the blame and a beating from the dragon boss who hired them (this is what Lu owes him; it isn't money), an unnamed character meant to return later. The dragons have known Gabe's face ever since.
 
 ## Look
 From the [Art Bible](https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760), section 4 (production reference):

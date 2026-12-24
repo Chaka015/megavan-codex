@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** The crew takes Ray for the contact they were told to meet. The boss is [[Duff]], who really was their contact. Wren warns them from the containers, then jumps down during the scene. There is no alarm: the klaxon and Ray's "That gate's alarmed" go. See [[Prologue story]].
+
 Beat 10 (concept pro.07). Near the end of the docks, with the prize in sight, a second gate the crew didn't know about stops them. An orc sits a little way off, and they catch the end of his phone call. Lu goes over, Ray threatens to call security, his boss rounds the corner, and Ray knocks the boss out and kicks the gate through. All of it happens on one side of the fence. Then the camera pulls back to the far side as the crew steps through (Prologue Story, section 6).
 
 This is the scene Jordan has written most of. His lines are used as he said them.
@@ -72,7 +74,7 @@ They step through.
 
 ## Writer notes
 
-- **Built on:** Prologue Story section 6 and the Nov 26 notes, GDD section 5 (Ray is a dock orc and a rejecter, at the end of his rope), Gameplay Design section 6 (security is alerted here; Ray joins as a scripted NPC).
+- **Built on:** Prologue Story section 6 and the Nov 26 notes, GDD section 5 (Ray is a dock orc at the end of his rope), Gameplay Design section 6 (security is alerted here; Ray joins as a scripted NPC).
 - **Lu does the talking** (Prologue Story, section 6): the offer and the "not looking for trouble" line are his. Gabe stays back.
 - **Jordan's lines, used as he said them:** the tired call to his wife about extra hours and being home soon, the rant about hating his job and the people he works for, "want to make some real cash?", the threat to call security, "not looking for trouble, just want through, make it worth your while", "if I try anything I'll get caught and lose my job", "What the hell is going on here? What have you done, Ray?", "God, that felt good", "fuck it", "you'd better be good for that money", "you better make this worth my while", the kick through the gate, the camera from the far side.
 - **Proposed, needs Jordan's yes:** why Lu can't hack this gate (it isn't on the net), Wren's "No. He didn't." (her doubt from the pier, kept small), Gabe's reason for sending Lu, the wall phone, and the boss's look.

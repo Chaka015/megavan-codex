@@ -10,8 +10,12 @@ source: "World Bible, section 6"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "The dragon syndicate", "kind": "owes", "note": "a loan"}]
 gallery: [{"src": "/images/wren/outfit-working.jpg", "caption": "Outfit, working: biker jacket", "kind": "sheet", "status": "Working", "date": "2026-12-01", "source": "Drive", "source_url": "https://drive.google.com/file/d/1Ic4Q-AWwz03YDHu9FP53rFWeS0sDSn8c/view"}, {"src": "/images/the-prologue-night/container-v2.jpg", "caption": "The crew at the container: Wren, Gabe, Lu and Ray over the glowing case (prologue key frame pro.08)", "kind": "concept", "status": "Locked", "date": "2026-12-01", "source": "Drive, Concept Pass 01", "source_url": "https://drive.google.com/file/d/1Gwi8-xaJirsFyqirQzNIw3HafEUbfDko/view"}, {"src": "/images/the-flying-otter/exterior-locked-v5.jpg", "caption": "Wren and Lu outside the Flying Otter (prologue frame pro.01)", "kind": "concept", "status": "Locked", "date": "2026-12-02", "source": "Drive, Concept Pass 01", "source_url": "https://drive.google.com/file/d/1H7PEL2mjtNoV99ozxqBG5ZIuNDtEHX_8/view"}, {"src": "/images/wren/metahuman-capture.jpg", "caption": "Wren's MetaHuman in Unreal, A-pose review build (work in progress)", "kind": "capture", "status": "Working", "date": "2026-12-10", "source": "Unreal, LVL_MV_Prologue_Pier Cast_Review row"}]
+decisions: [{"date": "2026-12-23", "text": "At the container Wren realises she is robbing the people she owes. The player sees her fear, and she tells nobody why.", "quote": "For number 3, I like that."}]
 ---
 The syndicate has a hold on people through debt: Wren owes it a loan.
+
+## In the prologue
+She is the lookout, and the gun in the passenger seat. She knows Declan's story about the man and the window is a lie. When the container is opened she realises she is robbing the people she owes. The player sees her fear, but she tells nobody why.
 
 ## Look
 From the [Art Bible](https://docs.google.com/document/d/1Xc848gWjMwGeCqLCMS51UelPsQub66j78mXnCrD-760), section 4 (production reference):

@@ -2,7 +2,7 @@
 title: "Prologue: the docks"
 type: mission
 canon: Draft
-summary: "The Mega Van half of the prologue: land dark beside the Pac docks, get through two gates, open the container of dragon-marked injectors, and get out on a stolen Pac security boat, down a canal into the city."
+summary: "The Mega Van half of the prologue: land dark beside the Pac docks, split up through the yard, mistake Ray for the inside man, open the truck, lose it under fire, and get out on a stolen Pac security boat. Beats updated Dec 23; scripts are older."
 tags: ["prologue"]
 fields:
   act: Prologue
@@ -10,7 +10,7 @@ fields:
   location: "The Pac docks, [[Mega Van]]"
   level: LVL_MV_Prologue_Docks
   giver: "[[Declan]]"
-  cast: "[[Gabe]], [[Wren]], [[Lu]], [[Ray Drake]], goblin guards, orc dock workers, Ray's boss"
+  cast: "[[Gabe]], [[Wren]], [[Lu]], [[Ray Drake]], goblin guards, orc dock workers, [[Duff]]"
   status: Written
 related: ["Prologue: the pier", "Pacific Crown", "The dragon syndicate", "The prologue night"]
 unreal:
@@ -19,21 +19,25 @@ unreal:
 ---
 ## Overview
 
-The job: get into the Pacific Crown docks, open one container and take the cases Declan says are prototype neural jacks. The crew lands dark, walks in, and gets past the first gate loud or quiet. A second gate they didn't know about stops them, until a dock orc named [[Ray Drake]] knocks out his boss and kicks it in. The container holds glowing injectors marked with the dragon syndicate's claw, and the manifest points to a nearby island. They take a case and escape on a stolen Pacific Crown Security boat, across the inlet and down a canal into the city, where nobody can follow.
+The job: get into the Pacific Crown docks, find the truck that's loaded and waiting, and drive it out. Declan says it holds prototype neural jacks. The crew lands dark, gets past the first gate loud or quiet, and splits up through the yard. The second gate should be open and isn't, until a dock orc named [[Ray Drake]] knocks out his boss and kicks it in. The container on the truck holds glowing injectors marked with the dragon syndicate's claw, and the manifest points to a nearby island. Then the alarm goes up, the truck is shot out, and they escape with one case on a stolen Pacific Crown Security boat, across the inlet and down a canal into the city, where nobody can follow.
 
 This is the playable heart of the demo (Gameplay Design, section 6).
 
 ## Beats
 
-6. **Landing** (cutscene). Lights out, a glide into a small float, everybody jumps out. Script: [[Takeoff and landing]].
-7. **The walk in** (playable walk-and-talk, as Gabe). Banter, then Gabe's plan. Script: [[The walk in]].
-8. **The first gate** (interactive). Wren's scope, the rifle passed round, the dosed orcs; then loud or quiet, chosen in play (Wren's shot or Lu at the gate panel). Script: [[The first gate]].
-9. **The docks run** (gameplay). Through the yard to the second gate. Loud: Wren's perch and a gunfight. Quiet: Lu on the gate panel, cameras and lights. Gabe gets pinned and the player swaps to Wren. Barks: [[The docks run: barks]].
-10. **The secondary gate** (cutscene). Ray's call, Lu's offer, the boss, the punch, the kick. Security is alerted. Script: [[The secondary gate]].
-11. **The dash** (gameplay). Across the north quay to the container under alarm, with Ray. The right box is the one with the slit security sticker: see [[The injector container]].
-12. **The container** (cutscene). Injectors, the claw mark, Ray's line, the island manifest. Script: [[The container]].
-13. **The getaway** (cutscene). A stolen Pac security boat off the end of the quay, the Wardens too late, a canal into the city, the camera rising to the megabuildings and the spire. Script: [[The getaway]].
-14. **Scenes from Megavan** (cutscene). Fade from the skyline to a quick-cut montage: the crew, the city, the dragon and Open Source marks, a flash of a troll. Then the end card, and the demo wraps.
+Updated Dec 23 ([[Prologue story]]). The scripts are older and don't match every beat yet.
+
+8. **Landing** (cutscene). Script: [[Takeoff and landing]].
+9. **The walk in** (playable walk-and-talk, as Gabe). Script: [[The walk in]].
+10. **The first gate** (interactive). The scope, the dosed orcs, then loud or quiet. If loud, Lu jams the radios so the fight stays there. Script: [[The first gate]].
+11. **The yard: the crew splits up** (gameplay). Wren on the containers, Gabe and Lu on the ground, and play jumps between them. Barks: [[The docks run: barks]]. The comms lines aren't written.
+12. **The second gate** (cutscene). They mistake Ray for their contact. He knocks out [[Duff]] and kicks the gate in. No alarm. Script: [[The secondary gate]].
+13. **The quiet walk to the truck** (gameplay). They are turned away from the lane in front of the truck, go round, and come up on the back of it at an open-air loading dock. No script yet.
+14. **The truck and the container.** The sliced tape, the unhurried reveal, the argument, and Lu's "it fell off the truck". Script: [[The container]].
+15. **The headlights** (gameplay). Duff raises the alarm, and when Gabe starts the engine the headlights show soldiers in the lane ahead. Gabe is pinned at the cab, swap to Wren, then run. No script yet.
+16. **The getaway** (cutscene). The security boat, the canal, the megabuildings. Script: [[The getaway]].
+17. **Scenes from Megavan** (cutscene), then the name.
+18. **Declan's phone** (after-credits scene). No script yet.
 
 ## Crew
 

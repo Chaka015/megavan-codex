@@ -14,6 +14,8 @@ fields:
 ---
 ## Overview
 
+**The story changed on Dec 23 and this script hasn't caught up.** The job is now to drive a loaded truck out, not to take cases. The dead man is the driver, not a decker. Declan says who does what, that someone will meet them, and to keep out of the back. Then he takes Gabe to a booth to meet the team. See [[Prologue story]].
+
 Gabe is at the bar of [[The Flying Otter]] at his low point, the late news on the TV above him. [[Declan]] comes in, takes the stool beside him, cuts him off and pitches a job that has to happen tonight. Declan is exactly himself the whole time: warm, calls Gabe "kid", picks up the tab. Nothing in his manner gives away the lie. His answers are just slightly too clean, which Gabe misses and a player might catch on a second watch.
 
 Gabe pulls the job out of Declan with questions, in any order. He says yes for the money, because he needs it.
