@@ -2,19 +2,19 @@
 title: "Demo plan: Docks stealth and hacking (Dec 23)"
 type: "gdd"
 canon: "Proposed"
-summary: "A proposal for how searchlights, cameras, patrols, takedowns and Lu's hacking play in the docks: Lu rides from camera to camera while the others guard his body. Jordan chose riding the cameras and one easy guard before Gate 1; the details are proposals."
+summary: "A proposal for how searchlights, cameras, patrols, takedowns and Lu's hacking play in the docks: Lu rides from camera to camera while the others guard his body. Jordan approved the rules for being seen, heard and hidden, chose riding the cameras, and one easy guard before Gate 1; the rest is a proposal."
 tags: ["design", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 340, "updated": "2026-12-24"}
 related: ["Docks stealth test build", "Demo plan: Docks route options (Dec 22)", "Demo plan: Docks research and four spaces (Dec 23)", "Demo plan: Beat map"]
 source: "Jordan's Dec 23, 2026 message on spotlights, hacking, patrols and cameras; proposal by Claude"
-decisions: [{"date": "2026-12-24", "text": "Riding the security cameras is the heart of Lu's hacking. Someone has to guard his body meanwhile. Mockups come before any build.", "quote": "Yes, ride the cameras"}, {"date": "2026-12-24", "text": "One easy guard comes before the first docks gate, as a first lesson in the truck lot. This covers the guard only, not the gentler truck cab fight.", "quote": "Yes, add the guard"}]
-gallery: [{"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/ride-the-cameras.jpg", "caption": "Mockup of Lu's hack at the first gate: plugging in, riding two cameras, reaching the motor, guarding Lu, the gate open.", "kind": "concept", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/ride-the-cameras/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/first-lesson.jpg", "caption": "A first lesson in the truck lot, then one new thing at a time, and a gentler start to the truck cab fight.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/first-lesson.jpg"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/lus-gate.jpg", "caption": "The gate only Lu can open, moment by moment, and what he can reach.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/seen-heard-hidden.jpg", "caption": "Being seen, heard and hidden: the searchlight, a camera, a guard.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/three-ways-through.jpg", "caption": "One test yard played three ways, and what already works. Not the docks layout.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}]
+decisions: [{"date": "2026-12-24", "text": "Riding the security cameras is the heart of Lu's hacking. Someone has to guard his body meanwhile. Mockups come before any build.", "quote": "Yes, ride the cameras"}, {"date": "2026-12-24", "text": "One easy guard comes before the first docks gate, as a first lesson in the truck lot. This covers the guard only, not the gentler truck cab fight.", "quote": "Yes, add the guard"}, {"date": "2026-12-24", "text": "The rules for being seen, heard and hidden are approved: the searchlight, the four ways past a camera, and the patrol guard with tap or hold, hidden bodies and found bodies.", "quote": "seen heard hidden approved."}]
+gallery: [{"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/ride-the-cameras.jpg", "caption": "Mockup of Lu's hack at the first gate: plugging in, riding two cameras, reaching the motor, guarding Lu, the gate open.", "kind": "concept", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/ride-the-cameras/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/first-lesson.jpg", "caption": "A first lesson in the truck lot, then one new thing at a time, and a gentler start to the truck cab fight.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-stealth/first-lesson.jpg"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/lus-gate.jpg", "caption": "The gate only Lu can open, moment by moment, and what he can reach.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/seen-heard-hidden.jpg", "caption": "Being seen, heard and hidden: the searchlight, a camera, a guard. Approved by Jordan on Dec 24.", "kind": "map", "status": "Approved", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}, {"src": "/images/demo-plan-docks-stealth-and-hacking-dec-23/three-ways-through.jpg", "caption": "One test yard played three ways, and what already works. Not the docks layout.", "kind": "map", "status": "Exploration", "date": "2026-12-23", "source": "/mnt/project-files/docks-stealth/"}]
 ---
 On Dec 23 Jordan asked for moving searchlights with corners to hide in, patrol guards that can be killed or knocked out, cameras that Lu can zap or anyone can shoot, and hacking moments where Lu gets the crew past impossible gates. Jordan called hacking underdeveloped. Jordan also said climbing the cranes is "too much", so nobody does.
 
-On Dec 24 Jordan chose riding the cameras as the heart of Lu's hacking, and one easy guard before Gate 1.
+On Dec 24 Jordan chose riding the cameras as the heart of Lu's hacking, and one easy guard before Gate 1. The same day Jordan approved the rules in "Being seen" below ("seen heard hidden approved.").
 
-**Everything else below is a proposal.** Every number is a starting point for Jordan to change. Positions belong to the docks layout, not this page.
+**Everything else below is a proposal**, including how Lu's hack at the gate plays. Numbers are starting points for Jordan to change by playing. Positions belong to the docks layout, not this page.
 
 ## Lu's gate
 
@@ -40,10 +40,27 @@ Without a box he can still zap a camera or lamp in sight. That takes about two s
 
 ## Being seen
 
-- **Searchlight:** sweeps in about ten seconds. It stops on you, and a second later it follows. Three seconds lit brings nearby guards. Put something tall between you and the lamp and it searches, then gives up.
-- **Camera:** zap it, shoot it, go under it or have Lu freeze it. A shot without a silencer brings every guard nearby.
-- **Guard:** takedowns are from behind only. Tap knocks him out, hold kills him. A body left in the dark isn't found. A guard found knocked out is woken and they start looking. A guard found dead is called in at once.
-- Being spotted never restarts the mission.
+Approved by Jordan on Dec 24, from the sheet in the gallery.
+
+**The searchlight**
+- It sweeps across and back in about ten seconds. Containers throw real shadows to wait in.
+- It stops on you, and you have a second to step out before it follows. Three seconds lit and guards nearby come running.
+- Put something tall between you and the lamp. It searches where it lost you, then goes back to sweeping.
+- Lu can slow it and draw it a new path, so the others cross where it used to go. Nobody notices.
+
+**A camera, four ways past**
+- Lu zaps it: quiet, and dead for good. A guard comes to check it.
+- Anyone shoots it: loud unless silenced. Without a silencer every guard nearby comes to the shot.
+- Go under it: it can't see its own feet. Slowest, and nobody ever knows.
+- Lu freezes it from a junction box: the guardroom sees an empty yard while the others walk through.
+
+**A guard**
+- He walks a loop, sees ahead of him and hears you run. Crouched, he only hears you right behind him.
+- Takedowns are from behind only. Tap knocks him out, hold kills him. Wren can also shoot him from the containers.
+- Nobody finds a body in a dark corner.
+- Found knocked out, his friend wakes him and they start looking. Found dead, it is called in at once.
+
+Being spotted is trouble you can get out of. It never restarts the mission.
 
 ## Learning it
 
