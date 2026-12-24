@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "Three finished market stalls (tapes and paperbacks, luck and charms, fresh fish), the ramp and rail down to the seaplane float, and the steps from the promenade to the boardwalk, plus five small fixes along the pier walk."
 aliases: ["Pier walk art pass", "Tapes and paperbacks stall", "Luck and charms stall", "Fresh fish stall", "Seaplane ramp", "Promenade steps"]
 tags: ["production", "prologue", "pier", "props"]
-fields: {"area": "The market lane, the promenade edge and the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Models built and packed for the level, not in it yet", "lead": "Environment Art Lead, Props and Vehicles Lead", "updated": "2026-12-24"}
+fields: {"area": "The market lane, the promenade edge and the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "In the level and saved; lighting and texture tuning queued", "lead": "Environment Art Lead, Props and Vehicles Lead", "updated": "2026-12-24"}
 related: ["Pier walk build", "Booth and cart upgrade", "Otter forecourt build", "Pac checkpoint build", "Prologue vehicles build"]
 source: "Thread \"Bring the pier walk to AAA\" (Dec 23)"
 unreal: {"level": "LVL_MV_Prologue_Pier", "assets": ["/Game/Megavan/Environment/Harbour/Waterfront/PierWalk"], "actors": ["HB_PierWalk_*"], "notes": "On the same data layer as the forecourt hedges, DL_HB_Waterfront. Not in Diversion."}
@@ -47,6 +47,36 @@ gallery:
     status: Approved
     date: 2026-12-23
     source: /mnt/project-files/pier-walk-aaa/mockups/pictures/
+  - src: /images/pier-stalls-ramp-and-steps-build/level-tapes.jpg
+    caption: Tapes and paperbacks stall in the level, before tuning
+    kind: capture
+    status: Working
+    date: 2026-12-24
+    source: /mnt/project-files/pier-walk-aaa/pieces/results/
+  - src: /images/pier-stalls-ramp-and-steps-build/level-charms.jpg
+    caption: Luck and charms stall in the level, before tuning
+    kind: capture
+    status: Working
+    date: 2026-12-24
+    source: /mnt/project-files/pier-walk-aaa/pieces/results/
+  - src: /images/pier-stalls-ramp-and-steps-build/level-ramp.jpg
+    caption: Ramp to the seaplane float in the level
+    kind: capture
+    status: Working
+    date: 2026-12-24
+    source: /mnt/project-files/pier-walk-aaa/pieces/results/
+  - src: /images/pier-stalls-ramp-and-steps-build/level-steps.jpg
+    caption: Promenade steps in the level, before the lamps were lowered
+    kind: capture
+    status: Working
+    date: 2026-12-24
+    source: /mnt/project-files/pier-walk-aaa/pieces/results/
+  - src: /images/pier-stalls-ramp-and-steps-build/mockup-sheet-2.jpg
+    caption: Second round, waiting for Jordan. The seaplane float, the security room and four small changes
+    kind: sheet
+    status: Working
+    date: 2026-12-24
+    source: /mnt/project-files/pier-walk-aaa/mockups/pier-walk-mockup-2.jpg
 ---
 These fill the walk from the Otter to the seaplane with things worth stopping at, and replace the grey ramp and steps in [[Pier walk build]]. Jordan approved the look and the build on Dec 23. The words on the signs and price cards are placeholders by Claude.
 
@@ -67,11 +97,23 @@ The charms stall is the heaviest, close to the hero limit of 120,000 triangles. 
 
 The gap in the checkpoint ceiling is closed, three dark globe lamps are lit, the coffee cart's hatch is lit, the market string lights are brighter, and 33 green benches are now brown timber.
 
+## State in the level
+
+The three stalls, the ramp and the steps went into the pier level on Dec 24 and are saved there, not in Diversion. The automatic play still walks through to boarding, and nothing catches on the ramp or steps.
+
+A tuning pass is queued: calmer stall lamps, lit name signs, lower lamps on the steps, ramp boards that match the wet deck, and smaller texture limits. Textures near the stalls wanted 597 of the 600 MB limit, so check that number before adding more there.
+
+## Proposed second round
+
+Proposed by Claude from the team review of the pier. Not approved or built.
+
+- **Seaplane float:** a lamp mast by the plane, low edge lamps, and a timber-piled harbour wall in place of the flat concrete.
+- **Security room:** instruction and forbidden-items boards, a shelf of confiscated things, working screens and a wider scanner arch.
+- **Small changes:** turn the coffee cart to face the player, run the bench grain along the slats, move one lamp pole 2 m aside, and move the Salish Star van 1 m north.
+
 ## Still to do
 
-- Put the models in the level, and check that no stall outshines the Otter.
-- Bench timber: the grain runs across the slats in short tiles. It should run along them.
-- The market is still dark at head height. Look again once the new stalls' lamps are in.
+- Check from the walk that no stall hides or outshines the Otter.
 - Sign and price card words need a yes.
 
 ## Gotchas
@@ -79,6 +121,5 @@ The gap in the checkpoint ceiling is closed, three dark globe lamps are lit, the
 - Only six data layers start with Play: `DL_HB_Roads`, `Buildings`, `Marinas`, `Waterfront`, `Skyline` and `SkylineNightRig`. Things only on `DL_Pier_OldLayout` or `DL_Pier_PackStage` show in the editor but not in the game, such as the blocky pickup and the red ROCKET signs.
 - The grey ramp and steps are turned off, not deleted. `PW_FootRailN` and `PW_FootRailS` stay solid but unseen, because they stop the player walking round the orc.
 - Pier lamps mostly cast no shadows, so each stall has a baked contact shadow on the ground.
-- The nav mesh needs a rebuild after the stalls go in.
 
 Files: `/mnt/project-files/pier-walk-aaa/` (`mockups/`, `pieces/` for the models and tools, `fixes-1/` for the fixes).
