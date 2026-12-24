@@ -61,7 +61,7 @@ Measured: 16 to 18 ms a frame in the editor, graphics card about 5 ms, textures 
 
 A fresh review of the docks at noon on Dec 24, from 32 pictures in Play along the current route. The findings are Claude's proposals, in order of what a player would notice. Pictures and actor names: `level-review/round2/` in the project files.
 
-1. Five old searchlights (`Docks_Searchlight_02`, `_03`, `_04`, `_05`, `_07`) shine like the ones that catch you but do nothing. Hiding them was tried and undone the same day: the boat end stays readable, and the container wall past Gate 2 goes nearly black.
+1. Five old searchlights (`Docks_Searchlight_02`, `_03`, `_04`, `_05`, `_07`) shine like the ones that catch you but do nothing. Hiding them was tried and undone the same day: the boat end stays readable, and the container wall past Gate 2 goes nearly black. **Fixed Dec 24 with Jordan's yes:** they are hidden, and a new floodlight lights that wall. Details on [[Docks stealth test build]].
 2. Gate 1 was still test blocks, and two glowing test posts stand on the walk in. The finished gate is approved: [[Gate 1 build]].
 3. Block-built machines stand beside finished ones: eight trailers, `Veh_ReachStacker_01` and `Veh_StraddleCarrier_01`. The trailers can take the finished model on the same footprint, because the dark hiding gaps depend on it. The two machines need a choice from Jordan.
 4. The yard floor is one plain surface. The finished floor is approved: [[Docks yard floor build]].
