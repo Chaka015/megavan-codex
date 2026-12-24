@@ -135,6 +135,8 @@ The climbable crane is about 497,000 triangles in all, with Nanite on everything
 
 ## Gotchas
 
+- **The light triangles under the top deck are not a fault.** They are the lit flange of each I-beam showing between its stiffening plates, which stand every 1.75 m.
+- **Faces that look inward:** Blender draws them, Unreal hides them. The crane kit's thin boxes (bevel of 0.8 mm or less) and three round parts had this. Update 2 (Dec 24) brought nine pieces in again with it fixed; sizes, collision and materials are unchanged.
 - Paint is shared and tiles every 4 m. Knocked edges and grime come from vertex colour, so the import must keep vertex colours.
 - The cranes differ only by the `Arm` material and the flood lamp colour.
 - The top and arm have no collision, because nobody can reach them.
@@ -145,7 +147,6 @@ The climbable crane is about 497,000 triangles in all, with Nanite on everything
 
 ## Open
 
-- Small white triangles of light show on the braces under the top deck, seen from the water by the boat ladder.
 - The moving searchlights on crane A work, but use a plain stand-in shape. The new design, a pair with the security camera, is on [[Docks camera and spotlight build]].
 - The walkway grating flickers slightly when walking forward (1.6% of lit pixels at 1080p), and its far bars break into dashes. The arm is steady (0.1%). Look again in the docks level.
 - Ground shadows from the 14 m floodlights still have small stair steps close up.
