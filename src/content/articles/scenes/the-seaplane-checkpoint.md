@@ -87,7 +87,7 @@ Behind them, the boards creak as he steps back into place.
 
 ## Open questions
 
-- The orc's eyes. Clear eyes would show us what an orc guard who isn't dosed looks like, before the yellow eyes at the docks. Claude suggests clear.
+- Settled Dec 24: the orc guard's eyes are clear, not yellow. Jordan approved the guard's concept, which has them (picture on [[Orcs]]).
 
 ## Production
 
