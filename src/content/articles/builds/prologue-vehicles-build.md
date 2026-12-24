@@ -336,6 +336,9 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 - **Small leftovers:** the shadow edges of the mirror and door handle look jagged up close, and the tyres have no raised lettering, the same as on the generic van.
 - **Files:** `vehicles/news-van/` (pictures, tools; the equipment's mockup is in `live-props/`, its scripts are `livegame.py` and `prepl.sh` in `tools/gm/`) and `vehicles/models/blend/NewsVan/`. In the Blender file, frame 1 is driving and frame 90 is live.
 
+## Proposed: swap the old docks rovers (Dec 24)
+Waiting on Jordan. The blank red squares seen in the docks' truck lot are on four old test rovers, `Docks_PacPatrolRover_01` to `_04`. The proposal is to put the finished patrol rover in their place, since it already carries the crown. Each copy needs its own number and plate, varied dirt, and most lamps off. Match the old footprint, and check the frame rate with four in view. Picture: `docks-kit/bay-signs/rovers.jpg` in the project files.
+
 ## Placeholders
 The news van's plate CV 1104, other plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
 
