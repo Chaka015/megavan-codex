@@ -12,9 +12,10 @@ decisions: [{"date": "2026-12-23", "text": "Put the new Fairfield model in the p
 ---
 ## New model (Dec 23)
 Built in Blender from the approved painting, in the pier level and saved since Dec 23, not committed to Diversion. Jordan has the before and after pictures. Clearly better up close, a modest step up from the Otter deck.
-- Eight meshes, 146,720 triangles: SM_VSK_SB_Podium_v2, Tower1_v3 to Tower4_v3, Bridge_v2, Crowns_v2, Station_v3. Same sizes and train openings; both screens stay as they are.
+- Eight meshes, 139,088 triangles: SM_VSK_SB_Podium_v2, Tower1_v3 to Tower4_v3, Bridge_v3, Crowns_v3, Station_v4. Same sizes and train openings; both screens stay as they are.
 - Frame time: +0.1 ms (middle of six old and new pairs), inside the 0.2 ms limit. The adverts read correctly and the train line runs through the station.
-- **Second round, sent to the Unreal queue, not in the level yet:** Bridge_v3, Crowns_v3 and Station_v4. The station had lost its glow because its new glass stood 26 cm behind the train hall's own wall (the hall's outer face is 7.96 m from the line's centre), so the front moves 55 cm out. The masts get a solid core so they don't break up at a distance, the glazing bars are fewer and thicker, and 25% of windows are lit instead of 18%. Package: project files skyline-light/models/signature-models-dec23-v7.zip.
+- **Second round, in the level and saved Dec 23** (Art Director: lock): Bridge_v3, Crowns_v3 and Station_v4. The station had lost its glow because its new glass stood 26 cm behind the train hall's own wall (the hall's outer face is 7.96 m from the line's centre), so the front moved 55 cm out. The masts have a solid core so they don't break up at a distance, the glazing bars are fewer and thicker, and 25% of windows are lit instead of 18%. Package: project files skyline-light/models/signature-models-dec23-v7.zip; `g.refit("FF", back=True)` goes back.
+- Checked in Play from the Otter deck, walking and panning: the glass flickers no more than the older buildings beside it. If anything is softened later, start with the pale roof edge of the right-hand arch.
 - The old model is hidden, with six lamp boxes above the screens. lay_tracks.py and place_line.py put the old `_v2` meshes back if they are run again.
 - Files: project files skyline-light/models/fairfield/ (build_ff.py, paint_ff.py, fairfield-model.jpg).
 
