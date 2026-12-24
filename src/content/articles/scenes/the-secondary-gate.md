@@ -1,7 +1,7 @@
 ---
 title: "The secondary gate"
 type: scene
-voice: {code: GT2, used: {BOS: 3, GAB: 5, LU: 8, RAY: 16, WRN: 2}}
+voice: {code: GT2, used: {BOS: 3, GAB: 6, LU: 12, RAY: 18, WRN: 4}}
 canon: Proposed
 summary: "Writer pass 2 (Dec 24): the gate that should be open is locked. The crew takes Ray for the man who was meant to meet them, Lu makes the offer, Duff turns up, and Ray knocks him out and kicks the gate in. No alarm."
 tags: ["prologue"]
@@ -78,6 +78,20 @@ Everyone holds still and listens. Cranes. Rain. No alarm.
 RAY: What? It's a door. It isn't wired to anything. # vo: RAY_GT2_014
 They step through.
 ```
+
+## Before and after the scene
+
+Playable. New on Dec 24. The scene starts when Gabe tries the door, so these get the player there and move them on afterwards.
+
+| Trigger | Speaker | Variants |
+|---|---|---|
+| The gate comes into sight | Gabe | "Second gate. This is where we meet our guy." # vo: GAB_GT2_006 |
+| Gabe hangs about without trying it | Lu | "Try the door, Gabriel. It's meant to be open." # vo: LU_GT2_009 / "It won't open itself. I've checked." # vo: LU_GT2_010 |
+| Player tries it as Lu | Lu | "Not mine. Gabriel, you're in charge. Be in charge." # vo: LU_GT2_011 |
+| Player tries it as Wren | Wren | "Gabe. Door's yours." # vo: WRN_GT2_003 |
+| After the kick, the player waits | Ray | "You coming, or what?" # vo: RAY_GT2_017 / "It's open now." # vo: RAY_GT2_018 |
+| The player looks at Duff | Wren | "He's breathing. He'll be fine." # vo: WRN_GT2_004 |
+| The player looks at the fallen gate | Lu | "I could have oiled the hinges." # vo: LU_GT2_012 |
 
 ## Writer notes
 

@@ -1,7 +1,7 @@
 ---
 title: "The container"
 type: scene
-voice: {code: CTN, used: {GAB: 12, LU: 8, RAY: 7, WRN: 8}}
+voice: {code: CTN, used: {GAB: 15, LU: 9, RAY: 8, WRN: 9}}
 canon: Proposed
 summary: "Writer pass 2 (Dec 24): Ray was never their man, and the tape on one truck is cut. They open it: glowing injectors with the dragon mark. They argue, the player picks what Gabe says, and Lu keeps a case that 'fell off the truck'."
 tags: ["prologue"]
@@ -89,6 +89,18 @@ Gabe looks at Wren a moment longer than he needs to. She doesn't explain.
 Ray swings the doors shut.
 -> END
 ```
+
+## While the player looks around
+
+Playable. New on Dec 24. The player finds the cut tape and opens the case. Nothing rushes them, so these are spaced well apart.
+
+| Trigger | Speaker | Variants |
+|---|---|---|
+| Looks at another trailer's doors | Gabe | "Sealed up tight." # vo: GAB_CTN_013 / "Still sealed. Next." # vo: GAB_CTN_014 |
+| Looks at a second one | Ray | "What are we looking for?" # vo: RAY_CTN_008 |
+| Takes a long time on the platform | Wren | "One of these has to be ours. Look closer." # vo: WRN_CTN_009 |
+| Inside the trailer, before opening a case | Lu | "All the same case. Pick one." # vo: LU_CTN_009 |
+| Takes a long time in the trailer | Gabe | "One look. Then we shut it." # vo: GAB_CTN_015 |
 
 ## Writer notes
 

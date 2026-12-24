@@ -34,21 +34,22 @@ What to react to (pacing, gaps, where talk and action bunch up) is on [[Demo pla
 | \# | Beat | Kind | Player | Choice | Time | Clock | Script | Built in grey (Dec 21) |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | 6 | Flight and landing | Cutscene, level change | Watches | None | 1:00 | 12:05 | [[Takeoff and landing]] | The Shot05 landing set exists. No flight shot, no level transition. |
-| 7 | The walk in | Walk-and-talk, traversal | Walks as Gabe, crew follow | None | 2:05 | 13:05 | [[The walk in]] | Built and timed: 187 m, 2:05 to 2:13. Crew follow works. No line triggers. |
+| 7 | The walk in | Walk-and-talk, traversal | Walks as Gabe, crew follow | None | 2:05 | 13:05 | [[The walk in]], [[The truck lot]] | Built and timed: 187 m, 2:05 to 2:13. Crew follow works. No line triggers. |
 | 8 | The first gate | Talk, story turn | Scope view, then commits | **Loud or quiet, in play:** Wren to her perch, or Lu to the gate panel. | 1:30 | 15:10 | [[The first gate]] | The perch and Lu's panel are built. No scope camera, no orc carry pair. |
-| 9 | The yard: the crew splits up (changed) | Action, barks | Jumps between Wren on the containers and Gabe and Lu on the ground | How to take each space. Some guards have to be shot. | 6:00 to 10:00 | 16:40 | [[The docks run: barks]] (no comms lines yet) | 3 pockets and 11 guard spots built. No high path for Wren, no crew climbing, no searchlight. |
+| 9 | The yard: the crew splits up (changed) | Action, barks | Jumps between Wren on the containers and Gabe and Lu on the ground | How to take each space. Some guards have to be shot. | 6:00 to 10:00 | 16:40 | [[The docks run: barks]], [[Riding the cameras]] | 3 pockets and 11 guard spots built. No high path for Wren, no crew climbing, no searchlight. |
 | 10 | The second gate: Ray and Duff (changed) | Cutscene, story turn | Watches | None | 2:30 | 24:40 | [[The secondary gate]] | The gate, shack and fence line are built. No falling gate, no Ray rig. |
-| 11 | The quiet walk to the truck (changed, was the dash) | Traversal | Walks, Ray follows. Diverted from the lane in front of the truck, and reaches the back first. No alarm. | None | To time | 27:10 | No script | The dock, trailers and truck gate are modelled ([[Freight shed build]]), not in Unreal or placed. |
+| 11 | The quiet walk to the truck (changed, was the dash) | Traversal | Walks, Ray follows. Diverted from the lane in front of the truck, and reaches the back first. No alarm. | None | To time | 27:10 | [[The quiet walk]] | The dock, trailers and truck gate are modelled ([[Freight shed build]]), not in Unreal or placed. |
 | 12 | The truck and the container (changed) | Story turn, talk | Unhurried. How much is playable is open. | What Gabe says in the argument | To time | 28:40 | [[The container]] | The container model and injector case exist. The approved cases, straps and manifest are set up inside the new trailer ([[Freight shed build]]), not in Unreal yet. The Shot08 set needs to move onto it. |
-| 12b | The headlights (new) | Action, story turn | Gabe pinned behind the cab, swap to Wren, then a run to the boat | None | To time | | No script | Nothing yet. |
-| 13 | The getaway (changed at the start) | Cutscene | Watches | None | 1:00 | 30:10 | [[The getaway]] | Ladder and boat. No canal mouth. |
+| 12b | The headlights (new) | Action, story turn | Gabe pinned behind the cab, swap to Wren, then a run to the boat | None | To time | | [[The headlights]] | Nothing yet. |
+| 13 | The getaway | Cutscene | Watches | None | 1:00 | 30:10 | [[The getaway]] | Ladder and boat. No canal mouth. |
 | 14 | Scenes from Megavan, then the name | Montage, end card | Watches | None | 0:45 | 31:10 | Inside [[The getaway]] | No shot list yet. |
-| 15 | Declan's phone (new) | Cutscene, after the end card | Watches | None | To time | | No script | Not staged. |
+| 15 | Declan's phone (new) | Cutscene, after the end card | Watches | None | To time | | [[Declan's phone]] | Not staged. |
 
 Ends at about **32 minutes** (30 to 34 depending on the docks run). Pier: about 12 minutes. Docks: about 20.
 
 ## Changes
 
+- Dec 24: every docks beat now has a draft script. New: [[The truck lot]], [[Riding the cameras]], [[The quiet walk]], [[The headlights]] and [[Declan's phone]]. The getaway now has Lu carrying the case.
 - Dec 23, evening: Victoria rewritten after a talk-through with Jordan. The walk around the bar before Declan is out ([[The Flying Otter: before Declan]] is kept as a leftover). New times are estimates. The clock from beat 5 on hasn't been re-added and runs about a minute late.
 - Dec 23: updated to Jordan's reworked story. The booth, the split crew, the quiet walk, the truck, the headlights and Declan's phone call.
 - Dec 21: rebuilt for Jordan's review. Beats 2 and 3 split in two (the padded bar and the walk to the checkpoint), and new columns for kind, control, choice, clock and what's built. The Dec 17 version had 14 rows. Its times and ids are unchanged except the walk in (2:05, from the greybox).
