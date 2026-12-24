@@ -1,53 +1,93 @@
 ---
 title: "The container"
 type: scene
-voice: {code: CTN, used: {GAB: 5, LU: 4, RAY: 3, WRN: 1}}
+voice: {code: CTN, used: {GAB: 12, LU: 8, RAY: 7, WRN: 8}}
 canon: Proposed
-summary: "Writer pass 1 (Dec 17): the crew rips the container open. Not neural jacks: glowing injectors with the dragon mark. Ray knows what they are. The manifest points to an island."
+summary: "Writer pass 2 (Dec 24): Ray was never their man, and the tape on one truck is cut. They open it: glowing injectors with the dragon mark. They argue, the player picks what Gabe says, and Lu keeps a case that 'fell off the truck'."
 tags: ["prologue"]
 fields:
   mission: "[[Prologue: the docks]]"
-  kind: cutscene
-  location: "The Pac docks, north quay, [[Mega Van]]"
+  kind: dialogue tree
+  location: "The Pac docks, the loading dock, [[Mega Van]]"
   cast: "[[Gabe]], [[Wren]], [[Lu]], [[Ray Drake]]"
   status: Written
 ---
 ## Overview
 
-**The story changed on Dec 23 and this script hasn't caught up.** The container is on a truck at an open-air loading dock. Nothing rushes the reveal. They find out Ray isn't their contact, argue, and the player picks what Gabe says. Lu keeps the case: "it fell off the truck". The alarm comes afterwards. See [[Prologue story]].
+**Script pass 2 (Dec 24).** Redrafted to the beats Jordan talked through on Dec 23, after Jordan approved the level review's fixes. Every line is proposed; Jordan will fine-tune them.
 
-Beat 12 (concept pro.08), the hook out of the prologue. After the dash across the quay, the crew rips the container open, expecting the prototype cyberware Declan promised. Inside are cases of glowing injectors, each marked with the dragon syndicate's logo, in a Pacific Crown container. Ray says what they are. The manifest shows the shipment came from an island nearby. The dragons and the megacorp are working together, and the crew reluctantly has to find out more (Prologue Story, section 7).
+Beat 14 (concept pro.08), the hook out of the prologue. The crew comes up on the trucks from behind. Ray doesn't know which truck is theirs or what they are talking about, and they realise he was never their man. The tape across one pair of doors has been sliced, so they open it to be sure. **Nothing rushes them.** The case holds glowing injectors with the dragon syndicate's claw, in a Pacific Crown container. They argue, the player picks what Gabe says, and either way they take the truck ([[Prologue story]], section 8). The alarm comes afterwards, at the headlights.
 
-## Script
+## Dialogue tree
 
-```script
-EXT. THE NORTH QUAY, THE CONTAINER - NIGHT
+```ink
+VAR truck_for_the_money = false
+VAR truck_away_from_people = false
+-> which_truck
 
-Alarm lights turning. The Pac-red container. Ray grips the locking bars and wrenches. Metal shrieks. The doors swing open.
-INT. THE CONTAINER - CONTINUOUS
-Dark. Cases stacked to the roof, plain and heavy, strapped down.
-Gabe drags one down and snaps the latches. Lifts the lid.
-(Pearl-white and jade light spills up out of the case and across their faces. pro.08: we see the glow on them before we see what makes it.)
+== which_truck ==
+Trailers backed up to the loading dock. The crew comes up on them from behind, along the platform. Nobody is there. # shot: CTN_010
+GABE: So which one's ours? # vo: GAB_CTN_006
+RAY: Which one's your what? # vo: RAY_CTN_004
+GABE: The truck. The one you loaded. # vo: GAB_CTN_007
+RAY: I didn't load a truck. I was on the phone. # vo: RAY_CTN_005
+Nobody says anything for a second.
+LU: He isn't our man. # vo: LU_CTN_005
+WREN: Then who is? # vo: WRN_CTN_002
+Nobody has an answer. Gabe walks along the doors and stops. The security tape across one pair has been sliced, clean, top to bottom. # shot: CTN_020
+GABE: Oh. This is the one. # vo: GAB_CTN_008
+WREN: Declan said to stay out of the back. # vo: WRN_CTN_003
+GABE: Declan said somebody would meet us. I want to know it's the right truck. # vo: GAB_CTN_009
+Ray leans on the locking bars and the doors swing open. # shot: CTN_030
+The trailer floor lines up with the platform. They walk straight in. Cases stacked to the roof, plain and heavy, strapped down.
+Gabe pulls one down and snaps the latches. Lifts the lid.
+Pearl-white and jade light spills up out of the case and across their faces. We see the glow on them before we see what makes it. # shot: CTN_040
 GABE: Neural jacks, he said. # vo: GAB_CTN_001
 LU: No. # vo: LU_CTN_001
-In close-up, rows of injectors in foam, each one glowing faintly from inside. On every one, the claw mark: two crossed slashes.
+Rows of injectors in foam, each one glowing faintly from inside. On every one, the claw mark: two crossed slashes. # shot: CTN_050
 WREN (barely): That's the dragons' mark. # vo: WRN_CTN_001
 Ray stares into the case. He knows these.
 RAY: That's what they've been feeding us. # vo: RAY_CTN_001
 RAY: So we can work longer, harder hours. # vo: RAY_CTN_002
-Nobody says anything.
+He says a few quiet words over the open case, too low to follow. Nobody asks what they mean.
 Lu pulls a clipboard from a pocket on the door and tilts the manifest to the glow.
-LU: Pacific Crown container. Shipped out of {island_name}. # vo: LU_CTN_002
+LU: Pacific Crown container. Shipped out of \{island_name\}. # vo: LU_CTN_002
 GABE: Dragon product in a Pac can. # vo: GAB_CTN_002
 LU: Or Pac product with a dragon on it. Either way, they're working together. # vo: LU_CTN_003
-Wren looks at Gabe. She says nothing.
-Gabe looks at the case for a long moment.
-GABE: I don't want to know what this is. # vo: GAB_CTN_003
-LU: Yes, you do. # vo: LU_CTN_004
-GABE: Yeah. I do. # vo: GAB_CTN_004
-The klaxon changes pitch. Boots, far off, getting closer.
-RAY: They're coming. Whatever you're doing, do it now. # vo: RAY_CTN_003
-GABE: Grab a case. We're leaving. # vo: GAB_CTN_005
+-> argument
+
+== argument ==
+WREN: We should go. Leave it. Leave all of it. # vo: WRN_CTN_004
+GABE: Why? # vo: GAB_CTN_010
+WREN: Because we should. # vo: WRN_CTN_005
+She won't look at the case, and she won't look at him.
+LU: We were paid to drive a truck. Here is the truck. # vo: LU_CTN_006
+RAY: My friends are on this. Every shift. You take it. You take it and you burn it. # vo: RAY_CTN_006
+They are all looking at Gabe.
+* [We're here for the money.]
+  ~ truck_for_the_money = true
+  GABE: We said we'd drive it, so we drive it. We get paid, we go home. # vo: GAB_CTN_011
+  RAY: And who gets it at the other end? # vo: RAY_CTN_007
+  GABE: I don't know. # vo: GAB_CTN_003
+* [Nobody else gets fed this.]
+  ~ truck_away_from_people = true
+  GABE: It's not staying here. Nobody else gets fed this. Not tonight. # vo: GAB_CTN_012
+  LU: That wasn't the job. # vo: LU_CTN_007
+  GABE: I know what the job was. # vo: GAB_CTN_004
+- WREN: So we're taking it. # vo: WRN_CTN_006
+GABE: We're taking it. Close it up. # vo: GAB_CTN_005
+-> close_up
+
+== close_up ==
+They file out onto the platform. Lu is the last one near the open case. # shot: CTN_060
+He looks at it. He snaps it shut, picks it up, and walks out with it held against his side.
+WREN: You can't take that. # vo: WRN_CTN_007
+LU: Take what? # vo: LU_CTN_008
+WREN: Lu. Put it back. I mean it. # vo: WRN_CTN_008
+LU: It fell off the truck. # vo: LU_CTN_004
+Gabe looks at Wren a moment longer than he needs to. She doesn't explain.
+Ray swings the doors shut.
+-> END
 ```
 
 ## Writer notes
@@ -55,12 +95,12 @@ GABE: Grab a case. We're leaving. # vo: GAB_CTN_005
 - **Built on:** Prologue Story section 7 (cases of glowing injectors with the dragon logo in a megacorp container, Ray's line, the island manifest, the dragons and the megacorp working together, the crew reluctantly has to learn more), the Dec 5 Otter beats (Declan named the job as prototype cyberware, next-generation neural jacks), the pro.08 lock (the glow on the crew from below, the case lid between us and the injectors), World Bible section 6 (the claw mark).
 - **Jordan's line used:** "That's what they've been feeding us so we can work longer, harder hours", split in two for breath.
 - **The callback:** "Neural jacks, he said." pays off Declan's cover story from the bar. It is the first crack in the lie for Gabe, and Wren's silent look sharpens it. Nobody says Declan lied.
-- **Proposed, needs Jordan's yes:** every other line. Wren's "That's the dragons' mark" is quiet because she owes them; the player doesn't know that yet.
-- **The tell (Jordan, Dec 22):** a security sticker across the doors has been slit. That is how the crew knows this is the container they are looking for. The script doesn't show anyone spotting it yet. Who slit it, and who told the crew to look for it, are open. See [[The injector container]].
-- **The open case (Jordan, Dec 22):** it is opened where it sits, on top of the middle stack, not on the ground. The script still has Gabe dragging one down.
-- **Paint:** the script says "Pac-red container". The approved Pacific Crown paint is charcoal with a red crown.
+- **From Jordan, Dec 23:** Ray was never their man; the sliced tape; nothing rushes them; Wren wants to walk away and won't say why; Lu says they were paid to drive a truck; Ray wants it gone; the player picks the money or keeping it from people; "it fell off the truck".
+- **Threads planted here:** [[Wren's debt]] (she is the one who tells Lu to put it back), [[Ray's faith]] (the quiet words, never explained), [[The island on the manifest]] and [[Who loaded the truck]].
+- **The choice** sets one of two flags, `truck_for_the_money` or `truck_away_from_people`. Nothing reads them yet.
+- **Proposed, needs Jordan's yes:** every line that isn't Jordan's above. Wren's "That's the dragons' mark" is quiet because she owes them; the player doesn't know that yet.
 - **Placeholder:** {island_name}. Which island the manifest points to is still open.
 
 ## Production
 
-Status: Written (pass 1). Shot08 exists in LVL_MV_Prologue_Docks (camera, open container copy, greybox cases, glow light). Needs the injector, the case and the manifest as props (Props and Vehicles Lead), and the claw mark decal on each injector.
+Status: Written (pass 2, Dec 24). Shot08 exists in LVL_MV_Prologue_Docks (camera, open container copy, greybox cases, glow light). Needs the injector, the case and the manifest as props (Props and Vehicles Lead), and the claw mark decal on each injector.

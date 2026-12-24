@@ -4,7 +4,7 @@ type: "thread"
 canon: "Draft"
 summary: "The man who was meant to meet them never turns up, and nobody works out who he was."
 tags: ["prologue"]
-fields: {"person": "[[Duff]]", "with": "[[Ray Drake]]", "planted_in": "[[The secondary gate]], [[The container]]", "pays_off": "A later mission where Ray goes back to Duff", "status": "Planned", "order": 5}
+fields: {"person": "[[Duff]]", "with": "[[Ray Drake]]", "planted_in": "[[The secondary gate]], [[The container]]", "pays_off": "A later mission where Ray goes back to Duff", "status": "Planted", "order": 5}
 related: ["Prologue story", "The dragon syndicate"]
 source: "Jordan, Dec 23, 2026 (prologue talk-through)"
 decisions: [{"date": "2026-12-23", "text": "The planted threads are key. Keep them visible in the Codex and the scripts, tie each to a core person and a relationship, and track them until they pay off. This is one of the seven.", "quote": "Oh, I definitely liked the take on the proposed ideas for the planted threads. Those are really, really key."}]

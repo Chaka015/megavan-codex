@@ -4,7 +4,7 @@ type: "thread"
 canon: "Draft"
 summary: "Wren is the one who tells Lu he can't take the case, and she won't say why."
 tags: ["prologue"]
-fields: {"person": "[[Wren]]", "with": "[[Gabe]]", "planted_in": "[[The container]]", "pays_off": "", "status": "Planned", "order": 2}
+fields: {"person": "[[Wren]]", "with": "[[Gabe]]", "planted_in": "[[The container]]", "pays_off": "", "status": "Planted", "order": 2}
 related: ["Prologue story", "The dragon syndicate"]
 source: "Jordan, Dec 23, 2026 (prologue talk-through)"
 decisions: [{"date": "2026-12-23", "text": "The planted threads are key. Keep them visible in the Codex and the scripts, tie each to a core person and a relationship, and track them until they pay off. This is one of the seven.", "quote": "Oh, I definitely liked the take on the proposed ideas for the planted threads. Those are really, really key."}]

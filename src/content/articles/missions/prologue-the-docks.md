@@ -2,7 +2,7 @@
 title: "Prologue: the docks"
 type: mission
 canon: Draft
-summary: "The Mega Van half of the prologue: land dark beside the Pac docks, split up through the yard, mistake Ray for the inside man, open the truck, lose it under fire, and get out on a stolen Pac security boat. Beats updated Dec 23; scripts are older."
+summary: "The Mega Van half of the prologue: land dark beside the Pac docks, split up through the yard, mistake Ray for the inside man, open the truck, lose it under fire, and get out on a stolen Pac security boat. Beats updated Dec 23; five scripts redrafted to them on Dec 24."
 tags: ["prologue"]
 fields:
   act: Prologue
@@ -25,12 +25,12 @@ This is the playable heart of the demo (Gameplay Design, section 6).
 
 ## Beats
 
-Updated Dec 23 ([[Prologue story]]). The scripts are older and don't match every beat yet.
+Updated Dec 23 ([[Prologue story]]). The walk in, both gates, the yard barks and the container were redrafted to these beats on Dec 24. The getaway is older, and the headlights and the phone call have no script.
 
 8. **Landing** (cutscene). Script: [[Takeoff and landing]].
 9. **The walk in** (playable walk-and-talk, as Gabe). Script: [[The walk in]].
 10. **The first gate** (interactive). The scope, the dosed orcs, then loud or quiet. If loud, Lu jams the radios so the fight stays there. Script: [[The first gate]].
-11. **The yard: the crew splits up** (gameplay). Wren on the containers, Gabe and Lu on the ground, and play jumps between them. Barks: [[The docks run: barks]]. The comms lines aren't written.
+11. **The yard: the crew splits up** (gameplay). Wren on the containers, Gabe and Lu on the ground, and play jumps between them. Barks and the comms lines: [[The docks run: barks]].
 12. **The second gate** (cutscene). They mistake Ray for their contact. He knocks out [[Duff]] and kicks the gate in. No alarm. Script: [[The secondary gate]].
 13. **The quiet walk to the truck** (gameplay). They are turned away from the lane in front of the truck, go round, and come up on the back of it at an open-air loading dock. No script yet.
 14. **The truck and the container.** The sliced tape, the unhurried reveal, the argument, and Lu's "it fell off the truck". Script: [[The container]].

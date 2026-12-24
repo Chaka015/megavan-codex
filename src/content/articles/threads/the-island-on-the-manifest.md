@@ -4,7 +4,7 @@ type: "thread"
 canon: "Draft"
 summary: "The manifest names a nearby island as the place the doses came from."
 tags: ["prologue"]
-fields: {"person": "[[Gabe]]", "with": "[[Brannock]]", "planted_in": "[[The container]]", "pays_off": "", "status": "Planned", "order": 7}
+fields: {"person": "[[Gabe]]", "with": "[[Brannock]]", "planted_in": "[[The container]]", "pays_off": "", "status": "Planted", "order": 7}
 related: ["Prologue story", "Pacific Crown", "The dragon syndicate"]
 source: "Jordan, Dec 23, 2026 (prologue talk-through)"
 decisions: [{"date": "2026-12-23", "text": "The planted threads are key. Keep them visible in the Codex and the scripts, tie each to a core person and a relationship, and track them until they pay off. This is one of the seven.", "quote": "Oh, I definitely liked the take on the proposed ideas for the planted threads. Those are really, really key."}]

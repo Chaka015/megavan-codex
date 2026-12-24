@@ -1,9 +1,9 @@
 ---
 title: "The first gate"
 type: scene
-voice: {code: GT1, used: {GAB: 20, LU: 20, WRN: 20}}
+voice: {code: GT1, used: {GAB: 20, LU: 22, WRN: 20}}
 canon: Proposed
-summary: "Writer pass 1 (Dec 17): Wren scopes the yard and passes the rifle round. Dosed orcs carry containers by hand. Then Gabe picks loud or quiet."
+summary: "Writer pass 2 (Dec 24): Wren scopes the yard and passes the rifle round. Dosed orcs carry containers by hand. Then the player picks loud or quiet, and going loud means Lu jams the radios first."
 tags: ["prologue"]
 fields:
   mission: "[[Prologue: the docks]]"
@@ -14,7 +14,7 @@ fields:
 ---
 ## Overview
 
-**The story changed on Dec 23 and this script hasn't caught up.** If they go loud, Lu jams the guards' radios so the fight stays at the gate. See [[Prologue story]].
+**Script pass 2 (Dec 24).** Redrafted to the beats Jordan talked through on Dec 23, after Jordan approved the level review's fixes. Every line is proposed; Jordan will fine-tune them.
 
 Beat 8 (concept pro.06). From the crates above the first gate, Wren scopes the yard and passes the rifle round so everyone looks. Two orcs carry a whole shipping container between them, with more doing the same down the quay. Their eyes glow yellow and look sad or angry, because the dosing hurts. Nobody understands what they are looking at, and nobody explains it (Prologue Story, section 5).
 
@@ -54,7 +54,10 @@ GABE: Get ready. Both of you. # vo: GAB_GT1_004
 // sends Wren to her perch (loud) or Lu to the gate panel (quiet).
 == on_loud ==
 GABE: Wren, find your spot. When he drops, we go. # vo: GAB_GT1_010
+LU: Then let me have their radios first. If they can't call it in, it stays at this gate. # vo: LU_GT1_021
 WREN: Give me a minute. # vo: WRN_GT1_010
+Lu thumbs a switch on his rig. Down at the gate, a guard frowns at his radio and shakes it.
+LU: They're talking to nobody. Go. # vo: LU_GT1_022
 -> END
 
 == on_quiet ==
@@ -70,10 +73,11 @@ WREN: I'll watch the camera. Move when I say. # vo: WRN_GT1_020
 - **Jordan's line used:** "Oh, shit. We have to deal with that too."
 - **Proposed, needs Jordan's yes:** every other line.
 - **Gate guards are written as goblins**, the same as the Victoria checkpoint. That is a default until Jordan confirms who guards the docks.
+- **From Jordan, Dec 23:** if they go loud, Lu jams the radios, so nobody deeper in the yard knows.
 - **Loud and quiet both end here** and hand over to gameplay. The barks for the run are in [[The docks run: barks]].
 
 - **Goblins:** confirmed by Jordan on Dec 17: Pacific Crown guards are goblins, with human and dwarf guards as other types (see [[The docks run: barks]]).
 
 ## Production
 
-Status: Written (pass 1). The scope view needs a scope camera and two orc workers carrying a container (an animation pair). Shots follow the pro.06 concept.
+Status: Written (pass 2, Dec 24). The scope view needs a scope camera and two orc workers carrying a container (an animation pair). Shots follow the pro.06 concept.

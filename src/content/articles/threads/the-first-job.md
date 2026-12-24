@@ -4,7 +4,7 @@ type: "thread"
 canon: "Draft"
 summary: "One line on the walk in: something happened on Lu and Gabe's first job, and neither will talk about it."
 tags: ["prologue"]
-fields: {"person": "[[Lu]]", "with": "[[Gabe]]", "planted_in": "[[The walk in]]", "pays_off": "", "status": "Planned", "order": 3}
+fields: {"person": "[[Lu]]", "with": "[[Gabe]]", "planted_in": "[[The walk in]]", "pays_off": "", "status": "Planted", "order": 3}
 related: ["Prologue story", "The dragon syndicate"]
 source: "Jordan, Dec 23, 2026 (prologue talk-through)"
 decisions: [{"date": "2026-12-23", "text": "The planted threads are key. Keep them visible in the Codex and the scripts, tie each to a core person and a relationship, and track them until they pay off. This is one of the seven.", "quote": "Oh, I definitely liked the take on the proposed ideas for the planted threads. Those are really, really key."}]
