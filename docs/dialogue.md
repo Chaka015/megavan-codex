@@ -22,6 +22,10 @@ kept anywhere else: the /dialogue/ pages, the game story and the CSVs are all bu
 - `/dialogue/<slug>/`: branch map, Play it (set flags first, start at any knot, step back), Lines,
   Flags, Checks, and Edit (live map and checks while typing; draft kept in localStorage; Save commits
   the scene to main through the GitHub API, the same token as the article editor).
+- `/types/thread/`: the story threads tracker. Each thread is an article in `threads/` with one core `person`,
+  the relationship it plays out in (`with`), the scenes that carry it (`planted_in`), `pays_off` (leave empty
+  until Jordan has agreed it) and `status` (Planned, Planted, Growing, Resolved). Scene pages list the threads
+  they have to carry. Move a thread to Planted once its moment is in a script.
 - `/dialogue/consequences/`: every story flag, the choice that changes it and every place that checks
   it; the grid shows flags that carry from one scene into later ones.
 - `/dialogue/guide/`: how to write Ink here, with a live example (nothing saves).

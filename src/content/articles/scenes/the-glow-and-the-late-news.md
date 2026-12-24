@@ -3,7 +3,7 @@ title: "The glow and the late news"
 type: scene
 voice: {code: NWS, used: {ANC: 4}}
 canon: Proposed
-summary: "Writer pass 1 (Dec 17): the cold open. The camera sinks to the glow on the seafloor, then cuts to the same pictures on the Flying Otter's TV."
+summary: "Writer pass 2 (Dec 23): the cold open. The camera sinks to the glow on the seafloor, cuts to the same pictures on the Flying Otter's TV, then finds Gabe staring out the back window into the dark."
 tags: ["prologue"]
 fields:
   mission: "[[Prologue: the pier]]"
@@ -14,7 +14,11 @@ fields:
 ---
 ## Overview
 
-Beat 1 of the prologue (concept: First sighting of the glow). We open on black water and sink to the glow far below, the first and only time the player sees it before the container. Then we cut to the same thing as grainy news pictures on the TV above the bar at [[The Flying Otter]]. The report runs for a moment, then hands straight into [[The Flying Otter: Declan's pitch]], where the TV drops to background noise once Declan reaches Gabe.
+**Script pass 2 (Dec 23).** Written to the beats Jordan talked through on Dec 23. Every line is proposed; Jordan will fine-tune them.
+
+Beat 1 of the prologue (concept: First sighting of the glow). We open on black water and sink to the glow far below, the first and only time the player sees it before the container. Then we cut to the same thing as grainy news pictures on the TV above the bar at [[The Flying Otter]]. We cut from the TV to Gabe, who is staring out the back window into the dark. He glances up, half pays attention, and drifts back to the window. He has no line. It hands straight into [[The Flying Otter: Declan's pitch]].
+
+What he is doing at that window, in Jordan's words (Dec 23): "he just lives in the past of regret and mistakes. And hasn't learned to forgive himself" or make amends to the people he needs to.
 
 The news never calls it magic (World Bible, Dec 9). Nobody in the scene knows what it is.
 
@@ -36,15 +40,19 @@ ANCHOR (on TV): Fishing crews in the strait have talked about it for weeks. Toni
 ANCHOR (on TV): Something on the seafloor, far down, is giving off light. Nobody can yet say what it is. # vo: ANC_NWS_002
 ANCHOR (on TV): Crews who passed over it report headaches, lost time, and things they would not describe on camera. # vo: ANC_NWS_003
 ANCHOR (on TV): Pacific Crown calls it a mineral deposit, and says there is no danger to the public. # vo: ANC_NWS_004
-Under the TV, GABE sits alone at the bar with the last inch of a Brunhold stout. He isn't watching.
-(Hand to "The Flying Otter: Declan's pitch". The anchor keeps talking under Declan's arrival.)
+Cut to GABE, alone at the bar with the last inch of a Brunhold stout. He is staring past the bottles, out the back window, into nothing but dark.
+He glances up at the TV. For a moment he is half listening.
+Then it loses him. He goes back to the window. Blank, a little forlorn, a little cold.
+We stay on him longer than is comfortable. His own reflection in the black glass.
+(The anchor murmurs on. Hand to "The Flying Otter: Declan's pitch" on the same shot.)
 ```
 
 ## Writer notes
 
 - **Built on:** Prologue Story section 1 (the cold open and the TV report), the GDD hub section 6, World Bible section 5 (the glow is visible only from below, sailors hallucinate near it) and the Dec 9 line that the media never call it magic.
 - **Proposed, needs Jordan's yes:** HARBOUR 11 as the channel (it is Victoria's independent TV channel, Dec 9), the underwater footage, and all four anchor lines. The fishing boat comes from the Prologue Story's own caption for this shot. The Pacific Crown line is a small new idea: the Pac is already on the record about the find on the prologue night.
-- **Joining the pitch:** the Dec 10 pitch scene opens with the TV and Gabe's last inch of stout. When the two play back to back, its first two lines are cut so nothing repeats.
+- **Joining the pitch:** the pitch starts on the same shot of Gabe at the window, and Declan's voice is what breaks it.
+- **Added on Dec 23, not from Jordan:** his reflection in the glass. The black water he is staring at is the water the glow is under, and nothing points that out.
 - **Anchor lines can be trimmed:** keep the second and fourth if the scene needs to be shorter.
 
 ## Staging

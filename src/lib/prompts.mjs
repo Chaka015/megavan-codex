@@ -96,6 +96,12 @@ export const PROMPTS = {
     ['Staging', ['Where are people standing? What does the camera see first?']],
     ['Production', ['Status (Idea, Written, Blockout, Playable, Final).', 'Voice, animation or shots still needed.']],
   ],
+  thread: [
+    ['What the player sees', ['The planted moment, exactly as it plays. What would they notice the first time, and what only on a second visit?']],
+    ['The truth', ['What is really going on, in a [!secret] block if the player must not know yet.']],
+    ['How it could resolve', ['What does the core person have to do or face, and what changes with the other person? Mark ideas as proposed.']],
+    ['Open', ['What has to be decided before this can pay off?']],
+  ],
   build: [
     ['Now', ['Where it stands today, in two or three lines. Update this first; it is what people read.']],
     ['Target', ['What it should look like when done: the locked concept or sheet (in Pictures), quality zone, poly budget.']],
