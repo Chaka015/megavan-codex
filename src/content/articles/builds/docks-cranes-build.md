@@ -2,7 +2,7 @@
 title: "Docks cranes build"
 type: "build"
 canon: "Canon"
-summary: "The new docks cranes as finished 3D models with a working climb. In Unreal as new assets and tested in an empty level; placing waits for the docks route."
+summary: "The new docks cranes as finished 3D models with a stair that is now scenery only. In Unreal as new assets and tested in an empty level; placing waits for the docks route."
 aliases: ["Dock crane model", "Crane model", "DockCranes"]
 tags: ["production", "docks", "prologue"]
 fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Imported and tested in an empty level; not placed, waits for the docks route", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
@@ -74,9 +74,11 @@ gallery:
     date: 2026-12-24
     source: "project-files/docks-cranes/model/"
 ---
-Two cranes go in the docks: the climbable one (A) and the one at the far end (C). Jordan dropped the middle one (B) on Dec 23, so pictures here that show three are out of date on the count. Where they stand and what they do in play is on [[Demo plan: Docks cranes (Dec 23)]]. This page is the state of the model. Jordan approved the look it was built from on Dec 23, and approved the finished model the same evening.
+Two cranes go in the docks: the one with the stair (A) and the one at the far end (C). Jordan dropped the middle one (B) on Dec 23, so pictures here that show three are out of date on the count. Where they stand and what they do in play is on [[Demo plan: Docks cranes (Dec 23)]]. This page is the state of the model. Jordan approved the look it was built from on Dec 23, and approved the finished model the same evening.
 
 ## State
+
+- **No climbing (Jordan, Dec 23):** "i'm not sure about anyone climbing the cranes. that's too much." The model stays as it is. The stair gate stays shut, and the stair foot needs a blocking volume so nobody can vault the rails. The climb works if it is ever wanted.
 
 - **In Unreal (Dec 23):** all 15 pieces are in, in `/Game/Megavan/Props/DockCranes`. Collision and materials held after a reload. Nothing is placed and the docks level is unchanged.
 - **Walk test in Play:** Gabe's pawn went up all four flights, round the walkway and back down with no snag or fall, and the corner rails held when pushed.
@@ -120,9 +122,9 @@ The climbable crane is about 497,000 triangles in all, with Nanite on everything
 
 ## Open
 
-- Still to test in Unreal: the crew following up the stair.
+- A moving searchlight that bolts onto crane A is wanted for the new docks layout. It gets a mockup once the layout has a position for it.
 - The walkway grating flickers slightly when walking forward (1.6% of lit pixels at 1080p), and its far bars break into dashes. The arm is steady (0.1%). Look again in the docks level.
 - Ground shadows from the 14 m floodlights still have small stair steps close up.
-- The two cranes carry about 61 lights between them, so check the frame cost of the lights first when they are placed.
+- The eight walkway lamps are placed as glowing meshes without their lights, since nobody walks there. The two cranes then carry about 53 lights between them, so check the frame cost of the lights first when they are placed.
 - Final brightness, wet ground and guard visibility can only be judged in the docks level.
 - Crane numbers are for the graphic designer.
