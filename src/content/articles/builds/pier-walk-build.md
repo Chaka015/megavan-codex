@@ -5,7 +5,7 @@ canon: "Draft"
 summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: Wren and Lu's walk and argument, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 2 to 3 minutes."
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 3 in the level and playable, not in Diversion", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 4 in the level and playable, not in Diversion", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
@@ -30,6 +30,8 @@ Automatic plays from the Otter's hall to boarding take 2 to 3 minutes.
 - Seven mission charts run it: the walk, the wait at the gate, the checkpoint and four groups of passing remarks. Each speaking box is named after its line's voice ID.
 - The finished market steps and gangway have replaced the grey ones: see [[Pier stalls, ramp and steps build]].
 - The turnstiles, the scanner arch and one invisible wall stop being solid only during Play. Two hidden posts stand in for the arch's sides, 114 cm apart. Nothing of Tony's was changed.
+- Invisible blocks make the three benches by the Otter's door solid. When Wren and Lu hurry, they run round them by two markers each.
+- "At the gate" counts only within 220 cm of their gate point. If a walk fails, they are sent again.
 - An invisible floor holds up `HB_Declan_Watching`, because the deck under that figure has no collision.
 
 ## Measured in version 2
@@ -42,19 +44,20 @@ Automatic plays from the Otter's hall to boarding take 2 to 3 minutes.
 | Otter's door to the gate, straight | 58 m, 17 s at Gabe's running speed |
 | Frame time added by the walk | about 0.8 ms on Jordan's PC |
 
-## Measured in version 3
+## Measured in version 4
 
 | Automatic play | Boards the plane after |
 |---|---|
 | Straight to the gate | 129 s (158 s in version 2) |
+| Leaving them partway and running ahead | 148 s |
 | Walking with them | 157 s |
-| Wandering first | 166 s |
+| Wandering first | 167 s |
 
 Nobody can get into the water from the walk: 21 rails, edges and benches were tried, and jumping doesn't clear the rails tried. Each Otter deck fence has a blocking part and a part with no collision, so a list of parts without collision misleads.
 
 ## Known problems
 
-- The three benches by the Otter's door can be walked through. Invisible blocks for them are in the level with collision switched off, because Wren and Lu's hurried route ran into them. Version 4 sends them round the benches and switches the blocks on; it isn't in the level yet.
+- When Gabe runs straight to the gate, Wren and Lu are already 8 m along the forecourt when they start to hurry. They turn back for about 2 seconds before running round the benches.
 
 - Gabe's arm passes through one side of the scanner arch when he walks through off centre. A finished arch should be wider.
 
@@ -80,6 +83,6 @@ The full team review of the pier, from 20 game-camera pictures in Play. Everythi
 5. The float is the darkest spot on the walk, with a blank concrete wall behind the plane.
 6. The security room is bare for the time spent in it.
 
-Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 342 to 370 MB of 600. Shadow memory overflowed three times. Three benches by the Otter's door and some deck rails have no collision of their own.
+Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 342 to 370 MB of 600. Shadow memory overflowed three times. Three benches by the Otter's door and some deck rails have no collision of their own; version 4 made the benches solid, and the rails hold.
 
-Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/`, `build-results-v2/` and `build-results-v3/` for the test runs).
+Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` to `build-results-v4/` for the test runs).
