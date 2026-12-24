@@ -189,5 +189,5 @@ About 48 MB of textures: one 4 m tiling paint, tinted per part, with the letteri
 
 - The gate's movement and Lu's hack are gameplay work.
 - The yard is still dark in places: the run to the boat and the container tops wait for the floodlight plan.
-- The gates don't open yet. The swap to the kicked Gate 2 door isn't wired, and nobody has walked over the fallen door in Play.
+- The gates don't open yet. The swap to the kicked Gate 2 door is written and worked in a Play test on Dec 24, where Gabe walked over the fallen door both ways. It isn't saved yet: Wren and Lu get stuck at Gate 2 with or without it, and that is being fixed first.
 - Shut gates cut the docks navigation into separate areas, and it is Static. The stealth package adds navigation links at the gates.
