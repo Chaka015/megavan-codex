@@ -129,5 +129,6 @@ The two tall cover spots in the first fight have no kit piece. They stay grey in
 - `/mnt/project-files/docks-kit/door-r2/`: the approved door picture.
 
 ## Open
+- The upturned crate's FISH ICE lettering is upside down in Unreal. Corrected textures are in the [[Freight shed build]] package, not imported yet.
 - To check in Unreal: aiming and shooting over the cover, the view from the crate to Gate 2, and the light levels.
 - Sign wording (NORTH QUAY, GATE 2, HIRE 14, LASHING GEAR and the rest) is placeholder.
