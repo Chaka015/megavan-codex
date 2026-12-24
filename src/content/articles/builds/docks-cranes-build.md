@@ -82,7 +82,7 @@ Why there are three cranes, where they stand and what they do in play is on [[De
 - **Walk test in Play:** Gabe's pawn went up all four flights, round the walkway and back down with no snag or fall, and the corner rails held when pushed.
 - **Frame cost, one crane with its lights:** about 0.4 ms from 130 m (before update 1) and 0.71 ms on the walkway (0.44 lights, 0.27 meshes), in an empty level.
 - **Art check of the Unreal pictures:** a separate Art Director pass said lock with fixes.
-- **Update 1, in Unreal:** calmer yellow paint, eight caged lamps so the walkway floor can be seen at night (a new 15th piece), and softer floodlight shadows. The lamps are an addition to the approved model and Jordan hasn't approved them yet. In the test the floor was still dim between lamps, so they are now set to 60 cd instead of 22 in `assembly.json`; that value is not tested.
+- **Update 1, in Unreal:** calmer yellow paint, eight caged lamps so the walkway floor can be seen at night (a new 15th piece), and softer floodlight shadows. The lamps were added after the model was approved. Jordan was told they stay unless there was an objection, and answered "the crane looks awesome and much more appropriate" (Dec 23). In the test the floor was still dim between lamps, so they are now set to 60 cd instead of 22 in `assembly.json`; that value is not tested.
 - **Checked outside Unreal with update 1:** every file re-imports at its right size, triangles and materials. A body as wide as Ray walks the whole climb, with 2.19 m of headroom under the lamps.
 
 ## Files
