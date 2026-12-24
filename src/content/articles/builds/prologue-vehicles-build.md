@@ -63,6 +63,9 @@ decisions:
   - date: 2026-12-24
     text: "Approved the look of the HARBOUR 11 reporter and camera operator for the live report by the news van (mockup 2)."
     quote: "Yeah these work."
+  - date: 2026-12-24
+    text: "Approved putting the finished patrol rover in place of the four old test rovers in the docks' truck lot. Saving it in the level waits for the game pictures. Picked on a decision card."
+    quote: "Both signs and the rovers"
 gallery:
   - src: /images/prologue-vehicles/pier-salish-van.jpg
     caption: "The Salish Star van placed in the loading bay by the pier market, delivering stock."
@@ -336,8 +339,12 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 - **Small leftovers:** the shadow edges of the mirror and door handle look jagged up close, and the tyres have no raised lettering, the same as on the generic van.
 - **Files:** `vehicles/news-van/` (pictures, tools; the equipment's mockup is in `live-props/`, its scripts are `livegame.py` and `prepl.sh` in `tools/gm/`) and `vehicles/models/blend/NewsVan/`. In the Blender file, frame 1 is driving and frame 90 is live.
 
-## Proposed: swap the old docks rovers (Dec 24)
-Waiting on Jordan. The blank red squares seen in the docks' truck lot are on four old test rovers, `Docks_PacPatrolRover_01` to `_04`. The proposal is to put the finished patrol rover in their place, since it already carries the crown. Each copy needs its own number and plate, varied dirt, and most lamps off. Match the old footprint, and check the frame rate with four in view. Picture: `docks-kit/bay-signs/rovers.jpg` in the project files.
+## Docks rover swap (Dec 24)
+The blank red squares seen in the docks' truck lot are on four old test rovers, `Docks_PacPatrolRover_01` to `_04`. Jordan approved putting the finished patrol rover in their place. The trial is packed for Unreal and not placed yet: `docks-kit/bay-signs/ShedSigns_for_Unreal.zip` in the project files.
+
+- Numbers 03, 05, 08 and 11, with plates PCS 0103, 0105, 0108 and 0111 and different amounts of mud. They are Claude's picks. Each is a 2048 body texture, because the player passes about 18 m away.
+- Lamps are off, and the roof lamps point different ways. The old rovers go out of sight and lose their collision.
+- The same old model still stands at the `PacPost` guard posts. They are not part of this swap.
 
 ## Placeholders
 The news van's plate CV 1104, other plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
