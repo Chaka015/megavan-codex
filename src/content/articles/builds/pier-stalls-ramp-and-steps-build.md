@@ -119,7 +119,7 @@ Approved by Jordan on Dec 24. The words on the signs are placeholders.
 - **Seaplane float, in the level and saved Dec 24:** a lamp mast by the plane at (-3430, 16310), low edge lamps every 8 m, timber kerbs with a gap where people board, a timber-piled harbour wall in place of the flat concrete, berth boards 1 to 3, crates, a drum and a life ring.
 - **Security room, in the level and saved Dec 24:** instruction and forbidden-items boards, a shelf of confiscated things, a wall phone, working ceiling screens, trays, two hanging lamps and a wider scanner arch (120 cm clear, was 97).
 - **Second pass, saved Dec 24:** the harbour wall lamps are dimmer and point down, so they no longer light the security room from below or outshine the Otter from the deck. The mast, life ring and south wall cast no shadow, because the moon printed their shapes on the plane's tail.
-- **Being fixed:** the mooring lines miss the plane's cleats, and a bench at (-6930, 8400) stands in a lamp post.
+- **Last fixes, saved Dec 24:** the mooring lines end on the plane's cleats, and the bench that stood in a lamp post is now at (-6955, 8482).
 
 The automatic play still passes the arch and boards the plane. Textures want at most 331 MB at the float and 215 MB in the room, of 600 (Dec 24).
 
@@ -133,6 +133,7 @@ Seven props are free Fab downloads: life ring, rope coil, clock, step stool, ext
 ## Gotchas
 
 - Lamps without shadows shine through floors and walls. Check what is above and behind each one within its reach.
+- Benches and some other props have a separate hidden block for the player, named `PW_*` (see [[Pier walk build]]). Move the block with the prop.
 - Fab props come at any scale, so fit them by measured size, never by scale 1.
 - Only six data layers start with Play: `DL_HB_Roads`, `Buildings`, `Marinas`, `Waterfront`, `Skyline` and `SkylineNightRig`. Things only on `DL_Pier_OldLayout` or `DL_Pier_PackStage` show in the editor but not in the game, such as the blocky pickup and the red ROCKET signs.
 - The grey ramp and steps are turned off, not deleted. `PW_FootRailN` and `PW_FootRailS` stay solid but unseen, because they stop the player walking round the orc.
