@@ -2,10 +2,10 @@
 title: "Docks cranes build"
 type: "build"
 canon: "Canon"
-summary: "The new docks cranes as finished 3D models with a stair that is now scenery only. Placed and saved in the docks level on Dec 24; a lamp update is waiting to run."
+summary: "The new docks cranes as finished 3D models with a stair that is now scenery only. Placed and saved in the docks level on Dec 24, with brighter towers and cheaper lamps."
 aliases: ["Dock crane model", "Crane model", "DockCranes"]
 tags: ["production", "docks", "prologue"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Placed and saved in the docks level; lamp update waiting to run", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Placed in the docks level", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
 related: ["Demo plan: Docks cranes (Dec 23)", "Docks kit build", "Docks greybox build"]
 source: "Thread \"Review the docks cranes\" (Dec 23)"
 decisions:
@@ -14,11 +14,17 @@ decisions:
     quote: "Approve, bring into Unreal (picked on a card)"
 gallery:
   - src: /images/docks-cranes/placed-first-crane.jpg
-    caption: "The first crane in the docks level at night, before its tower lamps are made brighter."
+    caption: "The first crane in the docks level at night."
     kind: "capture"
     status: "Working"
     date: 2026-12-24
-    source: "project-files/docks-stealth/docks-fix1-results/"
+    source: "project-files/docks-cranes/captures/docks-lamps-cheap/"
+  - src: /images/docks-cranes/placed-last-crane.jpg
+    caption: "The last crane from just past Gate 2, in the docks level at night."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-24
+    source: "project-files/docks-cranes/captures/docks-lamps-cheap/"
   - src: /images/docks-cranes/unreal-walkway.jpg
     caption: "In Unreal: the 12 m walkway with the added caged lamps, in an empty test level. The lamps have since been set brighter."
     kind: "capture"
@@ -88,9 +94,9 @@ Two cranes go in the docks: the one with the stair (A) and the one at the far en
 - **Positions** (yard cm: s along the quay, east positive; d inland): crane A at s 5480 and crane C at s -11400, both centred at d 1920. In level coordinates that is (35899, 22287) and (20601, 15153), yaw 25. A was planned at s 5600 and moved because the new inner fence crossed its feet. The rails run the whole quay at d 1020 and 2820.
 - **Hidden, not deleted:** the three old cranes, the two grey ones and eight lamps from the old legs. Four of those lamps stay lit, each on a quay lamp post. The old crane meshes are also in Tony's test maps, so never change those.
 - **The stair can't be entered:** in Play, Gabe was stopped walking and jumping at it from all four sides.
-- **Frame cost:** about 3.1 ms for both cranes and their 53 lights, seen from Gate 1. That is too much. The waiting update cuts 49 shadow-casting lamps to 9 and measures lights and meshes separately.
-- **Art check:** a separate Art Director pass said lock with fixes. The same update makes the towers brighter and moves an old searchlight pole off the rail.
-- **Script:** `/mnt/project-files/docks-cranes/placement/` (check, place, undo, save). The lamp update is in its `lamps/` folder.
+- **Frame cost:** about 0.5 ms for both cranes, seen from Gate 1. It was 3.1 ms while 49 of the 53 lamps cast shadows; now 9 do, and 10 lamps under the arms only glow. The meshes alone cost under 0.1 ms.
+- **Art check:** a separate Art Director pass said lock with fixes. The towers were then made brighter, and `Docks_Searchlight_05` moved 5 m toward the water, off the crane rail. The fixes haven't been reviewed again.
+- **Script:** `/mnt/project-files/docks-cranes/placement/` (check, place, undo, save). The lamp settings are in its `lamps/` folder.
 
 ## State before placing
 
@@ -139,6 +145,7 @@ The climbable crane is about 497,000 triangles in all, with Nanite on everything
 
 ## Open
 
+- Small white triangles of light show on the braces under the top deck, seen from the water by the boat ladder.
 - The moving searchlights on crane A work, but use a plain stand-in shape. Our own design is drawn, and Jordan has a card: build it, buy one on Fab, or change it. The lamps hang at (6576, 1020), 11.5 m up, and (5230, 2895), 13.2 m up, in yard cm.
 - The walkway grating flickers slightly when walking forward (1.6% of lit pixels at 1080p), and its far bars break into dashes. The arm is steady (0.1%). Look again in the docks level.
 - Ground shadows from the 14 m floodlights still have small stair steps close up.
