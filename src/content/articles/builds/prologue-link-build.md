@@ -25,9 +25,9 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 | 5 | Flight and landing | `LS_PRO_Flight_Docks`, 50 s, docks level | As a film, by hand. Two shots are held for talk that isn't written | By hand | The crew on the landing |
 | 6 | Docks to Gate 2 | `LVL_MV_Prologue_Docks` | Yes | As soon as the level opens | Gate 2 opens when Gabe walks up to it. After that nothing leads on |
 | 7 | Ray's scene and the truck | `LVL_MV_GB_RayScene`, a grey test on Tony's mission charts (version 4; the link in Unreal still opens the older `LVL_MV_GB_Moments`) | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
-| 8 | The headlights | none yet | No, storyboards only | | |
+| 8 | The headlights | A rough film, 55 s, not in Unreal yet: [[Docks rough films]] | No | | |
 | 9 | Last run to the boat | `LVL_MV_GB_Getaway`, a grey test | Yes, in its test level | Gabe behind the cab | The fact `GB.Getaway.AtLadder` |
-| 10 | Getaway, end scenes and name, Declan's phone | none yet | No | | |
+| 10 | Getaway, end scenes and name, Declan's phone | Rough films, 86, 25 and 21 s, not in Unreal yet: [[Docks rough films]] | No | | |
 
 ## What is missing at each handover
 | Handover | Missing today | What the link does |
