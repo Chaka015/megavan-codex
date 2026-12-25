@@ -70,7 +70,7 @@ Nobody can get into the water from the walk: 21 rails, edges and benches were tr
 - The nav mesh needed `RebuildNavigation` twice before it gave any paths.
 - A mission chart's Move To that fails can count as finished. Check the distance before treating it as an arrival.
 - The nav mesh doesn't know about blocks added after it was built, so routes run straight into them.
-- Every Play marks Tony's 23 charts as changed. Don't save them; reload them from disk.
+- Every Play marks Tony's 23 charts as changed. Don't save them; reload them from disk. Tony fixed this on Dec 24, but it needs the MissionCharts plugin rebuilt first.
 
 ## Level review, Dec 24
 

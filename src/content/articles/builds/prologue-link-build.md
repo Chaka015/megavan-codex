@@ -47,7 +47,7 @@ One game mode of ours reads a list of steps: play a film, hand over control, wai
 
 There are three routes. "Docks" uses only what is saved today. "Boat" adds the last run, and "full" adds Ray's scene and the truck too, once those tests have run.
 
-**This is only a stand-in.** Jordan asked on Dec 24 that our missions run on Tony's mission charts. So the link gets no more story steps. It is there to show whether the levels join up and how long that takes. The proposal is that one mission chart per level then takes over its list of steps, using Tony's Play Level Sequence and Open Level boxes, once Tony has said how facts should survive a level change.
+**This is only a stand-in.** Jordan asked on Dec 24 that our missions run on Tony's mission charts. So the link gets no more story steps. It is there to show whether the levels join up and how long that takes. The proposal is that one mission chart per level then takes over its list of steps, using Tony's Play Level Sequence and Open Level boxes, once Tony has said how facts should survive a level change. The whole move is on [[Moving our missions onto Tony's architecture]].
 
 Tony has finished moving Declan's pitch, in `Levels/LVL_MV_Prologue_Pier_Content/Missions/ProloguePier`. It should replace our silent pitch film in the chain. The link still plays the silent one.
 
@@ -58,6 +58,8 @@ Tony has finished moving Declan's pitch, in `Levels/LVL_MV_Prologue_Pier_Content
 - Not confirmed: whether the last film and the start of the walk line up.
 
 ## Questions for Tony
+These go out together with the ones on [[Moving our missions onto Tony's architecture]].
+
 1. Should the finished chain be one mission chart per level, joined with your Open Level box?
 2. Facts end with the level. Do you plan to carry them over, or should we keep sending them ourselves?
 3. When all three are down, your crew manager restarts the level. Could it start again at a place we name, so the films don't replay?

@@ -49,7 +49,7 @@ Everything made only for one mission goes in that mission's folder. Anything two
 
 **Shot names** start with the scene's voice code, the middle part of its voice IDs: `OTR` for Declan's pitch, `GT1` for the first gate. The code is `voice.code` at the top of each scene's file. Tony sets the numbers after it.
 
-**When things move:** new missions start in this layout. Older content moves only when someone is working on it, inside the Unreal editor, with nobody else editing it. Tony is moving Declan's pitch out of Tony's Developer folder now that our work is in Diversion (commit 100). Until Tony says it's done, nobody on our side touches `Developers/tdw12/DeclanPitch` or `Developers/Tony/Tutorial`. Our rough prologue cameras in `/Game/Cinematics/Prologue` and `/Game/Megavan/Cinematics/Prologue` stay there until they're replaced.
+**When things move:** new missions start in this layout. Older content moves only when someone is working on it, inside the Unreal editor, with nobody else editing it. Tony finished moving Declan's pitch into `Missions/ProloguePier` on Dec 24 (Tony's `HANDOFF.md`), and `Developers/tdw12/DeclanPitch` and `Developers/Tony/Tutorial` are free again. Its test map is still `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`. Our rough prologue cameras in `/Game/Cinematics/Prologue` and `/Game/Megavan/Cinematics/Prologue` stay there until they're replaced.
 
 **Worth knowing** (Claude's notes):
 

@@ -6,12 +6,17 @@ summary: "World scripting in Megavan is built as MissionCharts charts. Conversat
 fields:
   doc: TDD
   area: Gameplay code and Blueprints
-  updated: 2026-12-22
+  updated: 2026-12-24
 tags:
   - technical
 related:
   - Gameplay systems
   - Conversation player build
+  - Moving our missions onto Tony's architecture
+decisions:
+  - date: "2026-12-24"
+    text: "Our missions and conversations run on Tony's architecture, not on logic of our own beside it."
+    quote: "all of what he's been submitting is our entire mission structure and conversation. Like we need to be running off of that architecture."
 ---
 *Proposed by Tony on Dec 21, 2026. Jordan's comments of the same day are folded in. It counts once Jordan marks it Canon.*
 
@@ -27,7 +32,7 @@ Mission charts will run conversations too, so one chart holds the whole scene: m
 
 ## Outside the rule
 
-- **Existing work.** The simple triggers already in the docks greybox (checkpoints, gates, falling in the water) stay. Moving them to charts is planned work that Jordan and Tony agree on first. Nothing is moved over automatically.
+- **Existing work.** The simple triggers already in the docks greybox (checkpoints, gates, falling in the water) stay. On Dec 24 Jordan asked for our missions to run on Tony's architecture, so moving them is now planned: the proposed order is on [[Moving our missions onto Tony's architecture]]. Nothing in the docks changes before its chart version has passed in a test level.
 - **Background movement** that reacts to no one, such as the skytrain passing.
 
 ## How the plugin connects to the game

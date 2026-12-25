@@ -87,7 +87,7 @@ The sizes were read from the saved widget file, not measured on screen.
 - **Open:** Jordan's Dec 21 rule is that subtitles are always on, with the speaker's name in bold. Here the name isn't bold. The rule stands until Jordan says otherwise.
 
 ## Tony's defaults (Dec 23, proposed)
-Tony has staged all of Declan's pitch as a chart playing Level Sequences, in the test map `Megavan_DeclanPitch_Test`. `CONVERSATIONS.md` in the Unreal project says how to build one. Tony set these four along the way. None clashes with a decision here, so they stand as Tony's proposals until Jordan changes one.
+Tony has staged all of Declan's pitch as a chart playing Level Sequences, in the test map `Megavan_DeclanPitch_Test`. Since Dec 24 its charts and sequences are in the pier's mission folder, `Missions/ProloguePier`, and all 35 lines play in an automated run. `CONVERSATIONS.md` in the Unreal project says how to build one. Tony set these four along the way. None clashes with a decision here, so they stand as Tony's proposals until Jordan changes one.
 
 - **Fact names:** `Story.<ink variable>` for anything a script remembers, and `Conversation.Active` while a conversation holds the controls. Ink variables are already unique across the game, so the names can't collide.
 - **Declan killed mid-pitch,** or while the wheel is up: the conversation ends and the player gets control back. Whether the player should be able to kill Declan at all isn't decided.
