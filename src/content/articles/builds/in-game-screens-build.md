@@ -1,0 +1,61 @@
+---
+title: "In-game screens build"
+type: "build"
+canon: "Draft"
+summary: "The on-screen display in Unreal: health, guard awareness, alarm, goals, prompts, orders and restarting at the last gate. Works in two grey test levels; a trial in the docks is next. Not in the game yet."
+aliases: ["HUD build", "On-screen display build"]
+tags: ["production", "gameplay", "ui", "prologue"]
+fields: {"area": "Grey test levels", "level": "LVL_MV_GB_Screens, LVL_MV_GB_ScreensMission", "status": "Playable grey test", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+related: ["Gameplay design: In-game screens (Dec 24)", "Docks stealth test build"]
+unreal: {"assets": ["/Game/Megavan/Greybox/Screens"]}
+gallery:
+  - src: /images/in-game-screens-build/seen.jpg
+    caption: "First run in Unreal: one guard has you, another is noticing out of view, and the alarm counts down. The loose text is the editor's own."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-25
+    source: "project-files/ingame-screens/unreal-results/"
+  - src: /images/in-game-screens-build/pinned.jpg
+    caption: "First run in Unreal: pinned down, with the way out. The gap beside TAB has been widened since."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-25
+    source: "project-files/ingame-screens/unreal-results/"
+---
+The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in grey. Jordan approved it for a test level only, so nothing here is in the docks.
+
+## Now
+- **Works in Unreal (Dec 24 night):** 5 of 5 of its own checks and 4 of 4 with goals from one of Tony's mission charts. Everything else was tried with simulated keys and worked: noticing, alarm, searching, last seen, pinned, swap, orders, reviving, and restarting at the last gate. Nobody has played it by hand.
+- **Cost:** about 0.55 ms a frame, measured once in the editor.
+- **Art Director review:** right look, lock after fixes. The rings had cracks between their pieces, the crew panel was missing when somebody is down, and some parts sat too close together.
+- **The fixes are written** and pass 60 checks outside Unreal. They haven't run in Unreal.
+- **Next:** those fixes, then a trial in the docks that saves nothing, for Jordan to look at.
+
+Saved in Unreal, not in Diversion.
+
+## Try it
+Open `LVL_MV_GB_Screens` and press Play. Walk until a guard notices you, go to Lu's box, stand in the red lane, hold right mouse to aim. O brings the goal back.
+
+## How it's built
+| Piece | What it does |
+|---|---|
+| `BP_MV_GB_Display` | Decides what shows. Reads our guards, cameras, light and gates, and changes none of them |
+| `WBP_MV_GB_Screen` | Draws it. Lu's camera view and gate game draw with it too, so its functions must keep their names and pins |
+| `BP_MV_GB_Save` | Remembers the last gate through a restart |
+
+- **Goals come from Tony's charts.** The display is the chart's Instruction Presenter. A card's Title is the goal. Its marker points at the actor tagged `Goal.` plus the card's Number.
+- The old display stays at opacity 0, because reviving runs through it.
+
+## Gotchas
+- **Rings and curves:** draw one joined line. Many short lines leave cracks when Unreal smooths their ends.
+- A pure node wired to several places is read again each time it is used. Remove an item from a list last, or the later reads get the wrong one.
+- "No Instruction Presenter is set" appears once at the start, because the chart shows its first card before the display is ready. The card still shows.
+
+## Open
+- In the docks a death still restarts from the start. Restarting at a gate while a mission chart runs waits for Tony's answer.
+- "Pinned" is only a marked area in the test level.
+- On a pad, Lu's box still shows L until the box listens to Square.
+- The display must hide while the player is in Lu's camera view, once both are in one level.
+
+## Files
+Project files ingame-screens/: `build/` (packages and source) and `unreal-results/`.
