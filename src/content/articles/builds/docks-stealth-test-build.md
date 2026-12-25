@@ -84,7 +84,7 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 ## Gotchas
 - Volumetric fog is off at the project's Medium shadow quality, so a light's beam doesn't show. The beam is a see-through cone instead (brightness 0.006; 0.05 is a solid cone).
 - Dark boxes must have no collision and must not cut the nav mesh, or guards walk round them.
-- Play marks 23 of Tony's charts as changed. Reload them; never save them.
+- Play marks 23 of Tony's charts as changed. Reload them; never save them. Tony fixed this on Dec 24, but it needs the MissionCharts plugin rebuilt first.
 - Player shots reach an actor through the `MegavanVitalsSet` health, not Unreal's own damage event.
 
 - J can't be a test key: it is already a debug key and a teleport.

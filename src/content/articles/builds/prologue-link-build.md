@@ -47,7 +47,7 @@ One game mode of ours reads a list of steps: play a film, hand over control, wai
 
 There are two routes. "Docks" uses only what is saved today. "Full" adds the two grey docks tests once they have run.
 
-This is a stand-in for trying the whole thing in order. The real chain probably belongs in Tony's mission charts, which already have boxes to open a level and play a sequence.
+This is a stand-in for trying the whole thing in order. The real chain belongs in Tony's mission charts, which already have boxes to open a level and play a sequence: see [[Moving our missions onto Tony's architecture]]. Tony's finished Declan's pitch should then replace our silent pitch film.
 
 ## Checked, and not checked
 - The logic ran start to end on both routes outside Unreal, with stand-in levels. **Nothing has run in Unreal.**
@@ -55,6 +55,8 @@ This is a stand-in for trying the whole thing in order. The real chain probably 
 - Not confirmed: which game mode the docks use, and whether the last film and the start of the walk line up.
 
 ## Questions for Tony
+These go out together with the ones on [[Moving our missions onto Tony's architecture]].
+
 1. Should the finished chain be one mission chart per level, joined with your Open Level box?
 2. Facts end with the level. Do you plan to carry them over, or should we keep sending them ourselves?
 3. When all three are down, your crew manager restarts the level. Could it start again at a place we name, so the films don't replay?
