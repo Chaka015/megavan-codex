@@ -2,34 +2,77 @@
 title: "Opening pier storyboards"
 type: "build"
 canon: "Draft"
-summary: "Storyboards and shot list for the four cutscenes before the player gets control: the glow and the late news, Declan's pitch, the booth, and Declan's goodbye outside the Otter. 35 boards with every bar and pier camera at a real position in the level. Jordan approved the structure on Dec 24; Tony tightens the pacing in Sequencer."
+summary: "Storyboards and shot list for the opening cutscenes: the glow and the late news, Declan's pitch, the meeting outside the pub, and the goodbye at security. Every bar and pier camera is at a real position in the level. The booth boards are retired and kept. Staging on the pier is a suggestion for Tony."
 aliases: ["Pier storyboards", "Opening shot list", "Booth sightline"]
 tags: ["production", "cinematics", "cameras", "storyboards", "prologue"]
-fields: {"area": "Prologue: the pier", "level": "LVL_MV_Prologue_Pier", "status": "Structure approved by Jordan on Dec 24. Timed cut v3 is the reference. Next: Tony tunes the scenes and makes them quicker in Sequencer", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-24"}
+fields: {"area": "Prologue: the pier", "level": "LVL_MV_Prologue_Pier", "status": "Redrawn on Dec 25 for the meeting outside. Glow, news and pitch stand as Jordan approved them on Dec 24. The new Unreal shots are written and not run yet. Next: Tony stages and tunes", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-25"}
 related: ["The glow and the late news", "The Flying Otter: Declan's pitch", "Outside the Otter", "The walk to the checkpoint", "Prologue story", "Conversation player build"]
 unreal: {"level": "LVL_MV_Prologue_Pier", "notes": "The camera pass has its own assets only, in /Game/Cinematics/Prologue: 32 shots and 4 masters. Nothing is placed in the level. HB_Cam_* cameras and the Otter's seating stay as they are."}
-gallery: [{"src": "/images/opening-pier-storyboards/glow-and-late-news.jpg", "caption": "Storyboards: the glow and the late news, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/declans-pitch.jpg", "caption": "Storyboards: Declan's pitch, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/the-booth.jpg", "caption": "Storyboards: the booth, 13 boards, with a floor plan of the sightline.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/outside-the-otter.jpg", "caption": "Storyboards: outside the Otter, 6 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/unreal-pass-2.jpg", "caption": "Six shots from the second Unreal camera pass, with stand-in people.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/pier-storyboards/unreal-jobs/03-results/middle/"}]
+gallery: [{"src": "/images/opening-pier-storyboards/meeting-outside.jpg", "caption": "Storyboards: meeting outside the pub, 8 boards. Suggestions for Tony.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/pier-storyboards/boards/meeting-outside/"}, {"src": "/images/opening-pier-storyboards/goodbye-at-security.jpg", "caption": "Storyboards: the goodbye at security, 7 boards. Suggestions for Tony.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/pier-storyboards/boards/meeting-outside/"}, {"src": "/images/opening-pier-storyboards/glow-and-late-news.jpg", "caption": "Storyboards: the glow and the late news, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/declans-pitch.jpg", "caption": "Storyboards: Declan's pitch, 8 boards. OTR 070 redrawn on Dec 25: Declan now heads for the street door.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/the-booth.jpg", "caption": "Storyboards: the booth, 13 boards, with a floor plan of the sightline.", "kind": "concept", "status": "Superseded", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/outside-the-otter.jpg", "caption": "Storyboards: outside the Otter, 6 boards.", "kind": "concept", "status": "Superseded", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/unreal-pass-2.jpg", "caption": "Six shots from the second Unreal camera pass, with stand-in people.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/pier-storyboards/unreal-jobs/03-results/middle/"}]
 decisions: [{"date": "2026-12-24", "text": "The structure of the opening is approved as it stands in timed cut version 3. It runs a bit long, which is a pacing matter: Tony fine-tunes the scenes in Sequencer and makes them quicker.", "quote": "th eopening is defintely a bit long but i think that's pacing and solved in the sequencer. ultimately tony will be fine tuning those scenes and making them quicker so the structure and whatnot is great rn."}]
 ---
 On Miro: [the four storyboard frames](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694233974064), to the right of the prologue beat map.
 
-> [!note] **Changed Dec 24, late:** the booth is out. Gabe now meets Wren and Lu outside the pub, and the talk is a walk to the security entrance ([[Outside the Otter]], [[The walk to the checkpoint]]). The glow, the news and the pitch still stand. What it does to the shots is in the next section. The rest of this page describes the version before the change.
+Frames 5 and 6 there are the new ones: [meeting outside the pub](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694280186983) and [goodbye at security](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694280186984).
 
-## What the move outside changes
-- **Out:** every FOB shot, and OUT 040 to 060 as drawn.
-- **Can be reused as ideas:** FOB 030 (Wren's view of the stool, now through the front window), FOB 040 (Lu comes into focus, now from the dark past the lamp), FOB 060 (the handshake), and OUT 010 (the door opens onto the pier).
-- **Moves to the security entrance:** FOB 100 and 110 (Declan's look and Wren's answer), OUT 020 and 030 (the passes and the hand on the shoulder).
-- **Needs a change:** OTR 070, where Declan walks deeper into the bar. He now goes to the street door. NWS 060 can stay: Wren watches from the booth, then goes out ahead of them.
+> [!note] **Changed Dec 24, late:** Jordan took the booth out ([[Prologue story]] has the decision). Gabe meets Wren and Lu outside the pub, the talk is a walk, and Declan leaves at the security entrance. The boards were redrawn for that on Dec 25. Tony leads the pier's staging, so the two new scenes are suggestions.
+
+## The meeting outside and the goodbye
+Scenes: [[Outside the Otter]] and [[The walk to the checkpoint]]. The walk between them is played, so it has no boards.
+
+- **Wren still sees Gabe all night.** Wren stands against the pub's front wall, just past the door, by the first window. From there the line to Gabe's stool is open, through the window and the gap between the long seats. Wren has to stand between Y 8330 and 8390 (X -5610). From Y 8405 the window frame blocks it.
+- **Lu is there before we notice.** Lu stands past the lamp, in the dark side of the frame, until OUT 130 moves the focus.
+- **Declan's look passes behind Gabe's back.** In WTC 030 and 040 Gabe is turned to Wren, so only Wren and the player see it.
+- **Every shot stays off the queue.** Declan stops short of it, and walks home the way they came.
+- **OTR 070 changed too:** Declan now goes to the street door. NWS 060 can stay: Wren watches from a booth, then goes out ahead of them.
 - **Not needed any more:** the free booth and moving patron 08.
-- **Not redrawn yet.** Tony may already be staging the walk.
+
+### Meeting outside the pub
+30 seconds, from rough voice timings.
+
+| Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
+|---|---|---|---|---|---|---|
+| OUT 110 | Wide on the pub door | Very slow push in | 30 mm | Declan holds the door and Gabe steps out into the last of the rain. Along the wall, Wren is mid-argument with the dark. | 3.5 s | (-6330, 8000, 170) to (-5560, 8105, 258) |
+| OUT 120 | Behind Gabe, toward Wren | Handheld, walking closer | 42 mm | "You spend forty minutes with a door." Sealed case at her feet. We don't see who she's talking to. | 3.5 s | (-5868, 7955, 266) to (-5648, 8392, 230) |
+| OUT 130 | Gabe's view, past his shoulder | Still. Focus moves from Gabe to Lu | 32 mm | One more step and Lu is there, past the lamp. Still, and dry. The red SECURITY sign is far behind him. | 2.5 s | (-5822, 8172, 272) to (-5868, 8850, 262) |
+| OUT 140 | Medium close on Gabe | Still | 46 mm | He stops. "Oh. Hello, Lu." Behind him Declan comes up from the door, saying nothing. Lu's answer is heard, not seen. | 3.5 s | (-5880, 8478, 258) to (-5745, 8262, 258) |
+| OUT 150 | Same frame | Still | 46 mm | Gabe turns his head. "You could've said." "I could have." | 3 s | (-5880, 8478, 258) to (-5745, 8262, 258) |
+| OUT 160 | Wide two-shot against the window | Very slow push in | 37 mm | Wren gets between them, hand out, before it can get any worse. "The shooter." | 5.5 s | (-6085, 8300, 238) to (-5720, 8330, 222) |
+| OUT 170 | Long lens, from Lu's side | Still | 62 mm | Wren is back at the wall. Through the window between them, the room to his empty stool. "Two stouts." | 5 s | (-6010, 8756, 258) to (-5560, 8268, 234) |
+| OUT 180 | Behind Gabe, game camera | Settles into the player's camera | 26 mm | Declan is already moving. Wren has the case. Four of them and the red sign, then the player has control. | 3.5 s | (-5945, 7750, 285) to (-6010, 10400, 238) |
+
+### Goodbye at security
+34 seconds. The camera height and the sign are real positions in the level.
+
+| Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
+|---|---|---|---|---|---|---|
+| WTC 010 | Low and wide, looking up at the sign | Slow push in | 27 mm | Declan slows, then stops, short of the queue. The others get a step further before they notice. | 3.5 s | (-6225, 12010, 165) to (-6370, 13200, 345) |
+| WTC 020 | Medium on Wren, past Gabe | Still | 46 mm | Gabe asks her about the driver. Wren doesn't answer. | 4 s | (-6236, 12562, 266) to (-6424, 12784, 246) |
+| WTC 030 | Close on Declan, Wren's view | Very slow push in | 75 mm | Her eyes go past Gabe to Declan. He holds them: a flat, hard look. Gabe can't see it. | 2.5 s | (-6440, 12758, 256) to (-6296, 12570, 254) |
+| WTC 040 | Close on Wren | Still. Held a beat too long | 60 mm | "I saw it." Too late, and too short. "I've had worse." | 5 s | (-6352, 12670, 252) to (-6428, 12792, 249) |
+| WTC 050 | Wide on all four | Still | 31 mm | Declan claps his hands, warm again, and gives Gabe the three passes. The door he won't go through is behind them. | 8.5 s | (-6630, 12400, 238) to (-6362, 12770, 252) |
+| WTC 060 | Close two-shot | Still | 42 mm | A hand on the shoulder. This time Gabe lets it stay. | 6 s | (-6447, 12476, 264) to (-6376, 12668, 257) |
+| WTC 070 | Past Wren, looking back along the pier | Still | 40 mm | Declan walks home through the crowd and doesn't look round. Wren watches him all the way. Then the player has control. | 4.5 s | (-6550, 12990, 252) to (-6345, 12100, 246) |
+
+### Rough film
+`pier-storyboards/animatic/meeting-outside-v1.mp4` in the project files plays both scenes, 68 seconds with two cards, silent, with the lines as subtitles. It is made from the boards.
+
+### In Unreal
+Written and rehearsed outside Unreal, **not run in Unreal yet**: `pier-storyboards/unreal-jobs/05-meeting-outside.zip`. It makes new files only, in `/Game/Cinematics/Prologue/Outside/`: `LS_PRO_Meeting_Master` (30.0 s), `LS_PRO_Goodbye_Master` (34.0 s) and their 15 shots, with stand-in people in held poses. It places and saves nothing in the level. [[Prologue link: pier to boat in one Play]] will play the meeting film once it exists.
+
+### Known faults
+- The street door can't open: its leaves are part of one mesh with the front window frames. OUT 110 needs it open.
+- Declan's stand-in face can't do the hard look in WTC 030.
+- In the drawings, rain falls over Lu, who should look dry.
+- The handshake, the passes, the hand on the shoulder and the head turns need animation, which is Tony's.
 
 ## What this is
 The boards follow the beats Jordan talked through on Dec 23. They board the moments, not the wording, so the lines can still change. The faces, clothes and hair are stand-ins and not designs.
 
 They were drawn over a 3D copy of the real Otter, made from a read-only export of the level on Dec 23. A camera on this list can be placed in Unreal at the position given and will see the same room.
 
-## Which booth is Wren's
-Proposed: the last booth on the street side before the glass screen, `Bar_BoothTable_12` at Y 8687.
+## Which booth was Wren's (retired Dec 24)
+Kept for reference. The proposal was the last booth on the street side before the glass screen, `Bar_BoothTable_12` at Y 8687.
 
 - **It has the clear view.** From the bench nearest the screen, aisle side, the line to Gabe's stool is open for all 24 metres. That line was tested against every piece of furniture in the export. The long settles in the middle of the room block the four booths nearest the bar end. The booth beside the door only clears by about 24 cm.
 - **Lu is hidden.** Lu sits opposite, window side, and the high booth back blocks the view from the stool. Lu shows on the last step of the walk.
@@ -38,12 +81,13 @@ Proposed: the last booth on the street side before the glass screen, `Bar_BoothT
 
 ## Rules the shots follow
 - In the pitch, the camera stays on the water side of the bar, so Gabe and Declan never swap sides of the frame.
-- In the booth, every shot from the table onward stays on the aisle side of Gabe and Lu.
 - The TV is the only cold light in the bar.
 - The question hub in the pitch leaves the lower left clear for the dialogue wheel.
-- Declan stays under the Otter's lamp, and the frame opens to the market row and the red SECURITY sign.
+- Outside, the red SECURITY sign is ahead of the crew from the first wide shot on.
 
 ## Timed cut
+> [!note] Cut v3 is from before the booth came out. It is right up to the end of the pitch. From the booth on, use the rough film above.
+
 `pier-storyboards/animatic/opening-animatic-v3.mp4` in the project files plays the opening against the rough voice tracks, with the lines as subtitles. It uses moving Unreal shots with stand-in people, except NWS 010A to C and NWS 050, which are still boards. It runs 5 minutes 19 seconds: the glow and the news 0:49, the pitch 2:25 with four questions asked, the booth 1:36, outside 0:30. Pauses are guesses and the voices are temporary.
 
 The lengths below are the total time each shot is on screen in that cut. In the pitch and the booth, most shots are used more than once. OTR 035 was added after the cut showed that one angle on Declan had to carry over a minute of talk.
@@ -87,9 +131,9 @@ Scene: [[The Flying Otter: Declan's pitch]]. A voice, then a hand. The camera st
 | OTR 040 | Close on Gabe, past Declan | Still | 50 mm | Gabe hears the job. He admits to the money, not to being needed. | 27 s | (-3940, 6905, 268) to (-4066, 6768, 259) |
 | OTR 050 | Insert, looking down at the bar | Still | 32 mm | The empty glass, a few bills, and a long, long strip of bar tab. | 8 s | (-4048, 6806, 292) to (-3978, 6814, 211) |
 | OTR 060 | Medium two-shot, Gabe on the right | Holds while the player chooses | 35 mm | The questions, in any order. The lower left of the frame stays clear for the dialogue wheel. | Player's time | (-3872, 6650, 262) to (-4035, 6885, 248) |
-| OTR 070 | Wide from the end of the bar | Still | 26 mm | Gabe looks at the street door. Declan is already walking the other way, deeper in. | 5 s | (-3850, 6555, 268) to (-4330, 7120, 232) |
+| OTR 070 | Wide from the end of the bar | Still | 26 mm | Declan is off his stool and already heading for the street door. Gabe still has a hand out for his drink. | 5 s | (-3850, 6555, 268) to (-4330, 7120, 232) |
 
-### The booth
+### The booth (retired Dec 24, kept)
 Scene: the booth, removed on Dec 24. Wren has had a clear view all night. Lu is hidden by the high booth back until the last step.
 
 | Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
@@ -108,8 +152,8 @@ Scene: the booth, removed on Dec 24. Wren has had a clear view all night. Lu is 
 | FOB 110 | Close on Wren, Gabe at the edge | Very slow push in | 60 mm | She looks past Gabe at Declan, and answers a beat too late. | 7 s | (-5345, 8620, 254) to (-5478, 8744, 222) |
 | FOB 120 | Wide, behind Wren at the door | Follows her, then stops | 30 mm | Declan herds them out. Wren is last, with the sealed case. He holds the door and smiles. | 6 s | (-5155, 8010, 246) to (-5480, 7868, 218) |
 
-### Outside the Otter
-Scene: [[Outside the Otter]]. Declan stays under the lamp. The frame opens to the market row and the red SECURITY sign, then the player has control.
+### Outside the Otter, first version (retired Dec 24, kept)
+Replaced by OUT 110 to 180 and WTC 010 to 070. Declan stays under the lamp. The frame opens to the market row and the red SECURITY sign, then the player has control.
 
 | Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
 |---|---|---|---|---|---|---|
@@ -123,8 +167,7 @@ Scene: [[Outside the Otter]]. Declan stays under the lamp. The frame opens to th
 ## Still open
 - NWS 010 needs a small seafloor set. Mockups, camera path and a rough moving version are on [[Opening seafloor shot]], waiting on Jordan's pick. The Otter's TVs show a placeholder newsreader, so the seafloor news picture still has to be made; pass 2 uses a stand-in, and the frame cuts off the last 1 of HARBOUR 11.
 - NWS 050: tested, and the window behind the bar does not reflect Gabe. A dim mirrored stand-in behind the glass was tried in pass 2 and can't be read either. The shot needs a proper answer.
-- FOB 120 and OUT 010 need the street door open, but its leaves are part of one mesh with the front window frames.
 - Lengths are guesses from the draft lines. They change when the lines do.
-- Unreal camera pass 2 is built, with every shot rendered as a clip: `LS_PRO_<Scene>_SH####` and one `LS_PRO_<Scene>_Master` per scene. The script is in the project files at `pier-storyboards/unreal-jobs/03-camera-pass-v2/` and the clips in `03-results/`.
+- Unreal camera pass 2 is built (before the change, so OTR 070 still sends Declan the wrong way), with every shot rendered as a clip: `LS_PRO_<Scene>_SH####` and one `LS_PRO_<Scene>_Master` per scene. The script is in the project files at `pier-storyboards/unreal-jobs/03-camera-pass-v2/` and the clips in `03-results/`.
 - Known faults: OUT 010 hides Declan behind Wren; FOB 030 misses Wren's head; heads sit low in FOB 040, 080A and 110; FOB 050 is too dark to read Gabe stopping; the tab in OTR 050 is a blank strip. OUT 020 and OUT 030 need real animation for the passes and the hand on the shoulder.
 - Seated stand-ins: the patrons' seated idle needs to go 10 cm forward from its root to sit properly on the Otter's booths and stools.
