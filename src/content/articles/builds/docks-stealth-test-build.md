@@ -65,9 +65,9 @@ Placed and saved on Dec 24, after Jordan approved the layout and the placing. It
 - **Tidied lights.** Saved Dec 24 on Jordan's yes. Five old searchlights that caught nobody (`Docks_Searchlight_02`, `_03`, `_04`, `_05`, `_07`) and the two glowing posts on the walk in are hidden, not deleted. The hiding places by Lu's second box and on the quay are dark now: `Practical_Bollard_11` and `_13` shone into them, so both cast shadows, and `_13` moved 5 m to the front of the stack beside the gap. Two more 8 m floodlights stand on the walk-in road (`Floodlight_12_Walk_In`, 390 candela) and past Gate 2 (`Floodlight_13_Past_Gate2`, 600). About 13 m of road before the first one stays dark. No measurable change in graphics cost. The docks test passes 7 of 7.
 
 ## Next
-- **Lu's box in the docks.** Lu freezing cameras and bending the light work in the test level `LVL_MV_GB_LuBox` only. They go into the docks with the camera riding, once Jordan has answered its mockup.
+- **Lu's box in the docks.** Lu freezing cameras and bending the light work in the test level `LVL_MV_GB_LuBox` only. They go into the docks with the camera riding, once Jordan has seen that in its test level.
 - **The white beam behind the truck lot (Proposed).** `PacPrecinct_Waterfront_Beam` reads as a solid white pipe, and a light that sweeps but can't catch you teaches the wrong thing beside the first guard. The proposal is to hide it; the red beams on the far towers stay.
-- **Lu's hacking.** Jordan chose riding the cameras on Dec 24. Mockups are with Jordan; nothing is built.
+- **Lu's hacking.** Jordan said yes to the camera-riding mockup as a first pass on Dec 24. Two test packages are written and haven't run in Unreal. `GBRide_test.zip`: Lu clips on, rides the cameras in blue lines, matches the gate's tone while Gabe guards him. `GBRideLook_test.zip`, second: guards show pale and the crew light blue, with names, tone bars and the guard warning. It needs `r.CustomDepth 3`, which it switches on only during Play; the docks would need that as a project setting.
 
 Saved in the docks on Dec 24: the searchlights now stand on the new crane and their beams read as light, the crew can follow from the landing to Gate 1, and three orc workers run to a phone and report you if you point a gun at them (stand-in figures).
 
