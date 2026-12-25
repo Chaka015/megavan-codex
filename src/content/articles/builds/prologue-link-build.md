@@ -63,12 +63,13 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 - **Handovers:** the player is Gabe with the controls and the crew display back every time, and all three crew stand on the landing after the flight.
 - **All three down:** the docks start again on the landing without the flight, and the last run at its own start.
 - **Seen in passing:** test text from the levels shows on the black cards. That is editor only.
-- **After Tony's last shot** the change is sudden: the grey bar for 0.3 seconds, black, then about 4 seconds of loading. A fade and a card that stays up while it loads are written, not run in Unreal yet.
-- **Gate 2 needs the next version.** The saved link waits for the old trigger's tag, `GB_Gate2Trigger`, which went away when the docks gates moved to a mission chart. The next version waits for the chart's fact, `Docks.Gate2.Open`. Written, not run in Unreal yet.
+- **Gate 2:** the link follows the docks' own mission chart, through its fact `Docks.Gate2.Open`.
+- **After Tony's last shot** the grey bar still shows for about a third of a second, then there are about 4 seconds of plain black while the pier loads. The next version cuts straight to black and keeps the words "The booth" up during the load. It waits to go in with other changes.
+- **In Tony's talk,** "Take the job" only appears after several questions have been asked.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
 ## Questions for Tony
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `PrologueLink_v3.zip` with its README (the next version), `results/`, and `source/` with the step list, the logic and the rehearsal.
+`/mnt/project-files/prologue-chain/`: `PrologueLink_v3.zip` with its README (the version in Unreal), `results/`, and `source/` with the step list, the logic, the rehearsal and the next version.
