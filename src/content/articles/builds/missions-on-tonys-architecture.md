@@ -5,9 +5,10 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "Two test levels passed in Unreal; a trial on the real docks gates passed too and was taken out again; switching over waits for Jordan's yes", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "Two test levels passed in Unreal; a trial on the real docks gates passed too and was taken out again; Jordan said yes to switching over, not done yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
+decisions: [{"date": "2026-12-24", "text": "Switch Gate 1 and Gate 2 in the real docks over to Tony's mission chart. Lu's gate, the water respawn, the guards and cameras and the full restart stay on our own logic for now. Picked on a decision card."}]
 ---
 Jordan asked on Dec 24 that our mission work runs on Tony's architecture (the decision is on [[Gameplay systems: MissionCharts first]]). The order and the details below are Claude's proposal.
 
@@ -66,7 +67,7 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - Ray's scene has its place in the chart, between reaching Gate 2 and the gate falling.
 
 ### On the real docks gates (trial)
-**Passed in Unreal on Dec 24, then undone.** No docks level was saved; switching over waits for Jordan's yes.
+**Passed in Unreal on Dec 24, then undone.** No docks level was saved in the trial. Jordan then said yes to switching the gates over; that job is written and waits for its turn in Unreal.
 
 - The scripted walk passed 6 of 6 on the docks as they are and 12 of 12 with the chart. With the chart in, the docks' own tests still passed: docks 7 of 7, crew hide 7 of 7, first guard 9 of 9.
 - With simulated keys it worked from the truck lot to past Gate 2, and the crew stopped 3 m behind Lu.
@@ -116,4 +117,4 @@ Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototyp
 5. In the real pier level, should the pitch start as soon as the game opens, or on a cue?
 
 ## Files
-`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip`, its results and `sim_docks.py`. `/mnt/project-files/mission-charts/docks-trial/`: `DocksChartTrial.zip` and `sim_trial.py`. `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
+`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip`, its results and `sim_docks.py`. `/mnt/project-files/mission-charts/docks-trial/`: `DocksChartTrial.zip`, its results and `sim_trial.py`. `/mnt/project-files/mission-charts/docks-switch/`: `DocksGatesSwitch.zip`, which makes the trial permanent and can undo it. `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
