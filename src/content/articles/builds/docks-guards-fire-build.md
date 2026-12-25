@@ -11,7 +11,7 @@ source: "Proposal by Claude, Dec 25, 2026"
 gallery: [{"src": "/images/docks-guards-fire-build/he-fires.jpg", "caption": "Guard One fires at Gabe in the test level.", "kind": "capture", "status": "Exploration", "date": "2026-12-25", "source": "/mnt/project-files/docks-guards-fire/unreal-results/"}, {"src": "/images/docks-guards-fire-build/guard-hands.jpg", "caption": "For Tony: a strip of mesh hangs from the guard's hands to the ground. Brightened.", "kind": "capture", "status": "Exploration", "date": "2026-12-25", "source": "/mnt/project-files/docks-guards-fire/unreal-results/"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Stealth/BP_MV_GB_GuardFire", "/Game/Megavan/Greybox/Stealth/LVL_MV_GB_GuardFire"]}
 ---
-In the yards, a guard who is sure of you stops and prints "He would shoot", so being caught costs nothing. This test level lets Jordan feel it when he does shoot. **It is a proposal in a test level. Nothing in the docks changes.** It ran and was saved on Dec 25.
+In the yards, a guard who is sure of you stops and prints "He would shoot", so being caught costs nothing. This test level lets Jordan feel it when he does shoot. **It is in a test level only. Nothing in the docks changes.** On Dec 25 Jordan chose "Mistakes hurt, rarely kill" for the docks, on the card for [[Demo plan: The docks as one difficulty curve (Dec 25)]]. That plan has yard guards who shoot, in grey test levels first; the docks need Jordan to play it and a separate yes. The numbers here are still proposals. It ran and was saved on Dec 25.
 
 ## What he does
 
@@ -37,12 +37,14 @@ Version 2 is saved: eleven checks pass, none fail. One was skipped because the s
 | Damage | **Every hit costs 10**, 63 of 63 hits. |
 | Standing still, 12 m, one guard | About half the rounds hit. You go down after 28 seconds in one run and 18 in another, where 10 of 11 rounds hit. |
 | Crossing at a jog, 9 to 10 m | 2 of 6 hit |
-| Crossing at a sprint, 7.5 to 10 m | 9 of 11 hit, but only 4 of those rounds came at full speed (3 hit). The rest came as the player slowed or turned. Too few to say that sprinting is no safer. |
+| Crossing at a sprint, 7.5 to 10 m | 9 of 11 hit, but only 4 of those rounds came at full speed (3 hit). The rest came as the player slowed or turned. Too few to go by: use the firing range below. |
 | Quick peeks, 0.4 s in view | 7 rounds in 18 seconds, none hit. In version 1 a quick peek never drew fire. |
 | Longer peeks, 0.8 s and 1.2 s in view | 13 rounds with 3 hits, and 10 rounds with 4 hits, in 18 seconds each |
 | Crouching and standing in a dark place | 19 rounds in 30 seconds, 6 hit. It doesn't dodge everything. |
 
 The [[Demo plan: The docks as one difficulty curve (Dec 25)]] assumed 50, 25 or 10 for each hit, by body part. At 10 a hit, guards cost much less than it says.
+
+The firing range in the difficulty plan fired 1,060 rounds, so trust it over the few moving rounds above. At 10 m it hit a standing player with 78% of rounds, a crouching one with 20% and one running across with 14%. Sprinting straight away from him is no safer than standing.
 
 ## How it is built
 `BP_MV_GB_GuardFire` is one placed Blueprint per yard, beside the Caller. It reads each patrol's `State` and `Counts`, and tells Tony's Brain on that guard when to go hostile and when to stand down. The patrol still decides where he walks. The patrol, the Caller and Tony's assets are not edited; a few values on each guard's Brain are set during Play only.
@@ -55,6 +57,7 @@ The numbers sit on the placed `GB_GuardFire`. `FireLimit` is how many guns can b
 - **His Brain aims at the nearest crew member it sees.** With `CrewLooked` on and `CrewCache` empty, it looks for the played character alone. Setting them works; it hasn't been tried with the crew in the level.
 - **A knocked-out body blocks fire.** The Brain holds fire for any living person near the line, so ours takes bodies off its list.
 - **A Get from an array is read again each time it is used.** Save the old value first, or change the array last.
+- **Before guards fire in the docks,** the zones there must ignore the Weapon channel, or shots stop inside them (found by the difficulty thread). Guards placed there also have `Armed` off; this Blueprint turns it on during Play.
 
 ## Open
 - Does a second of warning feel fair, and does one guard feel dangerous enough at 18 to 28 seconds to go down? Only playing it will tell.
