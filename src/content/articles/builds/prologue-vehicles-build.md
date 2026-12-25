@@ -2,10 +2,10 @@
 title: "Prologue vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes, the HARBOUR 11 news van, a Salish Star van, the Warden car and a generic van are in the pier level; the rover and trucks wait for the new docks layout. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The news van stands in the pier car park, set up for a live report with a TV camera, umbrella and work light beside it."
+summary: "The Salish Star cargo van, the generic van, the Pacific Crown patrol rover, the Warden car, the human truck, the dwarf truck and the parked Pacific Crown seaplane: approved designs and finished models in Unreal. The two parked seaplanes, the HARBOUR 11 news van, a Salish Star van, the Warden car and a generic van are in the pier level; the rovers, the dwarf truck and a second Salish Star van are in the docks. The crew's seaplane, Slack Tide, is an approved model in Unreal, not placed yet. The news van stands in the pier car park, set up for a live report with a TV camera, umbrella and work light beside it."
 aliases: ["Salish Star van", "Generic van", "Utility van", "Patrol rover", "Pac patrol rover", "Warden car", "News van", "HARBOUR 11 news van", "Human truck", "Dwarf truck", "Pacific Crown seaplane", "Slack Tide"]
 tags: ["production", "docks", "pier", "vehicles", "prologue"]
-fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes, news van, Salish Star van, Warden car, generic van)", "status": "In Unreal, pier vehicles placed, docks vehicles waiting", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks and the pier", "level": "Prologue pier (seaplanes, news van, Salish Star van, Warden car, generic van)", "status": "In Unreal, pier vehicles and docks vehicles placed except the human truck", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-25"}
 related: ["The getaway", "Docks greybox build", "SEA SEC boat build", "The Wardens", "Pacific Crown", "Salish Star", "HARBOUR 11"]
 source: "Thread \"Mock up the prologue vehicles\" (Dec 22)"
 decisions:
@@ -66,6 +66,12 @@ decisions:
   - date: 2026-12-24
     text: "Approved putting the finished patrol rover in place of the four old test rovers in the docks' truck lot. Saving it in the level waits for the game pictures. Picked on a decision card."
     quote: "Both signs and the rovers"
+  - date: 2026-12-24
+    text: "The old rovers at the docks guard posts get swapped for the finished one too, so the docks have one rover design. Seen in the game before saving."
+    quote: "oh yeah for sure"
+  - date: 2026-12-25
+    text: "Save the finished rovers at guard posts 1, 2, 4 and 5, with a shadow under each and under the four in the truck lot. Picked on a decision card."
+    quote: "Save all four"
 gallery:
   - src: /images/prologue-vehicles/pier-salish-van.jpg
     caption: "The Salish Star van placed in the loading bay by the pier market, delivering stock."
@@ -254,7 +260,7 @@ gallery:
     date: 2026-12-22
     source: "project-files/vehicles/models/"
 ---
-Seven road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the news van, the Salish Star van, the Warden car and the rust generic van are in the pier level. The rover, both trucks and a second Salish Star van wait for the new docks layout.
+Seven road vehicles, a parked seaplane and the crew's own seaplane for the prologue. Most build on one that was already in the levels. The two seaplanes are placed at the pier; the news van, the Salish Star van, the Warden car and the rust generic van are in the pier level. The rovers, the dwarf truck and a second Salish Star van are in the docks; the human truck isn't placed there yet.
 
 ## Where they go
 Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's. All three pier vehicles are placed and saved in the pier level (Dec 23), not committed to Diversion. Art Director, on the Unreal pictures: Warden car and generic van lock, Salish Star van lock with one small fix, since made.
@@ -271,7 +277,7 @@ Jordan settled the split on Dec 23 (see Decisions). The exact spots are Claude's
 - **Update 1 (Dec 24):** the Salish Star van moved 1 m north and 25 cm east from (-9240, 13110), one of the small pier changes Jordan approved, to open the view back towards the Otter. All three shadows got wider tyre spots, so the van's back wheel no longer looks lifted. `PierVehicles_Dec24_update1.zip`; `g.move(back=True)` puts the van back.
 - **Gotcha:** after the shadow pictures are imported again, the sheets don't draw until their material instances or the level are reloaded.
 - **Measured (Dec 23):** the walk up the lane to the park gate is clear in Play. Streaming textures use 398 of 600 MB there, plus 657 MB that never streams.
-- The docks spots wait for the new docks layout.
+- In the docks (level list, Dec 24): the dwarf truck, a Salish Star van and rover 07, placed with the new layout. For the other rovers, see Docks rover swap. The human truck isn't placed there yet.
 - **Retired cars:** the blocky pickup, vans and sedans on the layer `DL_Pier_OldLayout` show in the editor, but that layer is not started in Play. Hide it before judging a picture.
 - **Open:** the Warden car's badge says MEGA VAN, and the pier is in Victoria. Does the Wardens' area cover Victoria too, or does the car there need its own badge?
 
@@ -346,7 +352,24 @@ The blank red squares seen in the docks' truck lot are on four old test rovers, 
 
 - Numbers 03, 05, 08 and 11, with plates PCS 0103, 0105, 0108 and 0111 and different amounts of mud. They are Claude's picks. Each is a 2048 body texture, because the player passes about 18 m away.
 - Lamps are off, and the roof lamps point different ways. The old rovers are still in the map, invisible and without collision (set on their mesh part, not on the actor).
-- The same old model still stands at the `PacPost` guard posts. They are not part of this swap.
+
+### Guard posts (Dec 25)
+The same swap at the guard posts, saved in the docks Dec 25 and right after a reload. Not committed to Diversion.
+
+![The finished patrol rover at the guard post the player walks past](/images/prologue-vehicles-build/guard-post-rover-unreal.jpg)
+
+| Post | Number, plate | Place |
+|---|---|---|
+| 1 | 02, PCS 0102 | 2.1 m from the old one and turned to the road, because the old one had its nose in the police building. Its amber light moved with it. The player can't see this post from any ground they can walk on. |
+| 2 | 06, PCS 0106 | The old place. The player walks past it from the landing. |
+| 4 | 09, PCS 0109 | 80 cm from the old place, clear of the building. Far from the walk. |
+| 5 | 12, PCS 0112 | The old place. Far from the walk. |
+
+- **Post 3** keeps its old rover: the whole post is hidden in the game, because Slack Tide moors there.
+- **Shadows:** most docks lights cast none, so the rovers looked as if they floated. Each of the eight finished rovers in the docks has a baked shadow sheet under it (`MI_PatrolRover_Contact`, strength 0.97), like the pier vehicles. Put one under any rover placed later.
+- **Numbers used:** 02, 03, 05, 06, 07, 08, 09, 11 and 12. The new ones are Claude's picks.
+- Headlights are off; the old rovers had theirs on. The amber light over each roof has no lit lamp to come from yet.
+- Files, with the undo: `docks-kit/guard-post-rovers/PostRovers_SAVE_for_Unreal.zip`. Undo it before `ShedSigns_for_Unreal.zip`. Maps from before: `Saved/Backups/PostRovers_20261225_110011`.
 
 ## Placeholders
 The news van's plate CV 1104, other plates, the van's number 27, the rover's number 07, and the human truck's name NIGHT TIDE and number 31 are Claude's picks, not settled.
