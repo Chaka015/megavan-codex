@@ -2,10 +2,10 @@
 title: "Yard and harbour vehicles build"
 type: "build"
 canon: "Canon"
-summary: "The docks forklift and yard tractor, the civilian hatchback in four paints and the work boat: approved designs and finished models. All are placed and saved in the pier and docks levels."
+summary: "The docks forklift, yard tractor and container crane truck, the civilian hatchback in four paints and the work boat: approved designs and finished models. All are placed and saved in the pier and docks levels."
 aliases: ["Crane truck", "Reach stacker", "Forklift", "Yard forklift", "Yard tractor", "Terminal tractor", "Hatchback", "Civilian car", "Work boat", "Kettle"]
 tags: ["production", "docks", "pier", "vehicles", "harbour", "prologue"]
-fields: {"area": "The docks, the pier and the harbour", "level": "LVL_MV_Prologue_Pier, LVL_MV_Prologue_Docks", "status": "Placed in both levels; guard paths near the docks machines not tested", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-23"}
+fields: {"area": "The docks, the pier and the harbour", "level": "LVL_MV_Prologue_Pier, LVL_MV_Prologue_Docks", "status": "Placed in both levels; guard paths near the docks machines not tested", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
 related: ["Prologue vehicles build", "Docks greybox build", "Harbour boats build", "Pacific Crown"]
 source: "Thread \"Find art that breaks our look\" (Dec 23)"
 decisions:
@@ -18,6 +18,9 @@ decisions:
   - date: 2026-12-24
     text: "Approved building the container crane truck in Blender from its mockup, in place of the grey reach stacker, and swapping the grey straddle carrier for one of our finished trailers."
     quote: "yes"
+  - date: 2026-12-24
+    text: "Approved saving the crane truck and the parked trailer in the docks level, after seeing before and after pictures."
+    quote: "Save both (picked on a card)"
 gallery:
   - src: /images/yard-harbour-vehicles/forklift-sheet.jpg
     caption: "The yard forklift mockup sheet: the approved design the model was built from. The line saying nothing is built in Blender is out of date."
@@ -49,6 +52,12 @@ gallery:
     status: "Approved"
     date: 2026-12-24
     source: "project-files/vehicles/reach-stacker/reach-stacker-mockup-1.jpg"
+  - src: /images/yard-harbour-vehicles/crane-truck-before-after.jpg
+    caption: "Before and after in the docks: the crane truck in place of the grey reach stacker, and the parked trailer in place of the straddle carrier. Brightened a little."
+    kind: "capture"
+    status: "Approved"
+    date: 2026-12-24
+    source: "project-files/docks-kit/crane-truck/card/crane-truck-before-after.jpg"
   - src: /images/yard-harbour-vehicles/models.jpg
     caption: "The four finished models: forklift, yard tractor, hatchback and work boat."
     kind: "model"
@@ -103,7 +112,11 @@ The container crane truck, or reach stacker, replaces the grey blocks (`Veh_Reac
 - Harbour blue and cream, Pacific Crown crown and PCC. Fleet number R31 is a placeholder.
 - 13.4 m long and 7.2 m high with the arm raised. It holds a painted Salish Star container over the stack in front.
 - The tall grey straddle carrier (`Veh_StraddleCarrier_01`), seen only through a fence, comes out. A finished trailer with two containers is parked there instead.
-- **State:** the game model is built. It is not in Unreal yet. The first try in the docks is unsaved, to check that it still works as cover and the guards still walk their paths.
+- **State:** both are placed and saved in the docks (Dec 24), and still there after a reload. The maps from before are in `Saved/Backups/CraneTruck_20261224_195435`. The script's undo step brings the 35 grey pieces back.
+- **Hiding there:** Gabe takes cover on both long sides, and Wren and Lu follow round it. It is a short stop, not a safe place: Guard Two walks round the truck and spotted Gabe in cover on both sides in tests, and the camera looks at the back of the truck. The darker waiting spots are by Lu's second box and by Gate 2.
+- **Unreal:** `BP_ReachStacker`, meshes and sheets in `/Game/Megavan/Props/Vehicles/ReachStacker`. `place_crane_truck.py` in the package has the steps check, place, undo and save.
+- **Gotchas:** the game looks for cover about 45 cm up, so a vehicle's collision must start near 20 cm or Gabe only crouches. Flat lamp lenses can end up facing inwards, which Unreal hides. Thin grooves break into dashes at a distance; model the rubber strip instead.
+- **Later:** more paint chips and grease on the yellow lifting frame.
 - Files: `/mnt/project-files/docks-kit/crane-truck/` and `/mnt/project-files/vehicles/reach-stacker/`
 
 ## In the levels
