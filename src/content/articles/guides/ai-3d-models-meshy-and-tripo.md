@@ -36,18 +36,19 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 | Older man (WorkerA) | In Unreal. Jordan: replace the stand-ins with him |
 | Young man (WorkerC) | In Unreal. Jordan: replace the stand-ins with him. Reads older than 25 |
 | Woman (WorkerB) | In Unreal with her first face, which read as a man's. New face, loose hair and lower bun made in Blender on Dec 25; not yet tested in Unreal, and Jordan sees her before she's placed |
-| Guard (Guard) | In Unreal. Body from Meshy; vest, forearm guards, belt, radio, baton, pistol, handcuffs and gloves modelled by hand. Hand, straps, baton and skin colour corrected in update 1, not re-reviewed |
+| Guard (Guard) | In Unreal. Body from Meshy; vest, forearm guards, belt, radio, baton, pistol, handcuffs and gloves modelled by hand. Still to fix after the second art review: the glove's fingers and cuff, the forearm straps standing off the arm, and a holder for the baton |
 
 ![The three workers in Unreal, night and rain, one sodium lamp](/images/ai-3d-models-meshy-and-tripo/orc-workers-unreal.jpg)
 
 - **Cost:** 35 credits each (30 for the textured model, 5 for the skeleton). 963 credits were left on Dec 24, after all four.
-- **Size:** the workers are 72,996 triangles close up, then 26k, 10k and 3.6k further away. The guard is 119,774, then 43k, 17k and 6k. Colour and normal maps are capped at 2K, except the guard's colour map at 4K. Before update 1, textures took about 35 MB per worker and 70 MB for the guard.
+- **Size:** the workers are 72,996 triangles close up, then 40k, 14k and 10k further away (the woman 40k, 28k and 22k). The guard is 119,774, then 56k, 26k and 20k. Colour and normal maps are capped at 2K, except the guard's colour map at 4K. Before update 1, textures took about 35 MB per worker and 70 MB for the guard.
 - **The guard:** 119,774 triangles, 52 bones with separate fingers, and three animations: standing, holding out a hand, walking. Four material slots: body, tusks, gear and the radio's red lamp. Place him at scale 1.12 (about 2.13 m).
 - **Close to the player:** use Meshy for the body and cloth only. Hard gear built separately looks sharper and can be changed on its own. Meshy's fingers come fused, so ours were rebuilt from the knuckles.
 - **What Meshy gets right:** clothes, folds, boots and colour, close to the approved picture.
 - **What it doesn't:** eyes and tusks are only painted on, hands have no finger bones, jackets tear at the armpit when the arms move, and faces drift older and angrier than the picture.
 - **Clean up in this order:** weld the raw mesh first, or reducing it opens the seams. Then new UVs, bake the maps, repaint the eyes, model the tusks, smooth the shoulder weights and add finger bones.
-- **In Unreal:** saved in `/Game/Megavan/Characters/Orcs` (`WorkerA`, `WorkerB`, `WorkerC`, `Guard`, `M_OrcWet`). Not placed in any level. Update 1 (lower detail, looping walks, chest passes, guard fixes) is packed but not yet tested there.
+- **In Unreal:** saved in `/Game/Megavan/Characters/Orcs` (`WorkerA`, `WorkerB`, `WorkerC`, `Guard`, `M_OrcWet`). Not placed in any level. Update 1 is partly saved: the looping walks and runs, the older worker, the guard and the wetter material. Worker C's and the woman's new meshes were held back because their lower-detail versions had holes. New ones are packed for all four and tested in Blender, but not yet in Unreal.
+- **Holes in lower-detail versions:** the clothes are thick, with an outer and an inner layer, and Blender's Decimate pushes the layers through each other. Use `lods.py` (meshoptimizer) instead, then `hole2.py` to test it and `lren.py` to look at it. All three are in `/mnt/project-files/orc-concepts/tools/`.
 - **Import faults to expect:** Meshy's animation files are in metres, so import them at scale 100 or the body vanishes. Meshes can lose their material slots on import. Its clips start and end between whole frames (0.8 to 25.6), so read them at their own ends or the loop jumps by 2.6 cm.
 - **Walking speed:** 137 cm/s for the walk and about 490 for the run, times the actor's scale. Start each worker at a different point, or they march in step.
 - **Still to do:** test the woman's new face in Unreal, a stronger wet look, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons. For the guard: closer skin detail, a sharper holster, and a more angular vest like the concept's.
@@ -72,8 +73,8 @@ Jordan approved all seven. Six are built and saved in Unreal (`/Game/Megavan/Cha
 ![In Unreal beside Wren, who is on the right](/images/ai-3d-models-meshy-and-tripo/six-figures-unreal.jpg)
 
 - **Quality:** clearly below Wren in face, eyes and hair, but good enough for background people (Art Director, Dec 25). Don't use one for a speaking part.
-- **Update 1:** the fixes in the table and three lower-detail versions each are packed, but not yet tested in Unreal.
-- **Size:** all are over the Mid budget of 25k triangles up close. Update 1 adds 40k, 11k and 4k versions for distance (54k, 14k and 4k for the guard). Check the frame rate before using many.
+- **Update 1:** the fixes in the table and three lower-detail versions each are packed, but not yet tested in Unreal. The lower-detail versions were rebuilt on Dec 25 to close holes at long range.
+- **Size:** all are over the Mid budget of 25k triangles up close. Update 1 adds 40k, 14k and 10k versions for distance (40k, 16k and 12.5k for the charm seller; 54k, 26k and 20k for the guard). Check the frame rate before using many.
 - **Walking speed at scale 1, in cm/s:** guard 107, fishmonger 149, charm seller 97, tape seller 145, businessman 111, elf woman 144. Nobody has been watched moving across a floor yet.
 - **Still weak:** moulded hair, painted eyes, one bone for all four fingers, and small creases on coat backs when walking.
 - **Long coats and loose sleeves:** Meshy fuses a sleeve to the body where they touch, so it stretches when the arm swings. `civrig.py` cuts them apart, walls both sides and gives the coat its own weights.
