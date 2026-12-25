@@ -2,10 +2,10 @@
 title: "Docks yard floor build"
 type: "build"
 canon: "Canon"
-summary: "A finished floor for the docks yard: jointed concrete, wear, drains and port paint in place of today's one plain surface. Approved by Jordan on Dec 24; being tested in Unreal, not placed yet."
+summary: "A finished floor for the docks yard: jointed concrete, wear, drains and port paint in place of today's one plain surface. Approved by Jordan on Dec 24 and tried in an Unreal test level on Dec 25; not in the docks yet."
 aliases: ["Yard floor", "Docks floor", "Docks ground"]
 tags: ["production", "docks", "prologue", "surfaces"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Approved, in an Unreal test level before placing", "lead": "Environment Art Lead, Graphic Designer; Art Director reviews", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Approved and tried in Unreal; version 2 waits to go into the docks", "lead": "Environment Art Lead, Graphic Designer; Art Director reviews", "updated": "2026-12-25"}
 related: ["Docks kit build", "Docks greybox build", "Docks stealth test build", "Freight shed build"]
 source: "Thread \"Design the docks yard floor\" (Dec 24)"
 decisions: [{"date": "2026-12-24", "text": "The finished yard floor is approved as drawn: build it, test its cost in a test level, then place it in the docks.", "quote": "Yes, place it (picked on a card)"}]
@@ -61,13 +61,33 @@ The wording on the ground (GATE 2, KEEP CLEAR) is a placeholder for the Lead Wri
 
 - Present floor: the old material has no textures at all; its slab lines and puddles are worked out in the material. The new one adds one map of the whole yard (4096 x 1024) and a concrete scan we already own, from the AmericanDiner pack, copied at 2048.
 
-The meshes, textures and script (`yard_floor.py`) are ready. Next come the import and a test level, then placing.
+## The trial (Dec 25)
+
+Imported and tried in an empty level. It draws properly and nothing is mirrored. The new textures take 17.9 MB. The docks without it run at about 23 ms a frame, with the graphics card needing 5 of those, so there is room for it. What the floor itself costs isn't measured yet.
+
+An art review of the pictures found six faults and one badly placed figure. Version 2 fixes them inside the approved drawing, but has only run outside Unreal:
+
+| Fault in the trial | Fix |
+|---|---|
+| Drains and cracks paler than the concrete | Darker, and no shine of their own. The drain picture is now 512 x 256, so it gets smaller copies for far away |
+| Paint like new tape | Thinner, more matt, with the concrete showing through |
+| Slab joints too faint | Wider and darker, with chipped edges |
+| The concrete repeats every 3 m | A second, turned layer of the same scan in large soft patches |
+| The quay as clean as the yard | Rust stains and damp in the last 9 m, faded out in the hiding places |
+| A drain through a painted walking figure | The figure moved 80 cm |
+
+Next: update the assets, place, compare pictures from the player's height, run the docks tests, and save if everything holds.
 
 ## Open
 
-- Look and cost in Unreal: not measured yet.
-- The hiding place by Lu's second box is brightly lit in the review capture. It may be the crane light passing. Passed to the stealth work.
+- Look and frame cost in the docks: not measured yet.
+- Tyre marks are soft smudges up close; judge them in the docks.
+
+## Gotchas
+
+- On a floor this dark, shine is about as bright as colour. The dark cracks came out paler than the concrete, most likely from the default shine of a decal (specular 0.5), so version 2 sets it to 0. Not confirmed in Unreal yet.
+- Unreal 5.9 Python: `unreal.CustomInput()` takes no name; set `input_name` afterwards. Set a decal material's blend mode before its domain, or it logs one harmless compile error.
 
 ## Files
 
-Project files `docks-yard-floor/`: `before-and-after.jpg`, `yard-floor-plan.jpg`, `mockups/`, `brief.md`, `review/` (two Art Director reviews), `scripts/` (one layout file, `design.py`, draws the plan, the mockups and the meshes) and `game/` (meshes, textures, README).
+Project files `docks-yard-floor/`: `before-and-after.jpg`, `yard-floor-plan.jpg`, `mockups/`, `brief.md`, `review/` (three Art Director reviews), `scripts/` (one layout file, `design.py`, draws the plan, the mockups and the meshes) `game/` (meshes, textures, README), `trial-results/` and `YardFloor_v2_for_Unreal.zip`.
