@@ -15,13 +15,13 @@ decisions:
 gallery:
   - src: /images/docks-boss-light-build/unreal-open.jpg
     caption: "Night test in Unreal: open, when it has you."
-    kind: screenshot
+    kind: capture
     status: Working
     date: 2026-12-25
     source: /mnt/project-files/docks-cranes/captures/security-test/glow2/
   - src: /images/docks-boss-light-build/unreal-shut.jpg
     caption: "Night test in Unreal: armour shut, only the eye watching."
-    kind: screenshot
+    kind: capture
     status: Working
     date: 2026-12-25
     source: /mnt/project-files/docks-cranes/captures/security-test/glow2/
