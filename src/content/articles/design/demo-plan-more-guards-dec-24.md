@@ -2,16 +2,16 @@
 title: "Demo plan: More guards on the alarm (Dec 24)"
 type: "gdd"
 canon: "Draft"
-summary: "What the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through the gate behind you, search and leave. Carry the alarm through Lu's gate and they cut you off before Gate 2. Jordan said yes on Dec 25 to putting it in the docks; the version that saves hasn't run yet."
+summary: "What the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through the gate behind you, search and leave. Carry the alarm through Lu's gate and they cut you off before Gate 2. In the docks and saved since Dec 25, on Jordan's yes."
 aliases: ["Reinforcements", "Response clock", "Alarm countdown"]
 tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-25"}
 related: ["Demo plan: Docks stealth and hacking (Dec 23)", "Gameplay design: In-game screens (Dec 24)", "Docks stealth test build", "Docks frame time"]
 source: "Proposal by Claude, Dec 24, 2026, from Jordan's Dec 1 decisions on missions, enemies and combat"
 decisions: [{"date": "2026-12-25", "text": "The alarm clock and the two extra guards go into the docks: 45 seconds in sight brings two guards through the gate behind you, and going through Lu's gate with the alarm still on brings them ahead of you before Gate 2 after 10 seconds.", "quote": "Yes, put them in"}]
-gallery: [{"src": "/images/demo-plan-more-guards-dec-24/more-guards.jpg", "caption": "What the alarm counts down to, in the grey test yard.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-more-guards/"}, {"src": "/images/demo-plan-more-guards-dec-24/ahead-plan.jpg", "caption": "The cut-off before Gate 2: where the two guards step out, and how to avoid them.", "kind": "map", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/morning/"}, {"src": "/images/demo-plan-more-guards-dec-24/lane-both-men.jpg", "caption": "Both guards in the lane before Gate 2, from the player's camera in the docks.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/morning/"}]
+gallery: [{"src": "/images/demo-plan-more-guards-dec-24/more-guards.jpg", "caption": "What the alarm counts down to, in the grey test yard.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-more-guards/"}, {"src": "/images/demo-plan-more-guards-dec-24/ahead-plan.jpg", "caption": "The cut-off before Gate 2: where the two guards step out, and how to avoid them.", "kind": "map", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/morning/"}, {"src": "/images/demo-plan-more-guards-dec-24/lane-both-men.jpg", "caption": "Both guards in the lane before Gate 2, from the player's camera in the docks.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/morning/"}, {"src": "/images/demo-plan-more-guards-dec-24/alarm-in-the-docks.jpg", "caption": "The clock on screen in the docks, just after Gabe is reported.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/in-the-docks/"}]
 ---
-The alarm strip Jordan approved on Dec 24 counts down to more guards, but nothing in the docks sends any. This is how it works. **Jordan said yes on Dec 25 to putting it in the docks**, from a card that gave the 45 seconds, the cut-off before Gate 2 and the hiding times. The finer numbers are Claude's and nobody has played them by hand, so expect to tune them.
+The alarm strip Jordan approved on Dec 24 counts down to more guards, and this is what sends them. **It is in the docks and saved since Dec 25,** on Jordan's yes to a card that gave the 45 seconds, the cut-off before Gate 2 and the hiding times. The finer numbers are Claude's and nobody has played them by hand, so expect to tune them.
 
 ## Already decided
 From Jordan's answers of Dec 1 ([[Gameplay design: Changes]], section 15), unless dated otherwise:
@@ -63,7 +63,6 @@ The two guards stand asleep outside the gate until they're needed, with their bo
 ## Still open
 - **Tougher guards after a kill.** Decided on Dec 1, but it needs dwarf guards from Tony. For now the same two come sooner.
 - **Shooting.** Guards in our tests only say they would shoot. Once they do, a limit on how many shoot at once belongs in Tony's guard brain.
-- The approved strip can read this clock, but isn't in the docks yet. Until then ALARM and SEARCHING show as plain text.
 
 ## The test level
 `LVL_MV_GB_MoreGuards`, a copy of the grey yard, with `BP_MV_GB_MoreGuards`. Tony's guards are placed copies, unchanged, and none of our other Blueprints is edited. Every number is on the placed `GB_MoreGuards`.
@@ -82,8 +81,8 @@ Frame time: 9.27 ms in the plain yard, 9.48 with the two asleep and the worker a
 
 **To play it:** open the level and press Play. Let the camera by the gate or a guard see you and stay in sight, or hide with C in a dark corner and wait.
 
-## In the real docks: a trial that saves nothing
-It puts the clock in the docks in memory only, so Jordan can see it before anything is saved.
+## In the real docks
+It was tried in the docks three times without saving, then saved on Dec 25.
 
 - **One clock for both halves.** In the first half the two come through Gate 1. Once you're past Lu's gate they come through that one, from behind the containers by Guard One's round.
 - Asleep they wait under the ground, so nobody passes them in the truck lot.
@@ -123,7 +122,8 @@ The yard guards don't fire yet. One who is sure of you stops and prints "He woul
 - Hidden by Gate 2, Gabe wasn't found. They left after 41 seconds and the way was clear.
 - At Lu's gate both ran through with Gabe in plain view and Wren and Lu standing in it.
 - **When Gate 2 opens in plain view of a guard,** he used to flip between going home and being sure about five times a second. Fixed, and passed in Unreal on Dec 25 (4 of 4 in the test level, 3 of 3 in the docks).
-- **They also walked home towards Gabe.** Now they leave through Lu's gate, away from him. Rehearsed only; it is tested in the docks before anything is saved.
+- **They also walked home towards Gabe.** Now they leave through Lu's gate, away from him, also when one was already on his way to look for him. Passed in the docks twice (4 of 4) before the save.
+- **A guard already sure of Gabe when Gate 2 opens stands and watches him,** and goes home once Gabe is out of sight. Played with keys he stood 5 m away for the whole 16 seconds. Kept on purpose (Claude's call): turning his back on somebody he can see would look odder. Look at it again when the yard guards fire.
 
 Simulated from Gate 1 to Gate 2, 8 starts each, with nobody firing:
 
@@ -136,8 +136,14 @@ Simulated from Gate 1 to Gate 2, 8 starts each, with nobody firing:
 
 The waiting players who still met them were seen again on the way back to the gate. "Balance the docks difficulty" agrees with the 10 seconds, two men, and 45 seconds unchanged. If yard guards ever fire, it asks that only one of these two fires at a time. "Make the docks guards fight back" has that in its design, and puts all guns away once Gate 2 is open.
 
-## Into the docks
-`DocksMoreGuardsSwitch.zip` tests everything in the docks unsaved, then saves `BP_MV_GB_MoreGuards`, `LVL_MV_Prologue_Docks_Stealth` and the chart `MC_GB_Docks`, which then goes loud on `GB.Docks.AlarmReported` alone. It runs after the switch of Lu's gate to the chart. **Not run yet.** The three files belong together: without the guards, nothing would make the docks loud.
+## Saved in the docks, Dec 25
+`DocksMoreGuardsSwitch_v2.zip` ran at 10:32 AM (Vancouver). The first version was undone, because one guard still came 4 m towards Gabe after Gate 2 opened.
+
+- **Saved together:** `BP_MV_GB_MoreGuards`, `LVL_MV_Prologue_Docks_Stealth` and the chart `MC_GB_Docks`, which now goes loud on `GB.Docks.AlarmReported` alone. They belong together: without the guards, nothing would make the docks loud.
+- **Checked:** the docks 15 of 15, Gate 2 in plain view 3 of 3, Lu's gate 17 of 17, all older docks tests, and the linked prologue 63 of 63 afterwards.
+- **On screen:** the display reads this clock, so the strip shows ALARM with "More guards in 0:43".
+- **To take it out:** `more_docks.back()`, then `chart_alarm.alarms()` and `chart_alarm.save()`. Do this before undoing the switch of Lu's gate.
+- Nobody has played it by hand yet.
 
 ## Files
-Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the docks, first run), `docks-trial/DocksMoreGuards_trial2.zip` (with the two fixes), `docks-trial/DocksMoreGuards_trial3.zip` (the fault at Gate 2), `docks-switch/DocksMoreGuardsSwitch.zip` (the version that saves), `morning/ahead-plan.jpg` (a map of the first fix) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
+Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the docks, first run), `docks-trial/DocksMoreGuards_trial2.zip` (with the two fixes), `docks-trial/DocksMoreGuards_trial3.zip` (the fault at Gate 2), `docks-switch/DocksMoreGuardsSwitch_v2.zip` (the version that is saved, results in `docks-switch/results/`), `morning/ahead-plan.jpg` (a map of the first fix) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
