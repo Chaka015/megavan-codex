@@ -60,6 +60,7 @@ The numbers sit on the placed `GB_GuardFire`. `FireLimit` is how many guns can b
 - **Before guards fire in the docks,** the zones there must ignore the Weapon channel, or shots stop inside them (found by the difficulty thread). Guards placed there also have `Armed` off; this Blueprint turns it on during Play.
 
 ## Open
+- **For the next version, not built (proposed by the difficulty thread):** a guard sent to Lu's box, or brought to the gate by a second wrong press, never fires while he is on that errand. He only pulls Lu off, because Lu can't move there.
 - Does a second of warning feel fair, and does one guard feel dangerous enough at 18 to 28 seconds to go down? Only playing it will tell.
 - Whether guards may shoot Wren and Lu is Jordan's call. The Dec 1 decision says guards can spot them; the docks today notice only the played character.
 - In the docks this should come only together with a limit on sprint, as the difficulty page proposes.
