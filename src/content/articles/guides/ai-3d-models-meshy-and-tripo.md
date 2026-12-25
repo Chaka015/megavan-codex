@@ -33,19 +33,24 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 
 | | State |
 |---|---|
-| Older man (WorkerA) | Art Director passed him for a test in Unreal |
-| Woman (WorkerB), young man (WorkerC) | Passed for a test, with fixes. Her face still reads masculine and his reads older than 25 |
-| Guard (Guard) | Built. Body from Meshy; vest, forearm guards, belt, radio, baton, pistol, handcuffs and gloves modelled by hand. Art Director passed him for a test with fixes; those fixes are made but not re-reviewed |
+| Older man (WorkerA) | In Unreal. Art Director: ready to replace the stand-in |
+| Young man (WorkerC) | In Unreal. Art Director: ready to replace the stand-in. Reads older than 25 |
+| Woman (WorkerB) | In Unreal. Her face reads as a man's and needs softening first |
+| Guard (Guard) | In Unreal. Body from Meshy; vest, forearm guards, belt, radio, baton, pistol, handcuffs and gloves modelled by hand. Hand, straps, baton and skin colour corrected in update 1, not re-reviewed |
+
+![The three workers in Unreal, night and rain, one sodium lamp](/images/ai-3d-models-meshy-and-tripo/orc-workers-unreal.jpg)
 
 - **Cost:** 35 credits each (30 for the textured model, 5 for the skeleton). 963 credits were left on Dec 24, after all four.
-- **Size:** 72,864 triangles for B and C, 2K textures, 30 bones, walk and run included. That is hero budget, so check the frame rate before using many.
+- **Size:** the workers are 72,996 triangles close up, then 26k, 10k and 3.6k further away. The guard is 119,774, then 43k, 17k and 6k. Colour and normal maps are capped at 2K, except the guard's colour map at 4K. Before update 1, textures took about 35 MB per worker and 70 MB for the guard.
 - **The guard:** 119,774 triangles, 52 bones with separate fingers, and three animations: standing, holding out a hand, walking. Four material slots: body, tusks, gear and the radio's red lamp. Place him at scale 1.12 (about 2.13 m).
 - **Close to the player:** use Meshy for the body and cloth only. Hard gear built separately looks sharper and can be changed on its own. Meshy's fingers come fused, so ours were rebuilt from the knuckles.
 - **What Meshy gets right:** clothes, folds, boots and colour, close to the approved picture.
 - **What it doesn't:** eyes and tusks are only painted on, hands have no finger bones, jackets tear at the armpit when the arms move, and faces drift older and angrier than the picture.
 - **Clean up in this order:** weld the raw mesh first, or reducing it opens the seams. Then new UVs, bake the maps, repaint the eyes, model the tusks, smooth the shoulder weights and add finger bones.
-- **In Unreal:** meant for `/Game/Megavan/Characters/Orcs/WorkerA`, `WorkerB`, `WorkerC` and `Guard`. Not imported or tested yet.
-- **Still to do:** the clip-on work pass, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons. For the guard: closer skin detail, a sharper holster, and a more angular vest like the concept's.
+- **In Unreal:** saved in `/Game/Megavan/Characters/Orcs` (`WorkerA`, `WorkerB`, `WorkerC`, `Guard`, `M_OrcWet`). Not placed in any level. Update 1 (lower detail, looping walks, chest passes, guard fixes) is packed but not yet tested there.
+- **Import faults to expect:** Meshy's animation files are in metres, so import them at scale 100 or the body vanishes. Meshes can lose their material slots on import. Its clips start and end between whole frames (0.8 to 25.6), so read them at their own ends or the loop jumps by 2.6 cm.
+- **Walking speed:** 137 cm/s for the walk and about 490 for the run, times the actor's scale. Start each worker at a different point, or they march in step.
+- **Still to do:** the woman's face, a stronger wet look, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons. For the guard: closer skin detail, a sharper holster, and a more angular vest like the concept's.
 
 Files and scripts: `/mnt/project-files/orc-concepts/` (`log.md`, `meshy/`, `meshy/worker1/tools/`, `unreal/`).
 
