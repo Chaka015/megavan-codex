@@ -9,7 +9,7 @@ fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
-> [!note] **In Unreal since Dec 25: version 5, ready to play.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk itself still has its older talk ([[Pier walk build]]). 
+> [!note] **In Unreal since Dec 25: version 6, ready to play.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk itself still has its older talk ([[Pier walk build]]). 
 
 Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
@@ -26,7 +26,7 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 | 6 | Docks to Gate 2 | `LVL_MV_Prologue_Docks` | Yes | As soon as the level opens | Gate 2 opens when Gabe walks up to it. After that nothing leads on |
 | 7 | Ray's scene and the truck | `LVL_MV_GB_RayScene`, a grey test on Tony's mission charts  | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
 | 8 | The headlights | `LS_DF_HDL`, a rough film, 55 s: [[Docks rough films]] | As a film, in its test level | | |
-| 9 | Last run to the boat | `LVL_MV_GB_Getaway`, a grey test | Yes, in its test level | Gabe behind the cab | The fact `GB.Getaway.AtLadder` |
+| 9 | Last run to the boat | `LVL_MV_GB_LastRun`, a grey test on Tony's mission charts | Yes, in its test level | Gabe behind the cab | The fact `GB.Getaway.AtLadder` |
 | 10 | Getaway, end scenes and name, Declan's phone | `LS_DF_GET`, `LS_DF_TRL` and `LS_DF_PHN`, rough films, 86, 25 and 21 s: [[Docks rough films]] | As films, in their test level | | |
 
 ## What is missing at each handover
@@ -84,7 +84,7 @@ Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click i
 
 **Two traps in the last run:** Left Ctrl rolls Gabe out from behind the cab, and O starts it again as the loud version.
 
-If all three go down, the docks start again on the landing and the last run at its own start.
+If all three go down, the docks start again on the landing. The last run starts again at the cab, or at the last checkpoint you reached.
 
 **What is temporary**
 - The films: held poses. The pier films are silent; the docks films have placeholder sounds and words on screen.
@@ -96,17 +96,18 @@ If all three go down, the docks start again on the landing and the last run at i
 After Play, don't save Tony's mission charts if Unreal says they changed.
 
 ## Checked, and not checked
-**Version 5 ran in Unreal on Dec 25 and is saved.** The automatic run passes 50 of 50 on the full route, twice. The second time the last run was played to the ladder by its own test script, which takes the gunner away, so the fight wasn't tested there. Tony's pitch, the meeting, Ray's scene, the truck and the docks films were played whole with simulated keys in version 4. A scripted walk from the pub door to the plane boards and takes off. The long walk through the docks was skipped by moving Gabe. Nobody has played it by hand yet.
+**Version 6 ran in Unreal on Dec 25 and is saved.** The automatic run passes 63 of 63 on the full route, then 55 of 55 with the last run played to its end. That second run uses the last run's own test script, which takes the gunner away, so the fight wasn't tested there. Tony's pitch, the meeting, Ray's scene, the truck and the docks films were played whole with simulated keys in version 4. A scripted walk from the pub door to the plane boards and takes off. The long walk through the docks was skipped by moving Gabe. Nobody has played it by hand yet.
 
 - **Loading:** start to pier 3 seconds, pier to docks 10, docks to last run 2. The screen is black meanwhile. All of them had been open earlier in that session, so a first load may take longer.
 - **Handovers:** the player is Gabe with the controls and the crew display back every time, and all three crew stand on the landing after the flight.
-- **All three down:** the docks start again on the landing without the flight, and the last run at its own start.
+- **All three down:** the docks start again on the landing without the flight. In the last run, going down after the split starts again at the split.
 - **Seen in passing:** test text from the levels shows on the black cards. That is editor only.
 - **Gate 2:** the link follows the docks' own mission chart, through its fact `Docks.Gate2.Open`.
 - **Films and the crew display:** Tony's key list, the health and the pad picture are one display, `WBP_Megavan_HUD`. The link makes it invisible during films and cards and brings it back when play starts. A film played without the link shows it on top.
 - **After Tony's last shot** it goes straight to black, and the card stays up until the pier opens. Then about a second of plain black.
 - **Declan's old goodbye:** the walk's chart needs those four lines to finish before Wren and Lu set off, so the link lets them pass unseen at eight times the speed, about a second, while the screen is black. Whether that second makes odd sounds isn't checked. The workaround goes when the new pier walk is in.
-- **Still to fix:** if you start with key 3, the ammo count shows on the black Takeoff card.
+- **The ammo count** is a part of Gabe's own Blueprint, not of Tony's display. The link hides it too during films and cards.
+- **For anyone testing one piece:** `Step` in a level's address is a line number in the link's list, and the link never looks at the level's name. The number moves when the list changes, so read it from the game mode's variable `I`. The last run is 26 in version 6.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
@@ -114,4 +115,4 @@ After Play, don't save Tony's mission charts if Unreal says they changed.
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `PrologueLink_v5.zip` (as saved in Unreal, with its README), `results/`, and `source/` with the step list, the logic and the rehearsal.
+`/mnt/project-files/prologue-chain/`: `PrologueLink_v6.zip` (as saved in Unreal, with its README), `results/`, and `source/` with the step list, the logic and the rehearsal.
