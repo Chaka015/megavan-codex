@@ -2,7 +2,7 @@
 title: "Demo plan: More guards on the alarm (Dec 24)"
 type: "gdd"
 canon: "Proposed"
-summary: "A proposal for what the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through Gate 1 behind you, search the open ground and leave. The grey test level passed in Unreal on Dec 24; so did a trial in the real docks on Dec 25 that saved nothing. Two fixes from it are written and not run yet."
+summary: "A proposal for what the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through Gate 1 behind you, search the open ground and leave. The grey test level passed in Unreal on Dec 24; so did a trial in the real docks on Dec 25 that saved nothing. Two fixes from it passed there too, and one small fault is still being fixed."
 aliases: ["Reinforcements", "Response clock", "Alarm countdown"]
 tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-25"}
@@ -101,7 +101,7 @@ It puts the clock in the docks in memory only, so Jordan can see it before anyth
 
 The yard guards don't fire yet. One who is sure of you stops and prints "He would shoot". Whether they should fire is part of [[Demo plan: The docks as one difficulty curve (Dec 25)]].
 
-## Two fixes, written on Dec 25 and not run in Unreal
+## Two fixes, passed in Unreal on Dec 25
 **1. Run on with the alarm still going, and they cut you off.** Go through Lu's gate while the screen says ALARM or SEARCHING, and the clock drops to 10 seconds. Then the same two guards step out by the quay and walk the lane before Gate 2.
 - **This is an exception to the rule above:** hiding doesn't stop those 10 seconds.
 - To avoid it, stay out of sight for about 23 seconds before the gate, so the alarm dies down.
@@ -109,6 +109,19 @@ The yard guards don't fire yet. One who is sure of you stops and prints "He woul
 - They go ahead of you because a guard runs slower than a sprinting player and would never catch up from behind.
 
 **2. A guard who sees you in a gateway keeps running until he is through it,** then stops.
+
+**Second run in Unreal, Dec 25: 15 of 15,** nothing saved, and the docks' older tests still pass. Played with simulated keys:
+
+| | Jog | Sprint | Hide by Gate 2 |
+|---|---|---|---|
+| They step out | 58 s | 51 s | 58 s |
+| Reaches Gate 2 | 75 s | 59 s | 121 s |
+| Nearest guard | 0.7 m | 5.7 m | 10 m |
+| Longest one was sure of Gabe | 8.4 s | 3.1 s | never |
+
+- Hidden by Gate 2, Gabe wasn't found. They left after 41 seconds and the way was clear.
+- At Lu's gate both ran through with Gabe in plain view and Wren and Lu standing in it.
+- **One fault:** when Gate 2 opens while a guard still sees Gabe, he flips between going home and being sure about five times a second. The fix is written and rehearsed, not run in Unreal: he stays as he is until he loses Gabe, then walks home.
 
 Simulated from Gate 1 to Gate 2, 8 starts each, with nobody firing:
 
@@ -119,7 +132,7 @@ Simulated from Gate 1 to Gate 2, 8 starts each, with nobody firing:
 | Wait out the alarm near Lu's box | 8 of 24 | about 1 s |
 | Hide by Gate 2 until they leave | 7 of 8, not found once | 2 s |
 
-The waiting players who still met them were seen again on the way back to the gate. "Balance the docks difficulty" agrees with the 10 seconds, two men, and 45 seconds unchanged. If yard guards ever fire, it asks that only one of these two fires at a time.
+The waiting players who still met them were seen again on the way back to the gate. "Balance the docks difficulty" agrees with the 10 seconds, two men, and 45 seconds unchanged. If yard guards ever fire, it asks that only one of these two fires at a time. "Make the docks guards fight back" has that in its design, and puts all guns away once Gate 2 is open.
 
 ## Files
-Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the docks, first run), `docks-trial/DocksMoreGuards_trial2.zip` (with the two fixes), `morning/ahead-plan.jpg` (a map of the first fix) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
+Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the docks, first run), `docks-trial/DocksMoreGuards_trial2.zip` (with the two fixes), `docks-trial/DocksMoreGuards_trial3.zip` (the fault at Gate 2), `morning/ahead-plan.jpg` (a map of the first fix) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
