@@ -113,11 +113,12 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - Any scene with the crew in it needs one `BP_MV_GB_SceneQuiet` in the level. Without it the companion logic turns Wren and Lu during the scene.
 
 ## Joining the last run
-**Written on Dec 25, not run in Unreal yet.** `MC_GB_DocksStory`, 36 boxes, runs the docks from Gate 1 to the boat. Outside Unreal it passed 1,179 plays with the last run's chart inside it. The test uses two of our test levels, in memory only, because no level holds the whole story yet.
+**Passed in Unreal on Dec 25:** 20 of 20 for the last run started from the docks' chart, 5 of 5 for the handover from the truck, and once with simulated keys. Nobody has played it by hand. `MC_GB_DocksStory`, 36 boxes, runs the docks from Gate 1 to the boat. Outside Unreal it passed 1,179 plays with the last run's chart inside it. The test uses two of our test levels, in memory only, because no level holds the whole story yet.
 
 - When the truck's scene is over, `Docks.Checkpoint` becomes 4 and `MC_GB_LastRun` plays as a subgraph. An alarm raised earlier in the docks makes it the loud version.
 - **Starting late.** After a restart in the last run, the chart skips Ray and the truck. `LastRun.FromCheckpoint` or `Docks.StartAt.LastRun` tells it to. It then sets what must already be true (gates open, the truck over) and goes on. The same way could serve the other checkpoints, unless Tony suggests a better one.
 - Walking back to Gate 1 or Gate 2 can no longer lower the checkpoint or start Ray's scene again.
+- **Known fault:** in a start from the split, the plain test words of the docks' five goals flash up together. The next version skips them.
 - **Before the real docks:** the last run's goal cards become 21 and 22, and `BP_MV_GB_LastRun` waits for checkpoint 4 instead of starting with the level.
 
 ## What the owning builds flagged (Dec 24)
@@ -145,7 +146,7 @@ Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototyp
 - No new step lists or trigger logic in our own Blueprints. New story steps start as a chart.
 - Each piece moves in a test level first. The old version stays until the chart version passes the same test.
 - **Hold E clashes with the crew command wheel.** The wheel opens on the same key and slows time to a fifth. If a scene takes the controls away before E comes up, the game stays slow (found in the story moments test, Dec 24). A spot the player uses with E has to shut the wheel while E is held there: call `CloseCmd` with false on the player's `BPC_Megavan_CrewCommand`, which gives no order. Tests should press the real key and check that time runs at normal speed when the scene starts and ends. The docks yard, docks gates and docks trial charts don't use E.
-- **Invisible zones must let bullets through.** A new trigger volume, and the chart's own volume, blocks the project's Weapon channel, so every shot stops there. Found on Dec 25 in the last run's test level, where a goblin fired 20 rounds and hit nothing, and fixed there by setting Weapon to Ignore. The zones still notice the player. `chart_tools.py` now does this for every zone it casts. **Not checked yet:** Ray's test level and the real docks, where our zones and the two old gate triggers may do the same. `zone-fix/ZoneFix.zip` checks both.
+- **Invisible zones must let bullets through.** A new trigger volume, and the chart's own volume, blocks the project's Weapon channel, so every shot stops there. Found on Dec 25 in the last run's test level, where a goblin fired 20 rounds and hit nothing, and fixed there by setting Weapon to Ignore. The zones still notice the player. `chart_tools.py` now does this for every zone it casts. **The real docks have the same fault, and it is older than the charts.** Two test lines in the editor stopped at the checkpoint boxes `GB_CP1_Trigger` and `GB_CP2_Trigger` after 5 and 6 m. The second box is 42 by 85 m and covers much of the yard. Nobody has tried it in Play. `zone-fix/DocksBullets.zip` fixes 17 boxes there, and waits for Jordan's yes. In Ray's test level only the chart's own small box does it.
 - New charts go in the mission folder from [[TDD: Where things live in the Unreal project]] once they leave the test level.
 
 ## Questions for Tony
