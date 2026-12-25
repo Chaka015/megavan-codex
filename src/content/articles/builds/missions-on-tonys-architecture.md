@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "Two test levels passed in Unreal; a trial on the real docks gates is written, not run yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "Two test levels passed in Unreal; a trial on the real docks gates passed too and was taken out again; switching over waits for Jordan's yes", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
 ---
@@ -65,7 +65,15 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - `BP_MV_GB_GateOpener` opens a gate when its fact is set. It finds the pieces by the tags the docks already use, so the same openers should work there.
 - Ray's scene has its place in the chart, between reaching Gate 2 and the gate falling.
 
-### On the real docks gates (trial, not run yet)
+### On the real docks gates (trial)
+**Passed in Unreal on Dec 24, then undone.** No docks level was saved; switching over waits for Jordan's yes.
+
+- The scripted walk passed 6 of 6 on the docks as they are and 12 of 12 with the chart. With the chart in, the docks' own tests still passed: docks 7 of 7, crew hide 7 of 7, first guard 9 of 9.
+- With simulated keys it worked from the truck lot to past Gate 2, and the crew stopped 3 m behind Lu.
+- After all three went down, the level restarted, both gates were shut and Gate 1 opened again.
+- **Not tested:** a person playing it, and the stretch from the landing to the truck lot. A scripted straight walk from the landing got stuck on something nobody has looked into.
+- Its goals show as plain test text until our on-screen display is in the docks.
+
 `MC_GB_DocksTrial`, 17 boxes, in a small sublevel of ours, `LVL_MV_GB_DocksTrial`. It is added to the docks for the trial and taken out again; no docks level is saved until Jordan has seen the result.
 
 - Each gate has a flow of its own, so Gate 1 and Gate 2 open where they do today, in whatever order the player gets there.
