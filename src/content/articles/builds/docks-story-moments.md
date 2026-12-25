@@ -2,12 +2,12 @@
 title: "Docks story moments: Ray's gate and the truck"
 type: "build"
 canon: "Proposed"
-summary: "How Ray's scene at Gate 2 and opening the truck in bay 4 could play, and the grey test level for them. A proposal; the grey test runs in Unreal, and a mission chart version is written."
+summary: "How Ray's scene at Gate 2 and opening the truck in bay 4 could play, and the grey test level for them. A proposal; both the first grey test and the mission chart version pass in Unreal."
 aliases: ["Docks moments test", "Ray's scene in play", "Opening bay 4"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_Moments", "status": "Grey test passed in Unreal, Dec 24; chart version not run yet", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Grey test and chart version passed in Unreal, Dec 24", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["The secondary gate", "The container", "Docks last run: truck to boat", "Docks greybox build"]
-unreal: {"assets": ["/Game/Megavan/Greybox/Moments"]}
+unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_RayScene", "/Game/Megavan/Greybox/Moments"]}
 gallery: [{"src": "/images/docks-story-moments/plan.jpg", "caption": "Plan of the two moments: yellow is where you play, grey-blue is where you watch.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/story-moments-plan.jpg"}, {"src": "/images/docks-story-moments/play-gate.jpg", "caption": "The grey test in play: trying Gate 2.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/play-choice.jpg", "caption": "The grey test in play: the player's answer over the open case.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}]
 ---
 The docks play from the landing to Gate 2, but these two moments were missing. Where the player acts is Claude's proposal, shown to Jordan on Dec 24 and not answered yet. The lines are the unreviewed drafts on [[The secondary gate]] and [[The container]].
@@ -43,8 +43,25 @@ Open `LVL_MV_GB_Moments` and press Play. O jumps to the gate and P to the truck.
 - The body can keep its old facing when only the actor turns. Measure facing by the shoulders.
 - Ray has to be moved past Gate 2 before the player gets control back, or he blocks it.
 
-## The chart version (not run in Unreal yet)
+## The chart version (passed in Unreal, Dec 24)
 Jordan wants missions and conversations on Tony's system (Dec 24), so both scenes are rebuilt as charts, `MC_GB_RayGate2` and `MC_GB_Truck`, in the test level `LVL_MV_GB_RayScene`. They follow Declan's pitch: one sequence per beat, and the conversation wheel for the answer. They keep the same cameras, marks, lines and story facts.
+
+- Both answers and skipping play from start to end on the MissionCharts plugin of commit 102, with real keys too.
+- **The crew turned away from their marks during scenes.** `CompanionTick` stops the crew's move in cinematic mode but carries on with the rest of the tick, so Wren and Lu kept turning to follow Gabe, most on slow frames. `BP_MV_GB_SceneQuiet` puts the tag `ShotDouble` on them while `Conversation.Active` is true, and they stay put. Every level that plays such a scene needs one, until the tick itself ends in cinematic mode. That Blueprint is Tony's.
+- Sequences need Pause At End, or the player's own view flashes between beats.
+- A scripted knock-out order must have no target, or it is refused.
+- Open: one picture of the wheel's first moment shows another view. No test saw one, so it still needs a look.
+
+## Stand-in acting (temporary, not in yet)
+Jordan, Dec 24: animation is Tony's, but temporary stand-ins are fine in the test level, as long as Tony knows and they can be wiped. They will live in `/Game/Megavan/Greybox/Mission/TEMP_StandInActing`, with one undo. These are the moves the real animation needs:
+
+| Who | Gate 2 | The truck |
+|---|---|---|
+| Gabe | Tries a locked door; the phone call gets to him for a second | Follows the cut tape with his fingers; snaps two latches and lifts a lid |
+| Lu | Listens at a dead reader; walks over with his hands visible | Holds the manifest to the light; shuts a case and carries it out at his side |
+| Wren | Crouched on the containers with her radio; drops and lands beside Gabe | Arms folded, looks away; points at the case |
+| Ray | Sits on a crate on the phone, hangs up, stares at it; gets up; one punch; shakes out his hand; kicks the gate down | Leans on the bars and swings the doors open; quiet words over the case; swings them shut |
+| Duff | Runs in out of breath; starts to explain; takes the punch and falls | Not there |
 
 ## Before it goes in the real docks
 - Jordan's yes to the plan.
@@ -53,4 +70,4 @@ Jordan wants missions and conversations on Tony's system (Dec 24), so both scene
 - The upturned crate by the phone isn't solid during Ray's scene, because his stand-in can't sit.
 
 ## Files
-`/mnt/project-files/docks-moments/`: the plan, `DocksMoments_v2.zip` with its README, `results/`, and `source/`. The chart version is in `/mnt/project-files/mission-charts/ray-scene/`. Nothing goes in the docks level.
+`/mnt/project-files/docks-moments/`: the plan, `DocksMoments_v2.zip` with its README, `results/`, and `source/`. The chart version is in `/mnt/project-files/mission-charts/ray-scene/`, the stand-in acting in `mission-charts/ray-acting/`. Nothing goes in the docks level.
