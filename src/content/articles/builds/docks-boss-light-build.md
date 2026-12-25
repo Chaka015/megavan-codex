@@ -3,9 +3,12 @@ title: Docks boss light build
 type: build
 canon: Canon
 source: "Jordan's Dec 24 comment on the finished camera and spotlight; drawing and role proposed by Claude"
-summary: "A one-of-a-kind camera and spotlight in one for the docks, with its look and spot approved. It passed a night test in Unreal but is not in the docks yet; the exact rules of play are still proposals."
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Night test passed, not in the docks yet", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-25"}
+summary: "A one-of-a-kind camera and spotlight in one for the docks, with its look and spot approved. It passed a night test in Unreal and is approved for the docks; the exact rules of play are still proposals."
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Approved for the docks, going in", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-25"}
 decisions:
+  - date: 2026-12-25
+    text: "Put the boss light in the docks with the camera and the spotlight, on the far crane for the last run."
+    quote: "Yes, add a rear light (picked on a card)"
   - date: 2026-12-24
     text: "Approved the boss light's look and its spot on the far crane, knowing the last run needs new cover to be fair."
     quote: "Approve look and spot (picked on a card)"
@@ -111,6 +114,8 @@ On the far crane's water side, under a deck carried by the lower beam. The flang
 - **Turn limit:** never more than 12 degrees inland of the quay line, at both ends, and it swings past the crane on the water side.
 - **Switch:** water side of the crane's foot, box centre at (-10500, 925), facing the water. Keep 1.5 m clear in front.
 - **No new cover on the last run.** Jordan chose to keep the quay open (Dec 24). See [[Docks last run: truck to boat]].
+
+- **In the docks now or soon:** a still copy, armour shut and eye lit, tagged `DocksBossLight_still`. The working one from the last-run build replaces it at the same place.
 
 ## The model
 
