@@ -61,7 +61,19 @@ Still one goblin by the ladder. 56 runs with simulated keys, nobody went down. A
 
 - **This is well under the target of about half your health.** The simulator expected 22 to 40 for the players who ignore the light, so the quay and dark row numbers in the simulated table below are too high.
 - **Why:** the goblin hit a sprinter coming towards him with 19 of 108 rounds, about 18 in 100. The simulator had counted that nearly like standing still. He also sees only 16 m, so he fires for just the last 3 seconds or so.
-- **Next in the test level:** the beam waits 7 seconds, he starts closer to the ladder, and he sees 40 m while the light is locked on you.
+
+### Where the last run stands now
+The next version is saved in the grey test level. The beam waits 7 seconds at the corner, the goblin starts closer to the ladder, and he sees 40 m while the light is locked on you, then 16 m again. Still one goblin. 56 runs in Unreal with simulated keys, nobody went down.
+
+| Player on the last run | Saved version | A harder step, not saved |
+|---|---|---|
+| Sprints, ignores the light | 26 (40) | 15 (40) |
+| Jogs, ignores the light | 35 (50) | 39 (80) |
+| Sprints, pulls the switch | 20 (40) | 18 (40) |
+| Waits for the beam to leave | 0 | 0 |
+| Takes the dark rows | 8 (10) | 3 (10) |
+
+Ignoring the light now costs about a quarter to a third of your health, a little under the target of half, and waiting for it costs nothing. The harder step wasn't clearly harder, so it stays here until Jordan has played it. Not tested in Unreal: how fast the goblin loses sight of you after you step out of the light.
 
 ## Still open for Jordan
 - **How the harsher light plays.** Trying it in the test level is approved. The approved sheet covers the normal lights. This light calls every goblin at once, adds one more, and puts them in front of the ladder.
