@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Rough placeholder sound for the docks, from the landing float to the getaway boat: 25 looping sounds in their own sublevel, and 25 event files for guards, lights, cameras and the alarm. Saved in the level. A second set of 29 sounds fills the gaps in the warnings and Lu's hack, for test levels only."
 aliases: ["Docks sound", "Docks ambience", "Placeholder docks sound"]
 tags: ["production", "prologue", "docks", "audio"]
-fields: {"area": "The docks, from the landing float to the getaway boat", "level": "LVL_MV_Prologue_Docks", "status": "Saved in the level on Dec 24, not in Diversion; waiting for Jordan's notes on the sound. The second set (Dec 25) is packed for two test levels and hasn't run in Unreal", "lead": "Audio Lead", "updated": "2026-12-25"}
+fields: {"area": "The docks, from the landing float to the getaway boat", "level": "LVL_MV_Prologue_Docks", "status": "Saved in the level on Dec 24, not in Diversion; waiting for Jordan's notes on the sound. The second set (Dec 25) is saved in two test levels, not in the docks", "lead": "Audio Lead", "updated": "2026-12-25"}
 related: ["Pier placeholder sound build", "Docks greybox build", "Docks stealth test build", "Sound shot list"]
 source: "Thread \"Give the pier and docks placeholder sound\" (Dec 24); thread \"Give the docks their first sound\" (Dec 25)"
 ---
@@ -61,7 +61,7 @@ Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own foot
 
 ## The second set, Dec 25
 
-The event files above are played in the docks by `BP_MV_GB_Sounds`, saved on Dec 24. What stayed silent was a guard being sure of you, the end of a search, the clock to more guards, the worker's phone and all of Lu's hack. Twenty-nine more sounds fill those gaps. They are proposals, for test levels only, and **haven't run in Unreal yet**. Nobody has judged them by ear.
+The event files above are played in the docks by `BP_MV_GB_Sounds`, saved on Dec 24. What stayed silent was a guard being sure of you, the end of a search, the clock to more guards, the worker's phone and all of Lu's hack. Twenty-nine more sounds fill those gaps. They are proposals, saved in two test levels only. Nobody has judged them by ear.
 
 | Moment | File, after `SW_TMP_` |
 |---|---|
@@ -83,6 +83,8 @@ How it works:
 - Lu's sounds are flat and only play while the player looks through Lu's view. The yard is heard from the camera.
 - The slow bell waits for the ring to end, and stays quiet while a dead guard's horn sounds. The horn is only ever for a dead guard.
 - Test levels: `LVL_MV_GB_SoundAlarm` (from `LVL_MV_GB_MoreGuards`) and `LVL_MV_GB_SoundHack` (from `LVL_MV_GB_Catch`). It needs `FreeClunks` from the `GBSmall_test` package.
+- Checked in Unreal on Dec 25: all 9 alarm sounds and 14 hack sounds asked for played, at most 9 voices at once, under 0.2 ms.
+- The alarm bell has to be the loudest warning, apart from a dead guard's horn. In the first run the guard's "sure of you" was about 11 dB louder than the bell, so a small package (`GBSoundBalance.zip`) turns the bells up and that sound down. By calculation the bell then leads by about 2 dB. It hasn't run yet.
 - No gun sound and no footsteps were added. Tony's guards bring both.
 
 Before any of it goes in the docks (needs Jordan's yes):
@@ -92,9 +94,9 @@ Before any of it goes in the docks (needs Jordan's yes):
 
 For Jordan to judge:
 
-- When a guard is sure of you, `BP_MV_GB_Sounds` plays a radio click at the same moment, and it measures louder than the new sound. Delaying the click by a second would fix it.
+- When a guard is sure of you, `BP_MV_GB_Sounds` plays a radio click at the same moment, and the new sound, turned down under the alarm bell, may be hard to hear beneath it, most of all on small speakers. Delaying the click by a second would fix it.
 - The slow bell strikes about 23 times in 45 seconds. It could drop in level after the first few.
-- "Sure of you" uses the same two notes as "is making you out", only deeper and louder.
+- "Sure of you" uses the same two notes as "is making you out", only deeper.
 
 Files: `/mnt/project-files/docks-sound/more/`: `GBMoreSounds.zip` (the Unreal package), `docks-sound-sketch.mp4` (one minute over docks pictures and the hack film) and `source/`.
 
