@@ -7,10 +7,11 @@ aliases: ["Boat getaway test", "The last run"]
 tags: ["production", "gameplay", "prologue"]
 fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_Getaway", "status": "Written, not run in Unreal yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["The getaway", "Prologue story", "Docks stealth test build", "SEA SEC boat build", "Docks boss light build"]
+decisions: [{"date": "2026-12-24", "text": "Leave the last 60 m of quay to the boat open. No container stacks as cover from the boss light.", "quote": "Keep the quay open"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Getaway"]}
-gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the last run: the pinned moment, Wren's shot, and two ways to the boat.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/last-run-plan.jpg"}, {"src": "/images/docks-last-run/boss-light-plan.jpg", "caption": "Proposal: three new container stacks to hide from the boss light on the quay.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/boss-light-plan.jpg"}]
+gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the last run: the pinned moment, Wren's shot, and two ways to the boat.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/last-run-plan.jpg"}]
 ---
-The story settles three things: Gabe is pinned behind the cab, the player swaps to Wren to free him, and they run to the end of the quay with one case. Everything else here is Claude's proposal, shown to Jordan on Dec 24 and not answered yet.
+The story settles three things: Gabe is pinned behind the cab, the player swaps to Wren to free him, and they run to the end of the quay with one case. On Dec 24 Jordan also chose to leave the quay open, with no new cover from the boss light. Everything else here is Claude's proposal, not answered yet.
 
 ## What is playable
 | Part | Playable or cutscene |
@@ -29,22 +30,25 @@ The story settles three things: Gabe is pinned behind the cab, the player swaps 
 Checkpoints: the cab, the back steps, the split. Ray runs ahead, waits at corners, and is never shot at. A quiet player gets a free first shot as Wren; a loud one faces everybody at once.
 
 ## The boss light on the quay
-Jordan approved the boss light's look and spot on Dec 24 (see its own page). How it plays here, and the new cover, are proposals. It will replace the plain spotlight.
+Jordan approved the boss light's look and spot on Dec 24 (see its own page), then chose to leave the quay open. Three container stacks for cover were offered and turned down: don't add them. The rules below are still proposals. It will replace the plain spotlight.
 
+- **The choice.** The quay is the risky way, in the light. The dark rows are the safe way from the light, with two goblins.
 - **When.** It stays shut during the truck fight and wakes as the crew reach the split. Its shutters take a second to open, then it locks on and follows.
 - **If it locks.** Both goblins come at once. That is harsher than the approved rule for the normal lights, so it needs Jordan's yes.
-- **Losing it.** Two seconds behind something tall. It searches where it lost you, then goes back to sweeping.
-- **The switch** at the crane's foot kills it for good. Skip it and the last 30 m are lit.
+- **Losing it.** Two seconds out of its sight. It searches where it lost you, then goes back to sweeping.
+- **The switch** at the crane's foot kills it for good. It is about halfway along the quay.
 - **Turn limit.** Never more than 12 degrees inland of the quay line, so the dark rows stay dark. Without a limit it would see about half of them.
 - **Lu's box** is left for later, until Jordan answers the camera hacking mockup.
 
-New cover, in yard centimetres: three stacks of our own containers, two high, standing across the quay at (-8900, 560), (-9700, 560) and (-12780, 365). The third hides the ladder.
+Simulated outside Unreal, from 16 points in its sweep, at a sprint:
 
-Time in the light at a sprint, checked with the lamp from 13 to 16.6 m up: about 1 second to the first stack, 1 to the second, 2 to the switch. From the dark rows it is 1 second, just before the ladder. The crew have at least 1.4 m to walk through everywhere.
+| Way | Locked on | Average time locked on |
+|---|---|---|
+| Quay, straight to the ladder | 14 of 16 | 4.9 s |
+| Quay, pulling the switch on the way | 11 of 16 | 2.2 s |
+| Dark rows | 0 of 16 | 0 s |
 
-Ray's points have to change with it, because the old line runs through the first two stacks: (-8610, 900), (-8660, 150), (-9860, 150), (-10700, 520), (-12000, 520), (-12560, 760), (-13030, 760), the ladder. In the docks the navigation needs a rebuild after the stacks go in.
-
-The grey test level still has the plain spotlight and none of this cover.
+`BP_MV_GB_BossLight` is written for the grey level (`BossLight.zip`) and hasn't run in Unreal. It is separate from the docks' searchlight. If the quay turns out too harsh in play, change the light's numbers, not the quay.
 
 ## Checked on paper
 Against the docks actor list of Dec 24, in yard centimetres (along the quay, inland):

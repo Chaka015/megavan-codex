@@ -88,7 +88,7 @@ Jordan approved the look and the spot. The exact timings and rules below are pro
 1. It is the only one. It wakes after the alarm.
 2. When it notices you the shutters take about a second to open. That is the warning.
 3. Then the beam locks on and follows you, instead of sweeping on.
-4. Tall cover breaks the lock. The last 60 m of quay has none today, so it needs two or three tall things to hide behind.
+4. Tall cover breaks the lock. The last 60 m of quay has none, and Jordan chose on Dec 24 to keep it that way, so there the switch is the way to beat it.
 5. Shots don't break it. Pulling the switch at the foot of the crane kills it. Lu can also shut it for a few seconds at a time from a box, while someone guards him.
 
 ## Where it hangs
@@ -98,7 +98,7 @@ On the far crane's water side, under a deck carried by the lower beam. The flang
 - **It hangs instead of standing.** The approved drawing showed it on top of its deck, but there the deck blocks the beam whenever it looks down more than about 28 degrees, so it could not reach the quay near the crane. Jordan was told on Dec 24.
 - **Turn limit:** never more than 12 degrees inland of the quay line, at both ends, and it swings past the crane on the water side.
 - **Switch:** water side of the crane's foot, box centre at (-10500, 925), facing the water. Keep 1.5 m clear in front.
-- **Cover for the last run** belongs to the getaway thread: three container stacks are proposed.
+- **No new cover on the last run.** Jordan chose to keep the quay open (Dec 24). See [[Docks last run: truck to boat]].
 
 ## The model
 
