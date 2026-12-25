@@ -12,6 +12,16 @@ source: "Thread \"Make the pier walk playable\" (Dec 23)"
 
 A rough version for judging pace and layout. The beats are Jordan's (see Prologue story). The route, triggers and grey pieces are Claude's working choices, and every spoken line is an unreviewed draft shown as text.
 
+## Out of date since Dec 24, late
+Jordan moved the crew's meeting outside, as a walk and talk that Declan joins ([[The walk to the checkpoint]]). Version 4 still plays the older version. Nothing changes in the level while Tony is working on the pier. What the next version needs:
+
+1. **Declan walks too.** He stands still today. He goes with them to the security entrance, then back to the Otter.
+2. **New lines on the walk:** ten of sniping, a silence, then eight of the film. The talk is about 52 seconds, and the present market route takes about 50, so the route can stay.
+3. **They wait for the player.** If Gabe drops behind, the others stop and the next line holds. Today they walk on without him. If Gabe runs ahead, security stays shut until Declan has gone.
+4. **A short watched moment at the security entrance:** the driver, Declan's look, the passes and the goodbye.
+5. **After that, as today:** free to explore, with the last nine lines of the film argument while they wait, the barks, and the gate talk when Gabe joins them.
+6. **The figure of Declan on the Otter's deck** (`HB_Declan_Watching`) shouldn't be seen until the walking Declan is out of sight.
+
 ## How it plays
 
 1. Open `LVL_MV_Prologue_Pier`, press Play and leave the bar by the front door.
