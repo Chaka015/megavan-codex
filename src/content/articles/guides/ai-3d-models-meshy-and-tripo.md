@@ -5,11 +5,11 @@ canon: "Proposed"
 summary: "Which assets to try in Meshy before the plan ends, which stay in Blender, what the credits and rights are, and whether Tripo is worth paying for."
 aliases: ["Meshy", "Tripo", "Image to 3D", "AI 3D"]
 tags: ["studio", "art", "props", "tools", "claude"]
-fields: {"topic": "AI model generators", "applies_to": "High-priority pieces, and the orc workers and guard", "updated": "2026-12-24"}
+fields: {"topic": "AI model generators", "applies_to": "High-priority pieces, and the orc workers and guard", "updated": "2026-12-25"}
 related: ["AI build process: ideas to trial", "Hero zone and poly budgets", "TDD: Toolchain and who drives what", "Character tech: Heads"]
-decisions: [{"date": "2026-12-24", "text": "Orc look approved: three dock workers in their own clothes and a guard in the black uniform with clear eyes. Their plain views may be uploaded to Meshy.", "quote": "Chose \"Own clothes, uniformed guard\" on a decision card"}, {"date": "2026-12-24", "text": "The orc dock workers and the checkpoint orc guard can be built with Meshy, once Jordan approves Gemini concepts of them.", "quote": "I'm okay with workers a guards being built but i want to approve concepts first that are to our vision thru gemini before we use meshy"}, {"date": "2026-12-24", "text": "Meshy credits go on high-priority pieces, not small props such as rope.", "quote": "A rope is not worth meshy credits. That should be high prio stuff, not the smallest props"}, {"date": "2026-12-24", "text": "Check Fab for something we can use before creating a new item, in Meshy or in Blender.", "quote": "Use fab to see what we can use that’s available there before we create new items"}, {"date": "2026-12-23", "text": "The Meshy plan ends at the end of December. Until then, use it as well as we can instead of making everything in Blender. Whether to take up Tripo is open.", "quote": "let's make sure that we're using them as effectively as possible instead of having you have to do everything in Blender"}]
+decisions: [{"date": "2026-12-24", "text": "Seven more figures approved for Meshy: a dwarf guard, three stall keepers and three passers-by. Nothing goes into the pier level while Tony is working there.", "quote": "Chose \"Make all seven\" on a decision card"}, {"date": "2026-12-24", "text": "Orc look approved: three dock workers in their own clothes and a guard in the black uniform with clear eyes. Their plain views may be uploaded to Meshy.", "quote": "Chose \"Own clothes, uniformed guard\" on a decision card"}, {"date": "2026-12-24", "text": "The orc dock workers and the checkpoint orc guard can be built with Meshy, once Jordan approves Gemini concepts of them.", "quote": "I'm okay with workers a guards being built but i want to approve concepts first that are to our vision thru gemini before we use meshy"}, {"date": "2026-12-24", "text": "Meshy credits go on high-priority pieces, not small props such as rope.", "quote": "A rope is not worth meshy credits. That should be high prio stuff, not the smallest props"}, {"date": "2026-12-24", "text": "Check Fab for something we can use before creating a new item, in Meshy or in Blender.", "quote": "Use fab to see what we can use that’s available there before we create new items"}, {"date": "2026-12-23", "text": "The Meshy plan ends at the end of December. Until then, use it as well as we can instead of making everything in Blender. Whether to take up Tripo is open.", "quote": "let's make sure that we're using them as effectively as possible instead of having you have to do everything in Blender"}]
 ---
-The decisions above are Jordan's. Everything below is Claude's proposal. The three orc workers and the orc guard's body are the only pieces made in Meshy so far.
+The decisions above are Jordan's. Everything below is Claude's proposal. The orc workers, the orc guard's body and the six figures below are the only pieces made in Meshy so far.
 
 ## What goes where
 | Try in Meshy | Keep in Blender |
@@ -49,17 +49,29 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 
 Files and scripts: `/mnt/project-files/orc-concepts/` (`log.md`, `meshy/`, `meshy/worker1/tools/`, `unreal/`).
 
-## Proposed next: townsfolk and a dwarf guard (Dec 24, 2026)
-Waiting on Jordan. Nothing has been uploaded and the 963 credits are untouched. Characters are normally Tony's, so Jordan's yes has to cover that too.
+## Townsfolk and a dwarf guard (built Dec 25, 2026)
+Jordan approved all seven. Six are built and packed for a test in Unreal; none is in a level yet. Tony checks the skeletons and animation.
 
-- **Why these:** 20 of the crowd figures on the pier walk stand within 6 m of the player as flat black cutouts, nobody runs the stalls, and the docks have no dwarf guard. See [[Pier walk build]] and [[The docks run: barks]].
-- **The seven:** a dwarf security guard; an orc fishmonger, a dwarf charm seller and an elf tape seller for the three stalls; a dwarf businessman, an elf woman in a pale raincoat and a young orc in a track jacket as passers-by. The Art Director passed all seven as concepts.
-- **Credits:** 35 each, 245 in all. A second try for every one would bring it to 455.
+| Figure | Height | Triangles | State |
+|---|---|---|---|
+| Dwarf security guard, for the docks | 137 cm | 111,499 | Art Director passed for a test. Armour, belt, baton, radio, cap and badge modelled by hand |
+| Orc fishmonger, stall | 192 cm | 60,864 | Passed for a test |
+| Dwarf charm seller, stall | 137 cm | 59,998 | Passed for a test |
+| Elf tape seller, stall | 188 cm | 62,170 | Cardigan torn at the hip when he reached; fixed since, not re-reviewed. Has a ponytail, where the approved picture has loose hair |
+| Dwarf businessman, passer-by | 140 cm | 75,000 | Passed for a test |
+| Elf woman in a pale raincoat, passer-by | 180 cm | 75,000 | Passed for a test |
+| Young orc in a track jacket, passer-by | | | Not made. Gemini and Meshy both declined his picture |
+
+![The six figures](/images/ai-3d-models-meshy-and-tripo/six-figures.jpg)
+
+- **Size:** all are over the Mid budget of 25k triangles, so check the frame rate before using many, and make lighter versions for distance.
+- **Still weak:** moulded hair, painted eyes, one bone for all four fingers, and small creases on coat backs when walking.
+- **Long coats and loose sleeves:** Meshy fuses a sleeve to the body where they touch, so it stretches when the arm swings. `civrig.py` cuts them apart, walls both sides and gives the coat its own weights.
+- **Orc skin:** asking for "browner" turned the orcs into brown-skinned humans. Ask for "greyed deep moss green, no brown".
 - **Humans:** Epic's free [MetaHuman Crowd Sample](https://www.fab.com/listings/5f481d73-afb1-4d94-ba6e-7cabf5d296fa) (Unreal 5.8 to 5.9) can fill in the human crowd. Not downloaded or tested. Its listing says no use with AI, so it never goes into Meshy.
-- **Fab, checked Dec 24:** free dwarves and goblins there are fantasy warriors or cartoons.
-- **Prompt lesson:** asking for "browner" orc skin turned the orcs into brown-skinned humans. Ask for "greyed deep moss green, no brown".
+- **Why these:** 20 of the crowd figures on the pier walk stand within 6 m of the player as flat black cutouts, and nobody runs the stalls. See [[Pier walk build]].
 
-Files: `/mnt/project-files/meshy-last-credits/` (`pass-sheet.md`, `log.md`, `r2/`).
+Files: `/mnt/project-files/meshy-last-credits/` (`log.md`, `pictures/`, `blend/`, `tools/`, `unreal/SixFigures_for_Unreal.zip`).
 
 ## What Fab has for the first three props (checked Dec 24, 2026)
 Found with a search inside the Unreal editor. All are free Quixel scans under both Fab licences. All three were tried in an empty test level on Dec 24; nothing is placed.
