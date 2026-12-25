@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "First move passed in Unreal; the docks gates chart is written, not run yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "Two test levels passed in Unreal; a trial on the real docks gates is written, not run yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
 ---
@@ -58,13 +58,20 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - Restarting at the checkpoint isn't built.
 
 ## The docks gates and checkpoints
-`MC_GB_DocksGates`, 23 boxes, in `LVL_MV_GB_DocksGates`, a copy of the yard with a Gate 1 at the start and a Gate 2 past Lu's gate. **Written on Dec 24, not run in Unreal yet.** Outside Unreal it passes 18 plays.
+`MC_GB_DocksGates`, 23 boxes, in `LVL_MV_GB_DocksGates`, a copy of the yard with a Gate 1 at the start and a Gate 2 past Lu's gate. **Passed in Unreal on Dec 24**, 14 of 14 quiet and 14 of 14 loud. One run with simulated keys took 56 seconds from Gate 1 to the way out and nobody got stuck; Lu was seen, so it ended loud. Nobody has played it by hand.
 
 - It takes over what `BP_MV_GB_Logic` decides today: Gate 1 opens as the player arrives, Lu's gate 4 seconds after Lu clips on, Gate 2 falls as the player arrives. Reaching a later gate early does nothing.
 - The last checkpoint is one number, `Docks.Checkpoint`: 1 at Gate 1, 2 past Lu's gate, 3 at Gate 2.
 - `BP_MV_GB_GateOpener` opens a gate when its fact is set. It finds the pieces by the tags the docks already use, so the same openers should work there.
 - Ray's scene has its place in the chart, between reaching Gate 2 and the gate falling.
-- Still in `BP_MV_GB_Logic`: falling in the water and coming back at the last checkpoint.
+
+### On the real docks gates (trial, not run yet)
+`MC_GB_DocksTrial`, 17 boxes, in a small sublevel of ours, `LVL_MV_GB_DocksTrial`. It is added to the docks for the trial and taken out again; no docks level is saved until Jordan has seen the result.
+
+- Each gate has a flow of its own, so Gate 1 and Gate 2 open where they do today, in whatever order the player gets there.
+- `BP_MV_GB_Logic` stays for one thing, falling in the water and coming back at the last checkpoint. Its two gate triggers lose their tags, so it no longer opens gates.
+- Lu's gate is still opened by `BP_MV_GB_Caller` when Lu has held L. The chart only notices that the player is through. Handing it over needs one added report in that Blueprint.
+- **Restarts today:** when all three are down, the whole level starts again, and the chart starts with it. Starting again at the last gate is approved but exists only in the in-game screens test level. With a chart, that restart also has to put the chart at the right step, which waits for Tony's answer.
 
 ## What the owning builds flagged (Dec 24)
 Read from our Blueprints and the plugin's manual, not tried in Unreal.
@@ -100,4 +107,4 @@ Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototyp
 5. In the real pier level, should the pitch start as soon as the game opens, or on a cue?
 
 ## Files
-`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip` and `sim_docks.py`. Its `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
+`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip`, its results and `sim_docks.py`. `/mnt/project-files/mission-charts/docks-trial/`: `DocksChartTrial.zip` and `sim_trial.py`. `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
