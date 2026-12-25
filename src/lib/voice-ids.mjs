@@ -9,7 +9,7 @@
 import { parseInk, parseScript, lineTable, barkCells } from './dialogue.mjs';
 
 // Codes of scenes that were deleted. Add the code here when you delete a scene, so it is never handed out again.
-export const RETIRED_CODES = [];
+export const RETIRED_CODES = ['FOB']; // FOB: the booth, folded into Outside the Otter and the walk (Dec 24)
 
 const TAG = /#\s*vo:[ \t]*([^\s#"/|]*)/;
 const NAMES = { GABE: 'GAB', WREN: 'WRN', LU: 'LU', DECLAN: 'DEC', CARRICK: 'CAR', RAY: 'RAY', GUARDS: 'GRD', 'DOCK WORKERS': 'DWK', 'ANY OF THE THREE': 'CRW' };
@@ -69,8 +69,9 @@ function likeness(a, b) {
 // Give every line in `body` its ID. `old` is the scene before this edit: it is how a line that was
 // retyped without its tag gets its own ID back instead of a new one. `oldVoice` is that version's record
 // (the same as `voice` in the browser; the terminal tool compares with main, which may be further back).
+// `moved` holds IDs that were live in another scene, so a line coming back to its first scene keeps its ID.
 // Returns { body, voice, added, restored, replaced }.
-export function stampVoiceIds(body, { voice = null, old = null, oldVoice = voice, code = '' } = {}) {
+export function stampVoiceIds(body, { voice = null, old = null, oldVoice = voice, code = '', moved = new Set() } = {}) {
   const slots = voiceSlots(body); const before = old == null ? [] : voiceSlots(old).filter((s) => s.id);
   const c = voice?.code || code; const known = oldVoice?.used || null;
   const result = { body: String(body), voice: voice || null, added: [], restored: [], replaced: [] };
@@ -85,7 +86,7 @@ export function stampVoiceIds(body, { voice = null, old = null, oldVoice = voice
   for (const s of slots) if (s.id) claims.set(s.id, [...(claims.get(s.id) || []), s]);
   for (const [id, list] of claims) {
     const was = oldById.get(id); const o = own(id);
-    const retired = known && old != null && !was && o && o.n <= (known[o.p] || 0);
+    const retired = known && old != null && !was && !moved.has(id) && o && o.n <= (known[o.p] || 0);
     const keep = retired ? null : (was && list.find((s) => same(s, was) && s.text === was.text)) || list[0];
     for (const s of list) if (s !== keep) { s.dropped = id; s.id = ''; }
   }

@@ -39,7 +39,7 @@ for (const s of scenes) {
   const code = voice?.code || (slots.length ? sceneCode(s.slug, [...codes.keys()]) : '');
   if (!code) continue;
   if (!codes.has(code)) codes.set(code, s.slug);
-  const r = stampVoiceIds(body, { voice, old: was ? was.body : null, oldVoice: was?.data.voice || null, code });
+  const r = stampVoiceIds(body, { voice, old: was ? was.body : null, oldVoice: was?.data.voice || null, code, moved: new Set([...home].filter(([, slug]) => slug !== s.slug).map(([id]) => id)) });
   if (check) {
     const bare = slots.filter((l) => !l.id).length; const ids = slots.map((l) => l.id).filter(Boolean); const twice = [...new Set(ids.filter((x, i) => ids.indexOf(x) !== i))];
     if (bare) problems.push(`${s.slug}: ${bare} spoken line${bare > 1 ? 's have' : ' has'} no voice ID`);

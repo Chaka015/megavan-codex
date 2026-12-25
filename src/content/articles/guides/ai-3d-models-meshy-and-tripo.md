@@ -49,6 +49,18 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 
 Files and scripts: `/mnt/project-files/orc-concepts/` (`log.md`, `meshy/`, `meshy/worker1/tools/`, `unreal/`).
 
+## Proposed next: townsfolk and a dwarf guard (Dec 24, 2026)
+Waiting on Jordan. Nothing has been uploaded and the 963 credits are untouched. Characters are normally Tony's, so Jordan's yes has to cover that too.
+
+- **Why these:** 20 of the crowd figures on the pier walk stand within 6 m of the player as flat black cutouts, nobody runs the stalls, and the docks have no dwarf guard. See [[Pier walk build]] and [[The docks run: barks]].
+- **The seven:** a dwarf security guard; an orc fishmonger, a dwarf charm seller and an elf tape seller for the three stalls; a dwarf businessman, an elf woman in a pale raincoat and a young orc in a track jacket as passers-by. The Art Director passed all seven as concepts.
+- **Credits:** 35 each, 245 in all. A second try for every one would bring it to 455.
+- **Humans:** Epic's free [MetaHuman Crowd Sample](https://www.fab.com/listings/5f481d73-afb1-4d94-ba6e-7cabf5d296fa) (Unreal 5.8 to 5.9) can fill in the human crowd. Not downloaded or tested. Its listing says no use with AI, so it never goes into Meshy.
+- **Fab, checked Dec 24:** free dwarves and goblins there are fantasy warriors or cartoons.
+- **Prompt lesson:** asking for "browner" orc skin turned the orcs into brown-skinned humans. Ask for "greyed deep moss green, no brown".
+
+Files: `/mnt/project-files/meshy-last-credits/` (`pass-sheet.md`, `log.md`, `r2/`).
+
 ## What Fab has for the first three props (checked Dec 24, 2026)
 Found with a search inside the Unreal editor. All are free Quixel scans under both Fab licences. All three were tried in an empty test level on Dec 24; nothing is placed.
 
