@@ -80,7 +80,7 @@ Read from our Blueprints and the plugin's manual, not tried in Unreal.
 - **Docks yard.** Shooting a guard or a worker's phone call raises no alarm fact, so a chart calls it quiet until somebody is sure of the player. In the docks the alarm facts have other names, and the caller's own gate control has to be switched off.
 - **The alarm clock** in [[Demo plan: More guards on the alarm (Dec 24)]] has to share one "went loud" with the chart. Agreed between the two builds: only the chart sets `GB.Docks.WentLoud`. If the rule that a guard needs 2 seconds on the radio is approved, the chart listens to one reported alarm, `GB.Docks.AlarmReported`, instead of each guard's own alarm, so taking him down in time stays quiet. The extra guards arriving sets `GB.Docks.MoreGuardsCame`. Neither fact is built yet, and a restart has to clear both.
 - **Ray's scene.** Doors and the case must report a use. Swapping a shut door for an open one needs a small opener of ours, or visibility tracks. There is no order for a character to follow the player.
-- **Last run.** Its stage facts (`GB.Getaway.*`) are written. More guards can arrive before the pinned moment ends, so a chart can't wait for the two in order.
+- **Last run.** Its chart, `MC_GB_LastRun`, is written and waits for its Unreal test: [[Docks last run: truck to boat]]. More guards can arrive before the pinned moment ends, so the chart runs the two side by side.
 
 ## What Tony's video shows
 Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototype", read from its transcript, with the pitch's chart files and `CONVERSATIONS.md` in the Unreal project. It backs up the split above. For Ray's scene and any later conversation:
