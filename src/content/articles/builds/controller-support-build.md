@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Every pad button the prologue needs, from the pier to the boat: what works today, which buttons our own Blueprints get, where two actions share a button, and what is still missing."
 aliases: ["Pad support", "Gamepad map", "Controller map"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Buttons", "status": "Written and checked outside Unreal, not run in Unreal yet", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Buttons", "status": "Button library runs in Unreal (49 of 49) and is saved; not wired into the grey Blueprints yet", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Gameplay systems: Controller schematic", "Prologue link: pier to boat in one Play", "Docks stealth test build", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Buttons"]}
 ---
@@ -44,7 +44,7 @@ Pad names are PlayStation first, Xbox in brackets.
 | Declan's pitch and other talks | Tony's: L1 and right stick for the wheel, Cross to skip. Tried with simulated input only |
 | Pier walk, crew swap, commands | The crew's own controls; nothing of ours to add |
 | Docks: boxes, cameras, guards, Lu's gate | Written, waiting for Unreal and then for Jordan's yes |
-| Lu's camera view and catching game | Buttons agreed; they go in once the library has run |
+| Lu's camera view and catching game | Buttons agreed and the library is in; next they go into the camera view |
 | Truck, boss light, last run | Written, waiting for Unreal |
 
 ## Clashes, and what we do about them
@@ -60,11 +60,18 @@ Pad names are PlayStation first, Xbox in brackets.
 - The on-screen prompts still draw an L at Lu's gate on a pad. The Square picture is ready in the next display package and gets switched on once the gate listens to Square. That package also changes to pad pictures on any pad button. Neither has run in Unreal.
 - Through Steam Input the engine can't tell a PlayStation pad from an Xbox one, so the prompts can't pick the right pictures by themselves.
 
+## Ran in Unreal, Dec 24
+The library and its test level `LVL_MV_GB_Buttons` pass 49 of 49 with simulated keys: every button on both devices, and Lu's body stays still while the camera view is on. Three things to know:
+
+- **Dead zone.** Unreal takes a quarter off each stick before a Blueprint reads it. The library allows for that. Don't add another dead zone on top.
+- **Has Mapping Context** gives the priority first and the yes or no second. Swapped, it still compiles and is wrong.
+- **Simulated keys repeat.** A key held with `Input.+key` counts as pressed again every frame, so a test of a single press must let go after one frame (`tap` in `test_buttons.py`).
+
 ## How it's built
 `BPFL_MV_GB_Buttons` is the only place where our Blueprints name a key. They ask it for an action: `Held("Use")`, `Tapped("Skip")`, `LookX`, `LookY`, `AimX`, `AimY`, `Tune`, and `Quiet` for the camera view. To move a button, change one row of its table. `IMC_Default` and Tony's assets are only read.
 
 - `Tapped` works only in something that runs every frame; a timer misses the press.
-- `Quiet` adds a mapping context above `IMC_Default` that takes the buttons and does nothing with them. Whether raw key reads still see those buttons is the main thing the Unreal test has to prove.
+- `Quiet` adds a mapping context above `IMC_Default` that takes the buttons and does nothing with them. Our own reads still see them: that passed in Unreal.
 
 ## Files
 `/mnt/project-files/controller/`: `PadButtons.zip` with its README, `source/` with the table (`buttons.py`) and the checks, and `results/` when Unreal has run it. The change to the four guard, camera, gate and box Blueprints is a trial that saves nothing, because the real docks use them.
