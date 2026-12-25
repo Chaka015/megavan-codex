@@ -145,6 +145,7 @@ Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototyp
 - No new step lists or trigger logic in our own Blueprints. New story steps start as a chart.
 - Each piece moves in a test level first. The old version stays until the chart version passes the same test.
 - **Hold E clashes with the crew command wheel.** The wheel opens on the same key and slows time to a fifth. If a scene takes the controls away before E comes up, the game stays slow (found in the story moments test, Dec 24). A spot the player uses with E has to shut the wheel while E is held there: call `CloseCmd` with false on the player's `BPC_Megavan_CrewCommand`, which gives no order. Tests should press the real key and check that time runs at normal speed when the scene starts and ends. The docks yard, docks gates and docks trial charts don't use E.
+- **Invisible zones must let bullets through.** A new trigger volume, and the chart's own volume, blocks the project's Weapon channel, so every shot stops there. Found on Dec 25 in the last run's test level, where a goblin fired 20 rounds and hit nothing, and fixed there by setting Weapon to Ignore. The zones still notice the player. `chart_tools.py` now does this for every zone it casts. **Not checked yet:** Ray's test level and the real docks, where our zones and the two old gate triggers may do the same. `zone-fix/ZoneFix.zip` checks both.
 - New charts go in the mission folder from [[TDD: Where things live in the Unreal project]] once they leave the test level.
 
 ## Questions for Tony
