@@ -36,6 +36,17 @@ The docks were built part by part, and nobody had looked at them as one curve. *
 
 The quay stays open, with no cover added. The chasing soldiers, the alarm clock and the light's own speed and width stay as they are.
 
+## A smaller version of change 1, tried in Unreal
+"Build the boat getaway in grey" tried the smallest step on Dec 25, in the grey test level only. When the light locks on, one goblin runs to a spot beside the way to the ladder and the other chases as before. There is no third goblin and no beam waiting at the corner. Keys were simulated.
+
+| Player on the quay | Runs | Health lost |
+|---|---|---|
+| Sprinter, caught early | 4 | 15 on average, 30 at worst |
+| Sprinter, caught near the end | 4 | 0 |
+| Jogger, caught | 3 | 0 |
+
+Before this, the light locked on in 6 of 8 sprints and cost nothing. So sending a goblin ahead works, but one is still gentle. The simulator said 21 for the first row and about 25 for the jogger, so it may run high, and the proposed numbers below may too.
+
 ## What Jordan would be deciding
 - **A harsher light at the end.** The approved sheet covers the normal lights. This light calls every goblin at once, adds one more, and puts them in front of the ladder.
 - **How sprint is limited.** Jordan's Nov 28 rule says it is limited, but not how. Without a limit, change 3 would hurt a careful player more than a sprinter, because a sprinter is out of sight sooner.
