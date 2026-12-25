@@ -5,36 +5,36 @@ canon: "Proposed"
 summary: "Every piece of the prologue in play order, whether it plays today, what is missing at each handover, and a first rough way to join them so one Play goes from the pier to the boat."
 aliases: ["Prologue chain", "One Play prologue", "Play-through test"]
 tags: ["production", "gameplay", "cinematics", "prologue"]
-fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough. Tony's pitch goes in next", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
 Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
 ## The pieces, in play order
-As of Dec 24, from the build pages and the Unreal reports.
+As of Dec 24, from the build pages and the Unreal reports. "Plays today" means without the link.
 
 | # | Piece | Level or sequence | Plays today? | Starts | Ends |
 |---|---|---|---|---|---|
 | 1 | Seafloor shot | none yet | No, waiting for first renders | | |
-| 2 | The glow, the pitch, the booth, outside | `LS_PRO_Glow_Master`, `Pitch`, `Booth`, `Outside` in `/Game/Cinematics/Prologue`; 31, 73, 95 and 30 s | As silent films, by hand. Nothing in the game starts them | By hand | The crew leave Declan at the pub door |
+| 2 | The glow, the pitch, the booth, outside | `LS_PRO_Glow_Master`, `Pitch`, `Booth`, `Outside` in `/Game/Cinematics/Prologue`; 31, 73, 95 and 30 s | As silent films, by hand. Only the link starts them | By hand | The crew leave Declan at the pub door |
 | 3 | Pier walk | `LVL_MV_Prologue_Pier` | Yes, start to end, 2 to 3 minutes | Gabe comes within 3 m of the pub door | The fact `PW.Boarded`, on the plane's float. Then nothing happens |
 | 4 | Takeoff | `LS_PRO_Flight_Pier`, 15 s, pier level | As a film, by hand | By hand | Plane leaves the harbour |
 | 5 | Flight and landing | `LS_PRO_Flight_Docks`, 50 s, docks level | As a film, by hand. Two shots are held for talk that isn't written | By hand | The crew on the landing |
 | 6 | Docks to Gate 2 | `LVL_MV_Prologue_Docks` | Yes | As soon as the level opens | Gate 2 opens when Gabe walks up to it. After that nothing leads on |
-| 7 | Ray's scene and the truck | `LVL_MV_GB_Moments`, a grey test | Written, not run yet | Its own start | The fact `Story.docks_moments_done` |
+| 7 | Ray's scene and the truck | `LVL_MV_GB_Moments`, a grey test | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
 | 8 | The headlights | none yet | No, storyboards only | | |
-| 9 | Last run to the boat | `LVL_MV_GB_Getaway`, a grey test | Written, not run yet | Gabe behind the cab | The fact `GB.Getaway.AtLadder` |
+| 9 | Last run to the boat | `LVL_MV_GB_Getaway`, a grey test | Yes, in its test level | Gabe behind the cab | The fact `GB.Getaway.AtLadder` |
 | 10 | Getaway, end scenes and name, Declan's phone | none yet | No | | |
 
 ## What is missing at each handover
 | Handover | Missing today | What the link does |
 |---|---|---|
-| Films to pier walk | Play starts at Gabe's seat in the bar. The walk's own opening lines are the goodbye the last film also shows | Puts Gabe by the pub door. In the first run the goodbye started under the film, and control came back when Wren and Lu were already talking. The next version waits for the film to end |
+| Films to pier walk | Play starts at Gabe's seat in the bar. The walk's own opening lines are the goodbye the last film also shows | Puts Gabe by the pub door. Waits for the film to end, so the goodbye plays once the player has control |
 | Boarding to takeoff | Nothing starts the film. Wren and Lu are walking characters here, not the playable crew | Waits for `PW.Boarded`, then plays it |
 | Pier to docks | Nothing opens the docks. Facts are lost when a level closes | Opens the level behind a black screen and sends the needed facts along |
 | Landing to play | The film parks the crew 100 m down while it plays | Holds the controls, checks that everybody is back, then hands over |
-| Docks to Ray's scene | It is in another level | Opens the test level when Gabe reaches Gate 2, or goes on to the ladder until that test works |
+| Docks to Ray's scene | It is in another level | Opens the test level when Gabe reaches Gate 2 |
 | Truck to last run | The headlights scene | A card, then the last run |
 | Ladder to the end | Three scenes | A card for each, saying it isn't made yet |
 
@@ -45,29 +45,30 @@ Also missing everywhere: objectives on screen, sound in the films, a loading pic
 ## The proposed link
 One game mode of ours reads a list of steps: play a film, hand over control, wait for the end of a piece, open the next level. It is named in the address each time a level opens, so nothing is placed in the pier or the docks and no asset of Tony's changes. You press Play in a small start level, where keys 1 to 6 jump to a piece and Space skips a film.
 
-There are three routes. "Docks" uses only what is saved today. "Boat" adds the last run, and "full" adds Ray's scene and the truck too, once those tests have run.
+It is saved on the "full" route, which plays every piece there is. Two shorter routes leave out Ray's scene, or that and the last run.
 
 **This is only a stand-in.** Jordan asked on Dec 24 that our missions run on Tony's mission charts. So the link gets no more story steps. It is there to show whether the levels join up and how long that takes. The proposal is that one mission chart per level then takes over its list of steps, using Tony's Play Level Sequence and Open Level boxes, once Tony has said how facts should survive a level change. The whole move is on [[Moving our missions onto Tony's architecture]].
 
-**Tony's pitch.** Tony's staged version plays all 35 lines on the charts, so it should replace our silent pitch film. The next version opens Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, and leaves its camera and controls alone. It goes on to the booth when `Conversation.Active` is false again and `Story.took_declans_job` is true. This is written, not run in Unreal yet. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
+**Tony's pitch.** Tony's staged version, with all 35 lines on the charts, plays where our silent pitch film was. The link opens Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, and leaves its camera and controls alone. It goes on to the booth when `Conversation.Active` is false again and `Story.took_declans_job` is true. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
 
 ## How to play it
 1. Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start` and press Play. It starts by itself after 12 seconds.
-2. On the start card, 1 is the opening, 2 the pier walk, 3 the flight, 4 the docks and 6 the last run. 5 isn't linked in yet.
+2. On the start card, 1 is the opening, 2 the pier walk, 3 the flight, 4 the docks, 5 Gate 2 and the truck, and 6 the last run. Space skips a card or one of our films. In Tony's scene, Space is Tony's own skip.
 3. After Play, don't save Tony's mission charts if Unreal says they changed.
 
 ## Checked, and not checked
-**Ran in Unreal on Dec 24**, start card to end card, about 6.5 minutes with the films whole. The automatic run passes 29 of 29 on the route with the last run in it. Gabe was moved to the plane, to Gate 2 and past the last run, so those stretches weren't walked in that run. Nobody has played it by hand yet.
+**Ran in Unreal on Dec 24.** The automatic run passes 35 of 35 on the full route. The films and Tony's talk were also played whole, with all five questions asked; the talk takes about two and a half minutes that way. The long walks between the pieces were skipped by moving Gabe. Nobody has played it by hand yet.
 
 - **Loading:** start to pier 3 seconds, pier to docks 10, docks to last run 2. The screen is black meanwhile. All of them had been open earlier in that session, so a first load may take longer.
 - **Handovers:** the player is Gabe with the controls and the crew display back every time, and all three crew stand on the landing after the flight.
 - **All three down:** the docks start again on the landing without the flight, and the last run at its own start.
 - **Seen in passing:** test text from the levels shows on the black cards. That is editor only.
-- **Not tried:** Space to skip a card or film.
+- **After Tony's last shot** the change is sudden: the grey bar for 0.3 seconds, black, then about 4 seconds of loading. A fade and a card that stays up while it loads are written, not run in Unreal yet.
+- **Gate 2 needs the next version.** The saved link waits for the old trigger's tag, `GB_Gate2Trigger`, which went away when the docks gates moved to a mission chart. The next version waits for the chart's fact, `Docks.Gate2.Open`. Written, not run in Unreal yet.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
 ## Questions for Tony
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `PrologueLink_v2.zip` with its README (the next version), `results/`, and `source/` with the step list, the logic and the rehearsal.
+`/mnt/project-files/prologue-chain/`: `PrologueLink_v3.zip` with its README (the next version), `results/`, and `source/` with the step list, the logic and the rehearsal.
