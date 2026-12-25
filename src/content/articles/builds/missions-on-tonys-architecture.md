@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "Two test levels passed in Unreal; the real docks gates run on a chart since Dec 24", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "The real docks gates run on a chart since Dec 24; Lu's gate and the goals passed a trial there, not saved", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
 decisions: [{"date": "2026-12-24", "text": "Switch Gate 1 and Gate 2 in the real docks over to Tony's mission chart. Lu's gate, the water respawn, the guards and cameras and the full restart stay on our own logic for now. Picked on a decision card."}]
@@ -25,7 +25,7 @@ Read from the saved files on Jordan's PC and Tony's handoff notes on Dec 24, wit
 | Takeoff and flight | Two sequences, started by hand | No |
 | Docks gates and checkpoints | `MC_GB_DocksTrial`, a mission chart, since Dec 24. Lu's gate and the water respawn are still ours | Yes, for Gate 1, Gate 2 and the checkpoint number |
 | Docks stealth | Our camera, guard, light and caller Blueprints | They report alarms as facts. No chart listens |
-| Ray's scene and the truck (test) | `BP_MV_GB_Moment`, a step list of ours | No. It does a chart's job |
+| Ray's scene and the truck (test) | `MC_GB_RayGate2` and `MC_GB_Truck` in a test level, since Dec 24 | Yes, in the test level |
 | Last run (test) | `BP_MV_GB_Getaway` | No. It reads and sets facts |
 | Linked playthrough (test) | `BP_MV_PT_GameMode`, a step list of ours | No. It does a level chart's job |
 | Goals on screen | Nothing | Tony's Show Instructions box looks like the fit |
@@ -67,12 +67,12 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - Ray's scene has its place in the chart, between reaching Gate 2 and the gate falling.
 
 ### On the real docks gates
-**In the docks and saved since Dec 24,** after a trial that passed and Jordan's yes. Not committed to Diversion.
+**In the docks and saved since Dec 24,** after a trial that passed and Jordan's yes. In Diversion as commit 103.
 
 - After the switch: the chart's test 12 of 12, docks 7 of 7, crew hide 7 of 7, first guard 9 of 9.
 - With the W key it takes 36 seconds from the landing to the truck lot, up the steps and along the quay. Gate 1 then opened and set checkpoint 1. The straight walk that got stuck in the trial had hit the invisible edge that keeps the player on the landing float.
-- **Open:** Lu fell 80 m behind on that walk; cause not found yet.
-- Walking past Gate 2 and the restart after all three go down passed in the trial and haven't been run again since the switch.
+- Lu fell 80 m behind on that walk, because of how Lu picks a spot to follow to beside the quay edge: [[Docks greybox build]].
+- The linked prologue passed 35 of 35 on the switched gates, past Gate 2 and through the restart after all three go down.
 - To undo it: `docks_switch.back()` in `DocksGatesSwitch`. Copies of both levels are in `Saved/Backups/DocksGatesSwitch_20261224_205431`.
 
 **The trial:**
@@ -89,6 +89,25 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - `BP_MV_GB_Logic` stays for one thing, falling in the water and coming back at the last checkpoint. Its two gate triggers lose their tags, so it no longer opens gates.
 - Lu's gate is still opened by `BP_MV_GB_Caller` when Lu has held L. The chart only notices that the player is through. Handing it over needs one added report in that Blueprint.
 - **Restarts today:** when all three are down, the whole level starts again, and the chart starts with it. Starting again at the last gate is approved but exists only in the in-game screens test level. With a chart, that restart also has to put the chart at the right step, which waits for Tony's answer.
+
+### Lu's gate and the goals
+**A trial on the real docks passed on Dec 25. Nothing in the docks is saved, and Jordan hasn't been asked yet.** `MC_GB_Docks`, 21 boxes, in `LVL_MV_GB_DocksMission`, does everything `MC_GB_DocksTrial` does and would take its place.
+
+- When Lu has held L for 4 seconds, `BP_MV_GB_Caller` sets the fact `Docks.LuGate.Hacked` and the chart opens the gate. The Caller got one Name for this, `HackedFact`; left empty, it works as before.
+- Five goals, one at a time: get to Gate 1, get Lu to the box, swap to Lu and open the gate, go through, get to Gate 2. They show as plain test text.
+- The scripted walk passed 17 of 17, and docks 7, crew hide 7, first guard 9, yard 5 and Lu's box 7 all still passed.
+- With simulated keys: Gabe holding L does nothing, Lu letting go after 2 seconds leaves it shut, and it opens at 3.9 seconds. Wren and Gabe follow through.
+- After all three go down, both gates are shut, the first goal is back and Lu can open the gate again.
+- **Not confirmed:** that the slide sound plays. **Not tested:** a person playing it.
+- When restarting at a checkpoint exists, the chart also has to set the Caller's `GateOpen`, or the box still acts as if the gate were shut.
+
+## Joining Ray's scene and the truck
+Written on Dec 25, **not run in Unreal.** Both are tried inside `LVL_MV_GB_RayScene`, in memory only, because the scenes' shots are bound to the people in that level.
+
+- `MC_GB_DocksRay`: reaching Gate 2 plays `MC_GB_RayGate2` as a subgraph. The gate opens and checkpoint 3 is set at the kick. If the scene ends any other way, the docks' chart opens the gate.
+- `MC_GB_DocksTruck` adds the trucks: a goal to find them, then `MC_GB_Truck`. It runs after the first has passed.
+- Putting either in the real docks waits for Jordan's yes to [[Docks story moments: Ray's gate and the truck]]. Ray and Duff have to be placed there and the sequences made again for the docks' own people.
+- Any scene with the crew in it needs one `BP_MV_GB_SceneQuiet` in the level. Without it the companion logic turns Wren and Lu during the scene.
 
 ## What the owning builds flagged (Dec 24)
 Read from our Blueprints and the plugin's manual, not tried in Unreal.
@@ -125,4 +144,4 @@ Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototyp
 5. In the real pier level, should the pitch start as soon as the game opens, or on a cue?
 
 ## Files
-`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip`, its results and `sim_docks.py`. `/mnt/project-files/mission-charts/docks-trial/`: `DocksChartTrial.zip`, its results and `sim_trial.py`. `/mnt/project-files/mission-charts/docks-switch/`: `DocksGatesSwitch.zip`, which makes the trial permanent and can undo it. `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
+`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip`, its results and `sim_docks.py`. `/mnt/project-files/mission-charts/docks-trial/`: `DocksChartTrial.zip`, its results and `sim_trial.py`. `/mnt/project-files/mission-charts/docks-switch/`: `DocksGatesSwitch.zip`, which makes the trial permanent and can undo it. `docks-lugate/` and `docks-lugate-switch/`: Lu's gate, its results, and the package that would make it permanent. `docks-ray-join/` and `docks-truck-join/`: the joins, each with a script that plays the chart outside Unreal. `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
