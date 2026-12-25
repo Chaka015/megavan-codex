@@ -4,17 +4,17 @@ type: build
 canon: Canon
 source: "Jordan's Dec 24 message and two reference pictures; drawing by Claude"
 summary: "A security camera and a moving spotlight for the docks, drawn as a matching pair from two pictures Jordan sent. The look is approved and both are modelled; the level still uses plain stand-ins."
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Modelled, Unreal test next", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Night test passed, not in the docks yet", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-25"}
 decisions: [{"date": "2026-12-24", "text": "Approved the look of the security camera and the spotlight, and building both as game models.", "quote": "Approve, model both (picked on a card)"}, {"date": "2026-12-24", "text": "The security camera and the spotlight are drawn as a pair: similar, but separate pieces. The camera starts from a chunky off-white wall camera, the spotlight from an old ribbed studio spotlight.", "quote": "lets get the camera and the light drawn up - looking similar - complementary pieces but also separate."}]
-gallery: [{"src": "/images/docks-camera-spotlight/models.jpg", "caption": "The finished game models side by side, same scale (render, not Unreal).", "kind": "model", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/model/"}, {"src": "/images/docks-camera-spotlight/model-camera.jpg", "caption": "The finished camera model.", "kind": "model", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/model/"}, {"src": "/images/docks-camera-spotlight/model-spotlight.jpg", "caption": "The finished spotlight model.", "kind": "model", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/model/"}, {"src": "/images/docks-camera-spotlight/pair.jpg", "caption": "Mockup 1: the camera and the spotlight side by side, same scale.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/camera.jpg", "caption": "Mockup 1: the camera up close.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/spotlight.jpg", "caption": "Mockup 1: the spotlight up close.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/camera-from-behind.jpg", "caption": "Mockup 1: two cameras from 20 m away at night.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/spotlight-on-crane.jpg", "caption": "Mockup 1: the spotlight on the first crane.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/sheet.jpg", "caption": "Mockup 1: the whole sheet, with the four collar colours.", "kind": "sheet", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}]
+gallery: [{"src": "/images/docks-camera-spotlight/unreal-spotlight.jpg", "caption": "Night test in Unreal: the spotlight when it has you.", "kind": "screenshot", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-cranes/captures/security-test/glow2/"}, {"src": "/images/docks-camera-spotlight/unreal-camera.jpg", "caption": "Night test in Unreal: the camera when it has you.", "kind": "screenshot", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-cranes/captures/security-test/glow2/"}, {"src": "/images/docks-camera-spotlight/models.jpg", "caption": "The finished game models side by side, same scale (render, not Unreal).", "kind": "model", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/model/"}, {"src": "/images/docks-camera-spotlight/model-camera.jpg", "caption": "The finished camera model.", "kind": "model", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/model/"}, {"src": "/images/docks-camera-spotlight/model-spotlight.jpg", "caption": "The finished spotlight model.", "kind": "model", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/model/"}, {"src": "/images/docks-camera-spotlight/pair.jpg", "caption": "Mockup 1: the camera and the spotlight side by side, same scale.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/camera.jpg", "caption": "Mockup 1: the camera up close.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/spotlight.jpg", "caption": "Mockup 1: the spotlight up close.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/camera-from-behind.jpg", "caption": "Mockup 1: two cameras from 20 m away at night.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/spotlight-on-crane.jpg", "caption": "Mockup 1: the spotlight on the first crane.", "kind": "concept", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}, {"src": "/images/docks-camera-spotlight/sheet.jpg", "caption": "Mockup 1: the whole sheet, with the four collar colours.", "kind": "sheet", "status": "Approved", "date": "2026-12-24", "source": "/mnt/project-files/docks-cranes/camera-and-light/"}]
 ---
 
-Both are finished as game models. They have not been tested in Unreal yet, and swapping them for the stand-ins in the docks comes after Jordan has seen that test.
+Both are finished as game models. They passed a night test in an empty Unreal level on Dec 25. Swapping them for the stand-ins in the docks waits for Jordan to see it.
 
 ## What they share
 
 - Worn off-white cast housing, side ribs with dark vents, round joints with three screws, slack black cables.
-- One lit collar that shows the state. It runs right round, so it reads from the side, from behind and from below.
+- One lit collar that shows the state. It reads from the side, the front and below. From behind at 20 m it hardly shows: a small rear lamp is proposed.
 
 ## What sets them apart
 
@@ -26,7 +26,19 @@ Both are finished as game models. They have not been tested in Unreal yet, and s
 
 ## Collar colours
 
-Test values from the docks stealth work, not settled: warm white watching, amber noticed you, red has you, blue being zapped, off when dead.
+Warm white watching, amber noticed you, red has you, off when dead. Blue for being zapped is not settled or tested.
+
+These values hold in Unreal at the docks' night exposure. They apply to the camera, the spotlight and the [[Docks boss light build]].
+
+| | Watching | Noticed | Has you |
+|---|---|---|---|
+| `Color`, linear | 1, .83, .60 | 1, .10, .01 | 1, 0, .02 |
+| Collar `Glow` | 1.5 | 0.8 | 0.75 |
+| Spotlight lens `Glow` | 6 | 5 | 4 |
+| Boss lens `Glow` | 4 | 2 | 2 |
+| Boss eye `Glow` | 2 | 1 | 1 |
+
+Going brighter turns red into orange. A pulse should dip below these numbers, never above. A red beam needs far fewer candela than a white one: start at 6,000.
 
 ## The models
 
@@ -46,7 +58,7 @@ Test values from the docks stealth work, not settled: warm white watching, amber
 - One 2048 texture set for each device. The pole and brackets reuse the crane paints.
 - Assets go in `/Game/Megavan/Props/DockSecurity`.
 - Spotlights on crane A hang at (6576, 1020), 11.5 m up, and (5230, 2895), 13.2 m up, in yard cm.
-- Art check on the models, Dec 24: lock with fixes, and the fixes are made. Still to check in Unreal at night: the visor, the lens and the collar's brightness.
+- Art check on the models, Dec 24: lock with fixes, and the fixes are made. Night check, Dec 25: colours corrected. Look again in the docks at the camera's dark mouth and at shadow edges.
 - No hacking port is drawn, because how Lu's zap looks isn't decided.
 
 Files: `/mnt/project-files/docks-cranes/camera-and-light/`; the Unreal package is `model/DockSecurity_for_Unreal.zip`. See also [[Docks stealth test build]].
