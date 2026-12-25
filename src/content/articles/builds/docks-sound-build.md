@@ -84,7 +84,7 @@ How it works:
 - The slow bell waits for the ring to end, and stays quiet while a dead guard's horn sounds. The horn is only ever for a dead guard.
 - Test levels: `LVL_MV_GB_SoundAlarm` (from `LVL_MV_GB_MoreGuards`) and `LVL_MV_GB_SoundHack` (from `LVL_MV_GB_Catch`). It needs `FreeClunks` from the `GBSmall_test` package.
 - Checked in Unreal on Dec 25: all 9 alarm sounds and 14 hack sounds asked for played, at most 9 voices at once, under 0.2 ms.
-- The alarm bell has to be the loudest warning, apart from a dead guard's horn. In the first run the guard's "sure of you" was about 11 dB louder than the bell, so a small package (`GBSoundBalance.zip`) turns the bells up and that sound down. By calculation the bell then leads by about 2 dB. It hasn't run yet.
+- The alarm bell has to be the loudest warning, apart from a dead guard's horn. In the first run the guard's "sure of you" was about 11 dB louder than the bell, so a small package (`GBSoundBalance.zip`) turned the bells up and that sound down. Measured again in Unreal and saved on Dec 25, the bell leads by 2.4 dB.
 - No gun sound and no footsteps were added. Tony's guards bring both.
 
 Before any of it goes in the docks (needs Jordan's yes):
