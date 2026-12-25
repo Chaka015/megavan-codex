@@ -34,7 +34,8 @@ The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in
 - **In the docks and saved (Dec 25):** its own docks checks 8 of 8, docks 7 of 7, crew hide 7 of 7, first guard 9 of 9, and the prologue link 63 of 63. It adds about 0.25 ms a frame.
 - **Films:** it shows nothing over the flight or the black cards. The first goal waits, then shows for its full 6 seconds.
 - **All three down:** YOU DIED, then back on the landing with the goal up again.
-- **Not yet:** the alarm has no countdown until the extra guards are in. The arrow for a goal out of view is grey instead of white; the fix is written.
+- **Alarm countdown:** joined to the extra guards in the docks on Dec 25, so "More guards in 0:43" is their real clock.
+- **Not played by hand yet.** Jordan hasn't commented on how it feels.
 - **Works in Unreal (Dec 24 night):** 5 of 5 of its own checks and 4 of 4 with goals from one of Tony's mission charts. Everything else was tried with simulated keys and worked: noticing, alarm, searching, last seen, pinned, swap, orders, reviving, and restarting at the last gate. Nobody has played it by hand.
 - **Cost:** about 0.55 ms a frame, measured once in the editor.
 - **Art Director review:** right look, lock after fixes. The rings had cracks between their pieces, the crew panel was missing when somebody is down, and some parts sat too close together.
@@ -57,7 +58,7 @@ Open `LVL_MV_GB_Screens` and press Play. Walk until a guard notices you, go to L
 | `BP_MV_GB_Save` | Remembers the last gate through a restart |
 
 - **Goals come from Tony's charts.** The display is the chart's Instruction Presenter. A card's Title is the goal. Its marker points at the actor tagged `Goal.` plus the card's Number.
-- The old display stays, because reviving runs through it. The display holds it at opacity 0.01, too faint to see. 0 is kept for the prologue link, which uses it to say "no display now".
+- The old display stays, because reviving runs through it. The display holds it at opacity 0.001. At 0.01 it still showed as faint words on dark ground. 0 is kept for the prologue link, which uses it to say "no display now".
 
 ## Gotchas
 - **Rings and curves:** draw one joined line. Many short lines leave cracks when Unreal smooths their ends.
@@ -67,10 +68,8 @@ Open `LVL_MV_GB_Screens` and press Play. Walk until a guard notices you, go to L
 - **In the docks it must sit in `LVL_MV_Prologue_Docks_Stealth`**, with the guards and callers. In the main level its links point at the editor's copies during Play, and ALARM never shows.
 
 ## Open
-- The alarm countdown needs the extra guards. Then run `link_more_guards()` from the package `GBScreensPlace`.
 - In the docks a death still restarts from the start. Restarting at a gate while a mission chart runs waits for Tony's answer.
 - "Pinned" is only a marked area in the test level.
-- On a pad, Lu's box still shows L until the box listens to Square.
 - The display must hide while the player is in Lu's camera view, once both are in one level.
 
 ## Files
