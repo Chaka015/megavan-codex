@@ -98,21 +98,26 @@ Its own test passes 5 of 5. Runs in Unreal with simulated keys, Gabe with the cr
 ### How hard it should hit
 Jordan's answer for the docks on Dec 25 was "Mistakes hurt, rarely kill" (see [the docks difficulty page](/wiki/demo-plan-docks-difficulty-dec-25/)). The target here, set by Claude from that: ignoring the light costs about half your health and rarely puts you down from full.
 
-Two steps are saved in the grey level since Dec 25. The beam waits at the quay corner for up to 4 seconds as you arrive, and the goblin who cuts you off fires 4 shots in a burst with shorter gaps. Measured in Unreal with simulated keys, health lost of 100:
+**In the grey level since Dec 25:**
+- The beam waits at the quay corner for up to 7 seconds as you arrive, once.
+- While the light is red on you, the goblin by the ladder sees you from 40 m. Otherwise he sees 16 m. He starts at (-12750, 1500), hidden from the quay by a box.
+- He fires 4 shots in a burst, with 1.0 to 1.8 seconds between bursts.
 
-| Run | Corner wait only: average (worst) | With faster bursts: average (worst) |
-|---|---|---|
-| Sprint, ignores the light, 8 runs | 6 (10) | 18 (30) |
-| Jog, ignores the light, 8 runs | 0 (0) | 1 (10) |
-| Sprint, uses the switch, 4 runs | 8 (10) | 8 (20) |
-| Waits for the beam to leave, 4 runs | 0 (0) | 0 (0) |
-| Dark rows, 4 runs | 3 (10) | 5 (10) |
+Measured in Unreal with simulated keys, health lost of 100, average (worst):
 
-- Nobody went down in 56 runs. **It is still too gentle.**
-- A jogger needs a little over 4 seconds to reach the corner, so the beam has given up by then.
-- The goblin sees 16 m, so he fires only in about the last 3 seconds of a sprint. In 16 sprints 18 in 100 of his rounds hit.
+| Run | Before: 4 s wait, he sees 16 m | Now | A step harder, not saved |
+|---|---|---|---|
+| Sprint, ignores the light, 8 runs | 18 (30) | 26 (40) | 15 (40) |
+| Jog, ignores the light, 8 runs | 1 (10) | 35 (50) | 39 (80) |
+| Sprint, uses the switch, 4 runs | 8 (20) | 20 (40) | 18 (40) |
+| Waits for the beam to leave, 4 runs | 0 | 0 | 0 |
+| Dark rows, 4 runs | 5 (10) | 8 (10) | 3 (10) |
 
-**Next, not run yet** (`LastRunSeen.zip`): the beam waits 7 seconds, he starts at (-12750, 1500), and he sees 40 m only while the light is red on you. Expected cost: about 22 for a sprint and 40 for a jog.
+- Nobody went down in any run. Ignoring the light costs about 31 on average, a little under the target. Tuning with simulated keys stops here until Jordan has played it.
+- The harder step is 5 shots with 0.8 to 1.4 seconds between bursts: `make_seen.fire(5, .8, 1.4)`. He fired 22% more rounds but hit less often, most likely by luck.
+- Between 12 and 24 in 100 of his rounds hit a running player.
+- The tracer shows where the first shot comes from. The goblin himself can't be made out at that range.
+- Not tested on its own: that his sight drops back to 16 m when the light loses you. Outside Unreal it does.
 
 ### The real model
 Jordan's approved boss light is on `BP_MV_GB_BossLight` since Dec 25, in the grey level. The fork turns, the head tilts, the eight shutters open outward and the switch handle comes down.
