@@ -2,7 +2,7 @@
 title: "Demo plan: More guards on the alarm (Dec 24)"
 type: "gdd"
 canon: "Proposed"
-summary: "A proposal for what the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through Gate 1 behind you, search the open ground and leave. The grey test level passed in Unreal on Dec 24; a trial for the real docks is written."
+summary: "A proposal for what the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through Gate 1 behind you, search the open ground and leave. The grey test level passed in Unreal on Dec 24; so did a trial in the real docks on Dec 25 that saved nothing. Two fixes from it are written and not run yet."
 aliases: ["Reinforcements", "Response clock", "Alarm countdown"]
 tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-25"}
@@ -82,22 +82,44 @@ Frame time: 9.27 ms in the plain yard, 9.48 with the two asleep and the worker a
 **To play it:** open the level and press Play. Let the camera by the gate or a guard see you and stay in sight, or hide with C in a dark corner and wait.
 
 ## In the real docks: a trial that saves nothing
-Written on Dec 25, not run in Unreal. It puts the clock in the docks in memory only, so Jordan can see it before anything is saved.
+It puts the clock in the docks in memory only, so Jordan can see it before anything is saved.
 
 - **One clock for both halves.** In the first half the two come through Gate 1. Once you're past Lu's gate they come through that one, from behind the containers by Guard One's round.
 - Asleep they wait under the ground, so nobody passes them in the truck lot.
-- **With the mission chart.** The chart goes loud on one reported alarm, `GB.Docks.AlarmReported`, instead of each guard's own. Take a guard down on his radio and the docks stay quiet. `GB.Docks.MoreGuardsCame` is set when the two step in. A full restart should clear both; the trial checks it.
+- **With the mission chart.** The chart goes loud on one reported alarm, `GB.Docks.AlarmReported`, instead of each guard's own. Take a guard down on his radio and the docks stay quiet. `GB.Docks.MoreGuardsCame` is set when the two step in. A full restart clears both.
 - **Gate 2 ends the alarm.** When it opens, the clock stops for good and the two walk out.
 
-Rehearsed outside Unreal with the docks' containers, guards, cameras and lights, all checks pass. Going from Gate 1 to Gate 2:
+**First run in Unreal, Dec 25: 12 of 12,** with DocksLuGate's chart in, and the docks' older tests still pass. No measurable frame cost with the two asleep; about 1 ms more on average while they come in. Played with simulated keys, not by hand:
 
-| Way of playing, 12 starts each | Time in sight | They came |
+| Played | What happened |
+|---|---|
+| Jog from Gate 1 to Gate 2, never hide | 75 s. The clock ran 18 of its 45 s, so nobody came |
+| Stay in sight in the first yard, then hide on the quay | They came at 45 s, never got closer than 23 m and gave up after about 40 s |
+| Stay in sight past Lu's gate | They stopped 4 m short of the gate while they could see Gabe |
+| Shoot Guard One within a second of him being sure | Not reported. The docks stayed quiet for the 150 s watched |
+| All three down | After the restart both facts are clear and the clock is full |
+
+The yard guards don't fire yet. One who is sure of you stops and prints "He would shoot". Whether they should fire is part of [[Demo plan: The docks as one difficulty curve (Dec 25)]].
+
+## Two fixes, written on Dec 25 and not run in Unreal
+**1. Run on with the alarm still going, and they cut you off.** Go through Lu's gate while the screen says ALARM or SEARCHING, and the clock drops to 10 seconds. Then the same two guards step out by the quay and walk the lane before Gate 2.
+- **This is an exception to the rule above:** hiding doesn't stop those 10 seconds.
+- To avoid it, stay out of sight for about 23 seconds before the gate, so the alarm dies down.
+- If they're already there, crouch in a dark place. They leave after 40 seconds of seeing nobody.
+- They go ahead of you because a guard runs slower than a sprinting player and would never catch up from behind.
+
+**2. A guard who sees you in a gateway keeps running until he is through it,** then stops.
+
+Simulated from Gate 1 to Gate 2, 8 starts each, with nobody firing:
+
+| Way of playing | They came | How long either was sure of you |
 |---|---|---|
-| Jog or sprint, never hide | 9 to 27 s of 47 to 74 | 0 of 36 |
-| Stop where you're seen | 60 s | 12 of 12, after about 66 s |
+| Jog, never hide | 15 of 16 | 2 to 3 s |
+| Sprint, never hide | 11 of 16 | about 1 s |
+| Wait out the alarm near Lu's box | 8 of 24 | about 1 s |
+| Hide by Gate 2 until they leave | 7 of 8, not found once | 2 s |
 
-- So in the docks too, the clock punishes standing still and not rushing.
-- They found nobody in nine of the eleven hiding places. The other two are ways through: the slot by Lu's box (1 of 6), and the corner by Gate 2, at the mouth of a passage (4 of 12).
+The waiting players who still met them were seen again on the way back to the gate. "Balance the docks difficulty" agrees with the 10 seconds, two men, and 45 seconds unchanged. If yard guards ever fire, it asks that only one of these two fires at a time.
 
 ## Files
-Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the real docks) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
+Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the docks, first run), `docks-trial/DocksMoreGuards_trial2.zip` (with the two fixes), `morning/ahead-plan.jpg` (a map of the first fix) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
