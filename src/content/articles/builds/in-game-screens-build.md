@@ -2,7 +2,7 @@
 title: "In-game screens build"
 type: "build"
 canon: "Draft"
-summary: "The on-screen display in Unreal: health, guard awareness, alarm, goals, prompts, orders and restarting at the last gate. Works in two grey test levels, and passed a trial in the docks that saved nothing. Not in the docks until Jordan says so."
+summary: "The on-screen display in Unreal: health, guard awareness, alarm, goals, prompts, orders and restarting at the last gate. Works in two grey test levels, and passed a trial in the docks that saved nothing. Jordan said yes to the docks on Dec 25; placing it is next."
 aliases: ["HUD build", "On-screen display build"]
 tags: ["production", "gameplay", "ui", "prologue"]
 fields: {"area": "Grey test levels", "level": "LVL_MV_GB_Screens, LVL_MV_GB_ScreensMission", "status": "Playable grey test", "lead": "Gameplay Lead", "updated": "2026-12-25"}
@@ -28,7 +28,7 @@ gallery:
     date: 2026-12-25
     source: "project-files/ingame-screens/unreal-results/"
 ---
-The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in grey. Jordan approved it for a test level only, so nothing here is in the docks.
+The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in grey. Jordan approved it for a test level on Dec 24 and for the docks on Dec 25. It isn't placed there yet.
 
 ## Now
 - **Works in Unreal (Dec 24 night):** 5 of 5 of its own checks and 4 of 4 with goals from one of Tony's mission charts. Everything else was tried with simulated keys and worked: noticing, alarm, searching, last seen, pinned, swap, orders, reviving, and restarting at the last gate. Nobody has played it by hand.
@@ -37,7 +37,7 @@ The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in
 - **The fixes are in** and saved in the test levels, where all checks pass again.
 - **Docks trial (Dec 25), nothing saved: 8 of 8.** The docks' own tests still pass with it: docks 7 of 7, crew hide 7 of 7, first guard 9 of 9. It cost 0.2 to 0.3 ms a frame there.
 - **Added after the trial:** a marker at the side of the screen for a goal out of view, and soft dark behind prompts, which got lost over the floodlit gate. Claude's additions; Jordan hasn't commented on them.
-- **Next:** Jordan's yes or no on putting it in the docks.
+- **Next:** placing it in the docks. The same package makes it go quiet during films and black cards (written, not run in Unreal).
 
 Saved in Unreal, not in Diversion.
 
@@ -52,7 +52,7 @@ Open `LVL_MV_GB_Screens` and press Play. Walk until a guard notices you, go to L
 | `BP_MV_GB_Save` | Remembers the last gate through a restart |
 
 - **Goals come from Tony's charts.** The display is the chart's Instruction Presenter. A card's Title is the goal. Its marker points at the actor tagged `Goal.` plus the card's Number.
-- The old display stays at opacity 0, because reviving runs through it.
+- The old display stays, because reviving runs through it. The placing package holds it at opacity 0.01, too faint to see. 0 is kept for the prologue link, which uses it to say "no display now".
 
 ## Gotchas
 - **Rings and curves:** draw one joined line. Many short lines leave cracks when Unreal smooths their ends.

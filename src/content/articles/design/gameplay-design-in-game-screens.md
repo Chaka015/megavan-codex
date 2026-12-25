@@ -2,13 +2,13 @@
 title: "Gameplay design: In-game screens (Dec 24)"
 type: "gdd"
 canon: "Canon"
-summary: "What the player sees on screen in the prologue: crew health, rounds, guard awareness, the alarm, objectives, prompts, orders, and the fail screen. One look for all of it, drawn over real captures. Approved by Jordan on Dec 24 and working in a test level."
+summary: "What the player sees on screen in the prologue: crew health, rounds, guard awareness, the alarm, objectives, prompts, orders, and the fail screen. One look for all of it, drawn over real captures. Approved by Jordan on Dec 24; on Dec 25 Jordan said yes to putting it in the docks."
 aliases: ["HUD", "On-screen display", "In-game UI", "Fail screen", "Awareness meter"]
 tags: ["design", "ui", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Gameplay design]]", "order": 1250, "updated": "2026-12-25"}
 related: ["In-game screens build", "Gameplay design", "Gameplay systems: HUD, controller, hit flinch and cover (Nov 26)", "Demo plan: Docks stealth and hacking (Dec 23)"]
 source: "Mockups by Claude, Dec 24, 2026, reviewed by the Art Director lead; approved by Jordan the same day"
-decisions: [{"date": "2026-12-24", "text": "The on-screen displays are approved as drawn and get built in a test level only. A death restarts at the last gate reached, and the swap button goes to the person who is needed.", "quote": "Yes, restart at the last gate"}]
+decisions: [{"date": "2026-12-25", "text": "The on-screen display goes in the docks.", "quote": "Yes, put it in the docks"}, {"date": "2026-12-24", "text": "The on-screen displays are approved as drawn and get built in a test level only. A death restarts at the last gate reached, and the swap button goes to the person who is needed.", "quote": "Yes, restart at the last gate"}]
 gallery:
   - src: /images/gameplay-design-in-game-screens/board.jpg
     caption: "Nine moments in the prologue, drawn over real captures from the pier and docks."
@@ -43,7 +43,7 @@ gallery:
 ---
 **The idea:** everything that counts is a row of flat segments, like the level meter on a 1989 cassette deck. No glass panels, glow or scanlines. On a quiet walk the screen is empty.
 
-Jordan approved this look on Dec 24, for a test level first. The docks and the existing display stay as they are until Jordan has played it. What works today: [[In-game screens build]]. Parts marked "new" don't exist in the current game.
+Jordan approved this look on Dec 24, and on Dec 25 said yes to putting it in the docks. What works today: [[In-game screens build]]. Parts marked "new" don't exist in the current game.
 
 ## Colours
 | Colour | Hex | Means |
