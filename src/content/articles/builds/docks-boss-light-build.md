@@ -3,8 +3,8 @@ title: Docks boss light build
 type: build
 canon: Canon
 source: "Jordan's Dec 24 comment on the finished camera and spotlight; drawing and role proposed by Claude"
-summary: "A one-of-a-kind camera and spotlight in one for the docks, with its look and spot approved. It is modelled but not tested in Unreal or placed; the exact rules of play are still proposals."
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Modelled, Unreal test next", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-24"}
+summary: "A one-of-a-kind camera and spotlight in one for the docks, with its look and spot approved. It passed a night test in Unreal but is not in the docks yet; the exact rules of play are still proposals."
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Night test passed, not in the docks yet", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-25"}
 decisions:
   - date: 2026-12-24
     text: "Approved the boss light's look and its spot on the far crane, knowing the last run needs new cover to be fair."
@@ -13,6 +13,18 @@ decisions:
     text: "Asked for a third device next to the approved camera and spotlight: a super powered camera and light in one."
     quote: "i'd like a hybrid model - a super powered camera/light - like a boss tier light."
 gallery:
+  - src: /images/docks-boss-light-build/unreal-open.jpg
+    caption: "Night test in Unreal: open, when it has you."
+    kind: capture
+    status: Working
+    date: 2026-12-25
+    source: /mnt/project-files/docks-cranes/captures/security-test/glow2/
+  - src: /images/docks-boss-light-build/unreal-shut.jpg
+    caption: "Night test in Unreal: armour shut, only the eye watching."
+    kind: capture
+    status: Working
+    date: 2026-12-25
+    source: /mnt/project-files/docks-cranes/captures/security-test/glow2/
   - src: /images/docks-boss-light-build/model-on-crane.jpg
     caption: "The finished model on the far crane (render, not Unreal)."
     kind: model
@@ -114,6 +126,6 @@ On the far crane's water side, under a deck carried by the lower beam. The flang
 - Collar, lens and eye ring have their own materials with `Color` and `Glow`. Shut means lens glow 0 and the eye still lit.
 - Tested outside Unreal: full turn, 10 degrees up to straight down, shutters at any point. Nothing touches.
 - Assets go in `/Game/Megavan/Props/BossLight` and reuse the materials of the [[Docks camera and spotlight build]].
-- Art check on the model, Dec 24: lock with fixes, and the fix is made. Later: look at it from 12 and 35 m in Unreal, and smooth the lens up close.
+- Art check on the model, Dec 24: lock with fixes, and the fix is made. Night test, Dec 25: it reads as an eye with armour round it from 30 m, and three of them cost 0.6 ms on the GPU (beams not counted). Colours and glows are on [[Docks camera and spotlight build]]. Later: check its shadow edges under the real docks lamps.
 
 Files: `/mnt/project-files/docks-cranes/camera-and-light/boss-light/`. See also [[Docks stealth test build]].
