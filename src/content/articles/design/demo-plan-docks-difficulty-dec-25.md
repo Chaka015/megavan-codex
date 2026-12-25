@@ -48,6 +48,21 @@ The quay stays open, with no cover added. The chasing soldiers, the alarm clock 
 
 Before this, the light locked on in 6 of 8 sprints and cost nothing. So sending a goblin ahead works, but one is still gentle. The simulator said 21 for the first row and about 25 for the jogger, so it may run high, and the proposed numbers below may too.
 
+### The next two steps, measured in Unreal on Dec 25
+Still one goblin by the ladder. 56 runs with simulated keys, nobody went down. Average health lost of 100, worst run in brackets.
+
+| Player on the last run | Beam waits 4 s at the corner | And the goblin fires bursts of 4, 1 to 1.8 s apart |
+|---|---|---|
+| Sprints, ignores the light | 6 (10) | 18 (30) |
+| Jogs, ignores the light | 0 (0) | 1 (10) |
+| Sprints, pulls the switch | 8 (10) | 8 (20) |
+| Waits for the beam to leave | 0 | 0 |
+| Takes the dark rows | 3 (10) | 5 (10) |
+
+- **This is well under the target of about half your health.** The simulator expected 22 to 40 for the players who ignore the light, so the quay and dark row numbers in the simulated table below are too high.
+- **Why:** the goblin hit a sprinter coming towards him with 19 of 108 rounds, about 18 in 100. The simulator had counted that nearly like standing still. He also sees only 16 m, so he fires for just the last 3 seconds or so.
+- **Next in the test level:** the beam waits 7 seconds, he starts closer to the ladder, and he sees 40 m while the light is locked on you.
+
 ## Still open for Jordan
 - **How the harsher light plays.** Trying it in the test level is approved. The approved sheet covers the normal lights. This light calls every goblin at once, adds one more, and puts them in front of the ladder.
 - **How sprint is limited.** Jordan's Nov 28 rule says it is limited, but not how. Without a limit, change 3 would hurt a careful player more than a sprinter, because a sprinter is out of sight sooner.
