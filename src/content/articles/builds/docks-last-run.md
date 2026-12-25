@@ -14,7 +14,7 @@ gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the las
 The story settles three things: Gabe is pinned behind the cab, the player swaps to Wren to free him, and they run to the end of the quay with one case. On Dec 24 Jordan also chose to leave the quay open, with no new cover from the boss light. Everything else here is Claude's proposal, not answered yet.
 
 ## Play it
-Open `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun` and press Play. This is the version on Tony's mission chart, with the boss light in. You are Gabe, pinned behind the cab. Tab swaps to Wren, Space climbs into bay 3. Hold L at the red box on the quay to kill the light. Hold O to start again with the loud version. The green light is the ladder.
+Open `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun` and press Play. This is the version on Tony's mission chart, with the boss light in. You are Gabe, pinned behind the cab. Tab swaps to Wren, Space climbs into bay 3. Hold L at the red box on the quay to kill the light. Hold Home to start again with the loud version. The green light is the ladder.
 
 ## First runs in Unreal, Dec 24
 Scripted and with simulated keys, so nobody has judged the feel yet.
@@ -74,21 +74,26 @@ Jordan approved the boss light's look and spot on Dec 24 (see its own page), the
 ### What it did in Unreal, Dec 25
 - It locked on in 6 of 8 sprints along the quay, 2 at the corner and 4 in the last 2 seconds. The simulation below expected more.
 - It never locked on in the dark rows, 0 of 4. The switch kills it for good.
-- **The lock doesn't hurt yet.** The goblins come from 40 to 50 m away, and all ten quay runs ended at full health.
+- **On its own, the lock doesn't hurt.** The goblins came from 40 to 50 m away, and all ten quay runs ended at full health.
 
-### Proposed: one goblin cuts you off (not run in Unreal yet)
-Goblin Two waits between the stacks by the quay, at (-11900, 1560). When the light locks on, he runs to (-12850, 760), beside the way to the ladder, and fires up the quay. Goblin One follows as today. No new goblin and no new cover. Package: `GoblinCutoff.zip`.
+### Proposed: one goblin cuts you off (in the test level since Dec 25)
+Goblin Two waits between the stacks by the quay, at (-11900, 1560). When the light locks on, he runs to (-12850, 760), beside the way to the ladder, and fires up the quay. Goblin One follows as today. No new goblin and no new cover. It is saved in `LVL_MV_GB_LastRun` as a trial, not decided. `GoblinCutoff.zip` holds the undo.
 
-Simulated with the hit rates measured on Dec 25, 100 runs each:
+Its own test passes 5 of 5. Runs in Unreal with simulated keys, Gabe with the crew:
 
-| Run | Health lost of 100, average | Worst |
+| Run | Locked on after | Health at the ladder |
 |---|---|---|
-| Sprint, locked on at the corner | 21 | 40 |
-| Average player, locked on early | 25 | 60 |
-| Sprint, locked on in the last 3 seconds | 0 | 0 |
-| Never locked on | 0 | 0 |
+| Sprint, caught early, 4 runs | 4.3 to 4.5 s | 70, 80, 90, 100 |
+| Sprint, caught near the end, 4 runs | 11 to 12 s | 100 each |
+| Jog, caught, 3 runs | 6 to 16 s | 100 each |
+| Jog, never caught, 1 run | never | 100 |
 
-The dark rows get easier, with one goblin instead of two. Two or three goblins at the ladder put an average player down in 33 to 45% of runs, so that was left out.
+- An early lock at a sprint costs 15 health on average. The simulation said 21, at most 40.
+- The jog cost nothing, where the simulation said about 25. Three runs are too few to tell.
+- A late lock still costs nothing.
+- Two or three goblins at the ladder put an average player down in 33 to 45% of simulated runs, so that was left out.
+
+**Chart zones stopped bullets.** A trigger volume blocks the project's Weapon channel by default, so shots ended at our invisible zones. Fixed here by setting Weapon to Ignore on both zones and on the chart's own volume. Until then, health numbers from `LVL_MV_GB_LastRun` were too kind. The dark rows haven't been run again since the fix. Check this on every level with chart zones.
 
 ### Simulated before it ran
 From 16 points in its sweep, at a sprint:
