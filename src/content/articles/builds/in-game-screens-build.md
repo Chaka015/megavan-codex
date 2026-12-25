@@ -2,13 +2,19 @@
 title: "In-game screens build"
 type: "build"
 canon: "Draft"
-summary: "The on-screen display in Unreal: health, guard awareness, alarm, goals, prompts, orders and restarting at the last gate. Works in two grey test levels; a trial in the docks is next. Not in the game yet."
+summary: "The on-screen display in Unreal: health, guard awareness, alarm, goals, prompts, orders and restarting at the last gate. Works in two grey test levels, and passed a trial in the docks that saved nothing. Not in the docks until Jordan says so."
 aliases: ["HUD build", "On-screen display build"]
 tags: ["production", "gameplay", "ui", "prologue"]
 fields: {"area": "Grey test levels", "level": "LVL_MV_GB_Screens, LVL_MV_GB_ScreensMission", "status": "Playable grey test", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Gameplay design: In-game screens (Dec 24)", "Docks stealth test build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Screens"]}
 gallery:
+  - src: /images/in-game-screens-build/docks-trial.jpg
+    caption: "The trial in the docks: a goal behind you, a guard noticing, Lu's gate as Gabe and as Lu, the alarm, giving orders."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-25
+    source: "project-files/ingame-screens/docks-pictures/"
   - src: /images/in-game-screens-build/seen.jpg
     caption: "First run in Unreal: one guard has you, another is noticing out of view, and the alarm counts down. The loose text is the editor's own."
     kind: "capture"
@@ -28,8 +34,10 @@ The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in
 - **Works in Unreal (Dec 24 night):** 5 of 5 of its own checks and 4 of 4 with goals from one of Tony's mission charts. Everything else was tried with simulated keys and worked: noticing, alarm, searching, last seen, pinned, swap, orders, reviving, and restarting at the last gate. Nobody has played it by hand.
 - **Cost:** about 0.55 ms a frame, measured once in the editor.
 - **Art Director review:** right look, lock after fixes. The rings had cracks between their pieces, the crew panel was missing when somebody is down, and some parts sat too close together.
-- **The fixes are written** and pass 60 checks outside Unreal. They haven't run in Unreal.
-- **Next:** those fixes, then a trial in the docks that saves nothing, for Jordan to look at.
+- **The fixes are in** and saved in the test levels, where all checks pass again.
+- **Docks trial (Dec 25), nothing saved: 8 of 8.** The docks' own tests still pass with it: docks 7 of 7, crew hide 7 of 7, first guard 9 of 9. It cost 0.2 to 0.3 ms a frame there.
+- **Added after the trial:** a marker at the side of the screen for a goal out of view, and soft dark behind prompts, which got lost over the floodlit gate. Claude's additions; Jordan hasn't commented on them.
+- **Next:** Jordan's yes or no on putting it in the docks.
 
 Saved in Unreal, not in Diversion.
 
@@ -51,7 +59,11 @@ Open `LVL_MV_GB_Screens` and press Play. Walk until a guard notices you, go to L
 - A pure node wired to several places is read again each time it is used. Remove an item from a list last, or the later reads get the wrong one.
 - "No Instruction Presenter is set" appears once at the start, because the chart shows its first card before the display is ready. The card still shows.
 
+- **In the docks it must sit in `LVL_MV_Prologue_Docks_Stealth`**, with the guards and callers. In the main level its links point at the editor's copies during Play, and ALARM never shows.
+
 ## Open
+- Goal markers in the docks need the chart for Lu's gate, and the alarm countdown needs the extra guards. Both are separate trials.
+- The marker on a goal in view is hard to read over a lit skyline. A fix is written, not run.
 - In the docks a death still restarts from the start. Restarting at a gate while a mission chart runs waits for Tony's answer.
 - "Pinned" is only a marked area in the test level.
 - On a pad, Lu's box still shows L until the box listens to Square.
