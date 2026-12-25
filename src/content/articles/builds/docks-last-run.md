@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "How the last playable stretch of the docks could play, from Gabe pinned at the truck to the SEA SEC boat, and the grey test level for it. A proposal, playable in grey."
 aliases: ["Boat getaway test", "The last run"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_Getaway", "status": "Playable in grey, waiting on Jordan's notes", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_LastRun", "status": "Playable in grey, waiting on Jordan's notes", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["The getaway", "Prologue story", "Docks stealth test build", "SEA SEC boat build", "Docks boss light build"]
 decisions: [{"date": "2026-12-24", "text": "Leave the last 60 m of quay to the boat open. No container stacks as cover from the boss light.", "quote": "Keep the quay open"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Getaway", "/Game/Megavan/Greybox/Mission"]}
@@ -14,20 +14,22 @@ gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the las
 The story settles three things: Gabe is pinned behind the cab, the player swaps to Wren to free him, and they run to the end of the quay with one case. On Dec 24 Jordan also chose to leave the quay open, with no new cover from the boss light. Everything else here is Claude's proposal, not answered yet.
 
 ## Play it
-Open `/Game/Megavan/Greybox/Getaway/LVL_MV_GB_Getaway` and press Play. You are Gabe, pinned behind the cab. Tab swaps to Wren, Space climbs into bay 3, O starts again with the loud version. The green light is the ladder.
+Open `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun` and press Play. This is the version on Tony's mission chart, with the boss light in. You are Gabe, pinned behind the cab. Tab swaps to Wren, Space climbs into bay 3. Hold L at the red box on the quay to kill the light. Hold O to start again with the loud version. The green light is the ladder.
 
 ## First runs in Unreal, Dec 24
 Scripted and with simulated keys, so nobody has judged the feel yet.
 
 - Both ways complete, 8 of 8 checks each. The player reaches the ladder 43 to 55 seconds after the dock. Wren, Lu and Ray arrive too.
 - Wren can hit the gunner from where she stands. She took 2 trigger pulls in one try and 17 in the other.
-- **Too gentle.** A sprinting player reaches the boat unhurt on both ways, and the soldiers behind never came closer than about 20 m. The boss light isn't in yet.
+- **Too gentle.** A sprinting player reaches the boat unhurt on both ways, and the soldiers behind never came closer than about 20 m. That was before the boss light.
 - **Left Ctrl is a trap while pinned.** One tap carried Gabe 2.8 m, out from behind the cab, and cost 60 of 100 health.
 - After everybody goes down past the split, it starts again at the split.
 - Reaching the ladder sets the fact `GB.Getaway.AtLadder`, for the linked prologue.
 
-## On Tony's mission chart (written, not run in Unreal yet)
-`MC_GB_LastRun`, 24 boxes, in a copy of the grey level, `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun`. It runs after the boss light is in. The chart and our logic pass 29 plays together outside Unreal.
+## On Tony's mission chart
+**Ran in Unreal on Dec 25:** 29 of 29 checks, the older run test 8 of 8 on both ways, and it plays with simulated keys in 53 seconds. After a wipe past the split it starts again at the split with the light awake.
+
+`MC_GB_LastRun`, 24 boxes, in a copy of the grey level, `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun`. The older level `LVL_MV_GB_Getaway` stays as it was.
 
 | The chart decides | Our `BP_MV_GB_LastRun` keeps |
 |---|---|
@@ -40,7 +42,7 @@ Scripted and with simulated keys, so nobody has judged the feel yet.
 - **Facts the chart sets:** `GB.Getaway.Pinned`, `Released`, `MoreCalled`, `AtSteps`, `AtSplit`, `LeftLoud` or `LeftQuiet`, and last `AtLadder`, which the linked prologue waits for. Here too, only the chart sets `GB.Docks.WentLoud`.
 - **Facts it waits for from us:** `LastRun.Ready`, `Unpinned`, `FromCheckpoint`, `StartLoud`.
 - **Starting from a checkpoint:** the level option `cp` still says where. The chart then skips the truck, and the zones the player stands in set the rest. The general rule for charts waits for Tony's answer.
-- The older level `LVL_MV_GB_Getaway` stays until the chart version has passed.
+- **Joining the docks' chart** (agreed, not built): goal cards 1 and 2 become 21 and 22. Our Blueprint waits for the fact `Docks.Checkpoint` to reach 4, then reads quiet or loud. Today it reads that when the level starts, which is too early in the docks.
 
 ## What is playable
 | Part | Playable or cutscene |
@@ -63,13 +65,33 @@ Jordan approved the boss light's look and spot on Dec 24 (see its own page), the
 
 - **The choice.** The quay is the risky way, in the light. The dark rows are the safe way from the light, with two goblins.
 - **When.** It stays shut during the truck fight and wakes as the crew reach the split. Its shutters take a second to open, then it locks on and follows.
-- **If it locks.** Both goblins come at once. That is harsher than the approved rule for the normal lights, so it needs Jordan's yes.
+- **If it locks.** Both goblins are called at once. That is harsher than the approved rule for the normal lights, so it needs Jordan's yes.
 - **Losing it.** Two seconds out of its sight. It searches where it lost you, then goes back to sweeping.
 - **The switch** at the crane's foot kills it for good. It is about halfway along the quay.
 - **Turn limit.** Never more than 12 degrees inland of the quay line, so the dark rows stay dark. Without a limit it would see about half of them.
 - **Lu's box** is left for later, until Jordan answers the camera hacking mockup.
 
-Simulated outside Unreal, from 16 points in its sweep, at a sprint:
+### What it did in Unreal, Dec 25
+- It locked on in 6 of 8 sprints along the quay, 2 at the corner and 4 in the last 2 seconds. The simulation below expected more.
+- It never locked on in the dark rows, 0 of 4. The switch kills it for good.
+- **The lock doesn't hurt yet.** The goblins come from 40 to 50 m away, and all ten quay runs ended at full health.
+
+### Proposed: one goblin cuts you off (not run in Unreal yet)
+Goblin Two waits between the stacks by the quay, at (-11900, 1560). When the light locks on, he runs to (-12850, 760), beside the way to the ladder, and fires up the quay. Goblin One follows as today. No new goblin and no new cover. Package: `GoblinCutoff.zip`.
+
+Simulated with the hit rates measured on Dec 25, 100 runs each:
+
+| Run | Health lost of 100, average | Worst |
+|---|---|---|
+| Sprint, locked on at the corner | 21 | 40 |
+| Average player, locked on early | 25 | 60 |
+| Sprint, locked on in the last 3 seconds | 0 | 0 |
+| Never locked on | 0 | 0 |
+
+The dark rows get easier, with one goblin instead of two. Two or three goblins at the ladder put an average player down in 33 to 45% of runs, so that was left out.
+
+### Simulated before it ran
+From 16 points in its sweep, at a sprint:
 
 | Way | Locked on | Average time locked on |
 |---|---|---|
@@ -77,7 +99,7 @@ Simulated outside Unreal, from 16 points in its sweep, at a sprint:
 | Quay, pulling the switch on the way | 11 of 16 | 2.2 s |
 | Dark rows | 0 of 16 | 0 s |
 
-`BP_MV_GB_BossLight` is written for the grey level (`BossLight.zip`) and hasn't run in Unreal yet. It is separate from the docks' searchlight. If the quay turns out too harsh in play, change the light's numbers, not the quay.
+`BP_MV_GB_BossLight` is in the grey level and saved. It is separate from the docks' searchlight. If the quay turns out too harsh in play, change the light's numbers, not the quay.
 
 ## Checked on paper
 Against the docks actor list of Dec 24, in yard centimetres (along the quay, inland):
@@ -93,4 +115,4 @@ Against the docks actor list of Dec 24, in yard centimetres (along the quay, inl
 - Nothing is decided about guards or lights west of the freight shed after the alarm.
 
 ## Files
-`/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip`, `BossLight.zip` and `LastRunChart.zip` with their READMEs, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in. Nothing goes in the docks level.
+`/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip`, `BossLight.zip`, `LastRunChart.zip` and `GoblinCutoff.zip` with their READMEs, `results/`, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in. Nothing goes in the docks level.
