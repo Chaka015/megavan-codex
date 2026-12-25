@@ -102,10 +102,13 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - When restarting at a checkpoint exists, the chart also has to set the Caller's `GateOpen`, or the box still acts as if the gate were shut.
 
 ## Joining Ray's scene and the truck
-Written on Dec 25, **not run in Unreal.** Both are tried inside `LVL_MV_GB_RayScene`, in memory only, because the scenes' shots are bound to the people in that level.
+**Both passed in Unreal on Dec 25, by themselves and with simulated keys.** Nobody has played them by hand. They run inside `LVL_MV_GB_RayScene`, in memory only, because the scenes' shots are bound to the people in that level.
 
 - `MC_GB_DocksRay`: reaching Gate 2 plays `MC_GB_RayGate2` as a subgraph. The gate opens and checkpoint 3 is set at the kick. If the scene ends any other way, the docks' chart opens the gate.
-- `MC_GB_DocksTruck` adds the trucks: a goal to find them, then `MC_GB_Truck`. It runs after the first has passed.
+- `MC_GB_DocksTruck` adds the trucks: a goal to find them, then `MC_GB_Truck`. After it the docks' chart still listens for alarms.
+- Results: Ray's join 26 of 26, and 20 of 20 with skipping. With the truck, every case in three runs, both answers and skipping.
+- Going back to the gate doesn't start Ray's scene again. Wren and Lu follow after it.
+- **Ray doesn't lead yet.** Ray walks at about 1.7 m a second and a jogging Gabe passes within seconds, reaching the trucks in about 40 seconds when Ray is halfway. The scene then puts Ray on the mark behind the cut, so nobody sees the jump. The pace is for Jordan to judge.
 - Putting either in the real docks waits for Jordan's yes to [[Docks story moments: Ray's gate and the truck]]. Ray and Duff have to be placed there and the sequences made again for the docks' own people.
 - Any scene with the crew in it needs one `BP_MV_GB_SceneQuiet` in the level. Without it the companion logic turns Wren and Lu during the scene.
 
