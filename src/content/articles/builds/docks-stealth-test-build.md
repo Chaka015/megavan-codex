@@ -85,7 +85,7 @@ Saved in the docks on Dec 25, on Jordan's card ("Yes, add a rear light"). The fo
 - **Written, not in Unreal yet:** the screen said THEY HEARD THAT even with both guards about 60 m away, when nobody came. It will say so only when a guard is near enough and free to come. It goes in with the next package.
 - **Mouse reading in Play:** a small mouse move reads about 0.35 on MouseX, so a limit of 2 for "the mouse was used" is rarely reached. We use 0.3.
 
-Saved in the docks on Dec 24: the searchlights now stand on the new crane and their beams read as light, the crew can follow from the landing to Gate 1, and three orc workers run to a phone and report you if you point a gun at them (stand-in figures).
+Saved in the docks on Dec 24: the searchlights now stand on the new crane and their beams read as light, the crew can follow from the landing to Gate 1, and three orc workers run to a phone and report you if you point a gun at them. Finished orc bodies replaced the stand-in figures on Dec 25: [[AI 3D models: Meshy and Tripo]].
 
 ## What is only pretend
 - "Killed" is a flag and a line of text. Guards say they would shoot; they don't.
