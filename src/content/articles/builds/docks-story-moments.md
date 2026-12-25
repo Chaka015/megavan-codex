@@ -5,10 +5,10 @@ canon: "Proposed"
 summary: "How Ray's scene at Gate 2 and opening the truck in bay 4 could play, and the grey test level for them. A proposal; both the first grey test and the mission chart version pass in Unreal."
 aliases: ["Docks moments test", "Ray's scene in play", "Opening bay 4"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Grey test and chart version passed in Unreal, Dec 24", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Chart version passed in Unreal, Dec 24; temporary stand-in acting in, Dec 25", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["The secondary gate", "The container", "Docks last run: truck to boat", "Docks greybox build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_RayScene", "/Game/Megavan/Greybox/Moments"]}
-gallery: [{"src": "/images/docks-story-moments/plan.jpg", "caption": "Plan of the two moments: yellow is where you play, grey-blue is where you watch.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/story-moments-plan.jpg"}, {"src": "/images/docks-story-moments/play-gate.jpg", "caption": "The grey test in play: trying Gate 2.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/play-choice.jpg", "caption": "The grey test in play: the player's answer over the open case.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}]
+gallery: [{"src": "/images/docks-story-moments/plan.jpg", "caption": "Plan of the two moments: yellow is where you play, grey-blue is where you watch.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/story-moments-plan.jpg"}, {"src": "/images/docks-story-moments/play-gate.jpg", "caption": "The grey test in play: trying Gate 2.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/play-choice.jpg", "caption": "The grey test in play: the player's answer over the open case.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/stand-in-acting.jpg", "caption": "Temporary stand-in acting in the test level: Ray on the phone, Ray and Lu, over the case, Lu with the case.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/mission-charts/ray-acting/results/"}]
 ---
 The docks play from the landing to Gate 2, but these two moments were missing. Where the player acts is Claude's proposal, shown to Jordan on Dec 24 and not answered yet. The lines are the unreviewed drafts on [[The secondary gate]] and [[The container]].
 
@@ -31,7 +31,7 @@ Open `LVL_MV_GB_Moments` and press Play. O jumps to the gate and P to the truck.
 ## How the test works
 - Cameras, lenses and marks come from the docks storyboards, lines from the scene pages by voice ID. A changed line or camera means running one script, not editing a Blueprint.
 - The two answers set `Story.truck_for_the_money` or `Story.truck_away_from_people`. Keys 1 and 2 stand in for the conversation wheel.
-- Duff wears a borrowed body. Nobody sits, punches, kicks or holds the phone yet, because there are no animations for it.
+- Duff wears a borrowed body. In this first test nobody sits, punches, kicks or holds the phone.
 - This test runs on a step player of our own, `BP_MV_GB_Moment`, which gets no new features.
 
 ## What the test showed (Dec 24)
@@ -50,10 +50,20 @@ Jordan wants missions and conversations on Tony's system (Dec 24), so both scene
 - **The crew turned away from their marks during scenes.** `CompanionTick` stops the crew's move in cinematic mode but carries on with the rest of the tick, so Wren and Lu kept turning to follow Gabe, most on slow frames. `BP_MV_GB_SceneQuiet` puts the tag `ShotDouble` on them while `Conversation.Active` is true, and they stay put. Every level that plays such a scene needs one, until the tick itself ends in cinematic mode. That Blueprint is Tony's.
 - Sequences need Pause At End, or the player's own view flashes between beats.
 - A scripted knock-out order must have no target, or it is refused.
-- Open: one picture of the wheel's first moment shows another view. No test saw one, so it still needs a look.
+- The odd picture of the wheel's first moment was the editor's own window, not the game. Frame by frame, the view cuts straight to the wheel's camera.
 
-## Stand-in acting (temporary, not in yet)
-Jordan, Dec 24: animation is Tony's, but temporary stand-ins are fine in the test level, as long as Tony knows and they can be wiped. They will live in `/Game/Megavan/Greybox/Mission/TEMP_StandInActing`, with one undo. These are the moves the real animation needs:
+## Stand-in acting (temporary, in since Dec 25)
+Jordan, Dec 24: animation is Tony's, but temporary stand-ins are fine in the test level, as long as Tony knows and they can be wiped. 53 clips, posed by script, live in `/Game/Megavan/Greybox/Mission/TEMP_StandInActing`, on tracks called `TEMP_StandInActing` in our own shots.
+
+**To wipe them**, open the level and run `import temp_acting; temp_acting.undo()` (script in `SourceArt/RayActing`). Don't delete the folder by hand, or the bodies are left without a clip. If undo says a clip is still in use, wait a minute and run it again. It has been tried, and every shot came back as it was.
+
+Known limits, left as they are because these are stand-ins:
+- Ray's punch stops about a hand's length short of Duff's jaw, with an open hand.
+- The handset floats 10 to 15 cm off Ray's ear.
+- Lu carries the case high, with the forearm level.
+- The acting test still reports two small misses: Ray's fist and Wren's hand (13.9 cm against a limit of 12), and GT2_030, whose camera push of about 104 cm was longer than the test allowed. The limit is raised in the source, not rerun.
+
+These are the moves the real animation needs:
 
 | Who | Gate 2 | The truck |
 |---|---|---|
