@@ -113,7 +113,7 @@ gallery:
 ---
 ## Now
 - **Modelled and textured in Blender:** low cover, guard shack, fence, quay edge, ladder and the Gate 2 door.
-- **Gate 2:** the door is modelled, standing and kicked flat, from the approved picture. In the docks level the standing door swaps for the kicked one when the player reaches it (`OpenGate2` in `BP_MV_GB_Logic`), as a stand-in until the Ray cutscene. Gabe walks over the fallen door both ways, and Wren and Lu follow. Saved Dec 24. Ray hasn't been tried in Play.
+- **Gate 2:** the door is modelled, standing and kicked flat, from the approved picture. In the docks level the standing door swaps for the kicked one when the player reaches it (the docks' mission chart does it since Dec 24), as a stand-in until the Ray cutscene. Gabe walks over the fallen door both ways, and Wren and Lu follow. Saved Dec 24. Ray hasn't been tried in Play.
 - **Unreal:** all 34 pieces are imported with their collision, about 290 MB of textures. Update 4 is imported: it stops the kicked door frame cutting through the fence post beside it, and improves the noticeboard, phone, fish tubs, billets and fence posts.
 - **Checked in Unreal:** all six cover pieces hide a crouching Gabe, the whole crew gets to the top of the ladder, and Ray fits through the kicked door with 28 cm to spare on each side.
 - **Placed (Dec 24):** as part of the new port layout, see [[Freight shed build]] and [[Demo plan: Docks port layout (Dec 24)]].

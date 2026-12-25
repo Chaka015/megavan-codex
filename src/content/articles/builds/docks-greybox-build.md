@@ -21,7 +21,7 @@ The route is being reworked: on Dec 22 Jordan asked for more exploration and var
 Second gate fence (33375, 18992)-(29487, 27330); quay gate (33122, 19535); shack (33019, 20701); Wren's perch (45000, 27600); Lu's panel (43650, 28250). Guard pockets E1 gate (3 guards), E2 pinned lane (a dwarf heavy and a goblin), E3 (2 goblins); 11 guards in all. Checkpoints CP1 (41824, 28559), CP2 (35540, 26180), CP3 (32759, 19366). Ladder (19781, 12652); getaway boat, now the moored [[SEA SEC boat build|SEA SEC boat]], at (19711, 12388, -300); the canal mouth on the south shore across the inlet. Walk speed 150 cm/s. Estimated docks play 11-14 minutes.
 
 ## Greybox
-- Sublevel LVL_MV_Prologue_Docks_Gameplay, 289 actors; BP_MV_GB_Logic (checkpoints, sea respawn by triggers, gates, a ToggleTestArea console command).
+- Sublevel LVL_MV_Prologue_Docks_Gameplay, 289 actors; BP_MV_GB_Logic (checkpoints and sea respawn by triggers, a ToggleTestArea console command; since Dec 24 the gates open from a mission chart, see [[Moving our missions onto Tony's architecture]]).
 - The sea is a floor (Docks_Water blocks pawns at z -300 and had nav mesh): fixed inside the sublevel with a kill volume over the water band and a NavArea_Null modifier; Docks_Water untouched.
 - Docks_Gate_Barrier hidden, not deleted, and nav rebuilt in one main-map save.
 - 59 GB_Light_* guide lights (cyan turns, magenta cover, green goals), a 9 m glowing ladder pole, walk-in route posts.
