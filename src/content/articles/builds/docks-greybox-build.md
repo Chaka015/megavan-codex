@@ -15,6 +15,8 @@ decisions: [{"date": "2026-12-24", "text": "The nine tall docks floodlights are 
 ## Now
 Greybox passes 1-3 built Dec 18 and play-tested. Pass 4 (Dec 21): climb markup (Tony's method: LevelBlock_Traversable plus NavLinkProxies about 110 cm each side) and the crew-follow fix (invisible walls round the float, a ramp over the float steps, nav on Wren's perch); the docks map was saved with the nav rebuild. Still open for Tony: the crew sometimes stall coming down the perch stairs. The containers were repainted on Dec 22 with the approved, lived-in brand paint: see Container paint build. Local work is uncommitted.
 
+**Lu falls behind along the quay edge (Dec 24, likely cause, not yet confirmed in Unreal).** In a test walk from the landing, Gabe hugged the quay edge, about 40 cm from it, and Lu stood still for about 30 seconds. Each companion aims for a spot 3.2 m from Gabe on their own side: Wren 80 cm to Gabe's left, Lu 80 cm to the right. With the water on Gabe's right, Lu's spot was over the water, off the navigation, so no path was found. He set off when Gabe turned inland. By calculation it stops happening once Gabe walks about 1 m from the edge. The rule is in Tony's `BPC_Megavan_Companion`, so the fix is a question for Tony: when the spot is off the navigation, could the companion head for the nearest walkable point, or for Gabe? Files: `/mnt/project-files/docks-kit/lu-falls-behind/`.
+
 The route is being reworked: on Dec 22 Jordan asked for more exploration and variety. The proposal is [[Demo plan: Docks route options (Dec 22)]]. Until it's settled, the finished cover, shack, fence and door from [[Docks kit build]] stay unplaced.
 
 ## Route (approved Dec 18)
