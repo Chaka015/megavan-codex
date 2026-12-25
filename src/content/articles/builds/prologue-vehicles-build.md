@@ -340,10 +340,12 @@ All seven were imported Dec 23 with no errors in the import check. The trucks an
 - **Files:** `vehicles/news-van/` (pictures, tools; the equipment's mockup is in `live-props/`, its scripts are `livegame.py` and `prepl.sh` in `tools/gm/`) and `vehicles/models/blend/NewsVan/`. In the Blender file, frame 1 is driving and frame 90 is live.
 
 ## Docks rover swap (Dec 24)
-The blank red squares seen in the docks' truck lot are on four old test rovers, `Docks_PacPatrolRover_01` to `_04`. Jordan approved putting the finished patrol rover in their place. The trial is packed for Unreal and not placed yet: `docks-kit/bay-signs/ShedSigns_for_Unreal.zip` in the project files.
+The blank red squares seen in the docks' truck lot are on four old test rovers, `Docks_PacPatrolRover_01` to `_04`. Jordan approved putting the finished patrol rover in their place. The four new rovers are placed and saved in the docks (Dec 24, "Save signs and rovers"). Package and undo: `docks-kit/bay-signs/ShedSigns_for_Unreal.zip` in the project files.
+
+![Three of the new patrol rovers parked in the docks' truck lot](/images/prologue-vehicles-build/docks-rovers-unreal.jpg)
 
 - Numbers 03, 05, 08 and 11, with plates PCS 0103, 0105, 0108 and 0111 and different amounts of mud. They are Claude's picks. Each is a 2048 body texture, because the player passes about 18 m away.
-- Lamps are off, and the roof lamps point different ways. The old rovers go out of sight and lose their collision.
+- Lamps are off, and the roof lamps point different ways. The old rovers are still in the map, invisible and without collision (set on their mesh part, not on the actor).
 - The same old model still stands at the `PacPost` guard posts. They are not part of this swap.
 
 ## Placeholders

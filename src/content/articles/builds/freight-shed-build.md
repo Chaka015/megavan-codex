@@ -18,7 +18,22 @@ decisions:
   - date: 2026-12-24
     text: "Approved the lit signs from the mockups: the sign at the end of the lane and the five bay numbers. Covers the models and a trial in Unreal. Saving them in the docks waits for the game pictures. Picked on a decision card."
     quote: "Both signs and the rovers"
+  - date: 2026-12-24
+    text: "Save the lit signs and the new patrol rovers in the docks, from the game pictures. Picked on a decision card."
+    quote: "Save signs and rovers"
 gallery:
+  - src: /images/freight-shed-build/signs-lane-unreal.jpg
+    caption: "The lit sign at the end of the container lane, saved in the docks. Unreal."
+    kind: "capture"
+    status: "Approved"
+    date: 2026-12-24
+    source: "project-files/docks-kit/bay-signs/unreal-results/saved/"
+  - src: /images/freight-shed-build/signs-bays-unreal.jpg
+    caption: "The lit bay numbers from behind the shed, saved in the docks. Bay 3 is dead on purpose. Unreal."
+    kind: "capture"
+    status: "Approved"
+    date: 2026-12-24
+    source: "project-files/docks-kit/bay-signs/unreal-results/saved/"
   - src: /images/freight-shed-build/docks-before-after.jpg
     caption: "Before and after in the docks: the trailers in the truck lot and on the road, the tram tracks and the shed's roof lights. Unreal, brightened a little."
     kind: "capture"
@@ -188,15 +203,16 @@ Saved in `LVL_MV_Prologue_Docks` and its gameplay sublevel, and right after a re
 
 ## Lit signs (Dec 24)
 
-Approved from the mockups. The game models are built (lane sign 4,882 triangles) and packed for a trial in Unreal; nothing is placed yet. Brightness gets picked from the game pictures. They answer the second docks review: the player reaches the shed by the blank end of its office and can't tell where bay 4 is.
+Placed and saved in the docks on Dec 24, at the lowest of three brightnesses because it keeps the approved blue. The maps from before are in `Saved/Backups/ShedSigns_20261224_171717`. The walk from the lane to bay 4 passed in Play before saving. The signs answer the second docks review: the player reaches the shed by the blank end of its office and can't tell where bay 4 is.
 
 - **Sign at the end of the lane:** a lit box, 2.6 x 1.3 m, on its own steel post behind the west end of the container row. It hangs over the lane with 4.4 m of clearance and is first seen from about 19 m. One lit face, looking down the lane. It carries the red crown, NORTH QUAY FREIGHT SHED (the shed's own name today), an arrow and BAYS 1-5. The bays line and the arrow are new words, still placeholder. A sign on the shed itself would have to be about 9 to 10 m up to clear the containers.
 - **Five bay numbers:** the shed's blue number plates as two-sided light boxes, 0.76 x 0.86 m, hung from the back edge of the roof with 5 m of clearance. The faces point along the shed, not at the trucks. Bay 3 is dead, like its roof tube. The painted plates on the truck side stay unlit.
 - **Bay 4 is not singled out:** the lit boxes are meant to look equally bright, and no sign mentions the cargo.
-- **Light:** the faces glow. Use no lights that cast shadows, because the docks are short of shadow memory. Judge the brightness in the game, and keep the soldiers' lane and the hiding places dark.
-- **As built:** the post, footing and sign box are solid; the number boxes are not. Each number box has its own dirt. The post stands about 2.6 m from the crew's way down the lane, so the navigation needs a rebuild after placing.
+- **Light:** the faces glow. Use no lights that cast shadows, because the docks are short of shadow memory. Glow is 0.6 on the lane sign and 0.7 to 0.9 on the lit numbers. Keep the soldiers' lane and the hiding places dark.
+- **As built:** the post, footing and sign box are solid; the number boxes are not. Each number box has its own dirt. The post stands about 2.6 m from the crew's way down the lane, and the navigation was rebuilt before saving.
 - **What we own:** the steel, pipe and paint are the shed kit's. Our advert boxes are screens, so they don't fit. A quick search of Fab found no clear match; look again before modelling.
-- **Art review:** a separate Art Director pass on Dec 24. The lane sign passed with fixes. The bay numbers were sent back for hiding bay 4 behind bay 3 and for a drawing fault. The fixes were made and not reviewed again.
+- **Art review:** a separate Art Director pass on Dec 24. The lane sign passed with fixes. The bay numbers were sent back for hiding bay 4 behind bay 3 and for a drawing fault. The fixes were made, and the game pictures passed a second Art Director look.
+- **Open: the corner at the lane's end.** With the normal follow camera a player standing there can't read any sign: the lane sign is right overhead. Proposed, waiting on Jordan: one more lit sign on the shed's end column, an arrow and BAYS 1-5. Moving the bay 1 box was ruled out: from there its face would be 19 to 36 pixels wide on a 1920 screen, and the number would leave its bay.
 - **Files:** `docks-kit/bay-signs/` in the project files, with the scripts in `source/`. The Unreal package is `ShedSigns_for_Unreal.zip` there; assets go in `/Game/Megavan/Props/ShedSigns`.
 
 ## Files
