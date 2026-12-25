@@ -15,6 +15,8 @@ The boards follow the current drafts of the scenes, which nobody has reviewed. T
 
 They were drawn over a 3D copy of the docks made from the actor list saved on Dec 24 and our own models. A camera on this list can be placed in Unreal at the position given and will see the same containers, gate, truck and boat.
 
+On Miro: [the five docks storyboard frames](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694273216717), to the right of the opening boards.
+
 ## Script changes since the boards
 Both gaps the boards found were drafted on Dec 24, after the boards and the timed cut were made.
 - **[[The headlights]] now has a script.** It follows the nine boards in order, which were drawn without words, and adds a few short lines.
