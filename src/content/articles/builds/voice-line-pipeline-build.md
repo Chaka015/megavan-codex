@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 148 temp lines from the pier scenes are in Wwise; tested in Unreal on Dec 25, including swapping a recording."
 aliases: ["VO pipeline", "Voice pipeline", "Qwen3-TTS", "Temp pier voices"]
 tags: ["production", "audio", "wwise", "voice", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Tested on Jordan's PC; push of the Wwise files to Diversion waits for Jordan's yes", "lead": "Audio Lead", "updated": "2026-12-25"}
+fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Tested on Jordan's PC; Wwise files are in Diversion (commit 105)", "lead": "Audio Lead", "updated": "2026-12-25"}
 related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
 source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
 unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "Both stay out of Diversion until everyone has the Wwise plug-in."}
@@ -47,6 +47,6 @@ The mission chart's Play Lines box hands our presenter the voice ID. The present
 Nobody has listened to the five newest takes yet.
 
 ## Open
-- The push of the 152 Wwise files (4 work units and 148 recordings) to Diversion waits for Jordan's yes.
+- Tony's setup hasn't been tried yet. The 152 Wwise files (4 work units and 148 recordings) went into Diversion on Dec 25 as `dv.commit.105`, so Tony can start: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
 - The Wwise project has no licence key. [Audiokinetic says](https://blog.audiokinetic.com/free-wwise-for-indie-developers/) unregistered projects stop at 200 sounds. We are at 149, so register it before adding many more.
 - Declan's pitch as staged in Unreal has older wording in at least 11 lines, so its new voices wait for a restage.
