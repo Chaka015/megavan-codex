@@ -2,10 +2,10 @@
 title: "Demo plan: More guards on the alarm (Dec 24)"
 type: "gdd"
 canon: "Proposed"
-summary: "A proposal for what the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through Gate 1 behind you, search the open ground and leave. A grey test level is written and hasn't run in Unreal."
+summary: "A proposal for what the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through Gate 1 behind you, search the open ground and leave. The grey test level passed in Unreal on Dec 24; a trial for the real docks is written."
 aliases: ["Reinforcements", "Response clock", "Alarm countdown"]
 tags: ["design", "gameplay", "prologue"]
-fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-24"}
+fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-25"}
 related: ["Demo plan: Docks stealth and hacking (Dec 23)", "Gameplay design: In-game screens (Dec 24)", "Docks stealth test build", "Docks frame time"]
 source: "Proposal by Claude, Dec 24, 2026, from Jordan's Dec 1 decisions on missions, enemies and combat"
 gallery: [{"src": "/images/demo-plan-more-guards-dec-24/more-guards.jpg", "caption": "What the alarm counts down to, in the grey test yard.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-more-guards/"}]
@@ -36,7 +36,7 @@ From Jordan's answers of Dec 1 ([[Gameplay design: Changes]], section 15), unles
 - Two, never more. They come in through Gate 1, behind you, the way the crew came. In the second half of the yard they would come through Lu's gate, which is open by then. Gate 2 and the lane where the soldiers wait stay out of it.
 - They never step into view. If you're watching the gate or within 12 m of it, they wait until you aren't.
 - One runs to where you were last seen, the other to the open spot nearest to it. Then they walk between open spots nearby.
-- They don't search the dark hiding places, or climb the containers. If that is where you were seen, they go to the open spot beside it.
+- They don't search the dark hiding places, or climb the containers. If you were seen there, or ducking in, they go to the open spot beside it.
 - After 40 seconds without seeing you they walk out. Be seen again and the same two can come back.
 - Beat both and nobody else comes. The strip then says ALARM with no countdown.
 - The scene at Gate 2 has no alarm in the story, so reaching Gate 2 should end one. Not in the test.
@@ -62,11 +62,42 @@ The two guards stand asleep outside the gate until they're needed, with their bo
 ## Still open
 - **Tougher guards after a kill.** Decided on Dec 1, but it needs dwarf guards from Tony. For now the same two come sooner.
 - **Shooting.** Guards in our tests only say they would shoot. Once they do, a limit on how many shoot at once belongs in Tony's guard brain.
-- **The docks have two callers,** one for each half of the yard. The test level has one.
-- The strip still has to read this clock. "Build the in-game screens" adds that after its own first run in Unreal.
+- The approved strip can read this clock, but isn't in the docks yet. Until then ALARM and SEARCHING show as plain text.
 
 ## The test level
-`LVL_MV_GB_MoreGuards`, a copy of the grey yard, with `BP_MV_GB_MoreGuards`. Written on Dec 24, not run in Unreal yet. Tony's guards are placed copies, unchanged, and none of our other Blueprints is edited. Every number is on the placed `GB_MoreGuards`.
+`LVL_MV_GB_MoreGuards`, a copy of the grey yard, with `BP_MV_GB_MoreGuards`. Tony's guards are placed copies, unchanged, and none of our other Blueprints is edited. Every number is on the placed `GB_MoreGuards`.
+
+**Passed in Unreal on Dec 24**, 8 of 8 and 2 of 2, then played with simulated keys. Nobody has played it by hand yet.
+
+| Played | What happened |
+|---|---|
+| Stay in sight | ALARM after 1.5 s, two guards 46.6 s later. One saw Gabe about 3 s after that |
+| Hide crouched in the dark | They ran up, looked round for 40 s, came within 5 m and didn't find him. Asleep again after 56 s |
+| Point a gun at the worker | He phones after 7.1 s. SEARCHING, and the clock doesn't start |
+| Shoot the guard 0.8 s after he is sure | Not reported. His friend found the body 4.7 s later: 30 s on the clock |
+| Stand by the opening | Nobody appears. They step in as soon as Gabe leaves |
+
+Frame time: 9.27 ms in the plain yard, 9.48 with the two asleep and the worker added, 10.0 on average as they come in, 13.4 at worst as they wake.
+
+**To play it:** open the level and press Play. Let the camera by the gate or a guard see you and stay in sight, or hide with C in a dark corner and wait.
+
+## In the real docks: a trial that saves nothing
+Written on Dec 25, not run in Unreal. It puts the clock in the docks in memory only, so Jordan can see it before anything is saved.
+
+- **One clock for both halves.** In the first half the two come through Gate 1. Once you're past Lu's gate they come through that one, from behind the containers by Guard One's round.
+- Asleep they wait under the ground, so nobody passes them in the truck lot.
+- **With the mission chart.** The chart goes loud on one reported alarm, `GB.Docks.AlarmReported`, instead of each guard's own. Take a guard down on his radio and the docks stay quiet. `GB.Docks.MoreGuardsCame` is set when the two step in. A full restart should clear both; the trial checks it.
+- **Gate 2 ends the alarm.** When it opens, the clock stops for good and the two walk out.
+
+Rehearsed outside Unreal with the docks' containers, guards, cameras and lights, all checks pass. Going from Gate 1 to Gate 2:
+
+| Way of playing, 12 starts each | Time in sight | They came |
+|---|---|---|
+| Jog or sprint, never hide | 9 to 27 s of 47 to 74 | 0 of 36 |
+| Stop where you're seen | 60 s | 12 of 12, after about 66 s |
+
+- So in the docks too, the clock punishes standing still and not rushing.
+- They found nobody in nine of the eleven hiding places. The other two are ways through: the slot by Lu's box (1 of 6), and the corner by Gate 2, at the mouth of a passage (4 of 12).
 
 ## Files
-Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README) and `dev/` (the logic's source, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build.py`, which writes the ZIP).
+Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the real docks) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
