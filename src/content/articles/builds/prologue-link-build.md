@@ -9,7 +9,7 @@ fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
-> [!note] **Changed Dec 24, late:** the booth is out and the crew meets outside ([[Outside the Otter]]). The link still plays the old booth and goodbye films. The next version should go from Tony's pitch to the pier, skip both films, start Gabe at the pub door, and drop "The booth" as the loading words.
+> [!note] **Changed Dec 24, late:** the booth is out and the crew meets outside ([[Outside the Otter]]). The version in Unreal still plays the old booth and goodbye films. Version 4 goes from Tony's pitch straight to the pub door with the player in control, and a card says the meeting isn't made yet. It is written and rehearsed, and waits for its turn in Unreal. The pier walk itself still plays its older talk ([[Pier walk build]]).
 
 Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
@@ -24,7 +24,7 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 | 4 | Takeoff | `LS_PRO_Flight_Pier`, 15 s, pier level | As a film, by hand | By hand | Plane leaves the harbour |
 | 5 | Flight and landing | `LS_PRO_Flight_Docks`, 50 s, docks level | As a film, by hand. Two shots are held for talk that isn't written | By hand | The crew on the landing |
 | 6 | Docks to Gate 2 | `LVL_MV_Prologue_Docks` | Yes | As soon as the level opens | Gate 2 opens when Gabe walks up to it. After that nothing leads on |
-| 7 | Ray's scene and the truck | `LVL_MV_GB_Moments`, a grey test | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
+| 7 | Ray's scene and the truck | `LVL_MV_GB_RayScene`, a grey test on Tony's mission charts (version 4; the link in Unreal still opens the older `LVL_MV_GB_Moments`) | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
 | 8 | The headlights | none yet | No, storyboards only | | |
 | 9 | Last run to the boat | `LVL_MV_GB_Getaway`, a grey test | Yes, in its test level | Gabe behind the cab | The fact `GB.Getaway.AtLadder` |
 | 10 | Getaway, end scenes and name, Declan's phone | none yet | No | | |
@@ -66,7 +66,7 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 - **All three down:** the docks start again on the landing without the flight, and the last run at its own start.
 - **Seen in passing:** test text from the levels shows on the black cards. That is editor only.
 - **Gate 2:** the link follows the docks' own mission chart, through its fact `Docks.Gate2.Open`.
-- **After Tony's last shot** the grey bar still shows for about a third of a second, then there are about 4 seconds of plain black while the pier loads. The next version cuts straight to black and keeps the words "The booth" up during the load. It waits to go in with other changes.
+- **After Tony's last shot** the grey bar still shows for about a third of a second, then there are about 4 seconds of plain black while the pier loads. Version 4 cuts straight to black and keeps its card up during the load.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
@@ -74,4 +74,4 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `PrologueLink_v3.zip` with its README (the version in Unreal), `results/`, and `source/` with the step list, the logic, the rehearsal and the next version.
+`/mnt/project-files/prologue-chain/`: `PrologueLink_v3.zip` (the version in Unreal), `PrologueLink_v4.zip` (waiting to run), each with its README, `results/`, and `source/` with the step list, the logic and the rehearsal.
