@@ -26,7 +26,7 @@ Read from the saved files on Jordan's PC and Tony's handoff notes on Dec 24, wit
 | Docks gates and checkpoints | `MC_GB_DocksTrial`, a mission chart, since Dec 24. Lu's gate and the water respawn are still ours | Yes, for Gate 1, Gate 2 and the checkpoint number |
 | Docks stealth | Our camera, guard, light and caller Blueprints | They report alarms as facts. No chart listens |
 | Ray's scene and the truck (test) | `MC_GB_RayGate2` and `MC_GB_Truck` in a test level, since Dec 24 | Yes, in the test level |
-| Last run (test) | `BP_MV_GB_Getaway` | No. It reads and sets facts |
+| Last run (test) | `MC_GB_LastRun` in a test level, since Dec 25 | Yes, in the test level |
 | Linked playthrough (test) | `BP_MV_PT_GameMode`, a step list of ours | No. It does a level chart's job |
 | Goals on screen | Nothing | Tony's Show Instructions box looks like the fit |
 
@@ -112,6 +112,14 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - Putting either in the real docks waits for Jordan's yes to [[Docks story moments: Ray's gate and the truck]]. Ray and Duff have to be placed there and the sequences made again for the docks' own people.
 - Any scene with the crew in it needs one `BP_MV_GB_SceneQuiet` in the level. Without it the companion logic turns Wren and Lu during the scene.
 
+## Joining the last run
+**Written on Dec 25, not run in Unreal yet.** `MC_GB_DocksStory`, 36 boxes, runs the docks from Gate 1 to the boat. Outside Unreal it passed 1,179 plays with the last run's chart inside it. The test uses two of our test levels, in memory only, because no level holds the whole story yet.
+
+- When the truck's scene is over, `Docks.Checkpoint` becomes 4 and `MC_GB_LastRun` plays as a subgraph. An alarm raised earlier in the docks makes it the loud version.
+- **Starting late.** After a restart in the last run, the chart skips Ray and the truck. `LastRun.FromCheckpoint` or `Docks.StartAt.LastRun` tells it to. It then sets what must already be true (gates open, the truck over) and goes on. The same way could serve the other checkpoints, unless Tony suggests a better one.
+- Walking back to Gate 1 or Gate 2 can no longer lower the checkpoint or start Ray's scene again.
+- **Before the real docks:** the last run's goal cards become 21 and 22, and `BP_MV_GB_LastRun` waits for checkpoint 4 instead of starting with the level.
+
 ## What the owning builds flagged (Dec 24)
 Read from our Blueprints and the plugin's manual, not tried in Unreal.
 
@@ -119,7 +127,7 @@ Read from our Blueprints and the plugin's manual, not tried in Unreal.
 - **Docks yard.** Shooting a guard or a worker's phone call raises no alarm fact, so a chart calls it quiet until somebody is sure of the player. In the docks the alarm facts have other names, and the caller's own gate control has to be switched off.
 - **The alarm clock** in [[Demo plan: More guards on the alarm (Dec 24)]] has to share one "went loud" with the chart. Agreed between the two builds: only the chart sets `GB.Docks.WentLoud`. If the rule that a guard needs 2 seconds on the radio is approved, the chart listens to one reported alarm, `GB.Docks.AlarmReported`, instead of each guard's own alarm, so taking him down in time stays quiet. The extra guards arriving sets `GB.Docks.MoreGuardsCame`. Both worked in a docks trial on Dec 25 that saved nothing, and a full restart clears both.
 - **Ray's scene.** Doors and the case must report a use. Swapping a shut door for an open one needs a small opener of ours, or visibility tracks. There is no order for a character to follow the player.
-- **Last run.** Its chart, `MC_GB_LastRun`, is written and waits for its Unreal test: [[Docks last run: truck to boat]]. More guards can arrive before the pinned moment ends, so the chart runs the two side by side.
+- **Last run.** Its chart, `MC_GB_LastRun`, passed in Unreal on Dec 25, 29 of 29: [[Docks last run: truck to boat]]. More guards can arrive before the pinned moment ends, so the chart runs the two side by side.
 
 ## What Tony's video shows
 Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototype", read from its transcript, with the pitch's chart files and `CONVERSATIONS.md` in the Unreal project. It backs up the split above. For Ray's scene and any later conversation:
@@ -147,4 +155,4 @@ Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototyp
 5. In the real pier level, should the pitch start as soon as the game opens, or on a cue?
 
 ## Files
-`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip`, its results and `sim_docks.py`. `/mnt/project-files/mission-charts/docks-trial/`: `DocksChartTrial.zip`, its results and `sim_trial.py`. `/mnt/project-files/mission-charts/docks-switch/`: `DocksGatesSwitch.zip`, which makes the trial permanent and can undo it. `docks-lugate/` and `docks-lugate-switch/`: Lu's gate, its results, and the package that would make it permanent. `docks-ray-join/` and `docks-truck-join/`: the joins, each with a script that plays the chart outside Unreal. `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
+`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip`, its results and `sim_docks.py`. `/mnt/project-files/mission-charts/docks-trial/`: `DocksChartTrial.zip`, its results and `sim_trial.py`. `/mnt/project-files/mission-charts/docks-switch/`: `DocksGatesSwitch.zip`, which makes the trial permanent and can undo it. `docks-lugate/` and `docks-lugate-switch/`: Lu's gate, its results, and the package that would make it permanent. `docks-ray-join/`, `docks-truck-join/` and `docks-lastrun-join/`: the joins, each with a script that plays the chart outside Unreal. `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
