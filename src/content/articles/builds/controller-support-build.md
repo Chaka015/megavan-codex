@@ -8,6 +8,7 @@ tags: ["production", "gameplay", "prologue"]
 fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Buttons", "status": "Saved in the docks and the test levels, checked with simulated keys; nobody has tried a real controller", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Gameplay systems: Controller schematic", "Prologue link: pier to boat in one Play", "Docks stealth test build", "Docks last run: truck to boat"]
 decisions: [{"date": "2026-12-25", "text": "Save the controller buttons in the real docks: Square opens Lu's gate, D-pad Down zaps a camera and finishes a guard.", "quote": "Yes, save them"}]
+gallery: [{"src": "/images/controller-support-build/square-prompt.jpg", "caption": "In the docks: the prompt at Lu's gate on a controller, with the hold just started.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/controller/square-prompt-in-the-docks.jpg"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Buttons"]}
 ---
 The crew's own controls (move, aim, shoot, cover, swap, command wheel) already have pad buttons: see [[Gameplay systems: Controller schematic]]. The gaps are in the grey Blueprints we added for the docks, which read keyboard and mouse only. This page gives those a button each. Jordan approved the three docks buttons on Dec 25, and holding Square at Lu's box is on the approved camera-riding sheet. The rest are Claude's proposal. **Nobody has tried any of this with a real pad in hand.**
@@ -59,7 +60,6 @@ Pad names are PlayStation first, Xbox in brackets.
 
 ## Still missing
 - No pause menu, and nothing on Options.
-- The on-screen prompts still draw an L at Lu's gate on a pad. The change to Square is written (`SquarePrompt.zip`) and waits for Unreal.
 - Through Steam Input the engine can't tell a PlayStation pad from an Xbox one, so the prompts can't pick the right pictures by themselves.
 
 ## Ran in Unreal, Dec 24
@@ -73,6 +73,7 @@ The library and its test level `LVL_MV_GB_Buttons` pass 49 of 49 with simulated 
 
 - **Saved:** the truck's tape and cases, the boss light's switch, and the last run's restart key.
 - **Saved in the docks:** after all 52 older checks passed. Square opened Lu's gate after 4 seconds for Lu and did nothing for Gabe, a camera died after 2 seconds of D-pad Down, a tap knocked a guard out and a hold killed. The keyboard keys still work.
+- **The prompt at Lu's gate, saved:** Square on a controller, L on the keyboard, 6 of 6. The first run gave 5 of 6: the prompt missed one press while the test was writing a large screenshot. That is the likely cause, not proven; without screenshots it switched every time.
 - **Not tried:** D-pad Down with a crew mate down, and a hold of exactly 0.7 seconds.
 
 ## How it's built
