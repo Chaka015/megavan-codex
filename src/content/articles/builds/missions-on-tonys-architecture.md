@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "First move passed in Unreal, in a test level", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "First move passed in Unreal; the docks gates chart is written, not run yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
 ---
@@ -52,15 +52,26 @@ Not decided: whether our guards should become charts like Tony's stealth example
 
 **Passed in Unreal on Dec 24.** The quiet and loud runs passed every case, and it worked with simulated keys. Nobody has played it by hand yet.
 
-- **Gap:** Gabe and Wren don't follow Lu through the opened gate, because the navigation stays cut there. The docks gates already solve this with `BP_MV_GB_GateNav`; the same fix is written for the yard.
-- The goals show as plain test text, and restarting at the checkpoint isn't built.
+- Gabe and Wren follow Lu through the opened gate, with the docks' own `BP_MV_GB_GateNav` markers (3 of 3, and the quiet run still passes).
+- **For every gate in a chart level:** those markers only notice fixed, solid things. The gate needs the collision profile `BlockAll` and must not affect navigation itself, or it reads as open while it is shut.
+- The goals show as plain test text. Our on-screen display can already draw Tony's instruction cards and point at an actor tagged `Goal.` plus the card's number; its test hasn't run in Unreal.
+- Restarting at the checkpoint isn't built.
+
+## The docks gates and checkpoints
+`MC_GB_DocksGates`, 23 boxes, in `LVL_MV_GB_DocksGates`, a copy of the yard with a Gate 1 at the start and a Gate 2 past Lu's gate. **Written on Dec 24, not run in Unreal yet.** Outside Unreal it passes 18 plays.
+
+- It takes over what `BP_MV_GB_Logic` decides today: Gate 1 opens as the player arrives, Lu's gate 4 seconds after Lu clips on, Gate 2 falls as the player arrives. Reaching a later gate early does nothing.
+- The last checkpoint is one number, `Docks.Checkpoint`: 1 at Gate 1, 2 past Lu's gate, 3 at Gate 2.
+- `BP_MV_GB_GateOpener` opens a gate when its fact is set. It finds the pieces by the tags the docks already use, so the same openers should work there.
+- Ray's scene has its place in the chart, between reaching Gate 2 and the gate falling.
+- Still in `BP_MV_GB_Logic`: falling in the water and coming back at the last checkpoint.
 
 ## What the owning builds flagged (Dec 24)
 Read from our Blueprints and the plugin's manual, not tried in Unreal.
 
 - **Restarts.** Our alarm and stage facts only ever turn on. A restart at a checkpoint has to clear or set them again, and start the chart from the right stage.
 - **Docks yard.** Shooting a guard or a worker's phone call raises no alarm fact, so a chart calls it quiet until somebody is sure of the player. In the docks the alarm facts have other names, and the caller's own gate control has to be switched off.
-- **The alarm clock** in [[Demo plan: More guards on the alarm (Dec 24)]] has to share one "went loud" with the chart.
+- **The alarm clock** in [[Demo plan: More guards on the alarm (Dec 24)]] has to share one "went loud" with the chart. Agreed between the two builds: only the chart sets `GB.Docks.WentLoud`. If the rule that a guard needs 2 seconds on the radio is approved, the chart listens to one reported alarm, `GB.Docks.AlarmReported`, instead of each guard's own alarm, so taking him down in time stays quiet. The extra guards arriving sets `GB.Docks.MoreGuardsCame`. Neither fact is built yet, and a restart has to clear both.
 - **Ray's scene.** Doors and the case must report a use. Swapping a shut door for an open one needs a small opener of ours, or visibility tracks. There is no order for a character to follow the player.
 - **Last run.** Its stage facts (`GB.Getaway.*`) are written. More guards can arrive before the pinned moment ends, so a chart can't wait for the two in order.
 
@@ -89,4 +100,4 @@ Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototyp
 5. In the real pier level, should the pitch start as soon as the game opens, or on a cue?
 
 ## Files
-`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal.
+`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal. `/mnt/project-files/mission-charts/docks-gates/`: `DocksGatesChart.zip` and `sim_docks.py`. Its `chart_tools.py` turns a chart written as plain data into a mission chart, for any later chart.
