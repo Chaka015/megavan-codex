@@ -43,4 +43,4 @@ He doesn't say anything. The yelling doesn't stop.
 
 ## Production
 
-Status: Written (pass 1, Dec 24). The bar set exists. It needs a phone at the end of the bar in reach of Declan. Not storyboarded yet.
+Status: Written (pass 1, Dec 24). The bar set exists. It needs a phone at the end of the bar in reach of Declan. The rough film in [[Docks rough films]] is its first set of shots.

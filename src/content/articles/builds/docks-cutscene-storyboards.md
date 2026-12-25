@@ -44,6 +44,9 @@ The subtitles are read straight from the scene pages. After a line is reworded, 
 
 The lengths below are the total time each shot is on screen in that cut. Several shots are used more than once.
 
+## Temporary films
+The headlights and the boat boards were cut into rough moving films on Dec 25, with extra shots where the script has more than the boards. See [[Docks rough films]].
+
 ## Rough cameras in Unreal
 A package with 52 of these shots was finished on Dec 24 and **has not been run in Unreal yet**: the first gate, Ray at Gate 2 and the container. The headlights and the boat wait for the last-run plan and the story calls about their scripts.
 
