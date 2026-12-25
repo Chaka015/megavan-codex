@@ -35,7 +35,7 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 |---|---|
 | Older man (WorkerA) | In Unreal. Jordan: replace the stand-ins with him |
 | Young man (WorkerC) | In Unreal. Jordan: replace the stand-ins with him. Reads older than 25 |
-| Woman (WorkerB) | In Unreal with her first face, which read as a man's. New face, loose hair and lower bun made in Blender on Dec 25; not yet tested in Unreal, and Jordan sees her before she's placed |
+| Woman (WorkerB) | In Unreal with her first face, which read as a man's. New face, loose hair and lower bun made on Dec 25 and tried in Unreal, not saved. She reads as a woman up close (Art Director), but only weakly through Wren's scope. Jordan sees her before she's placed |
 | Guard (Guard) | In Unreal. Body from Meshy; vest, forearm guards, belt, radio, baton, pistol, handcuffs and gloves modelled by hand. Still to fix after the second art review: the glove's fingers and cuff, the forearm straps standing off the arm, and a holder for the baton |
 
 ![The three workers in Unreal, night and rain, one sodium lamp](/images/ai-3d-models-meshy-and-tripo/orc-workers-unreal.jpg)
@@ -50,8 +50,8 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 - **In Unreal:** saved in `/Game/Megavan/Characters/Orcs` (`WorkerA`, `WorkerB`, `WorkerC`, `Guard`, `M_OrcWet`). Not placed in any level. Update 1 is partly saved: the looping walks and runs, the older worker, the guard and the wetter material. Worker C's and the woman's new meshes were held back because their lower-detail versions had holes. New ones are packed for all four and tested in Blender, but not yet in Unreal.
 - **Holes in lower-detail versions:** the clothes are thick, with an outer and an inner layer, and Blender's Decimate pushes the layers through each other. Use `lods.py` (meshoptimizer) instead, then `hole2.py` to test it and `lren.py` to look at it. All three are in `/mnt/project-files/orc-concepts/tools/`.
 - **Import faults to expect:** Meshy's animation files are in metres, so import them at scale 100 or the body vanishes. Meshes can lose their material slots on import. Its clips start and end between whole frames (0.8 to 25.6), so read them at their own ends or the loop jumps by 2.6 cm.
-- **Walking speed:** 137 cm/s for the walk and about 490 for the run, times the actor's scale. Start each worker at a different point, or they march in step.
-- **Still to do:** test the woman's new face in Unreal, a stronger wet look, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons. For the guard: closer skin detail, a sharper holster, and a more angular vest like the concept's.
+- **Walking speed:** measured in Unreal on Dec 25, the walks cover 153 to 163 cm/s and the runs 506 to 576. Nobody has watched the feet over a distance yet. Start each worker at a different point, or they march in step.
+- **Still to do:** fuller side hair for the woman, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons. For the guard: closer skin detail, a sharper holster, and a more angular vest like the concept's.
 
 Files and scripts: `/mnt/project-files/orc-concepts/` (`log.md`, `meshy/`, `meshy/worker1/tools/`, `unreal/`).
 
