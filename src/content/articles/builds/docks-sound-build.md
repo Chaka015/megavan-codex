@@ -2,12 +2,12 @@
 title: "Docks placeholder sound build"
 type: "build"
 canon: "Proposed"
-summary: "Rough placeholder sound for the docks, from the landing float to the getaway boat: 25 looping sounds in their own sublevel, and 25 event files for guards, lights, cameras and the alarm. Saved in the level."
+summary: "Rough placeholder sound for the docks, from the landing float to the getaway boat: 25 looping sounds in their own sublevel, and 25 event files for guards, lights, cameras and the alarm. Saved in the level. A second set of 29 sounds fills the gaps in the warnings and Lu's hack, for test levels only."
 aliases: ["Docks sound", "Docks ambience", "Placeholder docks sound"]
 tags: ["production", "prologue", "docks", "audio"]
-fields: {"area": "The docks, from the landing float to the getaway boat", "level": "LVL_MV_Prologue_Docks", "status": "Saved in the level on Dec 24, not in Diversion; waiting for Jordan's notes on the sound", "lead": "Audio Lead", "updated": "2026-12-24"}
+fields: {"area": "The docks, from the landing float to the getaway boat", "level": "LVL_MV_Prologue_Docks", "status": "Saved in the level on Dec 24, not in Diversion; waiting for Jordan's notes on the sound. The second set (Dec 25) is packed for two test levels and hasn't run in Unreal", "lead": "Audio Lead", "updated": "2026-12-25"}
 related: ["Pier placeholder sound build", "Docks greybox build", "Docks stealth test build", "Sound shot list"]
-source: "Thread \"Give the pier and docks placeholder sound\" (Dec 24)"
+source: "Thread \"Give the pier and docks placeholder sound\" (Dec 24); thread \"Give the docks their first sound\" (Dec 25)"
 ---
 
 One of the level review's docks fixes, which Jordan approved on Dec 24. On Dec 24 Jordan was sent a recording from the game and chose to keep the sound as a placeholder. Jordan directs the audio, so every sound, level and spot here is still a proposal.
@@ -59,8 +59,43 @@ Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own foot
 - The docks level isn't World Partition, so it can't have data layers. Use a sublevel.
 - During Play, `EditorAssetLibrary.load_asset` returns nothing. Use `unreal.load_asset`.
 
-## Not done
+## The second set, Dec 25
 
-- Nothing plays the event files in the game yet.
+The event files above are played in the docks by `BP_MV_GB_Sounds`, saved on Dec 24. What stayed silent was a guard being sure of you, the end of a search, the clock to more guards, the worker's phone and all of Lu's hack. Twenty-nine more sounds fill those gaps. They are proposals, for test levels only, and **haven't run in Unreal yet**. Nobody has judged them by ear.
+
+| Moment | File, after `SW_TMP_` |
+|---|---|
+| A guard is sure of you; gives up and goes back | `Sec_Guard_Sure`, `Sec_Guard_GiveUp` |
+| The searchlight had you and lost you | `Sec_Searchlight_Lost` |
+| The alarm is called in, the clock runs, its last 10 seconds | `Sec_Report_Ring`, `Sec_Count_Slow` (loop), `Sec_Count_Fast` (loop) |
+| The two extra guards come in; the alarm is over | `Sec_Gate_Buzzer`, `Sec_All_Clear` |
+| A worker on the phone, no words. Stops if he is stopped | `Sec_Worker_Call` |
+| Gate 1 opens, Gate 2 falls | `Door_Gate1_Open`, `Door_Gate2_Fall` |
+| Lu clips on, looks through a camera, changes camera, unplugs | `Hack_Clip_On`, `_Camera_Bed` (loop), `_Tape_Loss` (loop), `_Camera_Cut`, `_Unplug` |
+| The panel's pulse, the cyberjump, inside, backing out | `Hack_Pulse`, `_Cyberjump`, `_Panel_Bed` (loop), `_Back_Out` |
+| Catch, junk, nothing there, turn, press in, complete | `Hack_Catch`, `_Junk`, `_Miss`, `_Turn`, `_Press`, `_Complete` |
+| A guard is close to Lu's body | `Hack_Guard_Near`, every 1.5 seconds |
+| A wrong press nobody heard; one that brings a guard | `Hack_Clunk_Small`, `Hack_Gate_Clunk` (in the yard, at the gate) |
+
+How it works:
+
+- `BP_MV_GB_MoreSounds`, one per level, stands at the light tower. It only reads the other stealth Blueprints and sets nothing in them. `BP_MV_GB_Sounds` stays as it is.
+- Lu's sounds are flat and only play while the player looks through Lu's view. The yard is heard from the camera.
+- The slow bell waits for the ring to end, and stays quiet while a dead guard's horn sounds. The horn is only ever for a dead guard.
+- Test levels: `LVL_MV_GB_SoundAlarm` (from `LVL_MV_GB_MoreGuards`) and `LVL_MV_GB_SoundHack` (from `LVL_MV_GB_Catch`). It needs `FreeClunks` from the `GBSmall_test` package.
+- No gun sound and no footsteps were added. Tony's guards bring both.
+
+Before any of it goes in the docks (needs Jordan's yes):
+
+- Gates 1 and 2 are given to it as `FactNames` (`Docks.Gate1.Open`, `Docks.Gate2.Open`), `FactSounds` and `FactSpots`. Set `QuietFact` to `Docks.Gate2.Open`, so no all clear plays over the last scene.
+- Use the docks version of `BP_MV_GB_MoreGuards`: play the gate buzzer at `Doors[0]`, not `DoorSpots[0]`, and no buzzer while `Ahead` is true. There, `Dead` is also true when the alarm is carried through Lu's gate, with no horn.
+
+For Jordan to judge:
+
+- When a guard is sure of you, `BP_MV_GB_Sounds` plays a radio click at the same moment, and it measures louder than the new sound. Delaying the click by a second would fix it.
+- The slow bell strikes about 23 times in 45 seconds. It could drop in level after the first few.
+- "Sure of you" uses the same two notes as "is making you out", only deeper and louder.
+
+Files: `/mnt/project-files/docks-sound/more/`: `GBMoreSounds.zip` (the Unreal package), `docks-sound-sketch.mp4` (one minute over docks pictures and the hack film) and `source/`.
 
 Files: `/mnt/project-files/docks-sound/` (`job/` for the scripts and the full list, `tools/` for the scripts that make the sounds, `results-v2/` for the recording).
