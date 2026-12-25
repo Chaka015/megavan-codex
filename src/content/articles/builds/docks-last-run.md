@@ -2,16 +2,32 @@
 title: "Docks last run: truck to boat"
 type: "build"
 canon: "Proposed"
-summary: "How the last playable stretch of the docks could play, from Gabe pinned at the truck to the SEA SEC boat, and the grey test level for it. A proposal, not built in Unreal yet."
+summary: "How the last playable stretch of the docks could play, from Gabe pinned at the truck to the SEA SEC boat, and the grey test level for it. A proposal, playable in grey."
 aliases: ["Boat getaway test", "The last run"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_Getaway", "status": "Written, not run in Unreal yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_Getaway", "status": "Playable in grey, waiting on Jordan's notes", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["The getaway", "Prologue story", "Docks stealth test build", "SEA SEC boat build", "Docks boss light build"]
 decisions: [{"date": "2026-12-24", "text": "Leave the last 60 m of quay to the boat open. No container stacks as cover from the boss light.", "quote": "Keep the quay open"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Getaway"]}
-gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the last run: the pinned moment, Wren's shot, and two ways to the boat.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/last-run-plan.jpg"}]
+gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the last run: the pinned moment, Wren's shot, and two ways to the boat.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/last-run-plan.jpg"}, {"src": "/images/docks-last-run/grey-run.jpg", "caption": "The grey level in Play: Gabe pinned, Wren's view of the gunner, the climb at bay 3, the ladder.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/grey-run-first-pictures.jpg"}]
 ---
 The story settles three things: Gabe is pinned behind the cab, the player swaps to Wren to free him, and they run to the end of the quay with one case. On Dec 24 Jordan also chose to leave the quay open, with no new cover from the boss light. Everything else here is Claude's proposal, not answered yet.
+
+## Play it
+Open `/Game/Megavan/Greybox/Getaway/LVL_MV_GB_Getaway` and press Play. You are Gabe, pinned behind the cab. Tab swaps to Wren, Space climbs into bay 3, O starts again with the loud version. The green light is the ladder.
+
+## First runs in Unreal, Dec 24
+Scripted and with simulated keys, so nobody has judged the feel yet.
+
+- Both ways complete, 8 of 8 checks each. The player reaches the ladder 43 to 55 seconds after the dock. Wren, Lu and Ray arrive too.
+- Wren can hit the gunner from where she stands. She took 2 trigger pulls in one try and 17 in the other.
+- **Too gentle.** A sprinting player reaches the boat unhurt on both ways, and the soldiers behind never came closer than about 20 m. The boss light isn't in yet.
+- **Left Ctrl is a trap while pinned.** One tap carried Gabe 2.8 m, out from behind the cab, and cost 60 of 100 health.
+- After everybody goes down past the split, it starts again at the split.
+- Reaching the ladder sets the fact `GB.Getaway.AtLadder`, for the linked prologue.
+
+## Stages for Tony's mission charts
+The run is meant to move onto a mission chart: the chart takes the stages, goals, checkpoints and ending, and our Blueprints keep the gunner, chasers, boss light and Ray. The boss light package adds one fact per stage: `GB.Getaway.Pinned`, `Released`, `MoreCalled`, `AtSteps`, `AtSplit`, `TookQuay` or `TookDark`, `AtLadder`. A restart reopens the level and loses facts, so a chart has to start from the level option `cp`.
 
 ## What is playable
 | Part | Playable or cutscene |
@@ -48,7 +64,7 @@ Simulated outside Unreal, from 16 points in its sweep, at a sprint:
 | Quay, pulling the switch on the way | 11 of 16 | 2.2 s |
 | Dark rows | 0 of 16 | 0 s |
 
-`BP_MV_GB_BossLight` is written for the grey level (`BossLight.zip`) and hasn't run in Unreal. It is separate from the docks' searchlight. If the quay turns out too harsh in play, change the light's numbers, not the quay.
+`BP_MV_GB_BossLight` is written for the grey level (`BossLight.zip`) and hasn't run in Unreal yet. It is separate from the docks' searchlight. If the quay turns out too harsh in play, change the light's numbers, not the quay.
 
 ## Checked on paper
 Against the docks actor list of Dec 24, in yard centimetres (along the quay, inland):
