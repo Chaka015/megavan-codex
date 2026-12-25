@@ -8,9 +8,10 @@ tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 350, "updated": "2026-12-25"}
 related: ["Demo plan: Docks stealth and hacking (Dec 23)", "Demo plan: More guards on the alarm (Dec 24)", "Docks stealth test build", "Docks last run"]
 source: "Proposal by Claude, Dec 25, 2026, from the docks Blueprints, their Unreal results and a simulation"
+decisions: [{"date": "2026-12-25", "text": "Mistakes in the docks should hurt but rarely kill: a careless player reaches the boat badly hurt and a careful one does fine. The three changes on this page may be tried in grey test levels. Nothing goes in the docks until Jordan has played it.", "quote": "Mistakes hurt, rarely kill"}]
 gallery: [{"src": "/images/demo-plan-docks-difficulty-dec-25/curve.jpg", "caption": "Health lost in each part, as built and planned and as proposed, and what changes in the last run. Simulated.", "kind": "map", "status": "Exploration", "date": "2026-12-25", "source": "/mnt/project-files/docks-difficulty/"}]
 ---
-The docks were built part by part, and nobody had looked at them as one curve. **Everything here is a proposal, and nothing has been changed in Unreal.** The approved stealth rules sheet stands as it is.
+The docks were built part by part, and nobody had looked at them as one curve. **On Dec 25 Jordan chose how it should feel: "Mistakes hurt, rarely kill."** The three changes below may now be tried in grey test levels. Their numbers are still proposals, and nothing goes in the docks until Jordan has played it. The approved stealth rules sheet stands as it is.
 
 ## What we found
 - **Being seen in the yards costs nothing.** A guard who is sure of you only prints "He would shoot", and none of the guards placed in the docks is armed. Jordan's rule since Nov 25 is that guards fire when they see the player.
@@ -47,8 +48,8 @@ The quay stays open, with no cover added. The chasing soldiers, the alarm clock 
 
 Before this, the light locked on in 6 of 8 sprints and cost nothing. So sending a goblin ahead works, but one is still gentle. The simulator said 21 for the first row and about 25 for the jogger, so it may run high, and the proposed numbers below may too.
 
-## What Jordan would be deciding
-- **A harsher light at the end.** The approved sheet covers the normal lights. This light calls every goblin at once, adds one more, and puts them in front of the ladder.
+## Still open for Jordan
+- **How the harsher light plays.** Trying it in the test level is approved. The approved sheet covers the normal lights. This light calls every goblin at once, adds one more, and puts them in front of the ladder.
 - **How sprint is limited.** Jordan's Nov 28 rule says it is limited, but not how. Without a limit, change 3 would hurt a careful player more than a sprinter, because a sprinter is out of sight sooner.
 - **Whether guards shoot at Wren and Lu.** Jordan decided on Dec 1 that guards can spot the crew you aren't controlling. The docks have a rule of Claude's that they can't. One way to keep both: they can spot Wren and Lu and raise the alarm, but in the yards they fire only at the character you play. Lu can't move at the box, so the guard called there should never fire.
 
@@ -97,7 +98,7 @@ Jogging and sprinting were hit about equally, so speed itself doesn't protect. S
 - **Simulated:** everything in the table. The yards are our guard logic replayed outside Unreal, 12 runs for each kind of player, with firing added afterwards. So guards don't yet move differently once they fire. The last run is a simpler model, 60 runs each, set so the nearest soldier comes about 20 m close, as measured. Bodies don't bump into each other in it, so the goblins' block is only gunfire so far.
 - **Guesses:** how the three players behave, how long a fight takes, how often they're hit closer than 10 m, and how long it takes to find Lu's panel (3 to 7 seconds).
 
-## If Jordan says yes
+## What happens next
 Each change goes in its own test level first, by the thread that owns the part, and into the docks only after Jordan has played it. Files: `/mnt/project-files/docks-difficulty/`.
 
 A separate review went over this page on Dec 25 before it was shown. Its ten findings are worked in above.
