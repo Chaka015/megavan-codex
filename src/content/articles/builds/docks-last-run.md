@@ -9,7 +9,7 @@ fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_LastRun", "
 related: ["The getaway", "Prologue story", "Docks stealth test build", "SEA SEC boat build", "Docks boss light build"]
 decisions: [{"date": "2026-12-24", "text": "Leave the last 60 m of quay to the boat open. No container stacks as cover from the boss light.", "quote": "Keep the quay open"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Getaway", "/Game/Megavan/Greybox/Mission"]}
-gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the last run: the pinned moment, Wren's shot, and two ways to the boat.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/last-run-plan.jpg"}, {"src": "/images/docks-last-run/grey-run.jpg", "caption": "The grey level in Play: Gabe pinned, Wren's view of the gunner, the climb at bay 3, the ladder.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/grey-run-first-pictures.jpg"}]
+gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the last run: the pinned moment, Wren's shot, and two ways to the boat.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/last-run-plan.jpg"}, {"src": "/images/docks-last-run/grey-run.jpg", "caption": "The grey level in Play: Gabe pinned, Wren's view of the gunner, the climb at bay 3, the ladder.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/grey-run-first-pictures.jpg"}, {"src": "/images/docks-last-run/boss-light-states.jpg", "caption": "The boss light working in the grey level: shut and sweeping, noticing you, locked on, and what the red does on the ground.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/boat-getaway/boss-look/boss-light-states.jpg"}]
 ---
 The story settles three things: Gabe is pinned behind the cab, the player swaps to Wren to free him, and they run to the end of the quay with one case. On Dec 24 Jordan also chose to leave the quay open, with no new cover from the boss light. Everything else here is Claude's proposal, not answered yet.
 
@@ -42,7 +42,7 @@ Scripted and with simulated keys, so nobody has judged the feel yet.
 - **Facts the chart sets:** `GB.Getaway.Pinned`, `Released`, `MoreCalled`, `AtSteps`, `AtSplit`, `LeftLoud` or `LeftQuiet`, and last `AtLadder`, which the linked prologue waits for. Here too, only the chart sets `GB.Docks.WentLoud`.
 - **Facts it waits for from us:** `LastRun.Ready`, `Unpinned`, `FromCheckpoint`, `StartLoud`.
 - **Starting from a checkpoint:** the level option `cp` still says where. The chart then skips the truck, and the zones the player stands in set the rest. The general rule for charts waits for Tony's answer.
-- **Joining the docks' chart** (agreed, not built): goal cards 1 and 2 become 21 and 22. Our Blueprint waits for the fact `Docks.Checkpoint` to reach 4, then reads quiet or loud. Today it reads that when the level starts, which is too early in the docks.
+- **Joining the docks' chart:** the goal cards are now 21 and 22. With `WaitForDocks` on, our Blueprint sleeps until the docks' chart sets `LastRun.Cue`, and only then reads quiet or loud. It is off in the grey level. On Dec 25 the waiting passed 4 of 4 and a trial join from the docks' chart 20 of 20. The join was not saved.
 
 ## What is playable
 | Part | Playable or cutscene |
@@ -66,7 +66,7 @@ Jordan approved the boss light's look and spot on Dec 24 (see its own page), the
 - **The choice.** The quay is the risky way, in the light. The dark rows are the safe way from the light, with two goblins.
 - **When.** It stays shut during the truck fight and wakes as the crew reach the split. Its shutters take a second to open, then it locks on and follows.
 - **If it locks.** Both goblins are called at once. That is harsher than the approved rule for the normal lights, so it needs Jordan's yes.
-- **Losing it.** Two seconds out of its sight. It searches where it lost you, then goes back to sweeping.
+- **Losing it.** Two seconds out of its sight. It turns amber and searches where it lost you, then goes back to sweeping.
 - **The switch** at the crane's foot kills it for good. It is about halfway along the quay.
 - **Turn limit.** Never more than 12 degrees inland of the quay line, so the dark rows stay dark. Without a limit it would see about half of them.
 - **Lu's box** is left for later, until Jordan answers the camera hacking mockup.
@@ -95,6 +95,33 @@ Its own test passes 5 of 5. Runs in Unreal with simulated keys, Gabe with the cr
 
 **Chart zones stopped bullets.** A trigger volume blocks the project's Weapon channel by default, so shots ended at our invisible zones. Fixed here by setting Weapon to Ignore on both zones and on the chart's own volume. Until then, health numbers from `LVL_MV_GB_LastRun` were too kind. The dark rows haven't been run again since the fix. Check this on every level with chart zones.
 
+### How hard it should hit
+Jordan's answer for the docks on Dec 25 was "Mistakes hurt, rarely kill" (see [the docks difficulty page](/wiki/demo-plan-docks-difficulty-dec-25/)). The target here, set by Claude from that: ignoring the light costs about half your health and rarely puts you down from full.
+
+Two steps are saved in the grey level since Dec 25. The beam waits at the quay corner for up to 4 seconds as you arrive, and the goblin who cuts you off fires 4 shots in a burst with shorter gaps. Measured in Unreal with simulated keys, health lost of 100:
+
+| Run | Corner wait only: average (worst) | With faster bursts: average (worst) |
+|---|---|---|
+| Sprint, ignores the light, 8 runs | 6 (10) | 18 (30) |
+| Jog, ignores the light, 8 runs | 0 (0) | 1 (10) |
+| Sprint, uses the switch, 4 runs | 8 (10) | 8 (20) |
+| Waits for the beam to leave, 4 runs | 0 (0) | 0 (0) |
+| Dark rows, 4 runs | 3 (10) | 5 (10) |
+
+- Nobody went down in 56 runs. **It is still too gentle.**
+- A jogger needs a little over 4 seconds to reach the corner, so the beam has given up by then.
+- The goblin sees 16 m, so he fires only in about the last 3 seconds of a sprint. In 16 sprints 18 in 100 of his rounds hit.
+
+**Next, not run yet** (`LastRunSeen.zip`): the beam waits 7 seconds, he starts at (-12750, 1500), and he sees 40 m only while the light is red on you. Expected cost: about 22 for a sprint and 40 for a jog.
+
+### The real model
+Jordan's approved boss light is on `BP_MV_GB_BossLight` since Dec 25, in the grey level. The fork turns, the head tilts, the eight shutters open outward and the switch handle comes down.
+
+- White while it sweeps, amber when it notices you, red when it has you. After a search it closes in amber and turns white only once it is shut. When the switch is pulled the glow cuts out and the shutters slam in 0.3 s.
+- The beam is 15,000 candela in red. It costs about 0.13 ms of GPU time.
+- The beam in the air has its own orange, (1, .35, .03). It can't be seen in the air in the grey level, so judge that in the docks.
+- Left as it is: a faint red stays on Gabe for about 2 seconds after the switch.
+
 ### Simulated before it ran
 From 16 points in its sweep, at a sprint:
 
@@ -114,10 +141,11 @@ Against the docks actor list of Dec 24, in yard centimetres (along the quay, inl
 - Both ways are about 155 m from the cab: 28 seconds flat out, 45 at a jog. How long the fight takes is unknown until it is played.
 
 ## Before it goes in the real docks
+- It needs Jordan's own yes. Then the working light replaces the still one, `WaitForDocks` goes on, and one close picture checks the light's fork for dark speckle.
 - The dock edge at bay 3 (1.46 m) needs climb markup and a link so the crew can follow.
 - Look at the new power cable at the far crane. It may lie across the way from the dark rows to the ladder.
 - The Shot08 cutscene figures stand near (-13130, 4500 to 4800), by the dark rows. Check that they are hidden in Play.
 - Nothing is decided about guards or lights west of the freight shed after the alarm.
 
 ## Files
-`/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip`, `BossLight.zip`, `LastRunChart.zip` and `GoblinCutoff.zip` with their READMEs, `results/`, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in. Nothing goes in the docks level.
+`/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip`, `BossLight.zip`, `LastRunChart.zip`, `GoblinCutoff.zip` and the later changes with their READMEs, `results/`, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in. Nothing goes in the docks level.
