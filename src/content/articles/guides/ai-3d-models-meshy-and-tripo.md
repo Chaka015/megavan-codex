@@ -29,7 +29,7 @@ Why: our mockup-to-Blender route already matches an approved picture closely on 
 Start with one piece. If it misses the bar after cleanup, stop there.
 
 ## The orc workers and guard (built Dec 24, 2026)
-The workers replace the cylinders in the docks. Fab had no free orc in work clothes or uniform. Pictures are on [[Orcs]].
+The older and the young worker replaced the stand-in workers in the docks yard on Dec 25. Fab had no free orc in work clothes or uniform. Pictures are on [[Orcs]].
 
 | | State |
 |---|---|
@@ -47,9 +47,11 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 - **What Meshy gets right:** clothes, folds, boots and colour, close to the approved picture.
 - **What it doesn't:** eyes and tusks are only painted on, hands have no finger bones, jackets tear at the armpit when the arms move, and faces drift older and angrier than the picture.
 - **Clean up in this order:** weld the raw mesh first, or reducing it opens the seams. Then new UVs, bake the maps, repaint the eyes, model the tusks, smooth the shoulder weights and add finger bones.
-- **In Unreal:** saved in `/Game/Megavan/Characters/Orcs` (`WorkerA`, `WorkerB`, `WorkerC`, `Guard`, `M_OrcWet`). On Dec 25 the orc guard, the dwarf guard and the dwarf businessman were free of gaps at every detail level. The older and young workers go into the docks yard with the first three levels only. New files for the other figures and for those two are packed, but not yet tested in Unreal.
+- **In Unreal:** saved in `/Game/Megavan/Characters/Orcs` (`WorkerA`, `WorkerB`, `WorkerC`, `Guard`, `M_OrcWet`). The orc guard, dwarf guard, dwarf businessman and both orc men have all four detail levels. New files for the other five figures and for the orc guard's hands are packed, but not yet tested in Unreal.
+- **In the docks yard (Dec 25):** Workers One and Three are the older man and Worker Two is the young one. Their bodies are `ST_Body_Worker_One`, `_Two` and `_Three` (`BP_MV_GB_OrcBody`) in `LVL_MV_Prologue_Docks_Stealth`. Each rides on one of the old stand-ins, which is hidden in Play and still does the seeing, running and reporting. The yard runs no slower. The Art Director passed them for the demo yard. Follow-ups are packed: new colours for Worker Three, the fall, contact with the ground, wetness, and where Worker Two stands at the phone.
+- **Their animations are temporary and Tony's to replace:** walk, run and standing loops, blended in `BS_OrcWorker_A` and `BS_OrcWorker_C`, and a simple fall. To wipe them, delete the three `ST_Body_Worker` actors and the stand-ins show again.
 - **Holes in lower-detail versions:** the clothes are thick, with an outer and an inner layer, and Blender's Decimate pushes the layers through each other. Many gaps open only when the figure walks, so a test standing still misses them. Use `lods.py` (meshoptimizer, which also keeps the walking shapes), then `gap3.py` to test it at rest and in six walk frames. Both are in `/mnt/project-files/orc-concepts/tools/`.
-- **Dark patches at the first lower level:** seen in Unreal, but the files have no hole there. The likely cause is different normal or tangent settings from full detail. This isn't proven: the next Unreal package tests it first.
+- **Dark patches at lower detail levels:** Unreal recomputes the normals of imported lower levels, and full detail doesn't. Turn `recompute_normals` off for LOD1 to LOD3. Confirmed on Dec 25.
 - **Import faults to expect:** Meshy's animation files are in metres, so import them at scale 100 or the body vanishes. Meshes can lose their material slots on import. Its clips start and end between whole frames (0.8 to 25.6), so read them at their own ends or the loop jumps by 2.6 cm.
 - **Walking speed:** measured in Unreal on Dec 25, the walks cover 153 to 163 cm/s and the runs 506 to 576. Nobody has watched the feet over a distance yet. Start each worker at a different point, or they march in step.
 - **Still to do:** fuller side hair for the woman, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons. For the guard: closer skin detail, a sharper holster, and a more angular vest like the concept's.
