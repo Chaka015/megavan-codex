@@ -114,13 +114,14 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - Any scene with the crew in it needs one `BP_MV_GB_SceneQuiet` in the level. Without it the companion logic turns Wren and Lu during the scene.
 
 ## Joining the last run
-**Passed in Unreal on Dec 25:** 20 of 20 for the last run started from the docks' chart, 5 of 5 for the handover from the truck, and once with simulated keys. Nobody has played it by hand. `MC_GB_DocksStory`, 36 boxes, runs the docks from Gate 1 to the boat. Outside Unreal it passed 1,179 plays with the last run's chart inside it. The test uses two of our test levels, in memory only, because no level holds the whole story yet.
+**Passed in Unreal on Dec 25:** 20 of 20 for the last run started from the docks' chart, 5 of 5 for the handover from the truck, and once with simulated keys. Nobody has played it by hand. `MC_GB_DocksStory`, 41 boxes since its second version, runs the docks from Gate 1 to the boat. Outside Unreal it passed 1,179 plays with the last run's chart inside it. The test uses two of our test levels, in memory only, because no level holds the whole story yet.
 
 - When the truck's scene is over, `Docks.Checkpoint` becomes 4 and `MC_GB_LastRun` plays as a subgraph. An alarm raised earlier in the docks makes it the loud version.
 - **Starting late.** After a restart in the last run, the chart skips Ray and the truck. `LastRun.FromCheckpoint` or `Docks.StartAt.LastRun` tells it to. It then sets what must already be true (gates open, the truck over) and goes on. The same way could serve the other checkpoints, unless Tony suggests a better one.
 - Walking back to Gate 1 or Gate 2 can no longer lower the checkpoint or start Ray's scene again.
-- **Known fault:** in a start from the split, the plain test words of the docks' five goals flash up together. The next version skips them.
-- **Before the real docks:** the last run's goal cards become 21 and 22, and `BP_MV_GB_LastRun` waits for checkpoint 4 instead of starting with the level.
+- **Second version, passed on Dec 25** (20 of 20 and 5 of 5): a late start no longer flashes the docks' earlier goals, and the chart sets `LastRun.Cue` after checkpoint 4. `BP_MV_GB_LastRun` waits for that when its `WaitForDocks` is on. The last run's goal cards are now 21 and 22.
+- With the stand-in acting in, two checks of the older scene test fail and should: "every body faces the way the board has it" and "nobody crouches or floats". Ray turns about 62 degrees to hang up the phone in GT2_060, Ray sits and Wren kneels. That is the acting, not the chart.
+- **Before the real docks:** `BP_MV_GB_LastRun` and `BP_MV_GB_Logic` both restart the level when everybody is down. During the last run only the first may.
 
 ## What the owning builds flagged (Dec 24)
 Read from our Blueprints and the plugin's manual, not tried in Unreal.
