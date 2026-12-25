@@ -9,7 +9,7 @@ fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
-> [!note] **In Unreal since Dec 25: version 4.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk itself still has its older talk ([[Pier walk build]]). Version 5, which fixes two small faults, is written and waits for its turn.
+> [!note] **In Unreal since Dec 25: version 5, ready to play.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk itself still has its older talk ([[Pier walk build]]). 
 
 Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
@@ -32,7 +32,7 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 ## What is missing at each handover
 | Handover | Missing today | What the link does |
 |---|---|---|
-| Films to pier walk | Play starts at Gabe's seat in the bar. The walk's own opening lines are the goodbye the last film also shows | Puts Gabe by the pub door. Waits for the film to end, so the goodbye plays once the player has control |
+| Films to pier walk | Play starts at Gabe's seat in the bar. The walk's own opening lines are Declan's old goodbye, which Jordan's change replaced | Puts Gabe by the pub door and lets the old goodbye pass unseen on black. Play starts with Wren's first line |
 | Boarding to takeoff | Nothing starts the film. Wren and Lu are walking characters here, not the playable crew | Waits for `PW.Boarded`, then plays it |
 | Pier to docks | Nothing opens the docks. Facts are lost when a level closes | Opens the level behind a black screen and sends the needed facts along |
 | Landing to play | The film parks the crew 100 m down while it plays | Holds the controls, checks that everybody is back, then hands over |
@@ -96,7 +96,7 @@ If all three go down, the docks start again on the landing and the last run at i
 After Play, don't save Tony's mission charts if Unreal says they changed.
 
 ## Checked, and not checked
-**Version 4 ran in Unreal on Dec 25.** The automatic run passes 46 of 46 on the full route, with the meeting in it. Tony's pitch, the meeting, Ray's scene, the truck and the last four films were also played whole with simulated keys. For the last three films the run to the ladder was skipped. Version 3 on Dec 24: The films and Tony's talk were also played whole, with all five questions asked; the talk takes about two and a half minutes that way. The long walks between the pieces were skipped by moving Gabe. Nobody has played it by hand yet.
+**Version 5 ran in Unreal on Dec 25 and is saved.** The automatic run passes 50 of 50 on the full route, twice. The second time the last run was played to the ladder by its own test script, which takes the gunner away, so the fight wasn't tested there. Tony's pitch, the meeting, Ray's scene, the truck and the docks films were played whole with simulated keys in version 4. A scripted walk from the pub door to the plane boards and takes off. The long walk through the docks was skipped by moving Gabe. Nobody has played it by hand yet.
 
 - **Loading:** start to pier 3 seconds, pier to docks 10, docks to last run 2. The screen is black meanwhile. All of them had been open earlier in that session, so a first load may take longer.
 - **Handovers:** the player is Gabe with the controls and the crew display back every time, and all three crew stand on the landing after the flight.
@@ -105,7 +105,8 @@ After Play, don't save Tony's mission charts if Unreal says they changed.
 - **Gate 2:** the link follows the docks' own mission chart, through its fact `Docks.Gate2.Open`.
 - **Films and the crew display:** Tony's key list, the health and the pad picture are one display, `WBP_Megavan_HUD`. The link makes it invisible during films and cards and brings it back when play starts. A film played without the link shows it on top.
 - **After Tony's last shot** it goes straight to black, and the card stays up until the pier opens. Then about a second of plain black.
-- **Two faults in version 4, fixed in version 5:** Declan's old goodbye is on screen on the first frame at the pub door, and the key list shows for a moment on the black before the meeting film. The walk's chart needs those four lines to finish before Wren and Lu set off, so version 5 lets them pass unseen at eight times the speed while the screen is black. That workaround goes when the new pier walk is in.
+- **Declan's old goodbye:** the walk's chart needs those four lines to finish before Wren and Lu set off, so the link lets them pass unseen at eight times the speed, about a second, while the screen is black. Whether that second makes odd sounds isn't checked. The workaround goes when the new pier walk is in.
+- **Still to fix:** if you start with key 3, the ammo count shows on the black Takeoff card.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
@@ -113,4 +114,4 @@ After Play, don't save Tony's mission charts if Unreal says they changed.
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `PrologueLink_v4.zip` (in Unreal) and `PrologueLink_v5.zip` (waiting to run), each with its README, `results/`, and `source/` with the step list, the logic and the rehearsal.
+`/mnt/project-files/prologue-chain/`: `PrologueLink_v5.zip` (as saved in Unreal, with its README), `results/`, and `source/` with the step list, the logic and the rehearsal.
