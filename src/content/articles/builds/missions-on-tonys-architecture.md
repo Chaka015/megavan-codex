@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "First move written, not run in Unreal yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "First move passed in Unreal, in a test level", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
 ---
@@ -50,7 +50,10 @@ Not decided: whether our guards should become charts like Tony's stealth example
 ## The first move
 `MC_GB_DocksYard`, 15 boxes, in a copy of the yard with Lu's box. It waits for Gabe to reach the box, for Lu to clip on, opens the gate through a fact, and sets `Docks.Checkpoint.Yard`. Beside that it listens to the alarms our cameras, guards and light already raise, and sets `GB.Docks.WentLoud`. One node is added to our own `BP_MV_GB_Box`.
 
-**Not run in Unreal yet.** The chart passed eight plays outside Unreal with stand-ins. The goals show as plain test text, and restarting at the checkpoint isn't built.
+**Passed in Unreal on Dec 24.** The quiet and loud runs passed every case, and it worked with simulated keys. Nobody has played it by hand yet.
+
+- **Gap:** Gabe and Wren don't follow Lu through the opened gate, because the navigation stays cut there. The docks gates already solve this with `BP_MV_GB_GateNav`; the same fix is written for the yard.
+- The goals show as plain test text, and restarting at the checkpoint isn't built.
 
 ## What the owning builds flagged (Dec 24)
 Read from our Blueprints and the plugin's manual, not tried in Unreal.
@@ -61,6 +64,17 @@ Read from our Blueprints and the plugin's manual, not tried in Unreal.
 - **Ray's scene.** Doors and the case must report a use. Swapping a shut door for an open one needs a small opener of ours, or visibility tracks. There is no order for a character to follow the player.
 - **Last run.** Its stage facts (`GB.Getaway.*`) are written. More guards can arrive before the pinned moment ends, so a chart can't wait for the two in order.
 
+## What Tony's video shows
+Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototype", read from its transcript, with the pitch's chart files and `CONVERSATIONS.md` in the Unreal project. It backs up the split above. For Ray's scene and any later conversation:
+
+- **One chart, one sequence per beat.** The replies loop back to the wheel, and the chart marks the questions already asked.
+- **The wheel** sits over a 45-frame idle loop. The loop plays to its end before the answer starts, so a longer loop means dead air.
+- **Layers.** Faces, voices and subtitles stay on the beat's top sequence, so a line can run over a cut. Body animation and cameras stay inside each shot. Shots that share a camera change together.
+- **Changed lines** go back into the timeline where the old ones were. A person fixes any overlaps, not a script.
+- **Background people** run on a side chart, as Carrick does with his stand points, until a fact calls them into the scene. Dock workers can work the same way.
+- **If a speaker dies,** the scene ends.
+- **When the pitch ends,** `Conversation.Active` goes false. `Story.took_declans_job` says the job was taken.
+
 ## Rules while moving
 - Never edit Tony's assets or the plugin. A gap goes in `MISSIONCHARTS_REQUESTS.md`.
 - No new step lists or trigger logic in our own Blueprints. New story steps start as a chart.
@@ -68,12 +82,11 @@ Read from our Blueprints and the plugin's manual, not tried in Unreal.
 - New charts go in the mission folder from [[TDD: Where things live in the Unreal project]] once they leave the test level.
 
 ## Questions for Tony
-1. One level chart per map, joined with Open Level?
-2. Facts end with the level. Will the plugin carry them over, or should we?
-3. How should a restart at a checkpoint work, since a chart starts from the top?
-4. Is Show Instructions meant for the player's goals?
-5. Should our guards take their orders from charts?
-6. What starts the pitch in the real pier level, and which fact says it's over?
+1. Facts end when Open Level changes maps. Will the plugin carry them over, or should we? (We'll use a level chart per map, as Tony's pitch test does.)
+2. How should a restart at a checkpoint work, since a chart starts from the top?
+3. Is Show Instructions meant for the player's goals?
+4. Carrick's routine is a subgraph. Should guard patrols work that way too, or keep driving the guard brain directly?
+5. In the real pier level, should the pitch start as soon as the game opens, or on a cue?
 
 ## Files
-`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, and `sim_yard.py`, which plays the chart outside Unreal.
+`/mnt/project-files/mission-charts/docks-yard/`: `YardMission.zip` with its README, `results/`, `YardGate.zip` (the way through the gate), and `sim_yard.py`, which plays the chart outside Unreal.
