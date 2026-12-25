@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Every pad button the prologue needs, from the pier to the boat: what works today, which buttons our own Blueprints get, where two actions share a button, and what is still missing."
 aliases: ["Pad support", "Gamepad map", "Controller map"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Buttons", "status": "Button library runs in Unreal (49 of 49) and is saved; not wired into the grey Blueprints yet", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Buttons", "status": "Works in the test levels with simulated keys; the docks part passed its trial and waits for Jordan's yes", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Gameplay systems: Controller schematic", "Prologue link: pier to boat in one Play", "Docks stealth test build", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Buttons"]}
 ---
@@ -40,24 +40,24 @@ Pad names are PlayStation first, Xbox in brackets.
 ## Stage by stage
 | Stage | On a pad |
 |---|---|
-| Start menu, films | Cross and the D-pad are written, waiting for Unreal |
+| Start menu, films | Works: Cross starts and skips, the D-pad picks a piece |
 | Declan's pitch and other talks | Tony's: L1 and right stick for the wheel, Cross to skip. Tried with simulated input only |
 | Pier walk, crew swap, commands | The crew's own controls; nothing of ours to add |
-| Docks: boxes, cameras, guards, Lu's gate | Written, waiting for Unreal and then for Jordan's yes |
-| Lu's camera view and catching game | Buttons agreed and the library is in; next they go into the camera view |
-| Truck, boss light, last run | Written, waiting for Unreal |
+| Docks: boxes, cameras, guards, Lu's gate | Passed a trial, not saved; waits for Jordan's yes |
+| Lu's camera view and catching game | The whole gate hack works, in its test level |
+| Truck, boss light, last run | Works in the test levels |
 
 ## Clashes, and what we do about them
 - **E is the command wheel and the truck's use key.** The wheel slows time, so a use spot closes it while E is held. On the pad Square avoids the clash.
 - **Lu's body hears the buttons too.** In the camera view, Cross would make her climb and Circle would roll her away. The library blocks every button except the swap from reaching her body until she unplugs.
-- **O did two things.** It showed the objective and restarted the last run as loud. The restart moves to Home in the next version of that test level.
+- **O did two things.** It showed the objective and restarted the last run as loud. The restart is now on Home.
 - **L also hurts the right companion** while the debug panel (P) is open. Close the panel before testing Lu's box.
 - **Square reloads, and D-pad Down revives and takes down.** Both are shared with a use spot. Watch for it when playing.
 - **Circle rolls Gabe out from behind the cab** while he is pinned in the last run. Not solved.
 
 ## Still missing
 - No pause menu, and nothing on Options.
-- The on-screen prompts still draw an L at Lu's gate on a pad. The Square picture is ready in the next display package and gets switched on once the gate listens to Square. That package also changes to pad pictures on any pad button. Neither has run in Unreal.
+- The on-screen prompts still draw an L at Lu's gate on a pad. The Square picture is ready and gets switched on once the gate listens to Square.
 - Through Steam Input the engine can't tell a PlayStation pad from an Xbox one, so the prompts can't pick the right pictures by themselves.
 
 ## Ran in Unreal, Dec 24
@@ -67,6 +67,12 @@ The library and its test level `LVL_MV_GB_Buttons` pass 49 of 49 with simulated 
 - **Has Mapping Context** gives the priority first and the yes or no second. Swapped, it still compiles and is wrong.
 - **Simulated keys repeat.** A key held with `Input.+key` counts as pressed again every frame, so a test of a single press must let go after one frame (`tap` in `test_buttons.py`).
 
+**Dec 25, the grey Blueprints.** Simulated keys again, with the player put in place by script.
+
+- **Saved:** the truck's tape and cases, the boss light's switch, and the last run's restart key.
+- **Trial on the docks' own Blueprints, taken out again:** Lu's gate opened after 4 seconds of Square, a camera died after 2 seconds of D-pad Down, a tap knocked a guard out and a hold killed. The old keys gave the same results, and all 35 older checks passed.
+- **Not tried:** Square with a half-empty magazine, which may also reload; D-pad Down with a crew mate down; a hold of exactly 0.7 seconds; whether only Lu can open the gate, because the test yard only has Gabe.
+
 ## How it's built
 `BPFL_MV_GB_Buttons` is the only place where our Blueprints name a key. They ask it for an action: `Held("Use")`, `Tapped("Skip")`, `LookX`, `LookY`, `AimX`, `AimY`, `Tune`, and `Quiet` for the camera view. To move a button, change one row of its table. `IMC_Default` and Tony's assets are only read.
 
@@ -74,4 +80,4 @@ The library and its test level `LVL_MV_GB_Buttons` pass 49 of 49 with simulated 
 - `Quiet` adds a mapping context above `IMC_Default` that takes the buttons and does nothing with them. Our own reads still see them: that passed in Unreal.
 
 ## Files
-`/mnt/project-files/controller/`: `PadButtons.zip` with its README, `source/` with the table (`buttons.py`) and the checks, and `results/` when Unreal has run it. The change to the four guard, camera, gate and box Blueprints is a trial that saves nothing, because the real docks use them.
+`/mnt/project-files/controller/`: `PadButtons.zip` with its README, `source/` with the table (`buttons.py`) and the checks, and `results/` when Unreal has run it. `PadButtonsPlace.zip` saves the docks part, and only runs after Jordan's yes.
