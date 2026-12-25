@@ -23,8 +23,8 @@ The docks were built part by part, and nobody had looked at them as one curve. *
 | First guard | Teach: watch, wait, pass or knock out | Nothing. He never raises the alarm or fires |
 | First yard | Warn | The alarm, and a hit if you stand in the open |
 | Lu's box | Protect somebody | Lu is pulled off, and the pieces caught so far stay |
-| Second yard | Hurt | About a third of your health |
-| Last run | Test | Run through the light without reading it and you lose half your health or go down |
+| Second yard | Hurt | Up to about a quarter of your health |
+| Last run | Test | Run through the light without reading it and you lose about half your health. Stop in it and you go down |
 
 ## The three changes, in this order
 1. **When the boss light locks on, the goblins block the way to the ladder instead of chasing.**
@@ -42,39 +42,42 @@ The quay stays open, with no cover added. The chasing soldiers, the alarm clock 
 - **Whether guards shoot at Wren and Lu.** Jordan decided on Dec 1 that guards can spot the crew you aren't controlling. The docks have a rule of Claude's that they can't. One way to keep both: they can spot Wren and Lu and raise the alarm, but in the yards they fire only at the character you play. Lu can't move at the box, so the guard called there should never fire.
 
 ## What it does to each player
-Health lost out of 100, simulated. The range is for a moving player being hit a fifth as often as a still one, up to just as often. That number is a guess, and it matters most.
+Health lost out of 100, simulated. The range is for a moving player being hit half as often as a still one, up to just as often. The first shots measured in Unreal point to the upper half of it.
+
+*Corrected Dec 25: the first version of this table assumed up to 50 health a hit. In Unreal every hit cost 10, so the numbers came down.*
 
 | Part | Player | Now | Proposed |
 |---|---|---|---|
-| First yard | Rushing | 0 | 6 to 9 |
+| First yard | Rushing | 0 | 4 to 5 |
 | | Average | 0 | 0 to 1 |
 | | Careful | 0 | 0 |
-| Second yard | Rushing | 0 | 4 to 28 |
-| | Average | 0 | 5 to 34 |
-| | Careful | 0 | 8 to 52 |
-| Quay, ignoring the light | Rushing | 0 | 17 to 76 |
-| | Average | 0 | 48 to 90 |
+| Second yard | Rushing | 0 | 6 to 12 |
+| | Average | 0 | 7 to 16 |
+| | Careful | 0 | 15 to 27 |
+| Quay, ignoring the light | Rushing | 0 | 24 to 47 |
+| | Average | 0 | 40 to 61 |
 | Quay, waiting for the beam to leave | Average | 0 | 0 |
-| | Careful, pulls the switch too | 13 | 0 |
-| Dark rows | Rushing | 7 to 39 | 7 to 45 |
-| | Average | 84 | 36 |
-| | Careful | 52 | 24 |
+| | Careful, pulls the switch too | 15 | 0 |
+| Dark rows | Rushing | 8 to 20 | 12 to 25 |
+| | Average | 49 | 22 |
+| | Careful | 29 | 13 |
 
-- These are averages. In the first yard most rushing runs lose nothing, and about 1 in 4 or 5 loses a third, mostly from standing at Lu's box in the open.
-- Ignoring the light, a rushing player goes down in 0 to 28% of runs and an average one in 12 to 62%. Stopping in the beam to shoot back put our careful player down every time.
-- The careful player in the second yard may be clumsier than a person. That is a guess.
+- These are averages. In the first yard most rushing runs lose nothing, and about 1 in 4 loses a fifth, mostly from standing at Lu's box in the open.
+- Ignoring the light hurts but almost never puts a player who starts at full health down. If that plays too soft, let the goblins by the ladder fire bursts of 4 with 1 to 1.8 seconds between: about 40 to 80 lost. Stopping in the beam to shoot back put our careful player down every time.
+- The careful player in the second yard loses the most and may be clumsier than a person. That is a guess.
 
 ## Weak spots
 - **Reading the light may make the quay too easy.** One short wait at the corner brings the loss to nothing. If it plays that way, make the sweep faster before adding anything.
 - **The dark rows get easier for a player who stops to fight**, because the two goblins no longer stand close together. They become the middle choice: safer than ignoring the light, worse than reading it.
-- **Wren and Lu soak up bullets.** Guards fire at the nearest crew member, and the crew run behind you. If they could only hit the played character, a rushing player on the quay would lose about 75 instead of 41, and the dark rows would be worse than they are today.
+- **Wren and Lu soak up bullets.** Guards fire at the nearest crew member, and the crew run behind you. If they could only hit the played character, a rushing player on the quay would lose about 71 instead of 36, and the dark rows would be worse than they are today.
 - **Hurt from the yard may carry into the last run.** We found nothing that gives health back except a revive. The last run should probably start at full health.
 
 ## How sure we are
-- **Read from our Blueprints and Tony's notes:** speeds, sight, timers, bursts, who gets called and where they go. Damage per hit is worked out from those notes. Whether the docks guards are armed is not confirmed.
-- **Measured in Unreal, Dec 24:** a scripted sprinter reached the ladder unhurt on both ways, with the nearest soldier about 20 m behind. The gunner's rounds took about 2.5 health each at 26 m, against 3.3 in our model.
-- **Simulated:** everything in the table. The yards are our guard logic replayed outside Unreal, 12 runs for each kind of player, with firing added afterwards. So guards don't yet move differently once they fire. The last run is a simpler model, 60 runs each, set so the nearest soldier comes about 20 m close, as measured. Bodies don't bump into each other in it, so the goblins' block is only gunfire so far.
-- **Guesses:** how the three players behave, how long a fight takes, how often a moving player is hit, and how long it takes to find Lu's panel (3 to 7 seconds).
+- **Read from our Blueprints and Tony's notes:** speeds, sight, timers, bursts, who gets called and where they go. Whether the docks guards are armed is not confirmed.
+- **Measured in Unreal, Dec 24:** a scripted sprinter reached the ladder unhurt on both ways, with the nearest soldier about 20 m behind. The gunner's rounds took about 2.5 health each at 26 m.
+- **Measured in Unreal, Dec 25**, in the grey test "Make the docks guards fight back": every hit cost 10 health, 63 of 63. Standing still at about 12 m, 40 of 72 rounds hit (our model says 60%). Moving at jog speed or faster at 8 to 10 m, 8 of 13 hit, too few to be sure. That guard fired after a full second of warning, in bursts of two, as change 3 asks.
+- **Simulated:** everything in the table. The yards are our guard logic replayed outside Unreal, 12 runs for each kind of player, with firing added afterwards. So guards don't yet move differently once they fire. The last run is a simpler model, 48 runs each, set so the nearest soldier comes about 20 m close, as measured. Bodies don't bump into each other in it, so the goblins' block is only gunfire so far.
+- **Guesses:** how the three players behave, how long a fight takes, how often a moving player is hit beyond those few rounds, and how long it takes to find Lu's panel (3 to 7 seconds).
 
 A small firing range for Unreal, `DocksRange.zip`, measures how often guards hit somebody standing, crouching, jogging, sprinting and running away. It hasn't run. It makes its own test level and touches nothing else.
 
