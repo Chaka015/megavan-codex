@@ -8,7 +8,7 @@ tags: ["production", "gameplay", "prologue"]
 fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_Getaway", "status": "Playable in grey, waiting on Jordan's notes", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["The getaway", "Prologue story", "Docks stealth test build", "SEA SEC boat build", "Docks boss light build"]
 decisions: [{"date": "2026-12-24", "text": "Leave the last 60 m of quay to the boat open. No container stacks as cover from the boss light.", "quote": "Keep the quay open"}]
-unreal: {"assets": ["/Game/Megavan/Greybox/Getaway"]}
+unreal: {"assets": ["/Game/Megavan/Greybox/Getaway", "/Game/Megavan/Greybox/Mission"]}
 gallery: [{"src": "/images/docks-last-run/plan.jpg", "caption": "Plan of the last run: the pinned moment, Wren's shot, and two ways to the boat.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/last-run-plan.jpg"}, {"src": "/images/docks-last-run/grey-run.jpg", "caption": "The grey level in Play: Gabe pinned, Wren's view of the gunner, the climb at bay 3, the ladder.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/boat-getaway/grey-run-first-pictures.jpg"}]
 ---
 The story settles three things: Gabe is pinned behind the cab, the player swaps to Wren to free him, and they run to the end of the quay with one case. On Dec 24 Jordan also chose to leave the quay open, with no new cover from the boss light. Everything else here is Claude's proposal, not answered yet.
@@ -26,8 +26,21 @@ Scripted and with simulated keys, so nobody has judged the feel yet.
 - After everybody goes down past the split, it starts again at the split.
 - Reaching the ladder sets the fact `GB.Getaway.AtLadder`, for the linked prologue.
 
-## Stages for Tony's mission charts
-The run is meant to move onto a mission chart: the chart takes the stages, goals, checkpoints and ending, and our Blueprints keep the gunner, chasers, boss light and Ray. The boss light package adds one fact per stage: `GB.Getaway.Pinned`, `Released`, `MoreCalled`, `AtSteps`, `AtSplit`, `TookQuay` or `TookDark`, `AtLadder`. A restart reopens the level and loses facts, so a chart has to start from the level option `cp`.
+## On Tony's mission chart (written, not run in Unreal yet)
+`MC_GB_LastRun`, 24 boxes, in a copy of the grey level, `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun`. It runs after the boss light is in. The chart and our logic pass 29 plays together outside Unreal.
+
+| The chart decides | Our `BP_MV_GB_LastRun` keeps |
+|---|---|
+| Pinned, free, and when more soldiers come | How the gunner, soldiers and goblins behave |
+| The two goals and the hint to swap to Wren | Holding the crew in place, then letting them follow |
+| Checkpoints at the back steps and the split | Ray running ahead |
+| When the boss light wakes, at the split | Reopening the level after a wipe |
+| Quiet or loud, and the ending at the ladder | |
+
+- **Facts the chart sets:** `GB.Getaway.Pinned`, `Released`, `MoreCalled`, `AtSteps`, `AtSplit`, `LeftLoud` or `LeftQuiet`, and last `AtLadder`, which the linked prologue waits for. Here too, only the chart sets `GB.Docks.WentLoud`.
+- **Facts it waits for from us:** `LastRun.Ready`, `Unpinned`, `FromCheckpoint`, `StartLoud`.
+- **Starting from a checkpoint:** the level option `cp` still says where. The chart then skips the truck, and the zones the player stands in set the rest. The general rule for charts waits for Tony's answer.
+- The older level `LVL_MV_GB_Getaway` stays until the chart version has passed.
 
 ## What is playable
 | Part | Playable or cutscene |
@@ -80,4 +93,4 @@ Against the docks actor list of Dec 24, in yard centimetres (along the quay, inl
 - Nothing is decided about guards or lights west of the freight shed after the alarm.
 
 ## Files
-`/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip` with its README, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in. Nothing goes in the docks level.
+`/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip`, `BossLight.zip` and `LastRunChart.zip` with their READMEs, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in. Nothing goes in the docks level.
