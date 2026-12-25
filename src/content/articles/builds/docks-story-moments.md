@@ -48,7 +48,7 @@ Jordan wants missions and conversations on Tony's system (Dec 24), so both scene
 
 ## Before it goes in the real docks
 - Jordan's yes to the plan.
-- Take the tag `GB_Gate2Trigger` off `GB_Gate2_CutsceneTrigger`, or the gate falls as the player walks up. The scene calls `OpenGate2` in `BP_MV_GB_Logic` instead. The stealth Play tests walk Gabe into that trigger, so tell that work first.
+- The docks gates run on a mission chart since Dec 24, so the old Gate 2 trigger is already quiet. That chart still drops the gate as the player walks up: when Ray's chart joins it, Ray's chart sets `Docks.Gate2.Open` at the kick and the docks chart waits for it. The stealth Play tests walk Gabe up to that gate, so tell that work first.
 - Bay 4 swaps by actor tag: `DocksPort_Bay4Open` and `DocksPort_Bay4Shut`. One tag covers both the doors and the case, so split them by mesh: the case, injectors, middle strap and case glow come second.
 - The upturned crate by the phone isn't solid during Ray's scene, because his stand-in can't sit.
 

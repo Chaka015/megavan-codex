@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "Two test levels passed in Unreal; a trial on the real docks gates passed too and was taken out again; Jordan said yes to switching over, not done yet", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "Two test levels passed in Unreal; the real docks gates run on a chart since Dec 24", "lead": "Gameplay Lead", "updated": "2026-12-24"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
 decisions: [{"date": "2026-12-24", "text": "Switch Gate 1 and Gate 2 in the real docks over to Tony's mission chart. Lu's gate, the water respawn, the guards and cameras and the full restart stay on our own logic for now. Picked on a decision card."}]
@@ -23,7 +23,7 @@ Read from the saved files on Jordan's PC and Tony's handoff notes on Dec 24, wit
 | Declan's pitch (Tony) | Charts, one sequence per beat, the choice wheel, 35 voiced lines | Yes, in Tony's test level. Not yet joined to our pier walk |
 | Pier walk | Seven charts, facts and roles. Our subtitles plug into Tony's line system with their own look | Yes. Nothing follows `PW.Boarded` |
 | Takeoff and flight | Two sequences, started by hand | No |
-| Docks gates and checkpoints | `BP_MV_GB_Logic` with trigger boxes | No, and it shares no facts |
+| Docks gates and checkpoints | `MC_GB_DocksTrial`, a mission chart, since Dec 24. Lu's gate and the water respawn are still ours | Yes, for Gate 1, Gate 2 and the checkpoint number |
 | Docks stealth | Our camera, guard, light and caller Blueprints | They report alarms as facts. No chart listens |
 | Ray's scene and the truck (test) | `BP_MV_GB_Moment`, a step list of ours | No. It does a chart's job |
 | Last run (test) | `BP_MV_GB_Getaway` | No. It reads and sets facts |
@@ -66,16 +66,24 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - `BP_MV_GB_GateOpener` opens a gate when its fact is set. It finds the pieces by the tags the docks already use, so the same openers should work there.
 - Ray's scene has its place in the chart, between reaching Gate 2 and the gate falling.
 
-### On the real docks gates (trial)
-**Passed in Unreal on Dec 24, then undone.** No docks level was saved in the trial. Jordan then said yes to switching the gates over; that job is written and waits for its turn in Unreal.
+### On the real docks gates
+**In the docks and saved since Dec 24,** after a trial that passed and Jordan's yes. Not committed to Diversion.
+
+- After the switch: the chart's test 12 of 12, docks 7 of 7, crew hide 7 of 7, first guard 9 of 9.
+- With the W key it takes 36 seconds from the landing to the truck lot, up the steps and along the quay. Gate 1 then opened and set checkpoint 1. The straight walk that got stuck in the trial had hit the invisible edge that keeps the player on the landing float.
+- **Open:** Lu fell 80 m behind on that walk; cause not found yet.
+- Walking past Gate 2 and the restart after all three go down passed in the trial and haven't been run again since the switch.
+- To undo it: `docks_switch.back()` in `DocksGatesSwitch`. Copies of both levels are in `Saved/Backups/DocksGatesSwitch_20261224_205431`.
+
+**The trial:**
 
 - The scripted walk passed 6 of 6 on the docks as they are and 12 of 12 with the chart. With the chart in, the docks' own tests still passed: docks 7 of 7, crew hide 7 of 7, first guard 9 of 9.
 - With simulated keys it worked from the truck lot to past Gate 2, and the crew stopped 3 m behind Lu.
 - After all three went down, the level restarted, both gates were shut and Gate 1 opened again.
-- **Not tested:** a person playing it, and the stretch from the landing to the truck lot. A scripted straight walk from the landing got stuck on something nobody has looked into.
+- **Not tested:** a person playing it.
 - Its goals show as plain test text until our on-screen display is in the docks.
 
-`MC_GB_DocksTrial`, 17 boxes, in a small sublevel of ours, `LVL_MV_GB_DocksTrial`. It is added to the docks for the trial and taken out again; no docks level is saved until Jordan has seen the result.
+`MC_GB_DocksTrial`, 17 boxes, in a small sublevel of ours, `LVL_MV_GB_DocksTrial`. The names still say trial, but these are the ones the docks use.
 
 - Each gate has a flow of its own, so Gate 1 and Gate 2 open where they do today, in whatever order the player gets there.
 - `BP_MV_GB_Logic` stays for one thing, falling in the water and coming back at the last checkpoint. Its two gate triggers lose their tags, so it no longer opens gates.
