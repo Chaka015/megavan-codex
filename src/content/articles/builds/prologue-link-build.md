@@ -9,7 +9,7 @@ fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
-> [!note] **Changed Dec 24, late:** the booth is out and the crew meets outside ([[Outside the Otter]]). The version in Unreal still plays the old booth and goodbye films. Version 4 goes from Tony's pitch straight to the pub door with the player in control. If the rough film of the meeting has passed in Unreal by then, it plays first; if not, a card says the meeting isn't made yet. Version 4 also plays the four [[Docks rough films]] in place of their cards. It is written and rehearsed, and waits for its turn in Unreal. The pier walk itself still plays its older talk ([[Pier walk build]]).
+> [!note] **In Unreal since Dec 25: version 4.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk itself still has its older talk ([[Pier walk build]]). Version 5, which fixes two small faults, is written and waits for its turn.
 
 Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
@@ -19,12 +19,12 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 | # | Piece | Level or sequence | Plays today? | Starts | Ends |
 |---|---|---|---|---|---|
 | 1 | Seafloor shot | none yet | No, waiting for first renders | | |
-| 2 | The glow, the pitch, the booth, outside | `LS_PRO_Glow_Master`, `Pitch`, `Booth`, `Outside` in `/Game/Cinematics/Prologue`; 31, 73, 95 and 30 s | As silent films, by hand. Only the link starts them | By hand | The crew leave Declan at the pub door |
+| 2 | The glow, Declan's pitch, the meeting outside | `LS_PRO_Glow_Master` (31 s), Tony's test map, `LS_PRO_Meeting_Master` (30 s) | The two films by hand, Tony's scene by itself | By hand | Gabe at the pub door with the crew |
 | 3 | Pier walk | `LVL_MV_Prologue_Pier` | Yes, start to end, 2 to 3 minutes | Gabe comes within 3 m of the pub door | The fact `PW.Boarded`, on the plane's float. Then nothing happens |
 | 4 | Takeoff | `LS_PRO_Flight_Pier`, 15 s, pier level | As a film, by hand | By hand | Plane leaves the harbour |
 | 5 | Flight and landing | `LS_PRO_Flight_Docks`, 50 s, docks level | As a film, by hand. Two shots are held for talk that isn't written | By hand | The crew on the landing |
 | 6 | Docks to Gate 2 | `LVL_MV_Prologue_Docks` | Yes | As soon as the level opens | Gate 2 opens when Gabe walks up to it. After that nothing leads on |
-| 7 | Ray's scene and the truck | `LVL_MV_GB_RayScene`, a grey test on Tony's mission charts (version 4; the link in Unreal still opens the older `LVL_MV_GB_Moments`) | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
+| 7 | Ray's scene and the truck | `LVL_MV_GB_RayScene`, a grey test on Tony's mission charts  | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
 | 8 | The headlights | `LS_DF_HDL`, a rough film, 55 s: [[Docks rough films]] | As a film, in its test level | | |
 | 9 | Last run to the boat | `LVL_MV_GB_Getaway`, a grey test | Yes, in its test level | Gabe behind the cab | The fact `GB.Getaway.AtLadder` |
 | 10 | Getaway, end scenes and name, Declan's phone | `LS_DF_GET`, `LS_DF_TRL` and `LS_DF_PHN`, rough films, 86, 25 and 21 s: [[Docks rough films]] | As films, in their test level | | |
@@ -37,8 +37,8 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 | Pier to docks | Nothing opens the docks. Facts are lost when a level closes | Opens the level behind a black screen and sends the needed facts along |
 | Landing to play | The film parks the crew 100 m down while it plays | Holds the controls, checks that everybody is back, then hands over |
 | Docks to Ray's scene | It is in another level | Opens the test level when Gabe reaches Gate 2 |
-| Truck to last run | The headlights scene | The rough film from version 4 on, then the last run |
-| Ladder to the end | Three scenes | The three rough films from version 4 on |
+| Truck to last run | The headlights scene | The rough film, then the last run |
+| Ladder to the end | Three scenes | The three rough films |
 
 Also missing everywhere: objectives on screen, sound in the films, a loading picture, and saving.
 
@@ -51,15 +51,52 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 
 **This is only a stand-in.** Jordan asked on Dec 24 that our missions run on Tony's mission charts. So the link gets no more story steps. It is there to show whether the levels join up and how long that takes. The proposal is that one mission chart per level then takes over its list of steps, using Tony's Play Level Sequence and Open Level boxes, once Tony has said how facts should survive a level change. The whole move is on [[Moving our missions onto Tony's architecture]].
 
-**Tony's pitch.** Tony's staged version, with all 35 lines on the charts, plays where our silent pitch film was. The link opens Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, and leaves its camera and controls alone. It goes on to the booth when `Conversation.Active` is false again and `Story.took_declans_job` is true. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
+**Tony's pitch.** Tony's staged version, with all 35 lines on the charts, plays where our silent pitch film was. The link opens Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, and leaves its camera and controls alone. It goes on to the pier when `Conversation.Active` is false again and `Story.took_declans_job` is true. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
 
 ## How to play it
-1. Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start` and press Play. It starts by itself after 12 seconds.
-2. On the start card, 1 is the opening, 2 the pier walk, 3 the flight, 4 the docks, 5 Gate 2 and the truck, and 6 the last run. Space skips a card or one of our films. In Tony's scene, Space is Tony's own skip.
-3. After Play, don't save Tony's mission charts if Unreal says they changed.
+Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click into the picture. It starts by itself after 12 seconds. Allow about 25 minutes; the docks are the guess in that. Use the keyboard and mouse: our own spots in the docks don't listen to a controller yet.
+
+**On the start card and in films**
+
+| | Keyboard | Controller |
+|---|---|---|
+| Start, or skip a card or film | Space | Cross (A) |
+| Pick a piece | 1 to 6, or left and right arrows | D-pad left and right, then Cross |
+
+1 opening, 2 pier walk, 3 flight, 4 docks, 5 Gate 2 and the truck, 6 last run.
+
+**What happens, and what you do**
+
+| Piece | About | You |
+|---|---|---|
+| The glow and the late news | 35 s | Watch |
+| Declan's pitch, Tony's scene | 2 to 3 min | Hold E, point with the mouse and let go to pick a question. "Take the job" comes up after a few. Space skips a line |
+| The crew meets outside | 30 s | Watch |
+| Pier walk to the plane | 2 to 3 min | Walk with Wren and Lu to security, go through the arch, down to the plane |
+| Takeoff and flight | 65 s | Watch |
+| Docks to Gate 2 | not timed | Follow the road and hide from guards, cameras and lights. Tab to Lu and hold L at the blue box to open his gate |
+| Ray and the truck | 5 to 6 min | Hold E at the tape and at the cases, then pick one answer the same way |
+| The headlights | 55 s | Watch |
+| The last run | 1 to 2 min | Stay behind the cab, Tab to Wren, shoot the gunner, then run to the green light |
+| The getaway, the name, Declan's phone | 2 min 10 s | Watch |
+
+**Docks keys:** C crouch or cover, F tap behind a guard to knock him out (keep holding to kill), hold H as Lu to zap a camera, right mouse aim, left mouse fire, Shift sprint.
+
+**Two traps in the last run:** Left Ctrl rolls Gabe out from behind the cab, and O starts it again as the loud version.
+
+If all three go down, the docks start again on the landing and the last run at its own start.
+
+**What is temporary**
+- The films: held poses. The pier films are silent; the docks films have placeholder sounds and words on screen.
+- Every line: no script has been reviewed. The only voices are computer ones, in Tony's scene.
+- Tony's bar is still a grey test room, and Ray's scene and the last run are grey levels.
+- On the pier walk the crew still have their older talk, and Declan stays at the pub door.
+- Black for 3 to 10 seconds while a level loads, longer the first time.
+
+After Play, don't save Tony's mission charts if Unreal says they changed.
 
 ## Checked, and not checked
-**Ran in Unreal on Dec 24.** The automatic run passes 35 of 35 on the full route. The films and Tony's talk were also played whole, with all five questions asked; the talk takes about two and a half minutes that way. The long walks between the pieces were skipped by moving Gabe. Nobody has played it by hand yet.
+**Version 4 ran in Unreal on Dec 25.** The automatic run passes 46 of 46 on the full route, with the meeting in it. Tony's pitch, the meeting, Ray's scene, the truck and the last four films were also played whole with simulated keys. For the last three films the run to the ladder was skipped. Version 3 on Dec 24: The films and Tony's talk were also played whole, with all five questions asked; the talk takes about two and a half minutes that way. The long walks between the pieces were skipped by moving Gabe. Nobody has played it by hand yet.
 
 - **Loading:** start to pier 3 seconds, pier to docks 10, docks to last run 2. The screen is black meanwhile. All of them had been open earlier in that session, so a first load may take longer.
 - **Handovers:** the player is Gabe with the controls and the crew display back every time, and all three crew stand on the landing after the flight.
@@ -67,7 +104,8 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 - **Seen in passing:** test text from the levels shows on the black cards. That is editor only.
 - **Gate 2:** the link follows the docks' own mission chart, through its fact `Docks.Gate2.Open`.
 - **Films and the crew display:** Tony's key list, the health and the pad picture are one display, `WBP_Megavan_HUD`. The link makes it invisible during films and cards and brings it back when play starts. A film played without the link shows it on top.
-- **After Tony's last shot** the grey bar still shows for about a third of a second, then there are about 4 seconds of plain black while the pier loads. Version 4 cuts straight to black and keeps its card up during the load.
+- **After Tony's last shot** it goes straight to black, and the card stays up until the pier opens. Then about a second of plain black.
+- **Two faults in version 4, fixed in version 5:** Declan's old goodbye is on screen on the first frame at the pub door, and the key list shows for a moment on the black before the meeting film. The walk's chart needs those four lines to finish before Wren and Lu set off, so version 5 lets them pass unseen at eight times the speed while the screen is black. That workaround goes when the new pier walk is in.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
@@ -75,4 +113,4 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `PrologueLink_v3.zip` (the version in Unreal), `PrologueLink_v4.zip` (waiting to run), each with its README, `results/`, and `source/` with the step list, the logic and the rehearsal.
+`/mnt/project-files/prologue-chain/`: `PrologueLink_v4.zip` (in Unreal) and `PrologueLink_v5.zip` (waiting to run), each with its README, `results/`, and `source/` with the step list, the logic and the rehearsal.
