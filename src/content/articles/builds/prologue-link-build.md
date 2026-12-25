@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Every piece of the prologue in play order, whether it plays today, what is missing at each handover, and a first rough way to join them so one Play goes from the pier to the boat."
 aliases: ["Prologue chain", "One Play prologue", "Play-through test"]
 tags: ["production", "gameplay", "cinematics", "prologue"]
-fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "First test passed, the rest is waiting to run", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough. Tony's pitch goes in next", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
@@ -30,7 +30,7 @@ As of Dec 24, from the build pages and the Unreal reports.
 ## What is missing at each handover
 | Handover | Missing today | What the link does |
 |---|---|---|
-| Films to pier walk | Play starts at Gabe's seat in the bar. The walk's own opening lines are the goodbye the last film also shows | Puts Gabe by the pub door 14 s before that film ends, so the goodbye should run under it once |
+| Films to pier walk | Play starts at Gabe's seat in the bar. The walk's own opening lines are the goodbye the last film also shows | Puts Gabe by the pub door. In the first run the goodbye started under the film, and control came back when Wren and Lu were already talking. The next version waits for the film to end |
 | Boarding to takeoff | Nothing starts the film. Wren and Lu are walking characters here, not the playable crew | Waits for `PW.Boarded`, then plays it |
 | Pier to docks | Nothing opens the docks. Facts are lost when a level closes | Opens the level behind a black screen and sends the needed facts along |
 | Landing to play | The film parks the crew 100 m down while it plays | Holds the controls, checks that everybody is back, then hands over |
@@ -49,21 +49,25 @@ There are three routes. "Docks" uses only what is saved today. "Boat" adds the l
 
 **This is only a stand-in.** Jordan asked on Dec 24 that our missions run on Tony's mission charts. So the link gets no more story steps. It is there to show whether the levels join up and how long that takes. The proposal is that one mission chart per level then takes over its list of steps, using Tony's Play Level Sequence and Open Level boxes, once Tony has said how facts should survive a level change. The whole move is on [[Moving our missions onto Tony's architecture]].
 
-Tony has finished moving Declan's pitch, in `Levels/LVL_MV_Prologue_Pier_Content/Missions/ProloguePier`. It should replace our silent pitch film in the chain. The link still plays the silent one.
+**Tony's pitch.** Tony's staged version plays all 35 lines on the charts, so it should replace our silent pitch film. The next version opens Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, and leaves its camera and controls alone. It goes on to the booth when `Conversation.Active` is false again and `Story.took_declans_job` is true. This is written, not run in Unreal yet. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
+
+## How to play it
+1. Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start` and press Play. It starts by itself after 12 seconds.
+2. On the start card, 1 is the opening, 2 the pier walk, 3 the flight, 4 the docks and 6 the last run. 5 isn't linked in yet.
+3. After Play, don't save Tony's mission charts if Unreal says they changed.
 
 ## Checked, and not checked
-- The logic ran start to end on every route outside Unreal, with stand-in levels. **The link itself has not run in Unreal.**
-- **Passed in Unreal, Dec 24:** Play can open the World Partition pier from another level, then the docks, without a crash. The pier took 3.2 seconds and the docks 9.7. Both had been open earlier in that session, so a first load may take longer. Gabe was in the pub, then on the landing.
-- Both levels ran `BP_ThirdPersonGameMode`, which has nothing on Begin Play, so our game mode can stand in for it.
-- Not confirmed: whether the last film and the start of the walk line up.
+**Ran in Unreal on Dec 24**, start card to end card, about 6.5 minutes with the films whole. The automatic run passes 29 of 29 on the route with the last run in it. Gabe was moved to the plane, to Gate 2 and past the last run, so those stretches weren't walked in that run. Nobody has played it by hand yet.
+
+- **Loading:** start to pier 3 seconds, pier to docks 10, docks to last run 2. The screen is black meanwhile. All of them had been open earlier in that session, so a first load may take longer.
+- **Handovers:** the player is Gabe with the controls and the crew display back every time, and all three crew stand on the landing after the flight.
+- **All three down:** the docks start again on the landing without the flight, and the last run at its own start.
+- **Seen in passing:** test text from the levels shows on the black cards. That is editor only.
+- **Not tried:** Space to skip a card or film.
+- **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
 ## Questions for Tony
-These go out together with the ones on [[Moving our missions onto Tony's architecture]].
-
-1. Should the finished chain be one mission chart per level, joined with your Open Level box?
-2. Facts end with the level. Do you plan to carry them over, or should we keep sending them ourselves?
-3. When all three are down, your crew manager restarts the level. Could it start again at a place we name, so the films don't replay?
-4. What should start Declan's pitch, and which fact says it is over?
+The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `PrologueLink.zip` with its README, and `source/` with the step list, the logic and the rehearsal.
+`/mnt/project-files/prologue-chain/`: `PrologueLink_v2.zip` with its README (the next version), `results/`, and `source/` with the step list, the logic and the rehearsal.
