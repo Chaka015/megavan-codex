@@ -9,6 +9,8 @@ fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
+> [!note] **Changed Dec 24, late:** the booth is out and the crew meets outside ([[Outside the Otter]]). The link still plays the old booth and goodbye films. The next version should go from Tony's pitch to the pier, skip both films, start Gabe at the pub door, and drop "The booth" as the loading words.
+
 Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
 ## The pieces, in play order

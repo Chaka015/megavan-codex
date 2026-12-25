@@ -23,9 +23,8 @@ What to react to (pacing, gaps, where talk and action bunch up) is on [[Demo pla
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | 1 | The glow and the late news | Cutscene | Watches | None | 0:50 | 0:00 | [[The glow and the late news]] | Not staged. Needs a seafloor shot, the TV news graphic and Gabe at the back window. |
 | 2 | Declan's pitch | Talk (dialogue tree), story turn | Seated, picks questions | Question order | 4:30 | 0:50 | [[The Flying Otter: Declan's pitch]] | The bar is dressed. Not built. Ink plugin installed Dec 21; scenes not wired in yet. |
-| 3a | Meeting the team in the booth | Cutscene, story turn | Watches | None | 1:30 | 5:20 | [[The Flying Otter: the booth]] | Not staged. The booth has to hide Lu from Gabe's stool. |
-| 3b | Declan's goodbye | Cutscene | Watches | None | 0:20 | 6:50 | [[Outside the Otter]] | Not staged. |
-| 3c | The walk to the checkpoint | Walk-and-talk, traversal | **First control.** Walks with Wren and Lu, or explores | Stay with them or wander | 1:30 and up | 7:10 | [[The walk to the checkpoint]] | The route is built. No triggers, vendors, crowd, or Wren and Lu walking on their own. |
+| 3a | Meeting the team outside (changed Dec 24) | Cutscene | Watches | None | 0:25 | 5:20 | [[Outside the Otter]] | Not staged. Lu has to stand out of the light. |
+| 3b | The walk to the checkpoint (changed Dec 24) | Walk-and-talk, traversal, story turn | **First control.** Walks and talks with Declan, Wren and Lu. A short watched moment at the security entrance, then free to explore. | Explore, or go straight in | 1:45 and up | 5:45 | [[The walk to the checkpoint]] | The grey walk plays the Dec 23 version ([[Pier walk build]]): Declan doesn't walk with them yet. |
 | 4 | The seaplane checkpoint | Cutscene, with playable moments | Walks the detector arch, then down the float | None | 1:45 | 8:40 | [[The seaplane checkpoint]] | The checkpoint kit is built. Not staged. No orc guard on the float. |
 | 5 | Takeoff | Cutscene | Watches | None | 0:40 | 11:25 | [[Takeoff and landing]] | No shots. |
 
@@ -49,6 +48,7 @@ Ends at about **32 minutes** (30 to 34 depending on the docks run). Pier: about 
 
 ## Changes
 
+- Dec 24, night: the crew meets outside the Otter and talks on the walk to security, where Declan leaves (Jordan; Tony's suggestion). The booth is out. The player gets control about 1:25 sooner. The clock from beat 4 on hasn't been re-added.
 - Dec 24: every docks beat now has a draft script. New: [[The truck lot]], [[Riding the cameras]], [[The quiet walk]], [[The headlights]] and [[Declan's phone]]. The getaway now has Lu carrying the case.
 - Dec 23, evening: Victoria rewritten after a talk-through with Jordan. The walk around the bar before Declan is out ([[The Flying Otter: before Declan]] is kept as a leftover). New times are estimates. The clock from beat 5 on hasn't been re-added and runs about a minute late.
 - Dec 23: updated to Jordan's reworked story. The booth, the split crew, the quiet walk, the truck, the headlights and Declan's phone call.

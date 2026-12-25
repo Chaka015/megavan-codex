@@ -6,12 +6,22 @@ summary: "Storyboards and shot list for the four cutscenes before the player get
 aliases: ["Pier storyboards", "Opening shot list", "Booth sightline"]
 tags: ["production", "cinematics", "cameras", "storyboards", "prologue"]
 fields: {"area": "Prologue: the pier", "level": "LVL_MV_Prologue_Pier", "status": "Structure approved by Jordan on Dec 24. Timed cut v3 is the reference. Next: Tony tunes the scenes and makes them quicker in Sequencer", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-24"}
-related: ["The glow and the late news", "The Flying Otter: Declan's pitch", "The Flying Otter: the booth", "Outside the Otter", "Prologue story", "Conversation player build"]
+related: ["The glow and the late news", "The Flying Otter: Declan's pitch", "Outside the Otter", "The walk to the checkpoint", "Prologue story", "Conversation player build"]
 unreal: {"level": "LVL_MV_Prologue_Pier", "notes": "The camera pass has its own assets only, in /Game/Cinematics/Prologue: 32 shots and 4 masters. Nothing is placed in the level. HB_Cam_* cameras and the Otter's seating stay as they are."}
 gallery: [{"src": "/images/opening-pier-storyboards/glow-and-late-news.jpg", "caption": "Storyboards: the glow and the late news, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/declans-pitch.jpg", "caption": "Storyboards: Declan's pitch, 8 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/the-booth.jpg", "caption": "Storyboards: the booth, 13 boards, with a floor plan of the sightline.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/outside-the-otter.jpg", "caption": "Storyboards: outside the Otter, 6 boards.", "kind": "concept", "status": "Working", "date": "2026-12-23", "source": "/mnt/project-files/pier-storyboards/boards/"}, {"src": "/images/opening-pier-storyboards/unreal-pass-2.jpg", "caption": "Six shots from the second Unreal camera pass, with stand-in people.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/pier-storyboards/unreal-jobs/03-results/middle/"}]
 decisions: [{"date": "2026-12-24", "text": "The structure of the opening is approved as it stands in timed cut version 3. It runs a bit long, which is a pacing matter: Tony fine-tunes the scenes in Sequencer and makes them quicker.", "quote": "th eopening is defintely a bit long but i think that's pacing and solved in the sequencer. ultimately tony will be fine tuning those scenes and making them quicker so the structure and whatnot is great rn."}]
 ---
 On Miro: [the four storyboard frames](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694233974064), to the right of the prologue beat map.
+
+> [!note] **Changed Dec 24, late:** the booth is out. Gabe now meets Wren and Lu outside the pub, and the talk is a walk to the security entrance ([[Outside the Otter]], [[The walk to the checkpoint]]). The glow, the news and the pitch still stand. What it does to the shots is in the next section. The rest of this page describes the version before the change.
+
+## What the move outside changes
+- **Out:** every FOB shot, and OUT 040 to 060 as drawn.
+- **Can be reused as ideas:** FOB 030 (Wren's view of the stool, now through the front window), FOB 040 (Lu comes into focus, now from the dark past the lamp), FOB 060 (the handshake), and OUT 010 (the door opens onto the pier).
+- **Moves to the security entrance:** FOB 100 and 110 (Declan's look and Wren's answer), OUT 020 and 030 (the passes and the hand on the shoulder).
+- **Needs a change:** OTR 070, where Declan walks deeper into the bar. He now goes to the street door. NWS 060 can stay: Wren watches from the booth, then goes out ahead of them.
+- **Not needed any more:** the free booth and moving patron 08.
+- **Not redrawn yet.** Tony may already be staging the walk.
 
 ## What this is
 The boards follow the beats Jordan talked through on Dec 23. They board the moments, not the wording, so the lines can still change. The faces, clothes and hair are stand-ins and not designs.
@@ -80,7 +90,7 @@ Scene: [[The Flying Otter: Declan's pitch]]. A voice, then a hand. The camera st
 | OTR 070 | Wide from the end of the bar | Still | 26 mm | Gabe looks at the street door. Declan is already walking the other way, deeper in. | 5 s | (-3850, 6555, 268) to (-4330, 7120, 232) |
 
 ### The booth
-Scene: [[The Flying Otter: the booth]]. Wren has had a clear view all night. Lu is hidden by the high booth back until the last step.
+Scene: the booth, removed on Dec 24. Wren has had a clear view all night. Lu is hidden by the high booth back until the last step.
 
 | Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
 |---|---|---|---|---|---|---|

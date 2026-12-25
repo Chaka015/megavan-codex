@@ -1,9 +1,9 @@
 ---
 title: "Outside the Otter"
 type: scene
-voice: {code: OUT, used: {DEC: 4, GAB: 7, LU: 4, WRN: 4}}
+voice: {code: OUT, used: {DEC: 5, GAB: 7, LU: 4, WRN: 4}}
 canon: Proposed
-summary: "Writer pass 2 (Dec 23): Declan says goodbye outside the bar and the player gets control. The meeting that used to be here is now in the booth."
+summary: "Writer pass 3 (Dec 24): Declan brings Gabe outside, where Wren and Lu are waiting. A short meeting at the pub door, then all four set off and the player has control."
 tags: ["prologue"]
 fields:
   mission: "[[Prologue: the pier]]"
@@ -11,14 +11,13 @@ fields:
   location: "[[The Flying Otter]] public pier, [[Victoria harbourfront]]"
   cast: "[[Gabe]], [[Declan]], [[Wren]], [[Lu]]"
   status: Written
+decisions: [{"date": "2026-12-24", "text": "Gabe meets Wren and Lu outside the Otter, not in a booth. The conversation is a walk and talk to the security entrance, where Declan leaves them. Mostly the same content. The idea was Tony's.", "quote": "after talking with declan you go outside and meet wren and lu. your conversation is then a walk and talk to the secutiry entrance where declan leaves you. mostly the same content - but just outside."}]
 ---
 ## Overview
 
-**Script pass 2 (Dec 23).** Written to the beats Jordan talked through on Dec 23. Every line is proposed; Jordan will fine-tune them.
+**Script pass 3 (Dec 24).** Jordan moved the meeting outside. The lines are the booth's, nearly word for word. Every line is proposed; Jordan will fine-tune them.
 
-A short beat between [[The Flying Otter: the booth]] and [[The walk to the checkpoint]]. They step outside, Declan says goodbye and parts ways, and Wren and Lu set off for the security gate. Then the player has control for the first time.
-
-Meeting the crew used to happen here. It is now in the booth.
+Straight after [[The Flying Otter: Declan's pitch]]. Declan walks Gabe out of the pub. Wren and Lu are under the canopy, arguing about a film. This scene is only the hello. The bickering, the window story and Declan's look happen on the way to security, in [[The walk to the checkpoint]].
 
 ## Script
 
@@ -26,28 +25,42 @@ Meeting the crew used to happen here. It is now in the booth.
 EXT. THE FLYING OTTER, PUBLIC PIER - NIGHT
 
 The rain is easing. Noise, music and cooking smoke from the market row. Past all of it, the big red SECURITY sign.
-Declan stops under the Otter's lamp and hands Gabe three passes.
-DECLAN: This is as far as I go. Plane's on the other side of security. # vo: DEC_OUT_002
-Wren and Lu are already walking, heads together, arguing.
-Declan puts a hand on Gabe's shoulder.
-DECLAN: One piece, kid. # vo: DEC_OUT_003
-GABE: Me, or the truck? # vo: GAB_OUT_007
-DECLAN: Both would be nice. # vo: DEC_OUT_004
-Gabe goes. Wren looks back once, past him, at Declan. He is still under the lamp.
-(Control passes to the player.)
+Declan holds the pub door. Gabe steps out under the canopy.
+WREN leans by the front window, a sealed cargo case at her feet. She is mid-argument with somebody standing just outside the light.
+WREN: It's a door. You spend forty minutes with a door and you're telling me you felt nothing? # vo: WRN_FOB_001
+Another step, and LU comes into focus in the dark past the lamp. Perfectly still, perfectly dry.
+Gabe stops walking.
+GABE (flat): Oh. Hello, Lu. # vo: GAB_FOB_001
+LU (pleasantly, giving him nothing): Gabriel. # vo: LU_OUT_001
+Gabe turns to Declan.
+GABE: You could've said. # vo: GAB_FOB_002
+DECLAN: I could have. # vo: DEC_FOB_001
+Wren steps in between them with her hand out before it can get any worse.
+WREN: You must be Gabe. I'm Wren. # vo: WRN_FOB_002
+He shakes it. She has a good grip.
+GABE: The shooter. # vo: GAB_FOB_003
+WREN: Only when somebody asks nicely. # vo: WRN_FOB_003
+Behind her is the pub's lit window, and through it, the whole length of the bar to his empty stool.
+GABE: How long have you been watching me? # vo: GAB_FOB_004
+WREN: Two stouts. You nurse the second one. # vo: WRN_FOB_004
+She picks up the case. Declan is already moving.
+DECLAN: Come on. I'll walk you over. # vo: DEC_OUT_005
+(Control passes to the player. All four walk.)
 ```
 
 ## Writer notes
 
-- **From Jordan, Dec 23 (on the call):** they get outside, Declan parts ways and says goodbye, then Lu and Wren start walking to the security gate.
-- **The second hand on the shoulder** is Claude's idea. In the bar Gabe stiffens. Here the actor can let it stay a moment longer.
-- **"Bring it back"** became "One piece, kid", because the truck is going to an address in the city.
-- **The other lines from the old scene** moved to the booth or were cut.
+- **From Jordan, Dec 24:** after the pitch you go outside and meet Wren and Lu; the conversation is then a walk and talk to the security entrance; Declan leaves you there; mostly the same content. Jordan says it was Tony's suggestion.
+- **Kept from Jordan's Dec 23 beats:** Wren having seen him the entire time; Lu coming into focus; "Oh, hello, Lu"; Lu "coldly cordial"; Wren greeting Gabe before anything else; the film argument being what Gabe interrupts.
+- **Changed:** Wren no longer says "Sit down". One new line, "Come on. I'll walk you over", gets everybody walking.
+- **Declan's goodbye** has moved to the security entrance.
 
 ## Staging
 
-Declan stays on the Otter's public deck under a clear key light, so he reads from the plane later. Leave the frame open toward the market row and the red sign, so the player sees both places they can go.
+- About 25 seconds. The player hasn't had control yet, so it stays short.
+- Lu needs something to be hidden by: stand him past the canopy lamp, out of the light, so one step forward reveals him.
+- Wren could have watched from the booth earlier, as the storyboard has it, and gone out ahead of them. Whether the front window really shows Gabe's stool hasn't been checked in the level.
 
 ## Production
 
-Status: Written (pass 2, Dec 23). The meeting staged on the pro.01 cameras is no longer used.
+Status: Written (pass 3, Dec 24). Replaces the booth scene, which is removed; its lines kept their voice IDs. The booth and goodbye shots on [[Opening pier storyboards]] no longer match.

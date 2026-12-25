@@ -85,3 +85,9 @@ test('scene codes avoid the ones in use', () => {
   assert.equal(sceneCode('the-getaway', ['GET']), 'GETA');
   assert.equal(sceneCode('the-getaway', ['GET', 'GETA']), 'GET2');
 });
+
+test('a line that moved to another scene keeps its ID when it comes back', () => {
+  const v = { code: 'TT', used: { GAB: 2 } }; const old = script('GABE: One. # vo: GAB_TT_001'); const now = script('GABE: One. # vo: GAB_TT_001', 'GABE: Two. # vo: GAB_TT_002');
+  assert.equal(stampVoiceIds(now, { voice: v, old, moved: new Set(['GAB_TT_002']) }).body, now);
+  assert.equal(stampVoiceIds(now, { voice: v, old }).replaced.length, 1);
+});

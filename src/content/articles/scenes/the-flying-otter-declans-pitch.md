@@ -117,11 +117,11 @@ CARRICK: Bring him back in one piece, Declan. # vo: CAR_OTR_051
 DECLAN: I always do. # vo: DEC_OTR_055
 Declan is already on his feet.
 DECLAN: Great. Let's go and meet the team. # vo: DEC_OTR_076
-Gabe looks at the door. Declan is walking the other way, deeper into the bar.
+Declan is already heading for the street door. Gabe follows.
 -> END
 
 == otter_again ==
-DECLAN: You're still here? They're in the booth, kid. # vo: DEC_OTR_070
+DECLAN: You're still here? They're outside, kid. # vo: DEC_OTR_070
 GABE: I'm going. # vo: GAB_OTR_070
 -> END
 ```
@@ -130,10 +130,11 @@ GABE: I'm going. # vo: GAB_OTR_070
 
 - **From Jordan, Dec 23:** no walking around the bar first; the voice pulls Gabe out of it; the fatherly hand; Gabe stiffens; Declan ignores it; Declan means it about being around more; Gabe says yes for both reasons; the truck; the dead man is the driver; "keep your nose out of the back, if you know what's good for you. Keep it clean and get it done"; "let's go and meet the team".
 - **Jordan's older lines, kept:** the opening exchange, the reliable dig, "a little weird", the neural jacks, "my shooter saw it happen", "living candidates", "You know I can't tell you that".
-- **Lu's name is out of the pitch.** Gabe has to be caught off guard in [[The Flying Otter: the booth]]. So Declan dodges: "Do I know them?" "You'll get along." The old joke that Lu asked if Gabe was dead yet is cut with it.
+- **Lu's name is out of the pitch.** Gabe has to be caught off guard in [[Outside the Otter]]. So Declan dodges: "Do I know them?" "You'll get along." The old joke that Lu asked if Gabe was dead yet is cut with it.
 - **The too-clean tells:** "You park it, you leave the keys, you walk away", the instant "Fell" with a witness ready, "They'll know you". Gabe lets all of them go.
 - **"Knows when to walk away"** stays on purpose: it is what cost Gabe his daughter. See [[Gabe's daughter]] and [[Declan's lie]].
 - **The warning and the contact always play**, whichever questions the player asks, because the docks depend on them.
+- **Changed Dec 24:** the team is outside now, so Declan heads for the street door, and his line if you talk to him again says "They're outside, kid."
 - **As a cutscene** the questions run: job, tonight, who's on it, who's paying. "Why me?" is optional.
 
 ## Production
