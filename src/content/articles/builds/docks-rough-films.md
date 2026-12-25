@@ -5,10 +5,10 @@ canon: "Proposed"
 summary: "Four temporary films that stand in for docks scenes nobody has made yet: the headlights, the getaway, the scenes from Mega Van with the name, and Declan's phone. Held poses with moving cameras, subtitles only, 3 minutes 7 seconds in all. Waiting on Jordan."
 aliases: ["Docks films", "Rough docks cutscenes", "Headlights film", "Getaway film"]
 tags: ["production", "cinematics", "prologue", "docks"]
-fields: {"area": "Prologue: the docks, the boat and the end of the prologue", "status": "Cut, packaged for Unreal, not run there yet. Waiting on Jordan", "lead": "Cinematics Lead (Claude); Tony directs the final cameras and all acting", "updated": "2026-12-25"}
+fields: {"area": "Prologue: the docks, the boat and the end of the prologue", "status": "In Unreal and playing on time in a test level. Clearer words packaged, not run yet. Waiting on Jordan", "lead": "Cinematics Lead (Claude); Tony directs the final cameras and all acting", "updated": "2026-12-25"}
 related: ["The headlights", "The getaway", "Declan's phone", "Docks cutscene storyboards", "Prologue link: pier to boat in one Play"]
 gallery: [{"src": "/images/docks-rough-films/the-headlights.jpg", "caption": "The headlights: one frame from each shot. Temporary, held poses.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-films/"}, {"src": "/images/docks-rough-films/the-getaway.jpg", "caption": "The getaway: one frame from each shot. Temporary, held poses.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-films/"}, {"src": "/images/docks-rough-films/scenes-from-mega-van.jpg", "caption": "Scenes from Mega Van, then the name. The lettering and the yellow S mark are stand-ins.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-films/"}, {"src": "/images/docks-rough-films/declans-phone.jpg", "caption": "Declan's phone: one frame from each shot. Temporary, held poses.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-films/"}]
-unreal: {"notes": "Not run yet. The package makes /Game/Megavan/Levels/LVL_MV_Prologue_Docks_Content/Missions/PrologueDocks/Sequences/RoughFilms and Content/Movies/DocksFilms, and nothing else."}
+unreal: {"notes": "Test level LVL_MV_DF_Test. The package made /Game/Megavan/Levels/LVL_MV_Prologue_Docks_Content/Missions/PrologueDocks/Sequences/RoughFilms and Content/Movies/DocksFilms, and nothing else."}
 ---
 ## What this is
 The prologue plays from one press of Play, but some scenes only showed a card saying they aren't made yet. These films take the place of those cards. They are cut from the [[Docks cutscene storyboards]], so the docks, the truck and the boat are where they are in the level.
@@ -30,7 +30,7 @@ The prologue plays from one press of Play, but some scenes only showed a card sa
 - **Stand-ins:** faces and clothes, the lettering of the name, and the yellow S mark. There is no approved wordmark yet.
 
 ## Changing a cut
-The lengths follow the words: each line stays up for a third of a second, plus 0.29 s a word, plus 0.1 s a pause. The words come straight from the scene pages.
+The lengths follow the words: each line stays up for a third of a second, plus 0.29 s a word, plus 0.1 s a pause. The words come straight from the scene pages. After a new cut, `words.py` makes the movies with the words in the picture.
 
 | Change | What to do |
 |---|---|
@@ -39,11 +39,17 @@ The lengths follow the words: each line stays up for a third of a second, plus 0
 | A camera move or a light | The same list |
 | Another pose, place or camera position | `build.py` draws the shot again, three to five minutes a shot |
 
-Everything is in the project files under `docks-films/`: the films to watch in `view/`, the package in `DocksFilms_v1.zip`, the source in `source/`.
+Everything is in the project files under `docks-films/`: the films to watch in `view/`, the packages in `DocksFilms_v1.zip` and `DocksFilmsWords.zip`, the source in `source/`.
 
 ## In Unreal
-Each film is one Level Sequence with the movie on a media track, the sound on an audio track, and the words as subtitle sections in the project's own style. It has its own camera and nothing bound to a level, so a **Play Level Sequence** box on one of Tony's mission charts can play it in any level. A new cut keeps the same file names, so charts don't have to change.
+Each film is one Level Sequence with the movie on a media track, the sound on an audio track, and the words as subtitle sections in the project's own style (now to be switched off, see below). It has its own camera and nothing bound to a level, so a **Play Level Sequence** box on one of Tony's mission charts can play it in any level. A new cut keeps the same file names, so charts don't have to change.
 
-The package has been rehearsed outside Unreal only. It is to be tried in its own empty level first. It changes nothing in the pier, the docks or Tony's files.
+**Result, Dec 25:** all four play in the empty test level `LVL_MV_DF_Test`, within 0.01 s of their length and with the right brightness. After a skip the plain level is back, with no words left. Nothing was changed in the pier, the docks or Tony's files.
+
+| Found | What happens |
+|---|---|
+| The words were small white text with no box, hard to read over light pictures. That is Tony's project-wide look, which Jordan hasn't settled ([[Conversation player build]]) | These films carry their own words in the picture: larger, the speaker's name in bold, on a dark box. The project's subtitles stay in the sequences, switched off; one line brings them back. Packaged, not run yet |
+| Tony's key list and Gabe's health show over the films | The linked prologue hides them while a film plays. A film played on its own still shows them |
+| Nobody has checked whether the sound stops at a skip | The words package records the game's sound and measures it. Not run yet |
 
 **Where they go afterwards.** In [[Prologue link: pier to boat in one Play]] each film takes the place of one card, with no new steps. When mission charts take over that list, the same sequences move into the charts.
