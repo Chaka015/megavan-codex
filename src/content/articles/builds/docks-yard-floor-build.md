@@ -2,20 +2,20 @@
 title: "Docks yard floor build"
 type: "build"
 canon: "Canon"
-summary: "A finished floor for the docks yard: jointed concrete, wear, drains and port paint in place of today's one plain surface. Approved by Jordan on Dec 24 and placed and saved in the docks on Dec 25. Its missing puddles come back in version 3, not run yet."
+summary: "A finished floor for the docks yard: jointed concrete, wear, drains and port paint in place of today's one plain surface. Approved by Jordan on Dec 24 and placed and saved in the docks on Dec 25. Version 3 brought the puddles back the same day."
 aliases: ["Yard floor", "Docks floor", "Docks ground"]
 tags: ["production", "docks", "prologue", "surfaces"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Placed and saved; version 3 (puddles) waits for Unreal", "lead": "Environment Art Lead, Graphic Designer; Art Director reviews", "updated": "2026-12-25"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Placed and saved with its puddles; version 4 (clearer tyre marks) waits for Unreal", "lead": "Environment Art Lead, Graphic Designer; Art Director reviews", "updated": "2026-12-25"}
 related: ["Docks kit build", "Docks greybox build", "Docks stealth test build", "Freight shed build"]
 source: "Thread \"Design the docks yard floor\" (Dec 24)"
 decisions: [{"date": "2026-12-24", "text": "The finished yard floor is approved as drawn: build it, test its cost in a test level, then place it in the docks.", "quote": "Yes, place it (picked on a card)"}]
 gallery:
   - src: /images/docks-yard-floor-build/unreal-past-gate-2-after.jpg
-    caption: "The new floor past Gate 2, in the docks. Unreal, version 2: the puddles on the right are missing."
+    caption: "The new floor past Gate 2, in the docks. Unreal, version 3."
     kind: capture
     status: Working
     date: 2026-12-25
-    source: /mnt/project-files/docks-yard-floor/placed-results/
+    source: /mnt/project-files/docks-yard-floor/v3-results/
   - src: /images/docks-yard-floor-build/unreal-past-gate-2-before.jpg
     caption: "The same view with the old floor. Unreal."
     kind: capture
@@ -99,14 +99,20 @@ Version 2 is placed and saved in `LVL_MV_Prologue_Docks`. The map from before is
 
 An art review of the pictures keeps the floor. Its main fault: the old floor's puddles were in the approved pictures and version 2 lost most of them, so the yard looks dry.
 
-**Version 3 (not run in Unreal yet)** changes only our materials and two pictures:
+**Version 3 is saved in the docks (Dec 25).** It changed only our materials and two pictures:
 - puddles past Gate 2 and in the lane to the shed, as in the approved pictures, and the old floor's one before Gate 1
-- tyre tracks that show, paint that breaks at slab joints and shines under water, calmer concrete
-- a thin damp film over low patches (Proposed). It stays off until Jordan has seen it.
+- paint that breaks at slab joints, calmer concrete, a more iron-like drain
+- docks tests 7 of 7, crew hide 7 of 7, hiding places no lighter, no flicker on the scripted camera move
+- cost: 0.1 ms against the old floor when switched back and forth in one Play, inside the noise
+- its assets from before are in `Saved/Backups/YardFloorAssets_20261225_122424`
+
+A thin damp film over low patches was tried in pictures. The art review found it looked hazy rather than wet, so it stays off (`DampFilm` 0).
+
+The same review passed the puddles, but the tyre marks look like smudges up close. **Version 4 (not run in Unreal yet)** redraws them as paired bands with clear edges.
 
 ## Open
 
-- The damp film: Jordan's call, once there are pictures.
+- Tyre marks: check version 4 in the docks.
 - Cracks look like even wire up close, and the hatching at Lu's gate is faint.
 
 ## Gotchas
@@ -117,4 +123,4 @@ An art review of the pictures keeps the floor. Its main fault: the old floor's p
 
 ## Files
 
-Project files `docks-yard-floor/`: `before-and-after.jpg`, `yard-floor-plan.jpg`, `mockups/`, `brief.md`, `review/` (four Art Director reviews), `scripts/` (one layout file, `design.py`, draws the plan, the mockups and the meshes) `game/` (meshes, textures, README), `trial-results/`, `placed-results/`, `placed-before-and-after.jpg` and `YardFloor_v3_for_Unreal.zip`.
+Project files `docks-yard-floor/`: `before-and-after.jpg`, `yard-floor-plan.jpg`, `mockups/`, `brief.md`, `review/` (five Art Director reviews), `scripts/` (one layout file, `design.py`, draws the plan, the mockups and the meshes) `game/` (meshes, textures, README), `trial-results/`, `placed-results/`, `v3-results/`, `puddles-before-and-after.jpg` and `YardFloor_v4_for_Unreal.zip`.
