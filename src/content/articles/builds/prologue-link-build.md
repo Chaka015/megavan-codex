@@ -9,7 +9,7 @@ fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
-> [!note] **Changed Dec 24, late:** the booth is out and the crew meets outside ([[Outside the Otter]]). The version in Unreal still plays the old booth and goodbye films. Version 4 goes from Tony's pitch straight to the pub door with the player in control, and a card says the meeting isn't made yet. It is written and rehearsed, and waits for its turn in Unreal. The pier walk itself still plays its older talk ([[Pier walk build]]).
+> [!note] **Changed Dec 24, late:** the booth is out and the crew meets outside ([[Outside the Otter]]). The version in Unreal still plays the old booth and goodbye films. Version 4 goes from Tony's pitch straight to the pub door with the player in control. If the rough film of the meeting has passed in Unreal by then, it plays first; if not, a card says the meeting isn't made yet. Version 4 also plays the four [[Docks rough films]] in place of their cards. It is written and rehearsed, and waits for its turn in Unreal. The pier walk itself still plays its older talk ([[Pier walk build]]).
 
 Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
@@ -25,9 +25,9 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 | 5 | Flight and landing | `LS_PRO_Flight_Docks`, 50 s, docks level | As a film, by hand. Two shots are held for talk that isn't written | By hand | The crew on the landing |
 | 6 | Docks to Gate 2 | `LVL_MV_Prologue_Docks` | Yes | As soon as the level opens | Gate 2 opens when Gabe walks up to it. After that nothing leads on |
 | 7 | Ray's scene and the truck | `LVL_MV_GB_RayScene`, a grey test on Tony's mission charts (version 4; the link in Unreal still opens the older `LVL_MV_GB_Moments`) | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
-| 8 | The headlights | A rough film, 55 s, works in its test level, not in the link yet: [[Docks rough films]] | No | | |
+| 8 | The headlights | `LS_DF_HDL`, a rough film, 55 s: [[Docks rough films]] | As a film, in its test level | | |
 | 9 | Last run to the boat | `LVL_MV_GB_Getaway`, a grey test | Yes, in its test level | Gabe behind the cab | The fact `GB.Getaway.AtLadder` |
-| 10 | Getaway, end scenes and name, Declan's phone | Rough films, 86, 25 and 21 s, work in their test level, not in the link yet: [[Docks rough films]] | No | | |
+| 10 | Getaway, end scenes and name, Declan's phone | `LS_DF_GET`, `LS_DF_TRL` and `LS_DF_PHN`, rough films, 86, 25 and 21 s: [[Docks rough films]] | As films, in their test level | | |
 
 ## What is missing at each handover
 | Handover | Missing today | What the link does |
@@ -37,8 +37,8 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 | Pier to docks | Nothing opens the docks. Facts are lost when a level closes | Opens the level behind a black screen and sends the needed facts along |
 | Landing to play | The film parks the crew 100 m down while it plays | Holds the controls, checks that everybody is back, then hands over |
 | Docks to Ray's scene | It is in another level | Opens the test level when Gabe reaches Gate 2 |
-| Truck to last run | The headlights scene | A card, then the last run |
-| Ladder to the end | Three scenes | A card for each, saying it isn't made yet |
+| Truck to last run | The headlights scene | The rough film from version 4 on, then the last run |
+| Ladder to the end | Three scenes | The three rough films from version 4 on |
 
 Also missing everywhere: objectives on screen, sound in the films, a loading picture, and saving.
 
@@ -66,6 +66,7 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 - **All three down:** the docks start again on the landing without the flight, and the last run at its own start.
 - **Seen in passing:** test text from the levels shows on the black cards. That is editor only.
 - **Gate 2:** the link follows the docks' own mission chart, through its fact `Docks.Gate2.Open`.
+- **Films and the crew display:** Tony's key list, the health and the pad picture are one display, `WBP_Megavan_HUD`. The link makes it invisible during films and cards and brings it back when play starts. A film played without the link shows it on top.
 - **After Tony's last shot** the grey bar still shows for about a third of a second, then there are about 4 seconds of plain black while the pier loads. Version 4 cuts straight to black and keeps its card up during the load.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
