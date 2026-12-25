@@ -36,7 +36,7 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 | Older man (WorkerA) | In Unreal. Jordan: replace the stand-ins with him |
 | Young man (WorkerC) | In Unreal. Jordan: replace the stand-ins with him. Reads older than 25 |
 | Woman (WorkerB) | In Unreal with her first face, which read as a man's. New face, loose hair and lower bun made on Dec 25 and tried in Unreal, not saved. She reads as a woman up close (Art Director), but only weakly through Wren's scope. Jordan sees her before she's placed |
-| Guard (Guard) | In Unreal. Body from Meshy; vest, forearm guards, belt, radio, baton, pistol, handcuffs and gloves modelled by hand. Still to fix after the second art review: the glove's fingers and cuff, the forearm straps standing off the arm, and a holder for the baton |
+| Guard (Guard) | In Unreal. Body from Meshy; vest, forearm guards, belt, radio, baton, pistol, handcuffs and gloves modelled by hand. A fix for the glove fingers and cuff, the forearm straps and the baton holder is packed, but not yet tested in Unreal (Dec 25) |
 
 ![The three workers in Unreal, night and rain, one sodium lamp](/images/ai-3d-models-meshy-and-tripo/orc-workers-unreal.jpg)
 
@@ -47,8 +47,9 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 - **What Meshy gets right:** clothes, folds, boots and colour, close to the approved picture.
 - **What it doesn't:** eyes and tusks are only painted on, hands have no finger bones, jackets tear at the armpit when the arms move, and faces drift older and angrier than the picture.
 - **Clean up in this order:** weld the raw mesh first, or reducing it opens the seams. Then new UVs, bake the maps, repaint the eyes, model the tusks, smooth the shoulder weights and add finger bones.
-- **In Unreal:** saved in `/Game/Megavan/Characters/Orcs` (`WorkerA`, `WorkerB`, `WorkerC`, `Guard`, `M_OrcWet`). Not placed in any level. Update 1 is partly saved: the looping walks and runs, the older worker, the guard and the wetter material. Worker C's and the woman's new meshes were held back because their lower-detail versions had holes. New ones are packed for all four and tested in Blender, but not yet in Unreal.
-- **Holes in lower-detail versions:** the clothes are thick, with an outer and an inner layer, and Blender's Decimate pushes the layers through each other. Use `lods.py` (meshoptimizer) instead, then `hole2.py` to test it and `lren.py` to look at it. All three are in `/mnt/project-files/orc-concepts/tools/`.
+- **In Unreal:** saved in `/Game/Megavan/Characters/Orcs` (`WorkerA`, `WorkerB`, `WorkerC`, `Guard`, `M_OrcWet`). On Dec 25 the orc guard, the dwarf guard and the dwarf businessman were free of gaps at every detail level. The older and young workers go into the docks yard with the first three levels only. New files for the other figures and for those two are packed, but not yet tested in Unreal.
+- **Holes in lower-detail versions:** the clothes are thick, with an outer and an inner layer, and Blender's Decimate pushes the layers through each other. Many gaps open only when the figure walks, so a test standing still misses them. Use `lods.py` (meshoptimizer, which also keeps the walking shapes), then `gap3.py` to test it at rest and in six walk frames. Both are in `/mnt/project-files/orc-concepts/tools/`.
+- **Dark patches at the first lower level:** seen in Unreal, but the files have no hole there. The likely cause is different normal or tangent settings from full detail. This isn't proven: the next Unreal package tests it first.
 - **Import faults to expect:** Meshy's animation files are in metres, so import them at scale 100 or the body vanishes. Meshes can lose their material slots on import. Its clips start and end between whole frames (0.8 to 25.6), so read them at their own ends or the loop jumps by 2.6 cm.
 - **Walking speed:** measured in Unreal on Dec 25, the walks cover 153 to 163 cm/s and the runs 506 to 576. Nobody has watched the feet over a distance yet. Start each worker at a different point, or they march in step.
 - **Still to do:** fuller side hair for the woman, hands fitted to the real container, more varied height and build, and Tony's check of the skeletons. For the guard: closer skin detail, a sharper holster, and a more angular vest like the concept's.
@@ -73,7 +74,7 @@ Jordan approved all seven. Six are built and saved in Unreal (`/Game/Megavan/Cha
 ![In Unreal beside Wren, who is on the right](/images/ai-3d-models-meshy-and-tripo/six-figures-unreal.jpg)
 
 - **Quality:** clearly below Wren in face, eyes and hair, but good enough for background people (Art Director, Dec 25). Don't use one for a speaking part.
-- **Update 1:** the fixes in the table and three lower-detail versions each are packed, but not yet tested in Unreal. The lower-detail versions were rebuilt on Dec 25 to close holes at long range.
+- **Update 1:** the fixes in the table and three lower-detail versions each. The dwarf guard and the dwarf businessman passed in Unreal and are saved. The other four had gaps, so new files are packed (Dec 25). The elf man's torn underarm is patched in full detail too.
 - **Size:** all are over the Mid budget of 25k triangles up close. Update 1 adds 40k, 14k and 10k versions for distance (40k, 16k and 12.5k for the charm seller; 54k, 26k and 20k for the guard). Check the frame rate before using many.
 - **Walking speed at scale 1, in cm/s:** guard 107, fishmonger 149, charm seller 97, tape seller 145, businessman 111, elf woman 144. Nobody has been watched moving across a floor yet.
 - **Still weak:** moulded hair, painted eyes, one bone for all four fingers, and small creases on coat backs when walking.
