@@ -1,16 +1,17 @@
 ---
 title: "Demo plan: More guards on the alarm (Dec 24)"
 type: "gdd"
-canon: "Proposed"
-summary: "A proposal for what the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through Gate 1 behind you, search the open ground and leave. The grey test level passed in Unreal on Dec 24; so did a trial in the real docks on Dec 25 that saved nothing. Two fixes from it passed there too, and one small fault is still being fixed."
+canon: "Draft"
+summary: "What the docks alarm counts down to: a 45 second clock that only runs while you're seen, then two guards who run in through the gate behind you, search and leave. Carry the alarm through Lu's gate and they cut you off before Gate 2. Jordan said yes on Dec 25 to putting it in the docks; the version that saves hasn't run yet."
 aliases: ["Reinforcements", "Response clock", "Alarm countdown"]
 tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-25"}
 related: ["Demo plan: Docks stealth and hacking (Dec 23)", "Gameplay design: In-game screens (Dec 24)", "Docks stealth test build", "Docks frame time"]
 source: "Proposal by Claude, Dec 24, 2026, from Jordan's Dec 1 decisions on missions, enemies and combat"
-gallery: [{"src": "/images/demo-plan-more-guards-dec-24/more-guards.jpg", "caption": "What the alarm counts down to, in the grey test yard.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-more-guards/"}]
+decisions: [{"date": "2026-12-25", "text": "The alarm clock and the two extra guards go into the docks: 45 seconds in sight brings two guards through the gate behind you, and going through Lu's gate with the alarm still on brings them ahead of you before Gate 2 after 10 seconds.", "quote": "Yes, put them in"}]
+gallery: [{"src": "/images/demo-plan-more-guards-dec-24/more-guards.jpg", "caption": "What the alarm counts down to, in the grey test yard.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-more-guards/"}, {"src": "/images/demo-plan-more-guards-dec-24/ahead-plan.jpg", "caption": "The cut-off before Gate 2: where the two guards step out, and how to avoid them.", "kind": "map", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/morning/"}, {"src": "/images/demo-plan-more-guards-dec-24/lane-both-men.jpg", "caption": "Both guards in the lane before Gate 2, from the player's camera in the docks.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/morning/"}]
 ---
-The alarm strip Jordan approved on Dec 24 counts down to more guards, but nothing in the docks sends any. This is how it could work. **All of it is a proposal**, for a grey test level only. It goes in the docks only after Jordan has seen it and said yes.
+The alarm strip Jordan approved on Dec 24 counts down to more guards, but nothing in the docks sends any. This is how it works. **Jordan said yes on Dec 25 to putting it in the docks**, from a card that gave the 45 seconds, the cut-off before Gate 2 and the hiding times. The finer numbers are Claude's and nobody has played them by hand, so expect to tune them.
 
 ## Already decided
 From Jordan's answers of Dec 1 ([[Gameplay design: Changes]], section 15), unless dated otherwise:
@@ -121,7 +122,8 @@ The yard guards don't fire yet. One who is sure of you stops and prints "He woul
 
 - Hidden by Gate 2, Gabe wasn't found. They left after 41 seconds and the way was clear.
 - At Lu's gate both ran through with Gabe in plain view and Wren and Lu standing in it.
-- **One fault:** when Gate 2 opens while a guard still sees Gabe, he flips between going home and being sure about five times a second. The fix is written and rehearsed, not run in Unreal: he stays as he is until he loses Gabe, then walks home.
+- **When Gate 2 opens in plain view of a guard,** he used to flip between going home and being sure about five times a second. Fixed, and passed in Unreal on Dec 25 (4 of 4 in the test level, 3 of 3 in the docks).
+- **They also walked home towards Gabe.** Now they leave through Lu's gate, away from him. Rehearsed only; it is tested in the docks before anything is saved.
 
 Simulated from Gate 1 to Gate 2, 8 starts each, with nobody firing:
 
@@ -134,5 +136,8 @@ Simulated from Gate 1 to Gate 2, 8 starts each, with nobody firing:
 
 The waiting players who still met them were seen again on the way back to the gate. "Balance the docks difficulty" agrees with the 10 seconds, two men, and 45 seconds unchanged. If yard guards ever fire, it asks that only one of these two fires at a time. "Make the docks guards fight back" has that in its design, and puts all guns away once Gate 2 is open.
 
+## Into the docks
+`DocksMoreGuardsSwitch.zip` tests everything in the docks unsaved, then saves `BP_MV_GB_MoreGuards`, `LVL_MV_Prologue_Docks_Stealth` and the chart `MC_GB_Docks`, which then goes loud on `GB.Docks.AlarmReported` alone. It runs after the switch of Lu's gate to the chart. **Not run yet.** The three files belong together: without the guards, nothing would make the docks loud.
+
 ## Files
-Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the docks, first run), `docks-trial/DocksMoreGuards_trial2.zip` (with the two fixes), `docks-trial/DocksMoreGuards_trial3.zip` (the fault at Gate 2), `morning/ahead-plan.jpg` (a map of the first fix) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
+Project files `docks-more-guards/`: `GBMoreGuards_test.zip` (scripts, logic as text, README), `unreal-results/`, `docks-trial/DocksMoreGuards_trial.zip` (the docks, first run), `docks-trial/DocksMoreGuards_trial2.zip` (with the two fixes), `docks-trial/DocksMoreGuards_trial3.zip` (the fault at Gate 2), `docks-switch/DocksMoreGuardsSwitch.zip` (the version that saves), `morning/ahead-plan.jpg` (a map of the first fix) and `dev/` (the logic's source, `sim_docks.py` and `checks_docks.py` for the docks, `sim.py`, `checks.py`, `table.py`, `after.py`, and `build_docks.py`, which writes the docks ZIP).
