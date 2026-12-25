@@ -59,8 +59,8 @@ DECLAN: Come on. I'll walk you over. # vo: DEC_OUT_005
 
 - About 25 seconds. The player hasn't had control yet, so it stays short.
 - Lu needs something to be hidden by: stand him past the canopy lamp, out of the light, so one step forward reveals him.
-- Wren could have watched from the booth earlier, as the storyboard has it, and gone out ahead of them. Whether the front window really shows Gabe's stool hasn't been checked in the level.
+- Wren could have watched from the booth earlier, as the storyboard has it, and gone out ahead of them. The front window does show Gabe's stool: checked on Dec 25 in a 3D copy of the level, from Wren's spot by the first window past the door ([[Opening pier storyboards]]).
 
 ## Production
 
-Status: Written (pass 3, Dec 24). Replaces the booth scene, which is removed; its lines kept their voice IDs. The booth and goodbye shots on [[Opening pier storyboards]] no longer match.
+Status: Written (pass 3, Dec 24). Replaces the booth scene, which is removed; its lines kept their voice IDs. Boards and a rough film for this version are on [[Opening pier storyboards]].
