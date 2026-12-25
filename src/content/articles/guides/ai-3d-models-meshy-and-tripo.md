@@ -55,21 +55,26 @@ The workers replace the cylinders in the docks. Fab had no free orc in work clot
 Files and scripts: `/mnt/project-files/orc-concepts/` (`log.md`, `meshy/`, `meshy/worker1/tools/`, `unreal/`).
 
 ## Townsfolk and a dwarf guard (built Dec 25, 2026)
-Jordan approved all seven. Six are built and packed for a test in Unreal; none is in a level yet. Tony checks the skeletons and animation.
+Jordan approved all seven. Six are built and saved in Unreal (`/Game/Megavan/Characters/Guards/DwarfGuard` and `/Townsfolk/<Name>`); none is in a level yet. Tony checks the skeletons and animation.
 
 | Figure | Height | Triangles | State |
 |---|---|---|---|
-| Dwarf security guard, for the docks | 137 cm | 111,499 | Art Director passed for a test. Armour, belt, baton, radio, cap and badge modelled by hand |
-| Orc fishmonger, stall | 192 cm | 60,864 | Passed for a test |
-| Dwarf charm seller, stall | 137 cm | 59,998 | Passed for a test |
-| Elf tape seller, stall | 188 cm | 62,170 | Cardigan torn at the hip when he reached; fixed since, not re-reviewed. Has a ponytail, where the approved picture has loose hair |
-| Dwarf businessman, passer-by | 140 cm | 75,000 | Passed for a test |
-| Elf woman in a pale raincoat, passer-by | 180 cm | 75,000 | Passed for a test |
+| Dwarf security guard, for the docks | 137 cm | 111,499 | Fixed after the Unreal test (cap and straps). Armour, belt, baton, radio, cap and badge modelled by hand |
+| Orc fishmonger, stall | 192 cm | 60,864 | Fixed after the Unreal test (eyes and tusks) |
+| Dwarf charm seller, stall | 137 cm | 59,658 | Fixed after the Unreal test (hair loops, a patch on her neck) |
+| Elf tape seller, stall | 188 cm | 62,170 | Art Director: ready to place behind a stall. Has a ponytail, where the approved picture has loose hair |
+| Dwarf businessman, passer-by | 140 cm | 75,000 | Fixed after the Unreal test (shoes when walking) |
+| Elf woman in a pale raincoat, passer-by | 180 cm | 75,000 | Fixed after the Unreal test (fringe, shoes) |
 | Young orc in a track jacket, passer-by | | | Not made. Gemini and Meshy both declined his picture |
 
 ![The six figures](/images/ai-3d-models-meshy-and-tripo/six-figures.jpg)
 
-- **Size:** all are over the Mid budget of 25k triangles, so check the frame rate before using many, and make lighter versions for distance.
+![In Unreal beside Wren, who is on the right](/images/ai-3d-models-meshy-and-tripo/six-figures-unreal.jpg)
+
+- **Quality:** clearly below Wren in face, eyes and hair, but good enough for background people (Art Director, Dec 25). Don't use one for a speaking part.
+- **Update 1:** the fixes in the table and three lower-detail versions each are packed, but not yet tested in Unreal.
+- **Size:** all are over the Mid budget of 25k triangles up close. Update 1 adds 40k, 11k and 4k versions for distance (54k, 14k and 4k for the guard). Check the frame rate before using many.
+- **Walking speed at scale 1, in cm/s:** guard 107, fishmonger 149, charm seller 97, tape seller 145, businessman 111, elf woman 144. Nobody has been watched moving across a floor yet.
 - **Still weak:** moulded hair, painted eyes, one bone for all four fingers, and small creases on coat backs when walking.
 - **Long coats and loose sleeves:** Meshy fuses a sleeve to the body where they touch, so it stretches when the arm swings. `civrig.py` cuts them apart, walls both sides and gives the coat its own weights.
 - **Orc skin:** asking for "browner" turned the orcs into brown-skinned humans. Ask for "greyed deep moss green, no brown".
