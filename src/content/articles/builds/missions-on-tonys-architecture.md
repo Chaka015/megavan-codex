@@ -5,10 +5,10 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "The real docks gates run on a chart since Dec 24; Lu's gate and the goals passed a trial there, not saved", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "The real docks gates run on a chart since Dec 24; Lu's gate and the goals follow, approved Dec 25", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
-decisions: [{"date": "2026-12-24", "text": "Switch Gate 1 and Gate 2 in the real docks over to Tony's mission chart. Lu's gate, the water respawn, the guards and cameras and the full restart stay on our own logic for now. Picked on a decision card."}]
+decisions: [{"date": "2026-12-24", "text": "Switch Gate 1 and Gate 2 in the real docks over to Tony's mission chart. Lu's gate, the water respawn, the guards and cameras and the full restart stay on our own logic for now. Picked on a decision card."}, {"date": "2026-12-25", "text": "Let bullets pass through the invisible boxes in the docks (checkpoints, talk spots, gates, the water, our mission zones). Picked on a decision card."}, {"date": "2026-12-25", "text": "Move Lu's gate and the docks goals onto Tony's mission chart. Holding L stays as the stand-in for Lu's hack; guards, cameras and the full restart stay on our own logic. Picked on a decision card."}]
 ---
 Jordan asked on Dec 24 that our mission work runs on Tony's architecture (the decision is on [[Gameplay systems: MissionCharts first]]). The order and the details below are Claude's proposal.
 
@@ -91,7 +91,7 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - **Restarts today:** when all three are down, the whole level starts again, and the chart starts with it. Starting again at the last gate is approved but exists only in the in-game screens test level. With a chart, that restart also has to put the chart at the right step, which waits for Tony's answer.
 
 ### Lu's gate and the goals
-**A trial on the real docks passed on Dec 25. Nothing in the docks is saved, and Jordan hasn't been asked yet.** `MC_GB_Docks`, 21 boxes, in `LVL_MV_GB_DocksMission`, does everything `MC_GB_DocksTrial` does and would take its place.
+**A trial on the real docks passed on Dec 25, and Jordan said yes to keeping it. It is queued for Unreal and not in the docks yet.** `MC_GB_Docks`, 21 boxes, in `LVL_MV_GB_DocksMission`, does everything `MC_GB_DocksTrial` does and would take its place.
 
 - When Lu has held L for 4 seconds, `BP_MV_GB_Caller` sets the fact `Docks.LuGate.Hacked` and the chart opens the gate. The Caller got one Name for this, `HackedFact`; left empty, it works as before.
 - Five goals, one at a time: get to Gate 1, get Lu to the box, swap to Lu and open the gate, go through, get to Gate 2. They show as plain test text.
@@ -146,7 +146,7 @@ Tony's walkthrough of Dec 23, "MegaVan Coversation system and cinematic prototyp
 - No new step lists or trigger logic in our own Blueprints. New story steps start as a chart.
 - Each piece moves in a test level first. The old version stays until the chart version passes the same test.
 - **Hold E clashes with the crew command wheel.** The wheel opens on the same key and slows time to a fifth. If a scene takes the controls away before E comes up, the game stays slow (found in the story moments test, Dec 24). A spot the player uses with E has to shut the wheel while E is held there: call `CloseCmd` with false on the player's `BPC_Megavan_CrewCommand`, which gives no order. Tests should press the real key and check that time runs at normal speed when the scene starts and ends. The docks yard, docks gates and docks trial charts don't use E.
-- **Invisible zones must let bullets through.** A new trigger volume, and the chart's own volume, blocks the project's Weapon channel, so every shot stops there. Found on Dec 25 in the last run's test level, where a goblin fired 20 rounds and hit nothing, and fixed there by setting Weapon to Ignore. The zones still notice the player. `chart_tools.py` now does this for every zone it casts. **The real docks have the same fault, and it is older than the charts.** Two test lines in the editor stopped at the checkpoint boxes `GB_CP1_Trigger` and `GB_CP2_Trigger` after 5 and 6 m. The second box is 42 by 85 m and covers much of the yard. Nobody has tried it in Play. `zone-fix/DocksBullets.zip` fixes 17 boxes there, and waits for Jordan's yes. In Ray's test level only the chart's own small box does it.
+- **Invisible zones must let bullets through.** A new trigger volume, and the chart's own volume, blocks the project's Weapon channel, so every shot stops there. Found on Dec 25 in the last run's test level, where a goblin fired 20 rounds and hit nothing, and fixed there by setting Weapon to Ignore. The zones still notice the player. `chart_tools.py` now does this for every zone it casts. **The real docks have the same fault, and it is older than the charts.** Two test lines in the editor stopped at the checkpoint boxes `GB_CP1_Trigger` and `GB_CP2_Trigger` after 5 and 6 m. The second box is 42 by 85 m and covers much of the yard. Nobody has tried it in Play. `zone-fix/DocksBullets.zip` fixes 17 boxes there. Jordan said yes on Dec 25; it is queued for Unreal. In Ray's test level only the chart's own small box does it.
 - New charts go in the mission folder from [[TDD: Where things live in the Unreal project]] once they leave the test level.
 
 ## Questions for Tony
