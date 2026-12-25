@@ -2,14 +2,26 @@
 title: "Docks yard floor build"
 type: "build"
 canon: "Canon"
-summary: "A finished floor for the docks yard: jointed concrete, wear, drains and port paint in place of today's one plain surface. Approved by Jordan on Dec 24 and tried in an Unreal test level on Dec 25; not in the docks yet."
+summary: "A finished floor for the docks yard: jointed concrete, wear, drains and port paint in place of today's one plain surface. Approved by Jordan on Dec 24 and placed and saved in the docks on Dec 25. Its missing puddles come back in version 3, not run yet."
 aliases: ["Yard floor", "Docks floor", "Docks ground"]
 tags: ["production", "docks", "prologue", "surfaces"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Approved and tried in Unreal; version 2 waits to go into the docks", "lead": "Environment Art Lead, Graphic Designer; Art Director reviews", "updated": "2026-12-25"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Placed and saved; version 3 (puddles) waits for Unreal", "lead": "Environment Art Lead, Graphic Designer; Art Director reviews", "updated": "2026-12-25"}
 related: ["Docks kit build", "Docks greybox build", "Docks stealth test build", "Freight shed build"]
 source: "Thread \"Design the docks yard floor\" (Dec 24)"
 decisions: [{"date": "2026-12-24", "text": "The finished yard floor is approved as drawn: build it, test its cost in a test level, then place it in the docks.", "quote": "Yes, place it (picked on a card)"}]
 gallery:
+  - src: /images/docks-yard-floor-build/unreal-past-gate-2-after.jpg
+    caption: "The new floor past Gate 2, in the docks. Unreal, version 2: the puddles on the right are missing."
+    kind: capture
+    status: Working
+    date: 2026-12-25
+    source: /mnt/project-files/docks-yard-floor/placed-results/
+  - src: /images/docks-yard-floor-build/unreal-past-gate-2-before.jpg
+    caption: "The same view with the old floor. Unreal."
+    kind: capture
+    status: Working
+    date: 2026-12-25
+    source: /mnt/project-files/docks-yard-floor/placed-results/
   - src: /images/docks-yard-floor-build/plan.jpg
     caption: "The floor from above, with the boxes, gates, guards and cameras as they stand in the level."
     kind: map
@@ -49,7 +61,7 @@ The level review of Dec 24 found that the yard floor is one smooth, plain surfac
 - Corner ticks at every container slot, slot numbers 11 to 55, and block codes A1 to C5.
 - Two drains, tyre arcs at the aisle corners, oil where machines park, rust along the quay.
 - A white walkway 1.16 m wide, worn away to stretches at the gates, the crossings and the quay. There is none between Lu's gate and Gate 2, so the paint doesn't pick the player's way past the dwarf.
-- Puddles only near the drains and the quay, and none within 1.2 m of a hiding place. Paint is scuffed away inside hiding places.
+- Puddles near the drains and the quay, and a few where the approved pictures show them. None within 1.2 m of a hiding place. Paint is scuffed away inside hiding places.
 
 The wording on the ground (GATE 2, KEEP CLEAR) is a placeholder for the Lead Writer.
 
@@ -65,7 +77,7 @@ The wording on the ground (GATE 2, KEEP CLEAR) is a placeholder for the Lead Wri
 
 Imported and tried in an empty level. It draws properly and nothing is mirrored. The new textures take 17.9 MB. The docks without it run at about 23 ms a frame, with the graphics card needing 5 of those, so there is room for it. What the floor itself costs isn't measured yet.
 
-An art review of the pictures found six faults and one badly placed figure. Version 2 fixes them inside the approved drawing, but has only run outside Unreal:
+An art review of the pictures found six faults and one badly placed figure. Version 2 fixed them inside the approved drawing:
 
 | Fault in the trial | Fix |
 |---|---|
@@ -76,18 +88,33 @@ An art review of the pictures found six faults and one badly placed figure. Vers
 | The quay as clean as the yard | Rust stains and damp in the last 9 m, faded out in the hiding places |
 | A drain through a painted walking figure | The figure moved 80 cm |
 
-Next: update the assets, place, compare pictures from the player's height, run the docks tests, and save if everything holds.
+## In the docks (Dec 25)
+
+Version 2 is placed and saved in `LVL_MV_Prologue_Docks`. The map from before is in `Saved/Backups/YardFloor_20261225_121311`, and the script's `undo` step puts the old floor back.
+
+- **Tests:** Lu's gate chart 17 of 17, docks 7 of 7, crew hide 7 of 7, first guard 9 of 9, linked prologue 63 of 63.
+- **Cost:** no slower. The middle frame time over 18 stops was 25.95 ms before and 25.6 after.
+- **Hiding places:** all slightly darker than before.
+- **Flicker:** none seen on a 10 second scripted camera move along the quay. Not checked with Gabe walking.
+
+An art review of the pictures keeps the floor. Its main fault: the old floor's puddles were in the approved pictures and version 2 lost most of them, so the yard looks dry.
+
+**Version 3 (not run in Unreal yet)** changes only our materials and two pictures:
+- puddles past Gate 2 and in the lane to the shed, as in the approved pictures, and the old floor's one before Gate 1
+- tyre tracks that show, paint that breaks at slab joints and shines under water, calmer concrete
+- a thin damp film over low patches (Proposed). It stays off until Jordan has seen it.
 
 ## Open
 
-- Look and frame cost in the docks: not measured yet.
-- Tyre marks are soft smudges up close; judge them in the docks.
+- The damp film: Jordan's call, once there are pictures.
+- Cracks look like even wire up close, and the hatching at Lu's gate is faint.
 
 ## Gotchas
 
-- On a floor this dark, shine is about as bright as colour. The dark cracks came out paler than the concrete, most likely from the default shine of a decal (specular 0.5), so version 2 sets it to 0. Not confirmed in Unreal yet.
+- On a floor this dark, shine is about as bright as colour. The dark cracks came out paler than the concrete, most likely from the default shine of a decal (specular 0.5), so version 2 sets it to 0, and they are dark now.
+- `set_collision_enabled` on a newly placed mesh didn't hold in Unreal 5.9. Set the collision profile to `NoCollision` instead.
 - Unreal 5.9 Python: `unreal.CustomInput()` takes no name; set `input_name` afterwards. Set a decal material's blend mode before its domain, or it logs one harmless compile error.
 
 ## Files
 
-Project files `docks-yard-floor/`: `before-and-after.jpg`, `yard-floor-plan.jpg`, `mockups/`, `brief.md`, `review/` (three Art Director reviews), `scripts/` (one layout file, `design.py`, draws the plan, the mockups and the meshes) `game/` (meshes, textures, README), `trial-results/` and `YardFloor_v2_for_Unreal.zip`.
+Project files `docks-yard-floor/`: `before-and-after.jpg`, `yard-floor-plan.jpg`, `mockups/`, `brief.md`, `review/` (four Art Director reviews), `scripts/` (one layout file, `design.py`, draws the plan, the mockups and the meshes) `game/` (meshes, textures, README), `trial-results/`, `placed-results/`, `placed-before-and-after.jpg` and `YardFloor_v3_for_Unreal.zip`.
