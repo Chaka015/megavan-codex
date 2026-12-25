@@ -1,0 +1,52 @@
+---
+title: "Voice line pipeline build"
+type: "build"
+canon: "Canon"
+summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 148 temp lines from the pier scenes are in Wwise; tested in Unreal on Dec 25, including swapping a recording."
+aliases: ["VO pipeline", "Voice pipeline", "Qwen3-TTS", "Temp pier voices"]
+tags: ["production", "audio", "wwise", "voice", "unreal"]
+fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Tested on Jordan's PC; push of the Wwise files to Diversion waits for Jordan's yes", "lead": "Audio Lead", "updated": "2026-12-25"}
+related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
+source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
+unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "Both stay out of Diversion until everyone has the Wwise plug-in."}
+decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}]
+---
+## Now
+All 148 lines of the pier scenes have a temp recording and a Wwise event. In Unreal, an 18-line scene run by a mission chart plays them in order with subtitles. Skipping a line cuts its voice, and a replaced recording plays with nothing rewired. The voices are AI placeholders and the scripts are still unreviewed drafts.
+
+## How a line is named
+The permanent voice ID ties everything together. For `WRN_WTC_009`:
+
+| Where | Name |
+|---|---|
+| Recording | `VO_WRN_WTC_009.wav` in `Originals/Voices/English(US)/VO/WTC/` |
+| Wwise sound | `WRN_WTC_009`, under Containers > VO, then Dialogue or Barks, then the character |
+| Wwise event | `Play_VO_WRN_WTC_009`, under Events > VO > WTC |
+| Unreal event | `/Game/WwiseAudio/Events/VO/WTC/Play_VO_WRN_WTC_009` |
+
+Dialogue goes to the bus `VO_Dialogue` and barks to `VO_Barks`, both under `VO`. All lines share the attenuation `ATT_VO` (full level to 3 m, silent at 30 m), a starting guess for Jordan to tune.
+
+## How a chart plays it
+The mission chart's Play Lines box hands our presenter the voice ID. The presenter (`BP_VO_Presenter`, a copy of `BP_PW_Subtitles`) shows the subtitle, finds the event by its name and posts it on the speaker. Tony's plug-in doesn't change. The chart times each line from a normal Unreal sound, so the recording is also imported there for its length.
+
+## The temp voices
+- Made with Qwen3-TTS (Alibaba's Qwen team, [Apache 2.0](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign)) on Jordan's PC, in `E:\QWEN`. It runs on the processor, because the PC's graphics card is AMD.
+- Each character's voice was designed from a written description. No real person's voice was copied.
+- The lines and scripts are in `E:\QWEN\pier`: `4_wwise_import.py` brings lines in, `5_wwise_check.py` checks them, and `7_wwise_swap.py` replaces one recording and keeps its IDs. They talk to the open Wwise app, on port 8090.
+- To swap a take by hand, import the new file over the same sound in Wwise, then generate the SoundBanks again.
+
+## Test results, Dec 25
+| Check | Result |
+|---|---|
+| Events in Unreal | 148 of 148 good |
+| Play the scene | all 18 lines heard, in order |
+| Skip a line | the voice stops |
+| Swap a recording | passed on the second try. The first failed because the script named the wrong kind of Wwise object; the script is fixed |
+| Level | the recordings of the test peak at -3.9 dBFS, so no change is needed |
+
+Nobody has listened to the five newest takes yet.
+
+## Open
+- The push of the 152 Wwise files (4 work units and 148 recordings) to Diversion waits for Jordan's yes.
+- The Wwise project has no licence key. [Audiokinetic says](https://blog.audiokinetic.com/free-wwise-for-indie-developers/) unregistered projects stop at 200 sounds. We are at 149, so register it before adding many more.
+- Declan's pitch as staged in Unreal has older wording in at least 11 lines, so its new voices wait for a restage.
