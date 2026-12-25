@@ -5,11 +5,12 @@ canon: "Proposed"
 summary: "Every pad button the prologue needs, from the pier to the boat: what works today, which buttons our own Blueprints get, where two actions share a button, and what is still missing."
 aliases: ["Pad support", "Gamepad map", "Controller map"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Buttons", "status": "Works in the test levels with simulated keys; the docks part passed its trial and waits for Jordan's yes", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Buttons", "status": "Saved in the docks and the test levels, checked with simulated keys; nobody has tried a real controller", "lead": "Gameplay Lead", "updated": "2026-12-25"}
 related: ["Gameplay systems: Controller schematic", "Prologue link: pier to boat in one Play", "Docks stealth test build", "Docks last run: truck to boat"]
+decisions: [{"date": "2026-12-25", "text": "Save the controller buttons in the real docks: Square opens Lu's gate, D-pad Down zaps a camera and finishes a guard.", "quote": "Yes, save them"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Buttons"]}
 ---
-The crew's own controls (move, aim, shoot, cover, swap, command wheel) already have pad buttons: see [[Gameplay systems: Controller schematic]]. The gaps are in the grey Blueprints we added for the docks, which read keyboard and mouse only. This page gives those a button each. The buttons are Claude's proposal, except holding Square at Lu's box, which is on the approved camera-riding sheet. **Nobody has tried any of this with a real pad in hand.**
+The crew's own controls (move, aim, shoot, cover, swap, command wheel) already have pad buttons: see [[Gameplay systems: Controller schematic]]. The gaps are in the grey Blueprints we added for the docks, which read keyboard and mouse only. This page gives those a button each. Jordan approved the three docks buttons on Dec 25, and holding Square at Lu's box is on the approved camera-riding sheet. The rest are Claude's proposal. **Nobody has tried any of this with a real pad in hand.**
 
 ## Buttons for our own Blueprints
 Pad names are PlayStation first, Xbox in brackets.
@@ -43,7 +44,7 @@ Pad names are PlayStation first, Xbox in brackets.
 | Start menu, films | Works: Cross starts and skips, the D-pad picks a piece |
 | Declan's pitch and other talks | Tony's: L1 and right stick for the wheel, Cross to skip. Tried with simulated input only |
 | Pier walk, crew swap, commands | The crew's own controls; nothing of ours to add |
-| Docks: boxes, cameras, guards, Lu's gate | Passed a trial, not saved; waits for Jordan's yes |
+| Docks: boxes, cameras, guards, Lu's gate | Saved on Dec 25: Lu's gate, cameras and guards |
 | Lu's camera view and catching game | The whole gate hack works, in its test level |
 | Truck, boss light, last run | Works in the test levels |
 
@@ -52,12 +53,13 @@ Pad names are PlayStation first, Xbox in brackets.
 - **Lu's body hears the buttons too.** In the camera view, Cross would make her climb and Circle would roll her away. The library blocks every button except the swap from reaching her body until she unplugs.
 - **O did two things.** It showed the objective and restarted the last run as loud. The restart is now on Home.
 - **L also hurts the right companion** while the debug panel (P) is open. Close the panel before testing Lu's box.
-- **Square reloads, and D-pad Down revives and takes down.** Both are shared with a use spot. Watch for it when playing.
+- **Square also reloads.** At Lu's gate with a part-empty magazine it does both: the gun reloads and the gate still opens.
+- **D-pad Down also revives.** Not tried yet with a crew mate down.
 - **Circle rolls Gabe out from behind the cab** while he is pinned in the last run. Not solved.
 
 ## Still missing
 - No pause menu, and nothing on Options.
-- The on-screen prompts still draw an L at Lu's gate on a pad. The Square picture is ready and gets switched on once the gate listens to Square.
+- The on-screen prompts still draw an L at Lu's gate on a pad. The change to Square is written (`SquarePrompt.zip`) and waits for Unreal.
 - Through Steam Input the engine can't tell a PlayStation pad from an Xbox one, so the prompts can't pick the right pictures by themselves.
 
 ## Ran in Unreal, Dec 24
@@ -70,8 +72,8 @@ The library and its test level `LVL_MV_GB_Buttons` pass 49 of 49 with simulated 
 **Dec 25, the grey Blueprints.** Simulated keys again, with the player put in place by script.
 
 - **Saved:** the truck's tape and cases, the boss light's switch, and the last run's restart key.
-- **Trial on the docks' own Blueprints, taken out again:** Lu's gate opened after 4 seconds of Square, a camera died after 2 seconds of D-pad Down, a tap knocked a guard out and a hold killed. The old keys gave the same results, and all 35 older checks passed.
-- **Not tried:** Square with a half-empty magazine, which may also reload; D-pad Down with a crew mate down; a hold of exactly 0.7 seconds; whether only Lu can open the gate, because the test yard only has Gabe.
+- **Saved in the docks:** after all 52 older checks passed. Square opened Lu's gate after 4 seconds for Lu and did nothing for Gabe, a camera died after 2 seconds of D-pad Down, a tap knocked a guard out and a hold killed. The keyboard keys still work.
+- **Not tried:** D-pad Down with a crew mate down, and a hold of exactly 0.7 seconds.
 
 ## How it's built
 `BPFL_MV_GB_Buttons` is the only place where our Blueprints name a key. They ask it for an action: `Held("Use")`, `Tapped("Skip")`, `LookX`, `LookY`, `AimX`, `AimY`, `Tune`, and `Quiet` for the camera view. To move a button, change one row of its table. `IMC_Default` and Tony's assets are only read.
@@ -80,4 +82,4 @@ The library and its test level `LVL_MV_GB_Buttons` pass 49 of 49 with simulated 
 - `Quiet` adds a mapping context above `IMC_Default` that takes the buttons and does nothing with them. Our own reads still see them: that passed in Unreal.
 
 ## Files
-`/mnt/project-files/controller/`: `PadButtons.zip` with its README, `source/` with the table (`buttons.py`) and the checks, and `results/` when Unreal has run it. `PadButtonsPlace.zip` saves the docks part, and only runs after Jordan's yes.
+`/mnt/project-files/controller/`: `PadButtons.zip` with its README, `source/` with the table (`buttons.py`) and the checks, and `results/` when Unreal has run it. `PadButtonsPlace.zip` saved the docks part; its undo copies are in `Saved/Backups/PadButtonsPlace_20261225_103838`.
