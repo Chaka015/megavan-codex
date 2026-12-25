@@ -3,8 +3,8 @@ title: Docks boss light build
 type: build
 canon: Canon
 source: "Jordan's Dec 24 comment on the finished camera and spotlight; drawing and role proposed by Claude"
-summary: "A one-of-a-kind camera and spotlight in one for the docks, with its look and spot approved. It passed a night test in Unreal and is approved for the docks; the exact rules of play are still proposals."
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Approved for the docks, going in", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-25"}
+summary: "A one-of-a-kind camera and spotlight in one for the docks, with its look and spot approved. It passed a night test in Unreal and hangs in the docks as a still copy with its armour shut; the exact rules of play are still proposals."
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Still copy in the docks; working one in the last-run test level", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-25"}
 decisions:
   - date: 2026-12-25
     text: "Put the boss light in the docks with the camera and the spotlight, on the far crane for the last run."
@@ -16,6 +16,12 @@ decisions:
     text: "Asked for a third device next to the approved camera and spotlight: a super powered camera and light in one."
     quote: "i'd like a hybrid model - a super powered camera/light - like a boss tier light."
 gallery:
+  - src: /images/docks-boss-light-build/in-docks.jpg
+    caption: "In the docks on the far crane, armour shut, 20 m away."
+    kind: capture
+    status: Working
+    date: 2026-12-25
+    source: /mnt/project-files/docks-cranes/captures/docks-security-placed/boss/
   - src: /images/docks-boss-light-build/unreal-open.jpg
     caption: "Night test in Unreal: open, when it has you."
     kind: capture
@@ -115,7 +121,7 @@ On the far crane's water side, under a deck carried by the lower beam. The flang
 - **Switch:** water side of the crane's foot, box centre at (-10500, 925), facing the water. Keep 1.5 m clear in front.
 - **No new cover on the last run.** Jordan chose to keep the quay open (Dec 24). See [[Docks last run: truck to boat]].
 
-- **In the docks now or soon:** a still copy, armour shut and eye lit, tagged `DocksBossLight_still`. The working one from the last-run build replaces it at the same place.
+- **In the docks, saved Dec 25:** a still copy, armour shut and eye lit, tagged `DocksBossLight_still`. It costs about 0.2 ms at 20 m. While asleep its rings should glow at 0.35, so the eye leads. The working one from the last-run build replaces it at the same place.
 
 ## The model
 
