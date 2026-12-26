@@ -1,7 +1,7 @@
 ---
 title: "The first gate"
 type: scene
-voice: {code: GT1, used: {GAB: 20, LU: 22, WRN: 20}}
+voice: {code: GT1, used: {GAB: 20, LU: 24, WRN: 21}}
 canon: Proposed
 summary: "Writer pass 2 (Dec 24): Wren scopes the yard and passes the rifle round. Dosed orcs carry containers by hand. Then the player picks loud or quiet, and going loud means Lu jams the radios first."
 tags: ["prologue"]
@@ -61,9 +61,16 @@ LU: They're talking to nobody. Go. # vo: LU_GT1_022
 -> END
 
 == on_quiet ==
+LU: The green light. That's mine. # vo: LU_GT1_023
 GABE: Lu, do your thing. We've got you. # vo: GAB_GT1_020
 LU: You'd better. # vo: LU_GT1_020
 WREN: I'll watch the camera. Move when I say. # vo: WRN_GT1_020
+-> END
+
+// Reminder: plays once if the player hasn't picked a way after about 20 seconds.
+== on_waiting ==
+LU: That green light isn't going to open itself. # vo: LU_GT1_024
+WREN: I could be up those stairs by now. # vo: WRN_GT1_021
 -> END
 ```
 
