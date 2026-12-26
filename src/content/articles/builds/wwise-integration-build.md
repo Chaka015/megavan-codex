@@ -76,15 +76,31 @@ Commits 54 and 55 (Dec 21) left all of this out. Check for it before every commi
 **Shared levels, Blueprints and sequences must not use Wwise assets or nodes** (AkAudioEvent, AkComponent, AkAmbientSound, Post Event and so on) until Tony has the plug-in. On a PC without it, those references are missing and Blueprints that use its nodes won't compile. Shared work stays on Unreal audio; try Wwise sounds in Jordan-only test levels.
 
 ## Giving Tony Wwise
-Two parts. None of it has been tried on a second PC.
+**Tony doesn't need the Launcher or the Wwise app to hear the events in Unreal** (checked Dec 26, after Jordan raised it). Audiokinetic's [workflow page](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=UE4&id=ue_dev_workflows.html) says people who only use Unreal need the plug-in and the GeneratedSoundBanks folder. The push for that waits for Jordan's yes, and it hasn't been tried on a second PC:
+
+| Goes in | Size |
+|---|---|
+| Both plug-in folders as source, without Binaries, Intermediate and .pdb files | 20 MB |
+| `ThirdParty/include` and `x64_vc180/Profile(StaticCRT)/lib` | 139 MB |
+| `x64_vc180/Profile/lib/AkAutobahn.lib`: the build takes this one file from the non-static folder | 7 MB |
+| `x64_vc180/Profile/bin`, Audiokinetic's own DLLs only (no McDSP, iZotope, Mastering Suite, Tempest or speech DLLs) | 8 MB |
+| `Content/WwiseAudio` and `GeneratedSoundBanks` | 3 MB |
+| The Wwise parts of `Config/DefaultGame.ini`, and new `.dvignore` exceptions | tiny |
+
+- About 177 MB in 2,991 files. It must land as one commit: without the settings lines, the plug-in's default turns Unreal's own sound off.
+- Tony compiles the plug-in once, with Visual Studio 2026 (about 13 minutes on Jordan's PC, and about 4.5 GB of local build files). For Visual Studio 2022, add the same slice of `x64_vc170`.
+- **Licence**, from the EULA installed with Wwise (`EULAs/Eula.txt`, our reading, not legal advice): section 3.3 lets us share the rights with a third-party developer working on our game, if they agree in writing to terms as protective as Audiokinetic's. The Indie licence should be registered first, because the unregistered trial is for evaluation only.
+- After that, Jordan's PC generates the SoundBanks and commits them with each sound change.
+
+Until that push, there are two parts, also not tried on a second PC.
 - **Hear the lines and see the events:** Tony installs Wwise 2026.1.5 (build 9357) from the Audiokinetic Launcher and opens `MEGAVAN_WwiseProject.wproj` from Diversion, at commit 105 or later. This doesn't touch Unreal.
 - **Use the events in Unreal:** Tony adds the plug-in by hand as in "How it was installed", generates the SoundBanks, sets the paths and Audio Routing under Settings, restarts Unreal, then reconciles in the Wwise Browser. First copy `Config/DefaultGame.ini` and `Binaries/Win64` somewhere safe.
 
 Notes from Dec 21, read from the plug-in's build files and measured on Jordan's PC:
-- **Only one slice of the SDK is needed for editor builds.** The plug-in picks its library folder by compiler: `x64_vc180` for Visual Studio 2026, `x64_vc170` for 2022. A Development build links `Profile(StaticCRT)/lib` (143 MB) and lists the DLLs in `Profile/bin` (59 MB) as runtime files. With `include`, that is about 205 MB per Visual Studio version, against 5.1 GB for all of ThirdParty.
+- **Only one slice of the SDK is needed for editor builds.** The plug-in picks its library folder by compiler: `x64_vc180` for Visual Studio 2026, `x64_vc170` for 2022. A Development build links `Profile(StaticCRT)/lib` (143 MB) and lists the DLLs in `Profile/bin` (59 MB) as runtime files. It also links `Profile/lib/AkAutobahn.lib` (7 MB). With `include`, that is about 212 MB per Visual Studio version, against 5.1 GB for all of ThirdParty.
 - DebugGame builds use the Debug folders and Shipping builds use Release, so add those only when someone needs them. `x64_vc160` and the `.pdb` files can stay out.
 - **A half-copied SDK is worse than none.** If the `x64_vc...` folder is missing, the plug-in builds with a silent stand-in engine. If the folder is there without its `.lib` files, it tries to link them and the build fails. Today's `.dvignore` would cause the second case.
-- **Two routes:** (a) check in both plug-ins with the slice above, using `.dvignore` exceptions for its `.lib` files; or (b) Tony installs the Wwise 2026.1.5 SDK and copies it in by hand, which is what the steps above use. Check first which Visual Studio Tony has, and whether Audiokinetic's licence allows keeping the SDK in a private depot (checked Dec 25: no clear answer found).
+- **Two routes:** (a) check in both plug-ins with the slice above, using `.dvignore` exceptions for its `.lib` files; or (b) Tony installs the Wwise 2026.1.5 SDK and copies it in by hand, which is what the steps above use. Check first which Visual Studio Tony has, and whether Audiokinetic's licence allows keeping the SDK in a private depot (checked Dec 26: see the licence line above).
 - `.dvignore` would also need allow lines for `Content/WwiseAudio/`. Wwise's own .gitignore isn't read by Diversion. Audiokinetic's [source control advice](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=using_wwise_with_source_control_system) is to commit the .wproj, the .wwu Work Units and Originals.
 - To generate SoundBanks, Tony would need the Wwise authoring app. To only hear sound, the generated SoundBanks are enough.
 - The plug-ins, DefaultGame.ini lines and Wwise content should all land in one commit.
