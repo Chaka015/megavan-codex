@@ -5,7 +5,7 @@ canon: "Draft"
 summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. First fix saved Dec 24."
 aliases: ["Docks performance", "Docks frame rate"]
 tags: ["production", "docks", "performance"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "First fix saved, second written", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-25"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "First fix saved, second written", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-26"}
 related: ["Docks greybox build", "Docks stealth test build"]
 ---
 ## Now
@@ -42,18 +42,21 @@ The frame time drifts by up to 1 ms on its own.
 The seven doubles moved to a sublevel, `LVL_MV_Prologue_Docks_ShotCast`, that Play doesn't load. In the editor they stay where they were, for Jordan to restage. A cutscene that needs them has to load that sublevel first. All docks tests and the linked prologue passed afterwards.
 
 ## Second fix: people rest while nobody can tell (Proposed, not run in Unreal yet)
-`BP_MV_GB_Rest`, one in the docks, turns updates off and on in Play. Nothing of Tony's is edited.
+`BP_MV_GB_Rest`, one in the docks, turns updates off and on in Play. Nothing of Tony's is edited. The first try in Unreal is a trial that saves no map; if the gain is real, Jordan decides.
 
 | What rests | When | Saved in the trial |
 |---|---|---|
 | The body meshes of about 22 placed guards nobody drives | over 40 m away, or out of view beyond 20 m | 0.5 to 0.9 ms |
 | The cameras inside our eight guards and workers | while the man is calm | 0.4 to 0.6 ms |
 | The MetaHuman those eight wear | out of view beyond 20 m | 0.3 to 0.5 ms, 1.8 on the long leg |
+| The hidden men under the dwarf and the three orc workers | whenever they are calm, near or far | not measured yet |
 
-The trial froze slightly different sets, so the real saving may differ. A guard's own mesh, brain, senses, walking and sounds never rest. One who notices something, is down, or has a gun in hand has everything on. Freezing all eight completely would save about 3.3 ms, so that is the most there is to win from them.
+The dwarf's and the workers' finished bodies never rest. The two alarm guards are left out, because `BP_MV_GB_MoreGuards` puts them to sleep and wakes them itself.
+
+The Dec 24 trial froze slightly different sets, so the real saving may differ. A guard's own mesh, brain, senses, walking and sounds never rest. One who notices something, is down, or has a gun in hand has everything on. Freezing all eight completely would save about 3.3 ms, so that is the most there is to win from them.
 
 ## Still open
-- On the long leg, one run after the first fix had a slow patch: one frame in twenty took 85 ms. The cause isn't known. Job 3 records it.
+- On the long leg, one run after the first fix had a slow patch: one frame in twenty took 85 ms. The cause isn't known. Job 4 records it.
 - How fast the game runs without the editor around it.
 
 ## Gotchas
@@ -64,4 +67,4 @@ The trial froze slightly different sets, so the real saving may differ. A guard'
 - When actors move between maps, a camera's editor helper parts (`BillboardComponent`, `CameraProxyMeshComponent`, `DrawFrustumComponent`) get new numbers. That is harmless.
 
 ## Files
-Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job3.zip` (the second), and `results1/`, `results2/`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`.
+Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the second), and `results1/`, `results2/`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`.
