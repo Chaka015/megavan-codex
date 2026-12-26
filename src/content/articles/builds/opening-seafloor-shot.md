@@ -2,15 +2,27 @@
 title: "Opening seafloor shot"
 type: "build"
 canon: "Proposed"
-summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Jordan picked the long crack on Dec 24; the set is being built."
+summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Jordan picked the long crack on Dec 24; the set is built and rendered in Unreal, with version 2 on the way."
 aliases: ["Seafloor set", "NWS 010", "The sink", "Cold open"]
 tags: ["production", "cinematics", "vfx", "prologue"]
-fields: {"area": "Prologue: the pier", "level": "None yet; proposed as its own small level", "status": "Set built offline and packed for Unreal. Nothing in Unreal yet", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-24"}
+fields: {"area": "Prologue: the pier", "level": "LVL_PRO_Seafloor, its own small level", "status": "Version 1 rendered in Unreal, Dec 25. Version 2 (brighter dark stretch, duller hull, cleaner motion) is packed and waiting to run", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-25"}
 related: ["The glow and the late news", "Opening pier storyboards", "The glow", "Prologue story", "Harbour boats build"]
 decisions:
   - date: 2026-12-24
     text: "The seafloor is one long crack: a winding line with a single bright heart, running off into the dark. Picked over cracks bursting from one point. Approves building it as a film-only set."
 gallery:
+  - src: /images/opening-seafloor-shot/unreal-r1-swell.jpg
+    caption: "Version 1 in Unreal, at the top of the swell."
+    kind: concept
+    status: Working
+    date: 2026-12-25
+    source: "project-files/seafloor-shot/captures/r1/"
+  - src: /images/opening-seafloor-shot/unreal-r1-boat.jpg
+    caption: "Version 1 in Unreal, under our real fishing boat."
+    kind: concept
+    status: Working
+    date: 2026-12-25
+    source: "project-files/seafloor-shot/captures/r1/"
   - src: /images/opening-seafloor-shot/look-long-crack.jpg
     caption: "The picked look, the long crack, at the top of its swell."
     kind: concept
@@ -77,11 +89,20 @@ Passed over: the trawler (its underside is much simpler than the fishing boat's)
 
 Leave out fish, plants, wrecks and creatures: nothing in the Codex says any are there.
 
+## In Unreal
+Everything is in `/Game/Megavan/Cinematics/Prologue/Seafloor`: level `LVL_PRO_Seafloor`, sequence `LS_PRO_NWS_010` (432 frames, 24 fps), look numbers in `MPC_SF`. Version 1 ran clean on Dec 25: all seven materials compiled, 46 rocks and 4 lamps in, no jumps or flicker measured.
+
+The Art Director called version 1 fine to show, not final. Version 2 changes, none of them rendered in Unreal yet:
+- Water lifted so 0:06 to 0:09 reads as dark blue, not black.
+- Less shine on the hull and more light on its shadow side.
+- Many plain samples per frame instead of blending with earlier frames, which doubled the moving hook. A fine grain in the water hides banding.
+- Calmer ripples, clearer rain rings, a darker lead, softer pits in the rock, and a dimmer second bright patch.
+
 ## Technical notes
 - Everything except the boat is unlit. The crack's light was baked onto the seafloor offline, so the picture doesn't depend on Lumen, fog or quality level. This replaces the earlier plan for local fog volumes and fill lights.
 - One value, `Swell` in `MPC_SF`, drives the crack, the lit rock and the light in the water together, keyed in Sequencer. The look numbers (rock light, crack, haze, lamps) sit beside it and can be changed without rebuilding.
 - The water's colour and haze are one post process material on the shot's camera. Exposure is fixed, so nothing else can brighten or darken the shot.
-- The offline preview runs the same shader text as the Unreal materials (`build/package/hlsl/`), so a look change can be tried in seconds with `build/tools/prev.py`.
+- The offline preview runs the same shader text as the Unreal materials (`build/package/hlsl/`), so a look change can be tried in seconds with `build/tools/prev.py`. Its film curve was wrong until Dec 25, which is why version 1 came out much darker than planned. It now matches Unreal to within a few levels out of 255.
 - The TV picture in NWS 020 should be a second render of the same set, cropped to 4:3 and degraded, so the shape matches across the cut. The HARBOUR 11 graphic goes on top and isn't made yet.
 
 ## For the real build (Art Director, Dec 24)
@@ -91,6 +112,6 @@ Leave out fish, plants, wrecks and creatures: nothing in the Codex says any are 
 - Grime along the boat's waterline, softer rain rings, no large specks.
 
 ## Files
-Unreal package: `seafloor-shot/build/Seafloor_Dec24_job1_v1.zip`, with a README. It makes new assets only, in `/Game/Megavan/Cinematics/Prologue/Seafloor`, and has an undo.
+Unreal package: `seafloor-shot/build/Seafloor_Dec25_job2_v2.zip` (version 1 is `Seafloor_Dec24_job1_v1.zip`), with a README. Version 1 clip and stills: `seafloor-shot/captures/r1/`. It makes new assets only, in `/Game/Megavan/Cinematics/Prologue/Seafloor`, and has an undo.
 
 Project files, `seafloor-shot/`: `mockups/` (with a 21-second rough moving version, `sink-rough-v1.mp4`), `shot-plan.md`, `fab-shortlist.md`, the two Art Director reviews, and `source/` with the drawing code. The camera path is `source/path.py`.
