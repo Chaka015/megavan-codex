@@ -2,15 +2,16 @@
 title: "Demo plan: Docks size and pacing (Dec 26)"
 type: "gdd"
 canon: "Proposed"
-summary: "Is the docks level too big? Measured stretch by stretch from plane to boat: about half the route has nothing on it, nearly all of it on two walks. The proposal shortens one, fills the other, and moves no walls, containers or guards."
+summary: "Is the docks level too big? Measured stretch by stretch from plane to boat: about half the route has nothing on it, nearly all of it on two walks. Nothing gets shorter: Jordan kept the walk with Ray at its full length, so the walks get filled instead."
 aliases: ["Docks size", "Docks pacing"]
 tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 351, "updated": "2026-12-26"}
 related: ["Demo plan: Docks port layout (Dec 24)", "Demo plan: Docks stealth and hacking (Dec 23)", "The quiet walk", "Docks last run: truck to boat"]
 source: "Proposal by Claude, Dec 26, 2026, after Jordan played the linked prologue"
+decisions: [{"date": "2026-12-26", "text": "Keep the walk with Ray after Gate 2 at its full length, about 150 m. Ray's scene does not end further along.", "quote": "Keep all 150 m (picked on a card)"}]
 gallery: [{"src": "/images/demo-plan-docks-size-dec-26/docks-size.jpg", "caption": "The route today and as proposed, coloured by what happens on it.", "kind": "map", "status": "Working", "date": "2026-12-26", "source": "/mnt/project-files/docks-size/"}]
 ---
-Jordan, Dec 26, after playing the whole linked prologue: "the docks could be too big right now - but the gameplay isn't there yet and we need to hone that in." This page answers the size question. **Nothing here is decided, and nothing in the docks changes until Jordan says yes.**
+Jordan, Dec 26, after playing the whole linked prologue: "the docks could be too big right now - but the gameplay isn't there yet and we need to hone that in." This page answers the size question. **Jordan has decided one thing: the walk with Ray keeps its full length (Dec 26).** The rest is a proposal, and nothing in the docks changes until Jordan says yes.
 
 ## The answer
 The port isn't too big where you play. It is empty on the walks between. The direct route is about 770 m, and nothing happens on about 380 m of it.
@@ -28,16 +29,15 @@ Seconds are for walking (1.7 m/s) and jogging (3.4 m/s) without stopping. They l
 | First yard to Lu's gate | about 60, or 120 by the quay | 35 s | 18 s | A patrol, or the searchlight | Keep the size. Lu's full hack is the main job |
 | Lu's gate to the last guard's reach | about 75 | 44 s | 22 s | Guards, cameras, a second light | Keep the size. Wren's shot becomes a job |
 | Up to Gate 2 | 34 | 20 s | 10 s | Nothing | Talk: Gabe's line when the gate comes into view |
-| Gate 2 to the back of the shed | 151 | 89 s | 44 s | Nothing | Shorten to about 75 m |
+| Gate 2 to the back of the shed | 151 | 89 s | 44 s | Nothing | Keep the length (Jordan). Talk with Ray all the way |
 | In and out of the truck | about 65 | | | A job, then the fight | Leave |
 | Shed to the boat | about 132 | | 39 s | Soldiers behind you, the boss light or two goblins | Leave. The quay stays open |
 
-## How the walk after Gate 2 gets shorter
-Ray's scene ends further along. After they step through the gate there is one cut, and control comes back at yard (-3262, 4700). "I hit my boss" to "He's gonna be so mad" moves into the scene. No wall, container or camera moves.
+## The walk with Ray
+Jordan was offered a cut that would have started the player about halfway along, and chose to keep all 150 m.
 
-- **It makes a long scene a little longer.** The scene is 149 seconds today, so a real walk after it still matters. That is why half stays.
-- **To build:** marks for Gabe, Wren, Lu and Ray at the new spot, inside the sequence, so that skipping also lands everybody there. The ground there is clear of containers in the Dec 24 placing plan, not checked in Unreal.
-- **Not tested:** the cut with a loud alarm still running.
+- **It is about 89 seconds at a walk.** The draft in [[The quiet walk]] is about 23 lines, roughly 60 seconds, so it needs spacing out or a few more lines.
+- **Ray has to stay ahead and wait.** Ray walks at 1.7 m/s, so a player who jogs passes within seconds.
 - The truck lane can't be seen from the walk until the last steps by the shed, so "Not that way" has nothing to point at. The line may need to change.
 
 ## What the yards still need
@@ -53,6 +53,6 @@ Ray's scene ends further along. After they step through the gate there is one cu
 
 ## Who does what after a yes
 - "Make every docks goal clear" owns the talk, the goals and the Gate 1 choice.
-- "Design docks stealth and hacking" owns Lu's hack. "Play the docks story moments" and "Storyboard the docks cutscenes" own the end of Ray's scene.
+- "Design docks stealth and hacking" owns Lu's hack. "Play the docks story moments" owns how Ray leads the walk.
 
 On Miro: [Docks size: today and proposed](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694334221315). Files: `/mnt/project-files/docks-size/`.
