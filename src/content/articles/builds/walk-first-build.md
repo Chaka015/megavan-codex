@@ -7,6 +7,7 @@ aliases: ["Walk speed", "Walk and jog", "Movement pace"]
 tags: ["production", "gameplay", "prologue"]
 fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Walk (not made yet)", "status": "Cause found in the files, not yet measured in Unreal; stand-in ready, not built", "lead": "Gameplay Lead", "updated": "2026-12-26"}
 related: ["Gameplay systems: GASP integration and the Nov 28 movement decisions", "Gameplay systems: Controller schematic", "Prologue link: pier to boat in one Play"]
+decisions: [{"date": "2026-12-26", "text": "On the keyboard Gabe walks by default everywhere but the last run, where W still jogs.", "quote": "Everywhere but the last run"}]
 ---
 Jordan, Dec 26, after playing the whole prologue: "the walk isn't walking vs the run."
 
@@ -29,7 +30,8 @@ From Tony's handoff note and the saved Blueprint. Nobody has measured it in Play
 
 - W walks. Left Alt changes between walk and jog. Shift sprints, then goes back to what you had.
 - On a controller the stick still decides.
-- A list of level names says where walking is the default. Which levels go on it is Jordan's choice, asked on Dec 26.
+- A list of level names says where walking is the default. Jordan chose on Dec 26: everywhere but the last run.
+- The prologue link spawns it when play starts, so nothing is placed in a level. A level played on its own still starts at the jog.
 - To undo it, delete the actor.
 
 It passes its rehearsal outside Unreal and hasn't run in Unreal. The lasting fix belongs in Tony's player Blueprint.
