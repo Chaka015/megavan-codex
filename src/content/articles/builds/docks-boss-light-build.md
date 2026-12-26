@@ -7,6 +7,9 @@ summary: "A one-of-a-kind camera and spotlight in one for the docks, with its lo
 fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Still copy in the docks; working one in the last-run test level", "lead": "Props and Vehicles Lead, Art Director", "updated": "2026-12-25"}
 decisions:
   - date: 2026-12-25
+    text: "Save the dim lamp and softer rings on the boss light, and the orange searchlight beam when it notices you, in the docks."
+    quote: "Yes, save both (picked on a card)"
+  - date: 2026-12-25
     text: "Put the boss light in the docks with the camera and the spotlight, on the far crane for the last run."
     quote: "Yes, add a rear light (picked on a card)"
   - date: 2026-12-24
@@ -21,7 +24,7 @@ gallery:
     kind: capture
     status: Working
     date: 2026-12-25
-    source: /mnt/project-files/docks-cranes/captures/docks-security-placed/boss/
+    source: /mnt/project-files/docks-cranes/captures/docks-security-placed/look/saved/
   - src: /images/docks-boss-light-build/unreal-open.jpg
     caption: "Night test in Unreal: open, when it has you."
     kind: capture
@@ -121,7 +124,7 @@ On the far crane's water side, under a deck carried by the lower beam. The flang
 - **Switch:** water side of the crane's foot, box centre at (-10500, 925), facing the water. Keep 1.5 m clear in front.
 - **No new cover on the last run.** Jordan chose to keep the quay open (Dec 24). See [[Docks last run: truck to boat]].
 
-- **In the docks, saved Dec 25:** a still copy, armour shut and eye lit, tagged `DocksBossLight_still`. It costs about 0.2 ms at 20 m. While asleep its rings should glow at 0.35, so the eye leads. The working one from the last-run build replaces it at the same place.
+- **In the docks, saved Dec 25:** a still copy, armour shut and eye lit, tagged `DocksBossLight_still`. It costs about 0.2 ms at 20 m. A dim cool lamp on the crane leg (20 candela, tag `DocksBossLight_lamp`) shows how big it is, and its rings glow at 0.35 while the armour is shut, so the eye leads. Both were saved later that day. The working one from the last-run build replaces it at the same place.
 
 ## The model
 
