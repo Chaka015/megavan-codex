@@ -1,0 +1,72 @@
+---
+title: "Declan's pitch voices build"
+type: "build"
+canon: "Proposed"
+summary: "Replacing the computer voices in Tony's staged Declan's pitch with our own through Wwise, in a separate copy: what matches, what was reworded, how the sound is hooked up, and how the other pier scenes would play their lines."
+aliases: ["Pitch voices", "Real voices in Declan's pitch"]
+tags: ["production", "audio", "wwise", "voice", "prologue", "unreal"]
+fields: {"area": "Declan's pitch at the Flying Otter, then the other pier scenes", "level": "A copy of Tony's test map, not made yet", "status": "Planned. A small trial is written and has not run in Unreal", "lead": "Audio Lead", "updated": "2026-12-26"}
+related: ["The Flying Otter: Declan's pitch", "Voice line pipeline build", "Conversation player build", "Prologue link: pier to boat in one Play", "Pier walk build"]
+source: "Tony's pitch assets and the Wwise plug-in source, read on Dec 26, 2026"
+---
+Jordan, Dec 26, on Tony's staged pitch: "is that scene the official scene? if so - it needs the real vo". It is, and it still plays computer voices. The new voices go into a **separate copy**. Tony's scene stays as it is until Jordan and Tony decide to replace it. Everything below is a working plan.
+
+## Where it stands
+| Who | Voice | In the copy |
+|---|---|---|
+| [[Gabe]], Carrick | Approved Dec 26 | Can go in as soon as the trial passes |
+| [[Declan]] | Being remade: he is Japanese and speaks English (Jordan, Dec 26) | Lines, faces and timing wait for the new recordings |
+
+Tony staged 45 lines. **33 match our current script word for word**, 11 have older wording and 1 has been cut. 8 of our lines aren't staged. The script itself is still an unreviewed draft.
+
+## Wording that differs
+Tony built the scene from the script before the truck story. Proposed: the copy follows the current script, because the old lines describe a break-in, and they name Lu, who should surprise Gabe in [[Outside the Otter]].
+
+| Question | Line | Staged now | Current script |
+|---|---|---|---|
+| What's the job? | `DEC_OTR_010` | A container on the Pac docks, over in Mega Van. Prototype cyberware. Next-generation neural jacks. | There's a truck on the Pac docks, over in Mega Van. Loaded and ready to go. You drive it out. |
+| | `DEC_OTR_011` | It sits on the quay tonight and ships in the morning. You open it, you take the cases, you leave. | I've an address in the city. You park it, you leave the keys, you walk away. |
+| Why tonight? | `DEC_OTR_020` | I had a decker lined up. | I had a driver lined up. |
+| Why me? | `DEC_OTR_030` | I know people who can open a door. | I know people who can drive a truck. |
+| Who's on it? | `DEC_OTR_060` | Lu. | Two. One gets you through the gates, going in and coming out. They check every truck that leaves. |
+| | `DEC_OTR_061` | He asked after you. | The other's my shooter. Eyes on the way in, and a gun in the passenger seat on the way out. |
+| | `GAB_OTR_061` | Oh, for... Lu? | And me? |
+| | `DEC_OTR_062` | He asked if you were dead yet. | You drive, and you make the calls. |
+| | `GAB_OTR_062` | Yeah? What'd he say? | Do I know them? |
+| | `DEC_OTR_063` | Lu, and my shooter. That's your crew. | You'll get along. |
+| Already took the job | `DEC_OTR_070` | You're still here? Your crew's outside, kid. | You're still here? They're outside, kid. |
+
+- **Cut:** `DEC_OTR_052`, "Your crew's outside. The plane's waiting at the dock."
+- **Not staged yet, in "What's the job?":** `GAB_OTR_131` "Loaded with what?" and `DEC_OTR_071` "Prototype cyberware. Next-generation neural jacks."
+- **Not staged yet, after the yes:** `DEC_OTR_072` "I need you on this one, kid.", `DEC_OTR_073` "Somebody'll meet you down there and see you to the truck.", `GAB_OTR_132` "Somebody got a name?", `DEC_OTR_074` "They'll know you. That's enough.", `DEC_OTR_075` the warning to keep his nose out of the back, `DEC_OTR_076` "Great. Let's go and meet the team."
+- "Who's on it?" also runs in a different order: in the current script, Gabe speaks after Declan's first two lines, not after each one.
+
+The matching lines go in first. The changed ones are a separate step, because they change shots Tony staged.
+
+## How the copy will work
+- One chart state plays one master sequence, as Tony built it. Each line gets the Wwise event `Play_VO_<voice ID>` in place of the computer recording.
+- **A Wwise track must sit on the character's actor, never on Tony's `Voice` component.** `WwiseEventTracking.cpp` treats anything that isn't an AkComponent as an actor, with a hard check. By our reading, an ordinary audio component there stops the editor. The sound then comes from the middle of the actor instead of the head.
+- Each line's section ends with its recording and stops the event there, so a skip should cut the voice. The trial measures this.
+- Faces: MetaHuman audio-driven animation from each recording, Neutral mood, on the same face skeleton as Tony's, with `HeadControlSwitch` left at 0.
+- Timing: every line starts as long after the one before as in Tony's version. Cuts move with the lines. The body idles are loops, so shots can grow. Camera angles stay Tony's.
+- The masters and shots are bound to the people in Tony's test map by path, so a copied level needs copied sequences bound to its own people.
+- The recordings can be shorter or longer when a take changes, so the build has to be run again rather than edited by hand.
+
+## The other pier scenes
+None of these plays a voice today. The proposal changes nothing in the pier level.
+
+| Piece | Now | How it would speak |
+|---|---|---|
+| The glow and the late news | Silent film | Wwise track in our own film. The four newsreader lines run about 21 s without pauses, and the film is 31 s |
+| [[Outside the Otter]] | Silent film, 30 s | Wwise track in our own film, 11 lines |
+| Pier walk and checkpoint | 64 lines as text | The prologue link creates one small actor when the pier opens. It takes over as the line presenter, passes each line on to the walk's own subtitles, and plays the matching event on the speaker |
+
+- **All 64 lines of the walk still match the current script**, and all are recorded.
+- The walk's charts hold each line for a set time. Two recordings are longer than that: `LU_WTC_006` by 0.8 s and `TON_WTC_001` by 0.5 s. The actor has to let those finish.
+- The charts give the words and not the voice ID, so the actor needs a list from words to ID. Speaker and words together are unique.
+- **No longer fits:** the walk's opening goodbye (`DEC_OUT_002`, `DEC_OUT_003`, `GAB_OUT_007`, `DEC_OUT_004`) now belongs at the security entrance. The link already hides it, so it must stay silent there too.
+- **Missing from the walk:** the sniping between Gabe and Lu, Gabe asking Wren about the driver, and Declan walking along. They are recorded, and need the next version of the walk after Tony is done on the pier.
+- The nine `[trim]` lines of the film argument play during the walk today. In the script they come after the goodbye.
+
+## Files
+`/mnt/project-files/pitch-voices/`: `PitchVoiceTrial.zip` (the trial) and `note-for-tony.txt`.

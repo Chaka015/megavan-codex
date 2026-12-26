@@ -65,4 +65,4 @@ Nobody has listened to the five newest takes yet.
 ## Open
 - Tony's setup hasn't been tried yet. The 152 Wwise files (4 work units and 148 recordings) went into Diversion on Dec 25 as `dv.commit.105`, so Tony can start: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
 - The Wwise project has no licence key. [Audiokinetic says](https://blog.audiokinetic.com/free-wwise-for-indie-developers/) unregistered projects stop at 200 sounds. We are at 149, so register it before adding many more.
-- Declan's pitch as staged in Unreal has older wording in at least 11 lines, so its new voices wait for a restage.
+- Declan's pitch as staged in Unreal has older wording in 11 lines. Its new voices are planned on [[Declan's pitch voices build]].
