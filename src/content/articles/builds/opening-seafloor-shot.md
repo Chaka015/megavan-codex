@@ -2,39 +2,33 @@
 title: "Opening seafloor shot"
 type: "build"
 canon: "Proposed"
-summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Jordan picked the long crack on Dec 24; the set is built and rendered in Unreal (version 2), with version 3 on the way."
+summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Jordan picked the long crack on Dec 24; version 3 is in Unreal and passed its art check. The fishing line is still Jordan's call."
 aliases: ["Seafloor set", "NWS 010", "The sink", "Cold open"]
 tags: ["production", "cinematics", "vfx", "prologue"]
-fields: {"area": "Prologue: the pier", "level": "LVL_PRO_Seafloor, its own small level", "status": "Version 2 rendered in Unreal, Dec 25, and shown to Jordan. Version 3 (rounded side walls, brighter heart, lit hull) is packed and waiting to run", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-25"}
+fields: {"area": "Prologue: the pier", "level": "LVL_PRO_Seafloor, its own small level", "status": "Version 3 is in Unreal and passed the Art Director, Dec 25. Finished apart from Jordan's pick on the fishing line. The matching TV picture is made, not yet in the Otter", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-25"}
 related: ["The glow and the late news", "Opening pier storyboards", "The glow", "Prologue story", "Harbour boats build"]
 decisions:
   - date: 2026-12-24
     text: "The seafloor is one long crack: a winding line with a single bright heart, running off into the dark. Picked over cracks bursting from one point. Approves building it as a film-only set."
 gallery:
-  - src: /images/opening-seafloor-shot/unreal-v2-swell.jpg
-    caption: "Version 2 in Unreal, at the top of the swell."
+  - src: /images/opening-seafloor-shot/tv-picture.jpg
+    caption: "Proposed: the news picture on the bar TV in NWS 020, made from the last frames of this shot. The wording is a suggestion."
     kind: concept
     status: Working
     date: 2026-12-25
-    source: "project-files/seafloor-shot/captures/r2/"
-  - src: /images/opening-seafloor-shot/unreal-v2-boat.jpg
-    caption: "Version 2 in Unreal, under our real fishing boat."
+    source: "project-files/seafloor-shot/tv-picture/"
+  - src: /images/opening-seafloor-shot/unreal-v3-swell.jpg
+    caption: "Version 3 in Unreal, at the top of the swell."
     kind: concept
     status: Working
     date: 2026-12-25
-    source: "project-files/seafloor-shot/captures/r2/"
-  - src: /images/opening-seafloor-shot/unreal-r1-swell.jpg
-    caption: "Version 1 in Unreal, at the top of the swell."
+    source: "project-files/seafloor-shot/captures/r3/"
+  - src: /images/opening-seafloor-shot/unreal-v3-boat.jpg
+    caption: "Version 3 in Unreal, under our real fishing boat."
     kind: concept
     status: Working
     date: 2026-12-25
-    source: "project-files/seafloor-shot/captures/r1/"
-  - src: /images/opening-seafloor-shot/unreal-r1-boat.jpg
-    caption: "Version 1 in Unreal, under our real fishing boat."
-    kind: concept
-    status: Working
-    date: 2026-12-25
-    source: "project-files/seafloor-shot/captures/r1/"
+    source: "project-files/seafloor-shot/captures/r3/"
   - src: /images/opening-seafloor-shot/look-long-crack.jpg
     caption: "The picked look, the long crack, at the top of its swell."
     kind: concept
@@ -104,20 +98,29 @@ Leave out fish, plants, wrecks and creatures: nothing in the Codex says any are 
 ## In Unreal
 Everything is in `/Game/Megavan/Cinematics/Prologue/Seafloor`: level `LVL_PRO_Seafloor`, sequence `LS_PRO_NWS_010` (432 frames, 24 fps), look numbers in `MPC_SF`. Version 1 ran clean on Dec 25: all seven materials compiled, 46 rocks and 4 lamps in, no jumps or flicker measured.
 
-Version 2 ran clean the same day. It lifted the black stretch at 0:06 to 0:09 to dark blue, dulled the hull and calmed the ripples. The Art Director called it better than version 1 but not finished.
+Version 3 is the one in the project. It passed the Art Director's last check on Dec 25: 0 wrong in the script's check, and no jumps or flicker measured. The hull's fill light, `SF_ColdFill`, was raised to 120 on the PC. `build/package/` now has 120 too, but the version 3 ZIP still says 55.
 
-Version 3 changes, not rendered in Unreal yet:
-- The side walls are broad ledges. Once the water was lifted, their thin spikes looked like pine trees.
-- Brighter heart, less green in the lit water, and the smudge at the bottom left is gone.
-- A pale light from below for the hull's dark side. The first one was blue, which shows nothing on red paint.
-- Less motion blur, so the hook stays single. Uneven scuffs on the lead, and clearer rain rings.
+Small leftovers, to do together with whatever the fishing line pick brings:
+- A trace of green haze and faint strands at the bottom left, 0:16 to 0:17.
+- The middle strip of the hull is still very dark. Move or widen the fill light; don't just raise it.
+- A very faint level edge in the open water, 0:06 to 0:07, only seen when brightened.
+- The heart is a little softer than the picked look.
+
+## The TV picture (NWS 020)
+Proposed, not seen by Jordan before Dec 25. It starts on the last frame of this shot, so the crack keeps its shape across the cut. It then turns gently, like a cheap camera on a long cable, in the approved [[HARBOUR 11]] graphics.
+
+- `NWS_020_tv_first_pass.mp4`: 10 seconds from the cut. The headline strap slides in after about a second, so it doesn't cover the match.
+- `NWS_020_tv_loop.mp4`: the same 10 seconds with the strap already up. It repeats without a jump.
+- Both are 4:3, 1280 x 960, 24 fps. The Otter's screen is closer to square, so crop the sides (keep x 36 to 1088). Don't squeeze it.
+- Suggested words: LIGHT ON THE SEAFLOOR, and "Tonight: the first pictures" from the anchor's first line.
+- It isn't in Unreal. The Otter's TV sits in the pier level, which is Tony's for now.
 
 ## Technical notes
 - Everything except the boat is unlit. The crack's light was baked onto the seafloor offline, so the picture doesn't depend on Lumen, fog or quality level. This replaces the earlier plan for local fog volumes and fill lights.
 - One value, `Swell` in `MPC_SF`, drives the crack, the lit rock and the light in the water together, keyed in Sequencer. The look numbers (rock light, crack, haze, lamps) sit beside it and can be changed without rebuilding.
 - The water's colour and haze are one post process material on the shot's camera. Exposure is fixed, so nothing else can brighten or darken the shot.
 - The offline preview runs the same shader text as the Unreal materials (`build/package/hlsl/`), so a look change can be tried in seconds with `build/tools/prev.py`. Its film curve was wrong until Dec 25, which is why version 1 came out much darker than planned. It now matches Unreal to within a few levels out of 255.
-- The TV picture in NWS 020 should be a second render of the same set, cropped to 4:3 and degraded, so the shape matches across the cut. The HARBOUR 11 graphic goes on top and isn't made yet.
+- The TV picture in NWS 020 should be a second render of the same set, cropped to 4:3 and degraded, so the shape matches across the cut. This is made: see above.
 
 ## For the real build (Art Director, Dec 24)
 - Have the whole heart of the crack in frame before the swell starts, and rest it dimmer, so the heart itself swells and keeps its pearl tone at the peak.
@@ -126,6 +129,6 @@ Version 3 changes, not rendered in Unreal yet:
 - Grime along the boat's waterline, softer rain rings, no large specks.
 
 ## Files
-Unreal package: `seafloor-shot/build/Seafloor_Dec25_job3_v3.zip`, with a README; versions 1 and 2 sit beside it. Clips and stills: `seafloor-shot/captures/r1/` and `r2/`. It makes new assets only, in `/Game/Megavan/Cinematics/Prologue/Seafloor`, and has an undo.
+Unreal package: `seafloor-shot/build/Seafloor_Dec25_job3_v3.zip`, with a README; versions 1 and 2 sit beside it. Clips and stills: `seafloor-shot/captures/r1/` to `r3/`. The TV picture, its script and a clip of the cut: `seafloor-shot/tv-picture/`. It makes new assets only, in `/Game/Megavan/Cinematics/Prologue/Seafloor`, and has an undo.
 
 Project files, `seafloor-shot/`: `mockups/` (with a 21-second rough moving version, `sink-rough-v1.mp4`), `shot-plan.md`, `fab-shortlist.md`, the two Art Director reviews, and `source/` with the drawing code. The camera path is `source/path.py`.
