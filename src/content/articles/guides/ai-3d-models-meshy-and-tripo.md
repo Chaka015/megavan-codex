@@ -65,7 +65,7 @@ The older and the young worker replaced the stand-in workers in the docks yard o
 Files and scripts: `/mnt/project-files/orc-concepts/` (`log.md`, `meshy/`, `meshy/worker1/tools/`, `unreal/`).
 
 ## Townsfolk and a dwarf guard (built Dec 25, 2026)
-Jordan approved all seven. Six are built and saved in Unreal (`/Game/Megavan/Characters/Guards/DwarfGuard` and `/Townsfolk/<Name>`); none is in a level yet. Tony checks the skeletons and animation.
+Jordan approved all seven. Six are built and saved in Unreal (`/Game/Megavan/Characters/Guards/DwarfGuard` and `/Townsfolk/<Name>`); only the dwarf guard is in a level, at his post in the docks. Tony checks the skeletons and animation.
 
 | Figure | Height | Triangles | State |
 |---|---|---|---|
@@ -82,7 +82,7 @@ Jordan approved all seven. Six are built and saved in Unreal (`/Game/Megavan/Cha
 ![In Unreal beside Wren, who is on the right](/images/ai-3d-models-meshy-and-tripo/six-figures-unreal.jpg)
 
 - **Quality:** clearly below Wren in face, eyes and hair, but good enough for background people (Art Director, Dec 25). Don't use one for a speaking part.
-- **Update 1:** the fixes in the table and three lower-detail versions each. The dwarf guard and the dwarf businessman passed in Unreal and are saved. The other four had gaps; their new files passed and are saved (Dec 25). The elf man's underarm is closed, but still looks ragged in hard side light. The Art Director calls the dwarf guard locked for the demo at his post in the docks, where he was saved on Dec 25; later he could use slightly darker skin, a less shiny cap and a brighter badge.
+- **Update 1:** the fixes in the table and three lower-detail versions each. The dwarf guard and the dwarf businessman passed in Unreal and are saved. The other four had gaps; their new files passed and are saved (Dec 25). The elf man's underarm is closed, but still looks ragged in hard side light. The Art Director calls the dwarf guard locked for the demo at his post in the docks, where he was saved on Dec 25 (see [[Docks stealth test build]]); later he could use slightly darker skin, a less shiny cap and a brighter badge.
 - **Size:** all are over the Mid budget of 25k triangles up close. Update 1 adds 40k, 14k and 10k versions for distance (40k, 16k and 12.5k for the charm seller; 54k, 26k and 20k for the guard). Check the frame rate before using many.
 - **Walking speed at scale 1, in cm/s:** guard 107, fishmonger 149, charm seller 97, tape seller 145, businessman 111, elf woman 144. Nobody has been watched moving across a floor yet.
 - **Still weak:** moulded hair, painted eyes, one bone for all four fingers, and small creases on coat backs when walking.
