@@ -18,6 +18,8 @@ The port isn't too big where you play. It is empty on the walks between. The dir
 ## Stretch by stretch
 Seconds are for walking (1.7 m/s) and jogging (3.4 m/s) without stopping. They leave out hiding, hacking and scenes.
 
+**Plan by the walking column.** On Dec 26 Jordan chose, in the thread "Fix the walk so it walks", that Gabe walks by default on the keyboard everywhere but the last run, with a key each for the jog and the sprint. It isn't built yet, and 1.7 m/s isn't measured in Unreal. At that speed everything before the last run is about 6 minutes of plain walking, so empty stretches will feel twice as long as they do at the jog.
+
 | Stretch | Metres | Walk | Jog | Today | Proposal |
 |---|---|---|---|---|---|
 | Landing to the first guard | 90 | 53 s | 26 s | Nothing | Keep the length. The crew talks at a walking pace |
