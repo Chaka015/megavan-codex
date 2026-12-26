@@ -94,9 +94,9 @@ Saved in the docks on Dec 24: the searchlights now stand on the new crane and th
 ### The dwarf guard
 Saved at his post on Dec 25, as Jordan approved ("Yes, swap him in"). He stands at yard (25, 52), faces east and never leaves; you go round behind him. The finished dwarf (`BP_MV_GB_DwarfBody`) rides on our copy of Tony's guard, which still does the seeing, turning and health. He notices Gabe as fast as the old guard did: about 1.1 seconds at 7 m in front. A shot over his head misses, a headshot kills, a chest shot takes half his health. He turns right round in 1.5 seconds and falls cleanly. Frame time is unchanged, and the docks, crew hide and first guard tests pass.
 
-At a loud shot within 25 m he turns to it, looks for about 4 seconds and turns back, without leaving his post (Jordan, Dec 26). That and a meter just over his cap passed their tests in the docks and are waiting to be saved there; until then he ignores shots.
+At a loud shot within 25 m he turns to it, looks for about 4 seconds and turns back, without leaving his post (Jordan, Dec 26). A silenced shot he ignores. The meter over his head now sits just over his cap (`HeadUp` on `BP_MV_GB_Patrol`). Both were saved in the docks on Dec 26, with every docks test passing before and after a reload.
 
-Still rough: his feet slide a little as he turns, the meter over his head sits at a tall man's height, and he has no gun or aiming pose. To undo: `undo()` in `docks_dwarf.py`, then save the stealth sublevel.
+Still rough: his feet slide a little as he turns, and he has no gun or aiming pose. To undo: `undo()` in `docks_dwarf.py`, then save the stealth sublevel.
 
 ## What is only pretend
 - "Killed" is a flag and a line of text. Guards say they would shoot; they don't.
