@@ -5,14 +5,15 @@ canon: "Canon"
 summary: "How ElevenLabs (AI voices) is set up for Megavan: where the key lives, how Claude calls it, what the account allows, and the rules before any voice line is made."
 aliases: ["ElevenLabs", "AI voices", "Temp voices", "Temp VO"]
 tags: ["studio", "audio", "voice", "claude", "tools"]
-fields: {"topic": "ElevenLabs", "applies_to": "Claude's cloud sessions in the Megavan project; temp VO", "updated": "2026-12-21"}
+fields: {"topic": "ElevenLabs", "applies_to": "Claude's cloud sessions in the Megavan project; temp VO", "updated": "2026-12-26"}
 related: ["How we work", "Unreal working rules"]
-decisions: [{"date": "2026-12-21", "text": "ElevenLabs is set up early, for later. Jordan designs the voices himself in the ElevenLabs app first; Claude automates the voice work after that.", "quote": "just early setup for down the road. i'll need to use the app to design what i'll need to get rolling then we can auto do the work later..."}, {"date": "2026-12-21", "text": "No voice lines are made from the scripts until they have been reviewed by a person; none of them have been yet."}]
+decisions: [{"date": "2026-12-21", "text": "ElevenLabs is set up early, for later. Jordan designs the voices himself in the ElevenLabs app first; Claude automates the voice work after that.", "quote": "just early setup for down the road. i'll need to use the app to design what i'll need to get rolling then we can auto do the work later..."}, {"date": "2026-12-21", "text": "No voice lines are made from the scripts until they have been reviewed by a person; none of them have been yet."}, {"date": "2026-12-26", "text": "Character voices are guided by the character's species.", "quote": "make sure when we're creating characters, we're looking at their species for guidence"}]
 ---
 ## What it's for
 Temp character voices (temp VO) for the prologue blockout, later. Nothing is generated yet. Jordan designs the voices in the ElevenLabs app first; after that Claude can make the lines in bulk.
 
 ## Rules
+- **Species first:** before making or changing a character's voice with any tool, read that character's page and their people's page, and let the species guide the voice (Jordan, Dec 26). If the Codex gives no species, ask.
 - No voice lines from a script until a person has reviewed that script (its review state on /dialogue/ says so).
 - Ask Jordan before any test request or anything that spends characters.
 - The API key is never pasted in chat, never written in a file in a repo, and never put in Unreal or Diversion.

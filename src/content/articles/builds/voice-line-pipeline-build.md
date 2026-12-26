@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 148 temp lines from the pier scenes are in Wwise; tested in Unreal on Dec 25, including swapping a recording."
 aliases: ["VO pipeline", "Voice pipeline", "Qwen3-TTS", "Temp pier voices"]
 tags: ["production", "audio", "wwise", "voice", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Tested on Jordan's PC; Wwise files are in Diversion (commit 105)", "lead": "Audio Lead", "updated": "2026-12-25"}
+fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Tested on Jordan's PC; Wwise files are in Diversion (commit 105)", "lead": "Audio Lead", "updated": "2026-12-26"}
 related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
 source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
 unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "Both stay out of Diversion until everyone has the Wwise plug-in."}
@@ -32,6 +32,8 @@ The mission chart's Play Lines box hands our presenter the voice ID. The present
 ## The temp voices
 - Made with Qwen3-TTS (Alibaba's Qwen team, [Apache 2.0](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign)) on Jordan's PC, in `E:\QWEN`. It runs on the processor, because the PC's graphics card is AMD.
 - Each character's voice was designed from a written description. No real person's voice was copied.
+- The species guides the voice: see the rules in [[ElevenLabs voice setup]].
+- To make a voice by hand: open `E:\QWEN\start_voice_designer.bat`, make a clip on its page, download it, and drag the file onto `E:\QWEN\pier\use_this_voice.bat`. The recorded lines keep the old voice until they are made again.
 - The lines and scripts are in `E:\QWEN\pier`: `4_wwise_import.py` brings lines in, `5_wwise_check.py` checks them, and `7_wwise_swap.py` replaces one recording and keeps its IDs. They talk to the open Wwise app, on port 8090.
 - To swap a take by hand, import the new file over the same sound in Wwise, then generate the SoundBanks again.
 
