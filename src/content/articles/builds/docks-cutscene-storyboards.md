@@ -5,9 +5,9 @@ canon: "Proposed"
 summary: "Storyboards, shot list and a rough timed cut for the docks cutscenes: the first gate, Ray at the second gate, the container at bay 4, the headlights, and the boat. 70 boards, every camera at a real position in the docks as saved on Dec 24. Waiting on Jordan."
 aliases: ["Docks storyboards", "Docks shot list", "Docks timed cut"]
 tags: ["production", "cinematics", "cameras", "storyboards", "prologue", "docks"]
-fields: {"area": "Prologue: the docks", "level": "LVL_MV_Prologue_Docks", "status": "Boards drawn and timed, waiting on Jordan. Scripts are not reviewed yet", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-24"}
+fields: {"area": "Prologue: the docks", "level": "LVL_MV_Prologue_Docks", "status": "Boards drawn and timed, waiting on Jordan. Scripts are not reviewed yet", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2026-12-25"}
 related: ["The first gate", "The secondary gate", "The container", "The getaway", "Prologue story", "Opening pier storyboards"]
-unreal: {"level": "LVL_MV_Prologue_Docks", "notes": "Nothing has been added to the level. A rough camera pass for the first gate, Ray at Gate 2 and the container is packaged but not yet run in Unreal."}
+unreal: {"level": "LVL_MV_Prologue_Docks", "notes": "Nothing has been added to the level. A rough camera pass for the first gate, Ray at Gate 2 and the container is built in our own sequences, with its lights inside them."}
 gallery: [{"src": "/images/docks-cutscene-storyboards/the-first-gate.jpg", "caption": "Storyboards: The first gate, 11 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}, {"src": "/images/docks-cutscene-storyboards/ray-at-gate-2.jpg", "caption": "Storyboards: Ray at the second gate, 22 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}, {"src": "/images/docks-cutscene-storyboards/the-container.jpg", "caption": "Storyboards: The container at bay 4, 19 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}, {"src": "/images/docks-cutscene-storyboards/the-headlights.jpg", "caption": "Storyboards: The headlights, 9 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}, {"src": "/images/docks-cutscene-storyboards/the-boat.jpg", "caption": "Storyboards: The boat, 9 boards.", "kind": "concept", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-storyboards/boards/"}]
 ---
 ## What this is
@@ -48,12 +48,18 @@ The lengths below are the total time each shot is on screen in that cut. Several
 The headlights and the boat boards were cut into rough moving films on Dec 25, with extra shots where the script has more than the boards. See [[Docks rough films]].
 
 ## Rough cameras in Unreal
-A package with 52 of these shots was finished on Dec 24 and **has not been run in Unreal yet**: the first gate, Ray at Gate 2 and the container. The headlights and the boat wait for the last-run plan and the story calls about their scripts.
+52 of these shots are built and rendered in Unreal (Dec 25), with no errors: the first gate, Ray at Gate 2 and the container. They are saved in our own new sequences only. The headlights and the boat wait for the last-run plan and the story calls about their scripts.
 
-- **Where it will be:** `/Game/Megavan/Levels/LVL_MV_Prologue_Docks_Content/Missions/PrologueDocks/Sequences/`, following [[TDD: Where things live in the Unreal project]]. Each scene has a `Rough` folder, such as `GT2/Rough/LS_GT2_Rough_Master`, with one sequence per shot under `Shots`. Shot numbers are the boards' own; Tony sets the final ones.
+- **Where they are:** `/Game/Megavan/Levels/LVL_MV_Prologue_Docks_Content/Missions/PrologueDocks/Sequences/`, following [[TDD: Where things live in the Unreal project]]. Each scene has a `Rough` folder, such as `GT2/Rough/LS_GT2_Rough_Master`, with one sequence per shot under `Shots`. Shot numbers are the boards' own; Tony sets the final ones.
 - **What is in a shot:** its own camera, and each person as a separate temporary figure posed as in the board, so either can be moved or swapped alone. In five shots people walk, using the game's mannequin.
 - **What it leaves alone:** both docks maps and Tony's files. A shot shows or hides level pieces, such as bay 4's open doors, only while it plays.
-- **Files:** `docks-storyboards/unreal-jobs/DocksCameras_v1.zip` in the project files, with the run steps inside. It has been rehearsed outside Unreal only.
+- **Second pass (Dec 25):** 18 shots changed. The dark ones have soft lights inside their own sequences, named `Key_...`, at half the strength first planned (`LIGHT` 0.5). The two guards at Gate 1 stand ten metres further in, because the shut gate hid them.
+- **Cameras that differ from the table below:** GT1_085 is up at roof height to see over the gate, GT2_030 pushes in a third as far, and CTN_040 starts higher so the case lid doesn't fill the view.
+- **Rough film:** 6 min 9 s, cut from these renders with subtitles and placeholder sounds, no voices. It is `docks-storyboards/unreal-film/docks-rough-film.mp4` in the project files. `docks-storyboards/source/film.py` cuts it again if a line changes.
+- **Still open:** figures don't move except where people walk. In GT1_090 the shut gate hides the guards that the board shows. In GT1_010 the roof hides them and reads quite blue.
+- **Render gotcha:** a clip can open on one or two wrong frames, either the shot before or a case that is still empty. The film skips them.
+- **Script gotchas:** a point light has no `set_mobility` of its own, so call it on the component. Removing a camera's binding also removes its component's, so collect the bindings first.
+- **Files:** `docks-storyboards/unreal-jobs/` in the project files, `DocksCameras_v1.zip` then `DocksCameras_v2b.zip`, with run steps and undo inside.
 
 ## Shot list
 Lenses are full-frame. The project's Cine Camera back is 23.76 x 13.365 mm, so multiply by 0.66 for the number to type in Unreal. Positions are Unreal centimetres.
