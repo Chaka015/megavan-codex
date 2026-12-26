@@ -167,7 +167,7 @@ Replaced by OUT 110 to 180 and WTC 010 to 070. Declan stays under the lamp. The 
 | OUT 060 | Behind Gabe, game camera | Settles into the player's camera | 24 mm | The sign ahead, Wren and Lu in front of him. The player has control. | 3 s | (-5965, 8590, 282) to (-6250, 11200, 265) |
 
 ## Still open
-- NWS 010 needs a small seafloor set. Mockups, camera path and a rough moving version are on [[Opening seafloor shot]], waiting on Jordan's pick. The Otter's TVs show a placeholder newsreader, so the seafloor news picture still has to be made; pass 2 uses a stand-in, and the frame cuts off the last 1 of HARBOUR 11.
+- NWS 010's seafloor set is built and rendered: see [[Opening seafloor shot]]. The news picture for the Otter's TV is made too, but not placed; pass 2 still shows a stand-in, whose frame cuts off the last 1 of HARBOUR 11.
 - NWS 050: tested, and the window behind the bar does not reflect Gabe. A dim mirrored stand-in behind the glass was tried in pass 2 and can't be read either. The shot needs a proper answer.
 - Lengths are guesses from the draft lines. They change when the lines do.
 - Unreal camera pass 2 is built (before the change, so OTR 070 still sends Declan the wrong way), with every shot rendered as a clip: `LS_PRO_<Scene>_SH####` and one `LS_PRO_<Scene>_Master` per scene. The script is in the project files at `pier-storyboards/unreal-jobs/03-camera-pass-v2/` and the clips in `03-results/`.
