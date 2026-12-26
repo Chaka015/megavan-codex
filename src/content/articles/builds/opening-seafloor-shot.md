@@ -2,14 +2,16 @@
 title: "Opening seafloor shot"
 type: "build"
 canon: "Proposed"
-summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Jordan picked the long crack on Dec 24; version 3 is in Unreal and passed its art check. The fishing line is still Jordan's call."
+summary: "The demo's first image: one 18-second sink from under a fishing boat to the glowing cracks on the seafloor. Mockups, camera path, what to build and what to leave out. Jordan picked the long crack on Dec 24; version 3 is in Unreal and passed its art check. Jordan approved the clip on Dec 25."
 aliases: ["Seafloor set", "NWS 010", "The sink", "Cold open"]
 tags: ["production", "cinematics", "vfx", "prologue"]
-fields: {"area": "Prologue: the pier", "level": "LVL_PRO_Seafloor, its own small level", "status": "Version 3 is in Unreal and passed the Art Director, Dec 25. Finished apart from Jordan's pick on the fishing line. The matching TV picture is made, not yet in the Otter", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-25"}
-related: ["The glow and the late news", "Opening pier storyboards", "The glow", "Prologue story", "Harbour boats build"]
+fields: {"area": "Prologue: the pier", "level": "LVL_PRO_Seafloor, its own small level", "status": "Version 3 is in Unreal and passed the Art Director, Dec 25. Jordan approved the clip. The matching TV picture is made, not yet in the Otter", "lead": "Environment Art, VFX and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-25"}
+related: ["Late news on the bar TV", "The glow and the late news", "Opening pier storyboards", "The glow", "Prologue story", "Harbour boats build"]
 decisions:
   - date: 2026-12-24
     text: "The seafloor is one long crack: a winding line with a single bright heart, running off into the dark. Picked over cracks bursting from one point. Approves building it as a film-only set."
+  - date: 2026-12-25
+    text: "The opening fall and its cut to the news on the TV are approved: \"It's great.\" Next is what plays on the TV after it: a talking head with the glow picture in picture, then a talk with someone else."
 gallery:
   - src: /images/opening-seafloor-shot/tv-picture.jpg
     caption: "Proposed: the news picture on the bar TV in NWS 020, made from the last frames of this shot. The wording is a suggestion."
@@ -72,7 +74,7 @@ One shot, 18 seconds, no cuts. The camera drops straight down and tilts one way 
 The set is about 95 m deep and stands in for something much deeper. The dark stretch around 0:07 hides that, and can be made longer without building more.
 
 ## Waiting on Jordan
-- **The fishing line.** The boards had an anchor line reaching the glow. Here it is a fishing line that runs out long before the bottom, to show the glow is out of reach.
+- **The fishing line.** The boards had an anchor line reaching the glow. Here it is a fishing line that runs out long before the bottom, to show the glow is out of reach. Jordan approved the clip that has the fishing line (Dec 25) without naming the line, so it stays unless Jordan says otherwise.
 
 - **Wording in the script.** The scene says the TV pictures are "shot from below", and [[The glow]] says it is "visible only from below". This shot takes both to mean from under the water, looking down.
 
@@ -113,6 +115,7 @@ Proposed, not seen by Jordan before Dec 25. It starts on the last frame of this 
 - `NWS_020_tv_loop.mp4`: the same 10 seconds with the strap already up. It repeats without a jump.
 - Both are 4:3, 1280 x 960, 24 fps. The Otter's screen is closer to square, so crop the sides (keep x 36 to 1088). Don't squeeze it.
 - Suggested words: LIGHT ON THE SEAFLOOR, and "Tonight: the first pictures" from the anchor's first line.
+- What plays after it: [[Late news on the bar TV]].
 - It isn't in Unreal. The Otter's TV sits in the pier level, which is Tony's for now.
 
 ## Technical notes
