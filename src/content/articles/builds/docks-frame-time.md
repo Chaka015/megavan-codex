@@ -2,10 +2,10 @@
 title: "Docks frame time"
 type: "build"
 canon: "Draft"
-summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. First fix saved Dec 24."
+summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. First fix saved Dec 24, second tried Dec 26."
 aliases: ["Docks performance", "Docks frame rate"]
 tags: ["production", "docks", "performance"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "First fix saved, second written", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-26"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "First fix saved, second tried and waiting on Jordan", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-26"}
 related: ["Docks greybox build", "Docks stealth test build"]
 ---
 ## Now
@@ -41,30 +41,43 @@ The frame time drifts by up to 1 ms on its own.
 ## First fix: the doubles (saved Dec 24)
 The seven doubles moved to a sublevel, `LVL_MV_Prologue_Docks_ShotCast`, that Play doesn't load. In the editor they stay where they were, for Jordan to restage. A cutscene that needs them has to load that sublevel first. All docks tests and the linked prologue passed afterwards.
 
-## Second fix: people rest while nobody can tell (Proposed, not run in Unreal yet)
-`BP_MV_GB_Rest`, one in the docks, turns updates off and on in Play. Nothing of Tony's is edited. The first try in Unreal is a trial that saves no map; if the gain is real, Jordan decides.
+## Second fix: people rest while nobody can tell (Proposed, waiting on Jordan)
+`BP_MV_GB_Rest`, one in the docks, turns updates off and on in Play. Nothing of Tony's is edited. It was tried in Unreal on Dec 26 without saving the map. Jordan decides whether it goes in.
 
-| What rests | When | Saved in the trial |
+Switched off and on by turns, five times each, middle frame in the editor:
+
+| Place | Off | On | Saves |
+|---|---|---|---|
+| The truck lot | 21.3 ms | 18.8 ms | 2.5 ms, but this spot was noisy |
+| The yard from Gate 1 | 17.7 ms | 16.5 ms | 1.2 ms |
+| The long leg past Gate 2 | 17.3 ms | 15.7 ms | 1.6 ms |
+
+With it on, 26 to 30 people were resting. The resting test passed 14 of 14, docks 7 of 7, crew hide 7 of 7, first guard 9 of 9 and alarm guards 15 of 15. The dwarf and Guard Shot noticed Gabe in 0.9 seconds with it on or off. A resting guard out of view, 23 m from the camera, woke at once and came when the dwarf was shot. A placed guard at 45 m and the dwarf at 5 m look the same in both states. Guard Two's pictures don't show it, because he was awake in both.
+
+What rests, with savings from the Dec 24 trial of the separate parts:
+
+| What rests | When | Saved on Dec 24 |
 |---|---|---|
 | The body meshes of about 22 placed guards nobody drives | over 40 m away, or out of view beyond 20 m | 0.5 to 0.9 ms |
 | The cameras inside our eight guards and workers | while the man is calm | 0.4 to 0.6 ms |
 | The MetaHuman those eight wear | out of view beyond 20 m | 0.3 to 0.5 ms, 1.8 on the long leg |
-| The hidden men under the dwarf and the three orc workers | whenever they are calm, near or far | not measured yet |
+| The hidden men under the dwarf and the three orc workers | whenever they are calm, near or far | not measured separately |
 
 The dwarf's and the workers' finished bodies never rest. The two alarm guards are left out, because `BP_MV_GB_MoreGuards` puts them to sleep and wakes them itself.
 
-The Dec 24 trial froze slightly different sets, so the real saving may differ. A guard's own mesh, brain, senses, walking and sounds never rest. One who notices something, is down, or has a gun in hand has everything on. Freezing all eight completely would save about 3.3 ms, so that is the most there is to win from them.
+A guard's own mesh, brain, senses, walking and sounds never rest. One who notices something, is down, or has a gun in hand has everything on. Freezing all eight completely would save about 3.3 ms, so that is the most there is to win from them.
 
 ## Still open
-- On the long leg, one run after the first fix had a slow patch: one frame in twenty took 85 ms. The cause isn't known. Job 4 records it.
+- The slow patch seen once on the long leg after the first fix, one frame in twenty at 85 ms, didn't come back in a three-minute recording on Dec 26. The only two frames over 40 ms were single ones of about 74 ms; the recording has the memory clearing for one of them. The cause of the first patch was never found.
 - How fast the game runs without the editor around it.
 
 ## Gotchas
 - Hidden in game doesn't mean free. A hidden character still animates, moves and thinks.
 - Don't set "only animate when seen" on Tony's characters. The visible MetaHuman copies its pose from a hidden mesh, `RetargetProxy`, which is never seen, so it would stop for good.
 - In Python, `set_editor_property` on a person in Play rebuilds them, and guards lose their brain. Pass `PropertyAccessChangeNotifyMode.NEVER`.
+- A trace that starts before Play also shows frames of 80 to 260 ms. That is the editor opening the Play window, not the game.
 - Old searchlights that are hidden keep turning, but resting them saved nothing we could measure.
 - When actors move between maps, a camera's editor helper parts (`BillboardComponent`, `CameraProxyMeshComponent`, `DrawFrustumComponent`) get new numbers. That is harmless.
 
 ## Files
-Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the second), and `results1/`, `results2/`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`.
+Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saves the second, only after Jordan's yes), and `results1/`, `results2/`, `results4/`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`.
