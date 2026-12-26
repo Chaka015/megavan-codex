@@ -32,7 +32,9 @@ The docks were built part by part, and nobody had looked at them as one curve. *
    - The beam waits on the quay corner as you come down, at most 4 seconds, then sweeps away. Watch it go and follow it, or walk into it.
    - Goblin Two waits by the dark row nearest the ladder. One more goblin stands out of sight between the stacks.
    - On a lock they run to spots beside the way to the ladder and face you. They must leave a gap to get past.
-2. **The guard called to Lu's box starts about 6 seconds after the jump into the panel**, not 1 second after clipping on. In our estimate Lu is caught in about 3 of 10 tries, against nearly always today.
+2. **The guard called to Lu's box arrives about 31 seconds after the first jump into a panel**, and up to 6 seconds sooner after a second wrong press. He never sets off before 6 seconds. This replaces our first idea, setting off after 6 seconds: a guard on his round can be so close that Lu was caught 10 seconds in.
+   - **Measured in Unreal on Dec 25**, in the hacking test level with a simulated player. All 4 clean hacks opened the gate, in 13 to 16 seconds. With two wrong presses 3 of 4 opened it, in 16 to 21 seconds, and one was caught at 31. Doing nothing got Lu pulled off at 32.5 seconds, 3 times out of 3.
+   - A real player will be slower than the script, so the number stays until Jordan has played it. Details: [[Docks stealth test build]].
 3. **Yard guards are armed and fire once they are sure of you, but only together with a limit on sprint.** Bursts of 2 with 2 to 3 seconds between them, after a full second of warning. Tony's guards fire bursts of 3 with 1.5 to 2.5 seconds between, after about 0.3 seconds. Those numbers stay for the last run, so the soldiers feel worse than the yard. The first guard still never fires.
 
 The quay stays open, with no cover added. The chasing soldiers, the alarm clock and the light's own speed and width stay as they are.
