@@ -24,7 +24,7 @@ The TV is on in the background the entire time, distant and muffled, and sound e
 INT. THE FLYING OTTER - NIGHT
 
 On the TV above the bar, across the room, distant and muffled, under Gabe and Declan.
-ANCHOR (on TV): We go live to the pier, where one skipper says he took his boat straight over it. # vo: ANC_LAT_001
+ANCHOR (on TV): We go live to the pier, where one skipper says he went straight over it, before those waters were closed. # vo: ANC_LAT_001
 REPORTER (on TV): He has fished the strait for thirty years. Skipper, what did you see out there? # vo: REP_LAT_001
 SKIPPER (on TV): Nothing. You can't see it from up top. It's just black water. # vo: SKI_LAT_001
 REPORTER (on TV): Then how do you know you went over it? # vo: REP_LAT_002
@@ -32,9 +32,9 @@ SKIPPER (on TV): We put the lines in at nine. I looked at my watch, and it was m
 SKIPPER (on TV): Three hours. There's three of us aboard, and not one of us can tell you where they went. # vo: SKI_LAT_003
 REPORTER (on TV): Could you have fallen asleep? # vo: REP_LAT_003
 SKIPPER (on TV): All three of us? Standing up? # vo: SKI_LAT_004
-REPORTER (on TV): Pacific Crown says it's a mineral deposit, and that it's perfectly safe. # vo: REP_LAT_004
-SKIPPER (on TV): Then Pacific Crown can go and fish it. # vo: SKI_LAT_005
-REPORTER (on TV): Will you go back out? # vo: REP_LAT_005
+REPORTER (on TV): Pacific Crown has closed the area. They say it's too dangerous to go near. # vo: REP_LAT_004
+SKIPPER (on TV): Could have told us that a month ago. # vo: SKI_LAT_005
+REPORTER (on TV): And if they open it again, will you go back? # vo: REP_LAT_005
 The skipper takes a while to answer.
 SKIPPER (on TV): Boat's for sale. # vo: SKI_LAT_006
 ANCHOR (on TV): Thank you. Still to come, a driver on the swamp road says a kraken ate his truck. He blames the radio. # vo: ANC_LAT_002
@@ -45,7 +45,7 @@ ANCHOR (on TV): And the weather. Rain tonight. Rain tomorrow. If you're on the s
 ## Writer notes
 
 - **Proposed, needs Jordan's yes:** every line.
-- **What the skipper knows:** the glow can only be seen from below, so he saw nothing. All he has is the missing time. The three hours come from the caption on the TV mockup.
+- **What the skipper knows:** the glow can only be seen from below, so he saw nothing. All he has is the missing time. He went over before Pacific Crown blocked off the areas where it shows (Jordan, Dec 26: they are closed because of the danger). The three hours come from the caption on the TV mockup.
 - **The last two anchor lines** reuse [[HARBOUR 11]]'s approved kraken headline and weather card. He reads them as seriously as the glow.
 - **Voices:** the anchor never smiles. The reporter is brisk and wants a clean answer. The skipper uses as few words as he can and isn't trying to be funny. None of them has a name yet.
 

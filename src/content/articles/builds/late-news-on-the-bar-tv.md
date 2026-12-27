@@ -57,7 +57,7 @@ Neither has a name.
 ## Open
 
 - Jordan's word on the two looks, and their names.
-- The words. The straps are suggestions. The skipper's lost hours come from the anchor's draft line about crews and lost time; the number three is made up. The same draft says crews saw things "they would not describe on camera", so the skipper should talk only about the lost time.
+- The words. The straps are suggestions. The strap “No danger to the public”: Pacific Crown is now wrong and has to be redrawn: Pacific Crown has closed those waters because of the danger (Jordan, Dec 26). The skipper's lost hours come from the anchor's draft line about crews and lost time; the number three is made up. The same draft says crews saw things "they would not describe on camera", so the skipper should talk only about the lost time.
 - The interview now has a draft, [[The late news, under Declan's pitch]] (Dec 26), waiting on Jordan. It runs longer than the lengths in the table above, so the pictures need re-timing once the words are settled.
 
 ## For the final version

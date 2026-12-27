@@ -11,6 +11,7 @@ source: "World Bible, section 5"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 featured: true
 gallery: [{"src": "/images/the-glow/shallow-pocket.jpg", "caption": "Scavengers harvesting glowing cracks in a shallow cove", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}, {"src": "/images/the-glow/first-sighting-deep.jpg", "caption": "The glow far below a fishing boat (first sighting)", "kind": "concept", "status": "Approved", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}]
+decisions: [{"date": "2026-12-26", "text": "Pacific Crown has blocked off the areas where the glow is showing, because of the danger. Nobody is supposed to be able to get close, and Pacific Crown does not tell the public it is safe.", "quote": "they've blocked out the areas where it's showing due to the danger"}]
 ---
 The glow is why the story happens here. Small earthquakes follow a rhythm, the seafloor is cracking around the islands, and something glows down there, visible only from below. It causes hallucinations in human sailors and boats that go near it. Humans find it first because dwarves and orcs can't swim well and rarely go on the water.
 
@@ -19,6 +20,8 @@ The glow is why the story happens here. Small earthquakes follow a rhythm, the s
 
 ## Where it is
 Mostly in the deepest water, which makes it hard to reach and easy for megacorps and the [[The Dominion|Dominion]] to block off, with a few shallow pockets that anyone can reach. The ore surfaces in the open, so nobody owns it.
+
+By the prologue night, [[Pacific Crown]] has blocked off the areas where it is showing, because of the danger. People aren't supposed to be able to get close (Jordan, Dec 26).
 
 ## Look
 Tentatively a pearl-white core with a jade halo, meant to read as alive and anti-tech next to the city's neon.
