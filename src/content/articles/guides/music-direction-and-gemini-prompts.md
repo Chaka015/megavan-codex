@@ -9,9 +9,9 @@ fields: {"topic": "Music", "applies_to": "Any music made for the game with Gemin
 related: ["The Flying Otter: Declan's pitch", "The glow and the late news", "Sound shot list", "Wwise integration build"]
 source: "Jordan, Dec 26, 2026; Google's Gemini and Lyria pages, read the same day"
 source_url: "https://support.google.com/gemini/answer/16901237"
-decisions: [{"date": "2026-12-26", "text": "Music is made in Gemini from our own written descriptions, instead of searching for existing tracks. The influences are HEALTH, Nine Inch Nails, Hans Zimmer, Jóhann Jóhannsson, Max Richter, Jon Hopkins and Howard Shore.", "quote": "I would rather be coming up with the right descriptions rather than trying to find already written music."}, {"date": "2026-12-26", "text": "The music has to be able to reach the grand heights of an epic fantasy score, beyond what industrial music reaches alone.", "quote": "because this is an epic fantasy, ultimately, we need to hit the grand heights of things of music beyond Health."}, {"date": "2026-12-26", "text": "Jordan already has a temp piece for the opening shot. The talk between Gabe and Declan is the first piece to make.", "quote": "I have a little piece of music that is fine for temp for the opening shot, but I need something for the conversation between Gabe and Declan"}, {"date": "2026-12-26", "text": "The Gemini music work uses a notebook, with any extra material that helps put in it.", "quote": "gemini is going to work better if we use 'notebooks' - so if there's additional materials you think we should put in there, we should."}]
+decisions: [{"date": "2026-12-26", "text": "Music is made in Gemini from our own written descriptions, instead of searching for existing tracks. The influences are HEALTH, Nine Inch Nails, Hans Zimmer, Jóhann Jóhannsson, Max Richter, Jon Hopkins and Howard Shore.", "quote": "I would rather be coming up with the right descriptions rather than trying to find already written music."}, {"date": "2026-12-26", "text": "The music has to be able to reach the grand heights of an epic fantasy score, beyond what industrial music reaches alone.", "quote": "because this is an epic fantasy, ultimately, we need to hit the grand heights of things of music beyond Health."}, {"date": "2026-12-26", "text": "Jordan already has a temp piece for the opening shot. The talk between Gabe and Declan is the first piece to make.", "quote": "I have a little piece of music that is fine for temp for the opening shot, but I need something for the conversation between Gabe and Declan"}, {"date": "2026-12-26", "text": "The Gemini music work uses a notebook, with any extra material that helps put in it.", "quote": "gemini is going to work better if we use 'notebooks' - so if there's additional materials you think we should put in there, we should."}, {"date": "2026-12-26", "text": "Declan's pitch should sound like someone being asked to do a heist, not sorrowful or longing. No guitar. The industrial and electronic direction is the better start; a little piano is fine.", "quote": "2 is the better start. i don't hate piano being in there - but i'm getting too much guitar in these. remove that. all of them are too sorrowful and longing. it's not the right tone at all. it's not asking someone to do a heist."}, {"date": "2026-12-26", "text": "Music prompts stay under 1,000 characters.", "quote": "keep these descriptions under 1000 chars"}]
 ---
-The influences and the goal are Jordan's. The scene reading, the shared settings and every prompt are proposals, and none of the prompts has been run yet.
+The influences, the goal and the tone of the pitch are Jordan's. The settings and the prompts are proposals. Jordan ran the first set on Dec 26 and turned down its tone; the second set, below, hasn't been run yet.
 
 ## Influences, in words Gemini can use
 Google's own guide says to describe the sound instead of naming artists, so the names stay out of the prompts.
@@ -27,60 +27,61 @@ Google's own guide says to describe the sound instead of naming artists, so the 
 | Howard Shore | Themes that start small on one instrument and return for full orchestra, horns and choir |
 
 ## Shared settings
-Every prologue piece asks for **D minor, 60 BPM, 4/4**. One bar is then exactly four seconds, so loops are easy to cut, and separate pieces have a chance of crossfading. Gemini may not hit them exactly, so check each result. If the opening's temp piece turns out to be in another key, change these to match it.
+Prologue pieces ask for **D minor, 4/4**, so separate pieces have a chance of crossfading. The pitch runs at **96 BPM**, where one bar is exactly 2.5 seconds, so loops are easy to cut. Slower scenes can use 60 BPM, which is four seconds a bar. Gemini may not hit these exactly, so check each result.
 
 ## The scene: Declan's pitch
-- **Play Gabe's regret, not Declan's lie.** Nothing in Declan's manner gives him away, so the music shouldn't either. At most, one low note is slightly wrong, for a second viewing.
-- **Declan's warmth is real.** He means it about being around more.
-- **The one lift** is "I need you on this one, kid". It lands somewhere the money didn't, then Gabe covers it.
-- **It has to loop.** The player asks the questions in any order. Each prompt asks for a short start, a long steady middle to loop, and a lift with an ending to cut off and play when Gabe says yes.
+- **It's a heist proposition** (Jordan, Dec 26). Somebody leans in and offers a dangerous job. The pull is temptation, nerve and momentum. Gabe's regret stays in the acting, not the music.
+- **No guitar.** The grit comes from synth bass and metal.
+- **Don't point at Declan's lie.** The danger belongs to the job, not to him.
+- **The one shift** is Gabe saying yes: the groove locks in and leans forward.
+- **It has to loop.** The player asks the questions in any order. Each prompt has a short start, a long steady middle to loop, and a harder section with an ending to play when Gabe says yes.
 - **It sits under two low male voices**, so there is no lead melody and the middle of the sound stays open.
 
-### 1. The old friend (piano and strings; try first)
+### 1. The proposition (start here)
 ```text
-Compose a full-length instrumental track, about 2 minutes 30 seconds. Intimate modern classical underscore for a quiet late-night scene: a warm harbour bar in the rain, two old friends, one worn down by regret. 60 BPM, 4/4, D minor.
+Instrumental, 2:30. Sly, low-slung industrial electronic groove: someone leans in and offers you a dangerous job. Cool, conspiratorial, tempting, quietly thrilling. 96 BPM, 4/4, D minor.
 
-A felt-dampened upright piano, recorded so close that the hammers and pedal creak are audible, plays a sparse four-note figure with long gaps between phrases. A small string group holds slow, quiet chords with barely moving bows, worn by tape wobble and hiss. Far beneath, one sustained low synth note sits very slightly out of tune.
+A thick, rubbery analogue synth bass plays a short, catchy, syncopated riff with plenty of space. Dry muffled kick and clicks of struck metal keep a confident, unhurried strut. Close, dampened piano stabs single low notes in the gaps, used like percussion. Electrical hum and a faint ticking pulse underneath.
 
-0:00 piano alone. 0:16 strings and low note enter, then stay level, with no build. 1:52 the strings swell gently into one warm, open major chord. 2:16 everything falls away except the piano and the low note.
+0:00 bass riff and ticking only. 0:20 kick, metal and piano enter, then stay level and hypnotic. 1:50 the bass gets dirtier, a driving sixteenth-note synth pulse locks in and the groove leans forward. 2:20 stops dead on one low piano note.
 
-Tender, tired, restrained. Keep the middle of the sound sparse and open. No drums, no lead melody, no suspense effects, no fade-out. Instrumental only, no vocals.
+Dry, tight, restrained, full of intent. Leave space in the midrange. All grit comes from synthesizers. No guitar, no strings, no sustained emotional chords, no sad melody, no vocals.
 ```
-**Listen for:** sadness without sentimentality. If it sounds like a commercial, it has failed.
+**Listen for:** the bass riff. You should want to say yes to the job.
 
-### 2. The job (industrial and electronic)
+### 2. Clockwork (planning, tension)
 ```text
-Compose a full-length instrumental track, about 2 minutes 30 seconds. Slow, hushed industrial electronic music with a human ache underneath: a late-night harbour bar in the rain, and a tired man being pulled back into his old life. 60 BPM, 4/4, D minor.
+Instrumental, 2:30. Tense, precise, minimal industrial electronica, like a plan laid out on a table one piece at a time. Alert, clever, dangerous, controlled. 96 BPM, 4/4, D minor.
 
-A muffled kick like a heartbeat through a wall. A soft analogue synth pulse in sixteenth notes, dark and filtered, opening and closing very slowly, made of small gritty textures. Bowed steel, a groaning ship's hull and electrical hum, all distant. A heavily distorted guitar holds long chords, played very quietly and far away. A warm, slightly detuned synth pad glows above it.
+Dry ticking made of tiny metal clicks and relay switches. A muted sixteenth-note analogue synth sequence, dark and clipped, changes one note every few bars. Deep, short sub-bass hits on the off-beat. Dampened piano repeats one low note like a warning light. Short bursts of machine noise answer it.
 
-0:00 hum and heartbeat only. 0:16 the pulse and pad enter, then stay level and hypnotic. 1:52 the distorted guitar and bass bloom into a slow, wide, beautiful wall of sound. 2:16 it cuts back to hum and heartbeat.
+0:00 ticking and the single piano note. 0:20 synth sequence and sub-bass enter, then stay level and hypnotic. 1:50 a heavy mechanical kick drops in and every part locks together, moving with purpose. 2:20 everything cuts at once, leaving two ticks.
 
-Heavy but gentle, intimate, worn. Keep the middle of the sound sparse and open. No snare, no hi-hats, no dance beat, no lead melody, no fade-out. Instrumental only, no vocals.
+Cold, exact, exciting. Leave space in the midrange. No guitar, no strings, no pads, no sad melody, no vocals.
 ```
-**Listen for:** weight at low volume. The lift at 1:52 is the test of whether the noise can be beautiful.
+**Listen for:** curiosity and pressure. It should feel like the clock has started.
 
-### 3. The weight (low strings and organ)
+### 3. The old crew (swagger, more piano)
 ```text
-Compose a full-length instrumental track, about 2 minutes 30 seconds. Slow, solemn orchestral chamber music, dark and close, like the first quiet pages of a very large story. A man at a bar window at night, looking at black water, thinking about what he has lost. 60 BPM, 4/4, D minor.
+Instrumental, 2:30. Smoky, dirty, swaggering industrial groove with a crooked grin: two old professionals, one last job. Confident, wry, a little sleazy, a little menacing. 96 BPM with a half-time feel, 4/4, D minor.
 
-A solo cello in its low register plays a slow rising three-note phrase that always falls back before it arrives, with long silences between. Violas and double basses hold a rough, breathing drone. A pipe organ plays its lowest pipes very quietly, with audible air. Large wooden room, natural reverb.
+Worn upright piano plays a short, crooked, bluesy riff in its low register, dry and rhythmic. An overdriven synth bass doubles it an octave down. Heavy, lazy half-time beat of muffled kick, struck pipe and brushed metal. Bursts of tape noise and electrical crackle fill the gaps.
 
-0:00 drone alone. 0:16 cello and organ enter, then stay level and patient. 1:52 a single distant French horn answers and finally completes the cello's phrase, over a warm major chord. 2:16 it falls back to the drone.
+0:00 piano riff alone, dry and close. 0:20 bass and beat enter, then stay level. 1:50 the bass overdrives and pounding metal percussion joins, bigger and bolder. 2:20 drops back to the piano riff, which stops halfway through.
 
-Grave, noble, restrained. Keep the middle of the sound sparse and open. No percussion, no choir, no fast strings, no trailer-style build, no fade-out. Instrumental only, no vocals.
+Loose, heavy, knowing. Leave space in the midrange. All distortion comes from synthesizers. No guitar, no strings, no sad melody, no lounge jazz, no vocals.
 ```
-**Listen for:** the horn at 1:52. If that phrase stays in your head, it could become the game's theme.
+**Listen for:** charm with trouble in it. If it turns into bar-room jazz, it has gone too far.
 
 ### Not for this scene: the same palette at full height
 This tests whether the ingredients can carry the epic moments later.
 
 ```text
-Compose a full-length instrumental track, about 3 minutes. Epic fantasy orchestral score fused with slow industrial music. Vast, tragic, then triumphant: an ancient power waking under a modern harbour city. 60 BPM, 4/4, D minor, ending in D major.
+Instrumental, 3:00. Epic fantasy orchestral score fused with slow industrial music. Vast, ominous, then triumphant: an ancient power waking under a modern harbour city. 60 BPM, 4/4, D minor, ending in D major.
 
-0:00 a solo cello plays a slow rising three-note phrase that falls back before it arrives. 0:32 low strings and pipe organ take up the phrase, over a dark sixteenth-note analogue synth pulse. 1:04 huge slow drums and struck steel enter, with distorted bass guitar under the double basses. 1:36 French horns carry the phrase in full, strings surging around them. 2:08 full orchestra, organ, wordless choir and a wall of distorted guitar together, and the phrase finally completes in D major. 2:48 sudden silence, then the cello alone.
+0:00 solo cello plays a slow rising three-note phrase that falls back before it arrives. 0:32 low strings and pipe organ take it up over a dark sixteenth-note analogue synth pulse. 1:04 huge slow drums and struck steel enter, with overdriven synth bass under the double basses. 1:36 French horns carry the phrase in full, strings surging. 2:08 full orchestra, organ, wordless choir and a wall of distorted synthesizers; the phrase finally completes in D major. 2:48 sudden silence, then cello alone.
 
-One theme throughout, growing by adding layers. Majestic, sorrowful, physical. No lyrics, no solo singer, no rapid string clichés, no dubstep drops.
+One theme throughout, growing by adding layers. Majestic, dangerous, physical. No guitar, no lyrics, no solo singer, no rapid string clichés, no dubstep drops.
 ```
 
 ## The Gemini notebook
@@ -97,7 +98,7 @@ You help the director of the game Megavan write prompts for the Create music too
 
 When I describe a scene or give notes on a track, write one complete, standalone music prompt that I can paste into Create music. Do not refer to the notebook or its files inside the prompt, because the music tool may not see them.
 
-Every prompt must state: length, mood in plain words, tempo, key, each instrument and how it is played, what happens at which time, what to leave out, and whether it is instrumental. Default to D minor, 60 BPM, 4/4 and "Instrumental only, no vocals".
+Keep every music prompt under 1,000 characters, spaces included. Every prompt must state: length, mood in plain words, tempo, key, each instrument and how it is played, what happens at which time, what to leave out, and whether it is instrumental. Default to D minor, 4/4 and "Instrumental only, no vocals". Do not use guitar, and do not write sad, longing or sentimental music unless I ask for it.
 
 Never name an artist, band, composer, film or song in a music prompt. Describe the sound instead.
 
@@ -112,8 +113,10 @@ Change one thing in the prompt and run it again. Keep the prompt with every resu
 | Retro synthwave | Leave out "1980s", "neon" and "cyberpunk"; add "no arpeggio melody, no gated drums" |
 | A film trailer | Leave out "epic" and "cinematic"; add "stays at one quiet level throughout" |
 | It fights the voices | Add "fewer notes, longer silences, nothing in the vocal range" |
-| It gives Declan away | Remove the low out-of-tune note; add "warm, sincere, no menace" |
-| It won't loop | Add "same volume and same instruments from 0:16 to 1:52" |
+| Guitar | Change "gritty" and "overdriven" to "analogue synthesizer"; repeat "no guitar" in the first line |
+| Sadness | Take out every sustained chord; add "short notes only, playful, confident" |
+| It makes Declan a villain | Add "charming, wry, no menace" |
+| It won't loop | Add "same volume and same instruments from 0:20 to 1:50" |
 | Voices or singing | Take people talking out of the scene description; repeat "no vocals" at the start |
 
 ## What the tool does (checked Dec 26)
