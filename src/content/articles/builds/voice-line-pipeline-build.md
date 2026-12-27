@@ -9,7 +9,7 @@ fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan'
 related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
 source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
 unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "Both stay out of Diversion until everyone has the Wwise plug-in."}
-decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}, {"date": "2026-12-26", "text": "Gabe, Carrick and the goblins have approved temp voices. Their lines are remade and go into Wwise.", "quote": "Gabe - 5B. Goblins - B"}, {"date": "2026-12-26", "text": "Carrick's temp voice is approved.", "quote": "Carrick - B is approved."}]
+decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}, {"date": "2026-12-26", "text": "Gabe, Carrick and the goblins have approved temp voices. Their lines are remade and go into Wwise.", "quote": "Gabe - 5B. Goblins - B"}, {"date": "2026-12-26", "text": "Carrick's temp voice is approved.", "quote": "Carrick - B is approved."}, {"date": "2026-12-26", "text": "Declan's temp voice is approved: old, mid to low, with no accent.", "quote": "forget the accent - this is a mid to low register voice"}]
 ---
 ## Now
 All 148 lines of the pier scenes have a temp recording and a Wwise event. In Unreal, an 18-line scene run by a mission chart plays them in order with subtitles. Skipping a line cuts its voice, and a replaced recording plays with nothing rewired. The voices are AI placeholders and the scripts are still unreviewed drafts.
@@ -43,11 +43,12 @@ The temp voices Jordan has picked so far. The others are still placeholders.
 | Character | Species | Approved | Made from |
 |---|---|---|---|
 | [[Gabe]] | Human | Dec 26 | Man, 48, naturally low baritone speaking voice, rough and gravelly from years of smoking and drinking. North American accent. Relaxed, deadpan and self-assured, a washed-up hotshot with an easy, half-amused manner. Soft-spoken and dry, never angry, normal conversational pace. |
+| [[Declan]] | Human | Dec 26 | Elderly man, 76, deep, worn, weathered old voice, low register. Audibly aged, a little breathy and gravelly, with the slight unsteadiness of an old man. Neutral North American English. Warm, fatherly, unhurried, speaking quietly to someone he loves like a son. Low pitch throughout. |
 | Carrick | Orc | Dec 26 | A deep, husky, gravel-throated bass voice. Large man, 60, lost half his voice years ago. Gruff but fond, low and rumbling, speaking softly and naturally to an old friend. Low pitch throughout. |
 | Goblin guard | Goblin | Dec 26 | Adult man, 40, harsh, scratchy, pinched nasal voice, rough East London accent. A small, mean, snarling thug with a petty bit of power. Gravelly, sneering, spitting his consonants, fast and aggressive. Then raised 8 semitones, so the body sounds small. |
 | X-ray operator | Goblin | Dec 26 | The guard's description from a different take, raised 7 semitones. |
 
-Jordan's notes behind them: Gabe is a Han Solo type and not aggressive. Carrick is natural, deep and hoarse. Goblins must not sound like children or like men.
+Jordan's notes behind them: Gabe is a Han Solo type and not aggressive. Declan must sound old, in a mid to low register, with no accent. Carrick is natural, deep and hoarse. Goblins must not sound like children or like men. The ages in these descriptions only steer the voice and are not lore.
 
 The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py` redoes lines that drift from a voice's pitch, and `7b_wwise_swap_many.py` puts many new recordings into Wwise at once. The new lines went into Wwise on Dec 26. They are not in Unreal or Diversion yet.
 
