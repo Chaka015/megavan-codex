@@ -2,15 +2,15 @@
 title: "Docks frame time"
 type: "build"
 canon: "Draft"
-summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. Two fixes saved, Dec 24 and Dec 26. Slower again since late Dec 26, cause being measured."
+summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. Two fixes saved, Dec 24 and Dec 26. Most of the late Dec 26 slowdown looks like the editor's own windows, not the game."
 aliases: ["Docks performance", "Docks frame rate"]
 tags: ["production", "docks", "performance"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Both fixes saved; a new slowdown is being measured", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-26"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Both fixes saved; the late Dec 26 slowdown looks like the Play window, one check to go", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-27"}
 related: ["Docks greybox build", "Docks stealth test build"]
 decisions: [{"date": "2026-12-26", "text": "Save the resting guards in the docks: people nobody can see, or who are far off, stop animating.", "quote": "Yes, save it"}]
 ---
 ## Now
-**Slower again since Dec 26, and the cause isn't known yet.** Both fixes are in the docks. Standing still in the editor at Medium, middle frame:
+**Measured slower since Dec 26, and most of that looks like the editor, not the game.** Both fixes are in the docks. Standing still in the editor at Medium, middle frame:
 
 | Place | Dec 24, after the first fix | Dec 26 just after midnight, second fix on trial | Dec 26 late evening, both saved |
 |---|---|---|---|
@@ -18,7 +18,28 @@ decisions: [{"date": "2026-12-26", "text": "Save the resting guards in the docks
 | The yard from Gate 1 | 18.1 ms | 16.5 ms | 22.0 ms |
 | The long leg past Gate 2 | 18.5 ms | 15.7 ms | 21.6 ms |
 
-It is as much slower with the resting switched off, so the resting isn't the cause. Between the last two columns the docks got Lu's hack, the warp keys and changes to the dwarf, and the project got Tony's HeadLook (commit 112). A long editor session or a busier PC could also do it. Lu's hack is worth checking first: its own trial read 18.9 ms before and 22.8 ms after at Lu's box, from single runs. `DocksPerf_job6.zip` switches each one off by turns.
+Comparing two recordings of the long leg, from just after midnight on Dec 26 and from late that evening, the frame grew by 4.9 ms:
+
+| What grew | By about | Why |
+|---|---|---|
+| The editor's own windows | 3.2 ms | In the first recording Play ran inside the level view. In the second it ran in a window of its own, so the editor drew three windows a frame instead of two. |
+| The game | 1.3 ms | The warp keys redrawing their list every frame (0.5), Tony's HeadLook (0.3), and small amounts elsewhere |
+| Unreal's core | 0.4 ms | Not known |
+
+That the Play window causes the first row is a reading of the recordings, not yet tested. `DocksPerf_job7.zip` tests it by playing the same level both ways.
+
+Switching pieces off by turns in the same Play (Dec 26, two places) agrees with the rest:
+
+| Switched off | Saves |
+|---|---|
+| Warp keys (a test tool, not in the game) | 0.8 ms |
+| Our on-screen display | 0.7 to 1.0 ms |
+| HeadLook's parts | 0.3 ms |
+| The dwarf's additions | 0.1 to 0.4 ms |
+| Lu's hack | nothing measurable |
+| Everything of ours | 1.9 to 2.0 ms |
+
+A fresh editor start changed it by 1 ms at most, half resolution by nothing, and the quality settings are the same as on Dec 24.
 
 60 frames a second needs 16.7. The graphics card needs only 4.4 to 4.7 ms, so the limit is the processor.
 
@@ -73,11 +94,13 @@ The dwarf's and the workers' finished bodies never rest. The two alarm guards ar
 A guard's own mesh, brain, senses, walking and sounds never rest. One who notices something, is down, or has a gun in hand has everything on. Freezing all eight completely would save about 3.3 ms, so that is the most there is to win from them.
 
 ## Still open
-- Why the docks got 3 to 6 ms slower during Dec 26.
+- Whether playing inside the level view brings back the 3 ms.
+- Cheaper warp keys and display: the list redraws only when it changes, and the display stops searching the level for a pinned spot when there is no lane guard. Written and checked outside Unreal, not in the project yet.
 - The slow patch seen once on the long leg after the first fix, one frame in twenty at 85 ms, didn't come back in a three-minute recording on Dec 26. The only two frames over 40 ms were single ones of about 74 ms; the recording has the memory clearing for one of them. The cause of the first patch was never found.
 - How fast the game runs without the editor around it.
 
 ## Gotchas
+- Take every frame reading with the same kind of Play and the same editor windows open. Readings from different days may not compare otherwise.
 - A guard knocked out near the dwarf gets woken by him within two seconds, as he should in the game. A test that knocks someone out has to keep the others busy first.
 - Hidden in game doesn't mean free. A hidden character still animates, moves and thinks.
 - Don't set "only animate when seen" on Tony's characters. The visible MetaHuman copies its pose from a hidden mesh, `RetargetProxy`, which is never seen, so it would stop for good.
@@ -87,4 +110,4 @@ A guard's own mesh, brain, senses, walking and sounds never rest. One who notice
 - When actors move between maps, a camera's editor helper parts (`BillboardComponent`, `CameraProxyMeshComponent`, `DrawFrustumComponent`) get new numbers. That is harmless.
 
 ## Files
-Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saved the second), `DocksPerf_job6.zip` (measures the new slowdown), and `results1/`, `results2/`, `results4/`, `results5/`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`, and from before the second in `Saved/Backups/DocksRest_20261226_231120`.
+Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saved the second), `DocksPerf_job6.zip` (measured the new slowdown), `DocksPerf_job7.zip` (the Play window, and two small savings), and `results1/`, `results2/`, `results4/`, `results5/`, `results6/`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`, and from before the second in `Saved/Backups/DocksRest_20261226_231120`.
