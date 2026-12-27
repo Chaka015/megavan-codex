@@ -74,12 +74,13 @@ Jordan, Dec 27: "Are the shots missing because our aim isn't tight enough?" and 
 - **The tests only counted kills.** A torso hit takes 50 of 100 health, so one shot to the chest never kills. That is probably why the earlier shots looked like misses.
 - **The focused ring is about four times too wide.** At 0.4° it should be 6.7 pixels in radius, and the display never draws it smaller than 26. Jordan was right.
 - **There is no zoom.** The view stays at 90° while aiming.
+- **Jordan's rule since then (Dec 27):** fully zoomed in, every shot hits, for everyone and every gun. See [[Gameplay design: Shooting feel (decided Nov 25 to 26)]].
 - **A wounded guard doesn't react** before the next shot, 4 to 6 seconds later. Open: he probably should.
 - She fired the pistol. The rifle is a stand-in, 0.3° less accurate. There is no sharpshooter's rifle yet, though [[Gameplay design: Roles]] gives her a scope and a silenced shot.
 
 **Built for the test level, not yet run in Unreal:**
 - A ring that shows the true spread, in this level only.
-- On the roof Wren's settled aim is 0.15°, so one shot at the head should kill. Claude's idea, to try out. Everyone else's aim stays as it is.
+- On the roof Wren's settled aim is 0.15°, so one shot at the head should kill: 5 of 5 in Unreal. The full focus rule replaces this once it is in.
 - While Wren is played, the goal's marker shows where to climb, then the guard. There is only ever one marker.
 - She stays on the roof when the player swaps away. Once Lu's gate is open she is put on the ground while out of view, because she can't find her own way down.
 

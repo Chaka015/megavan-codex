@@ -4,7 +4,8 @@ type: "gdd"
 canon: "Canon"
 summary: "Jordan's calls while playing the prototype."
 tags: ["design"]
-fields: {"doc": "GDD", "area": "Docks vertical slice", "part_of": "[[Gameplay design]]", "order": 1000, "updated": "2026-12-21"}
+decisions: [{"date": "2026-12-27", "text": "Fully zoomed in, a shot always hits what the player aims at. Full focus takes about one second. Replaces the two seconds of November.", "quote": "I want to make sure that when somebody's fully zoomed in, like they're 100% going to hit their target right now. / I think a second to focus works well."}]
+fields: {"doc": "GDD", "area": "Docks vertical slice", "part_of": "[[Gameplay design]]", "order": 1000, "updated": "2026-12-27"}
 related: ["Gameplay design"]
 source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
 source_url: "https://docs.google.com/document/d/1poKQtM5Qkt5ZK4iVD_wVQqBM37GaspOzEFKaT_vdyYs/edit"
@@ -15,7 +16,8 @@ Jordan's calls while playing the prototype.
 * **Camera:** close on Gabe. From the knees up when walking, below the feet when running, with a soft zoom between the two. He sits left of centre so the aim point is clear. Aiming pushes in over the shoulder.  
 * **Aim and fire:** right click aims; left click fires. Without aiming the gun is at his side. A shot from the hip snaps the gun up. The gun has to visibly point where the reticle is.  
 * **Reticle:** a red ring with ticks and a centre dot in the style of his reference. White off target, red on a live target.  
-* **Accuracy:** loose when the aim first comes up, sharpening over about two seconds. Moving and firing loosen it again.  
+* **Accuracy:** loose when the aim first comes up, sharpening to full focus in about one second. **At full focus a shot always goes exactly where the player aims** (Jordan, Dec 27; replaces November's two seconds). Before that, shots can still stray. Moving loosens it again.  
+* **How full focus works (Draft, being built for the docks test level, Dec 27):** the same for every gun and for whoever is played. The view closes in with the aim, and is all the way in only when the next shot is exact. It stays focused while firing: the ring kicks open and shuts again before the gun can fire next. The shotgun keeps a small pattern. A sure hit isn't always a kill: a chest shot still takes 50 of 100.  
 * **Ammo:** 12 rounds a clip. A counter in bold text floats below and to the right of the gun, off the elbow, reading 12/12 down to 0/12. Reloading takes an animation before the next 12\. R reloads. Spare clips are unlimited for now. An empty gun clicks.  
 * **Fire rate:** 0.3 seconds between pistol shots.  
 * **Dive:** left control dives in the direction being pushed, or forward when standing. No shooting during it. No invulnerability yet. He wants a dive, roll and get-up; the roll is in (about 3.5 m), the dive and a separate get-up are not.  
