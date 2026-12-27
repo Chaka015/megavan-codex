@@ -8,19 +8,19 @@ tags: ["production", "audio", "wwise", "voice", "prologue", "unreal"]
 fields: {"area": "Declan's pitch at the Flying Otter, then the other pier scenes", "level": "A copy of Tony's test map, not made yet", "status": "Planned. A small trial is written and has not run in Unreal", "lead": "Audio Lead", "updated": "2026-12-26"}
 related: ["The Flying Otter: Declan's pitch", "Voice line pipeline build", "Conversation player build", "Prologue link: pier to boat in one Play", "Pier walk build"]
 source: "Tony's pitch assets and the Wwise plug-in source, read on Dec 26, 2026"
+decisions: [{"date": "2026-12-26", "text": "Declan's pitch gets the real voices in place of the computer ones.", "quote": "is that scene the official scene? if so - it needs the real vo"}, {"date": "2026-12-26", "text": "The voiced copy of Declan's pitch uses the current script, not the older wording Tony staged. This doesn't mark the script as reviewed.", "quote": "current script."}]
 ---
 Jordan, Dec 26, on Tony's staged pitch: "is that scene the official scene? if so - it needs the real vo". It is, and it still plays computer voices. The new voices go into a **separate copy**. Tony's scene stays as it is until Jordan and Tony decide to replace it. Everything below is a working plan.
 
 ## Where it stands
 | Who | Voice | In the copy |
 |---|---|---|
-| [[Gabe]], Carrick | Approved Dec 26 | Can go in as soon as the trial passes |
-| [[Declan]] | Being remade: he is Japanese and speaks English (Jordan, Dec 26) | Lines, faces and timing wait for the new recordings |
+| [[Gabe]], Carrick, [[Declan]] | Approved and recorded Dec 26 | Go in as soon as the trial passes |
 
 Tony staged 45 lines. **33 match our current script word for word**, 11 have older wording and 1 has been cut. 8 of our lines aren't staged. The script itself is still an unreviewed draft.
 
 ## Wording that differs
-Tony built the scene from the script before the truck story. Proposed: the copy follows the current script, because the old lines describe a break-in, and they name Lu, who should surprise Gabe in [[Outside the Otter]].
+Tony built the scene from the script before the truck story. **The copy follows the current script** (Jordan, Dec 26). The old lines describe a break-in and name Lu, who should surprise Gabe in [[Outside the Otter]].
 
 | Question | Line | Staged now | Current script |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Tony built the scene from the script before the truck story. Proposed: the copy 
 - **Not staged yet, after the yes:** `DEC_OTR_072` "I need you on this one, kid.", `DEC_OTR_073` "Somebody'll meet you down there and see you to the truck.", `GAB_OTR_132` "Somebody got a name?", `DEC_OTR_074` "They'll know you. That's enough.", `DEC_OTR_075` the warning to keep his nose out of the back, `DEC_OTR_076` "Great. Let's go and meet the team."
 - "Who's on it?" also runs in a different order: in the current script, Gabe speaks after Declan's first two lines, not after each one.
 
-The matching lines go in first. The changed ones are a separate step, because they change shots Tony staged.
+Three beats get a new edit from Tony's existing angles: "What's the job?", "Who's on it?" and the yes. With the new recordings all nine beats together run about 143 s, against 134 s in Tony's version. The yes grows most, from 24 s to 37 s.
 
 ## How the copy will work
 - One chart state plays one master sequence, as Tony built it. Each line gets the Wwise event `Play_VO_<voice ID>` in place of the computer recording.
@@ -69,4 +69,4 @@ None of these plays a voice today. The proposal changes nothing in the pier leve
 - The nine `[trim]` lines of the film argument play during the walk today. In the script they come after the goodbye.
 
 ## Files
-`/mnt/project-files/pitch-voices/`: `PitchVoiceTrial.zip` (the trial) and `note-for-tony.txt`.
+`/mnt/project-files/pitch-voices/`: `PitchVoiceTrial_v2.zip` (the trial), `source/` (the new timing, worked out from the recordings' lengths) and `note-for-tony.txt`.
