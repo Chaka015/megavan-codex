@@ -114,6 +114,6 @@ Close the editor; move `Plugins/Wwise`, `Plugins/WwiseSoundEngine`, `MEGAVAN_Wwi
 ## Open
 - Move the Unreal sounds listed above to Wwise, then switch Audio Routing to Wwise only.
 - Try commit 113 on Tony's PC.
-- Voices get muffled when someone stands between them and the camera. A rule is proposed, not decided: see [Keeping dialogue clear](/wiki/voice-line-pipeline-build/#keeping-dialogue-clear-proposed-not-decided).
+- Voices get muffled when someone stands between them and the camera. Jordan decided the rule on Dec 27, and the fix isn't in commit 113: see [Keeping dialogue clear](/wiki/voice-line-pipeline-build/#keeping-dialogue-clear).
 - The licence line above asks for Tony's agreement in writing. That is Jordan's to arrange.
 - Then the migration plan in the Audio Lead's references (event names, buses, RTPCs).
