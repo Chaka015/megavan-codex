@@ -64,7 +64,13 @@ While Guard One walks away, the player swaps to Wren, climbs two containers, cro
 - **A lamp over the standing guard.** At 34 m he is almost invisible. One 8 m lamp should show him and leave the hiding place beside him dark. Calculated, not tried.
 - **Wren held in place.** Left alone, she walks about 17 m back along the roof to follow the player.
 
-**The risk is the point.** Guard One saw her at the end of the walk and after the first shot. A loud shot brings guards within 25 m to where she stood, so she has to move.
+**What the guards do.** From the saved guard rules, not a full play-through:
+- Guard One can see her on the roof. In the test he did, at the end of the walk and after the first shot.
+- Shots are heard within 25 m of the guard who is hit. Guard One is too far away, Guard Two is in range on most of his round, and the dwarf looks but stays at his post.
+- Because she shoots from above, the guards go to the body, not to her.
+- **Not known yet:** a found body calls every free guard, Guard One included, and he could pass Lu's box while Lu is hacking. The lane behind the gate may be busier, not emptier. Both need a test before this is saved anywhere.
+
+In the loud way through Gate 1, Wren already shoots from a height a few minutes earlier. Watch whether this feels like practice or a repeat.
 
 ## How this was measured
 - From the placing plan of Dec 24 and the guard, camera and light positions in the docks, outside Unreal. Along the direct way through each yard, one point every metre.
