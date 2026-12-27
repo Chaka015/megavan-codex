@@ -1,10 +1,16 @@
 ---
 title: "The Flying Otter: Declan's pitch"
 type: scene
-voice: {code: OTR, used: {CAR: 121, DEC: 76, GAB: 132}}
+voice:
+  code: OTR
+  used:
+    CAR: 121
+    DEC: 76
+    GAB: 132
 canon: Proposed
 summary: "Writer pass 2 (Dec 23): Declan's voice pulls Gabe away from the window, and he pitches the job: drive a loaded truck out of the Pac docks tonight. Ends with \"let's go and meet the team\"."
-tags: ["prologue"]
+tags:
+  - prologue
 fields:
   mission: "[[Prologue: the pier]]"
   kind: dialogue tree
@@ -62,7 +68,7 @@ DECLAN: Listen up. It has to be tonight. # vo: DEC_OTR_006
   GABE: What's the job? # vo: GAB_OTR_010
   DECLAN: There's a truck on the Pac docks, over in Mega Van. Loaded and ready to go. You drive it out. # vo: DEC_OTR_010
   GABE: Loaded with what? # vo: GAB_OTR_131
-  DECLAN: Prototype cyberware. Next-generation neural jacks. # vo: DEC_OTR_071
+  DECLAN: Prototype cyberware. Next-gen neural jacks. # vo: DEC_OTR_071
   GABE: Oh, more of that shit, eh. # vo: GAB_OTR_011
   DECLAN: I've an address in the city. You park it, you leave the keys, you walk away. # vo: DEC_OTR_011
 + {not asked_tonight} [Why tonight?]
