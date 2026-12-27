@@ -2,7 +2,7 @@
 title: "The late news, under Declan's pitch"
 type: scene
 voice: {code: LAT, used: {ANC: 3, REP: 5, SKI: 6}}
-canon: Proposed
+canon: Canon
 summary: "What the bar TV says in the background while Declan talks to Gabe: the reporter at the pier and a fishing skipper who lost three hours. Distant and muffled, no subtitles."
 tags: ["prologue"]
 fields:
@@ -11,6 +11,7 @@ fields:
   location: "[[The Flying Otter]], the TV above the bar"
   cast: "News anchor, reporter and fishing skipper, all on TV"
   status: Written
+decisions: [{"date": "2026-12-26", "text": "The background news lines are agreed as written. They play under Declan's pitch and do not lengthen the opening.", "quote": "yes"}]
 ---
 ## Overview
 
@@ -44,7 +45,7 @@ ANCHOR (on TV): And the weather. Rain tonight. Rain tomorrow. If you're on the s
 
 ## Writer notes
 
-- **Proposed, needs Jordan's yes:** every line.
+- **Agreed with Jordan, Dec 26,** line by line in chat.
 - **What the skipper knows:** the glow can only be seen from below, so he saw nothing. All he has is the missing time. He went over before Pacific Crown blocked off the areas where it shows (Jordan, Dec 26: they are closed because of the danger). The three hours come from the caption on the TV mockup.
 - **The last two anchor lines** reuse [[HARBOUR 11]]'s approved kraken headline and weather card. He reads them as seriously as the glow.
 - **Voices:** the anchor never smiles. The reporter is brisk and wants a clean answer. The skipper uses as few words as he can and isn't trying to be funny. None of them has a name yet.
