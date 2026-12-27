@@ -5,10 +5,10 @@ canon: "Proposed"
 summary: "How Ray's scene at Gate 2 and opening the truck in bay 4 could play, and the grey test level for them. A proposal; both the first grey test and the mission chart version pass in Unreal."
 aliases: ["Docks moments test", "Ray's scene in play", "Opening bay 4"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Chart version passed in Unreal, Dec 24; temporary stand-in acting in, Dec 25", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Chart version passed in Unreal, Dec 24; temporary stand-in acting in, Dec 25; goals and hold prompts in, Dec 27", "lead": "Gameplay Lead", "updated": "2026-12-27"}
 related: ["The secondary gate", "The container", "Docks last run: truck to boat", "Docks greybox build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_RayScene", "/Game/Megavan/Greybox/Moments"]}
-gallery: [{"src": "/images/docks-story-moments/plan.jpg", "caption": "Plan of the two moments: yellow is where you play, grey-blue is where you watch.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/story-moments-plan.jpg"}, {"src": "/images/docks-story-moments/play-gate.jpg", "caption": "The grey test in play: trying Gate 2.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/play-choice.jpg", "caption": "The grey test in play: the player's answer over the open case.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/stand-in-acting.jpg", "caption": "Temporary stand-in acting in the test level: Ray on the phone, Ray and Lu, over the case, Lu with the case.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/mission-charts/ray-acting/results/"}]
+gallery: [{"src": "/images/docks-story-moments/plan.jpg", "caption": "Plan of the two moments: yellow is where you play, grey-blue is where you watch.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/story-moments-plan.jpg"}, {"src": "/images/docks-story-moments/play-gate.jpg", "caption": "The grey test in play: trying Gate 2.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/play-choice.jpg", "caption": "The grey test in play: the player's answer over the open case.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/stand-in-acting.jpg", "caption": "Temporary stand-in acting in the test level: Ray on the phone, Ray and Lu, over the case, Lu with the case.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/mission-charts/ray-acting/results/"}, {"src": "/images/docks-story-moments/goal-truck.jpg", "caption": "The goal stays up and the marker shows which container has the cut tape. Gabe faces the camera because the test put him there.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/mission-charts/ray-scene/results/ray_goals_results.zip"}, {"src": "/images/docks-story-moments/prompt-case.jpg", "caption": "The hold prompt at the cases, on keyboard.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/mission-charts/ray-scene/results/ray_goals_results.zip"}]
 ---
 The docks play from the landing to Gate 2, but these two moments were missing. Where the player acts is Claude's proposal, shown to Jordan on Dec 24 and not answered yet. The lines are the unreviewed drafts on [[The secondary gate]] and [[The container]].
 
@@ -26,7 +26,9 @@ The docks play from the landing to Gate 2, but these two moments were missing. W
 | Lu takes a case, Ray shuts the doors | Scene. The headlights scene follows |
 
 ## Try it
-Open `LVL_MV_GB_Moments` and press Play. O jumps to the gate and P to the truck. Hold E to act, 1 and 2 answer, Space skips a line.
+Open `LVL_MV_GB_RayScene` and press Play, or open `LVL_MV_PT_Start`, press Play and then 5. Follow the goal, top left. At the truck doors and the cases, hold E (Square on a pad). Space skips a line.
+
+The first test, `LVL_MV_GB_Moments`, is still there: O jumps to the gate and P to the truck, 1 and 2 answer.
 
 ## How the test works
 - Cameras, lenses and marks come from the docks storyboards, lines from the scene pages by voice ID. A changed line or camera means running one script, not editing a Blueprint.
@@ -51,6 +53,17 @@ Jordan wants missions and conversations on Tony's system (Dec 24), so both scene
 - Sequences need Pause At End, or the player's own view flashes between beats.
 - A scripted knock-out order must have no target, or it is refused.
 - The odd picture of the wheel's first moment was the editor's own window, not the game. Frame by frame, the view cuts straight to the wheel's camera.
+
+## Goals and prompts (in since Dec 27)
+Jordan got stuck at the truck on Dec 26, after "He isn't our man". The chart was waiting for hold E at the cut tape, and the only hint was a debug text that left after 10 seconds.
+
+- Each of the four waits now has a goal card: go to the gate (14), find the trucks (11), find the truck with the cut tape (12), open a case (13). It stays up until it's done. That is this level's own setting; in the docks a goal still leaves after 6 seconds.
+- The marker stays on the doors or the cases until the hold prompt takes over. Holding for 0.4 seconds starts the scene.
+- The display ([[In-game screens build]]) draws the prompt when the newest card's marked actor is a `BP_MV_GB_UsePoint` in reach. In the docks those two spots need the tags `Goal.12` and `Goal.13` and their words in `Does`.
+- **Every wait in a chart needs a goal card, never a debug text.**
+- `MC_GB_Truck` is changed in place, not rebuilt, because `MC_GB_DocksStory` is wired to its exits. That chart's seven "no wire on True" warnings are by design: those branches end there on purpose.
+
+Still hard to see from a few metres, and proposed only: the cut tape is small and dark, and all three containers carry the same number.
 
 ## Stand-in acting (temporary, in since Dec 25)
 Jordan, Dec 24: animation is Tony's, but temporary stand-ins are fine in the test level, as long as Tony knows and they can be wiped. 53 clips, posed by script, live in `/Game/Megavan/Greybox/Mission/TEMP_StandInActing`, on tracks called `TEMP_StandInActing` in our own shots.
