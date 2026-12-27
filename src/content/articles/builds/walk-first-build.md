@@ -40,10 +40,11 @@ Saved in Unreal on Dec 27, not in Diversion. Tests, all with simulated keys:
 |---|---|
 | `LVL_MV_GB_Walk` | 11 of 11 |
 | Pier and docks, through the link | W 170, after Left Alt 340, Shift 550 |
+| Ray's scene, through the link | W 170, after Left Alt 340, Shift 550 |
 | Last run, through the link | W 340, after Left Alt 170, as Jordan chose |
 | The link's own test | 63 of 63 |
 
-Ray's scene hasn't been measured through the link, and nobody has judged the feel by hand yet. The lasting fix belongs in Tony's player Blueprint: a note is ready for Jordan to send.
+Nobody has judged the feel by hand yet. The lasting fix belongs in Tony's player Blueprint: a note is ready for Jordan to send.
 
 **To try it:** open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play, then 2 for the pier walk or 4 for the docks.
 
@@ -52,8 +53,8 @@ Swap to a crew member who is sprinting to catch up and they keep sprinting on W 
 
 - **Cause, confirmed Dec 27:** `CompanionTick` writes the body's whole `CharacterInputState` every frame. When the player takes over, the last value stays, and only letting go of Shift clears WantsToSprint. `HandOff` in the crew manager and the player's unpossess event reset nothing.
 - **Lasting fix:** Tony's, in the hand-over. Note: `note-for-tony-swap-sprint.md`.
-- **Stand-in (Proposed, tested in Unreal but not confirmed saved):** `BP_MV_GB_WalkFirst` clears it on the swap unless Shift is held. In Unreal all three swaps then walked at 170. The newest version waits for Shift to be up for five frames; that wait hasn't run in Unreal. Package: `SwapSprint2.zip`.
-- **Testing it:** letting go of a simulated Tab makes a held simulated Shift read as up for a frame or two. Call `SwapCrew` directly to test a swap with Shift held. A real keyboard hasn't been tried.
+- **Stand-in (Proposed, saved in Unreal Dec 27, not in Diversion):** `BP_MV_GB_WalkFirst` clears it on the swap unless Shift is held. It waits until Shift has been up for five frames, so a dropped frame can't stop a real sprint. Tests with simulated keys: 9 of 9 for swaps, 11 of 11 as before, and the link's own test 63 of 63. It only works where the stand-in is: the prologue link and `LVL_MV_GB_Walk`.
+- **Testing it:** letting go of a simulated Tab makes a held simulated Shift read as up for a frame or two. Calling `SwapCrew` directly avoids that. A real keyboard hasn't been tried.
 - **Maybe the same bug:** WantsToStrafe is left behind the same way. Not tested; it's in the note.
 
 ## Good to know
