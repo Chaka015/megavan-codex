@@ -83,4 +83,4 @@ In the loud way through Gate 1, Wren already shoots from a height a few minutes 
 - "Make every docks goal clear" owns the talk, the goals and the Gate 1 choice.
 - "Design docks stealth and hacking" owns Lu's hack. "Play the docks story moments" owns how Ray leads the walk.
 
-On Miro: [Docks size: today and proposed](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694334221315). [Wren's job in the first yard](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694346176329). Files: `/mnt/project-files/docks-size/`, with the climb results in `wren-path/results/`.
+On Miro: [Docks size: today and proposed](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694334221315). [Wren's job in the first yard](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694346248794). Files: `/mnt/project-files/docks-size/`, with the climb results in `wren-path/results/`.
