@@ -47,6 +47,13 @@ Ray's scene hasn't been measured through the link, and nobody has judged the fee
 
 **To try it:** open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play, then 2 for the pier walk or 4 for the docks.
 
+## A sprint that sticks after a swap
+Swap to a crew member who is sprinting to catch up and they keep sprinting on W alone until Shift is tapped (3 of 3 swaps in `LVL_MV_GB_Buttons`, Dec 27). It's older than the stand-in, and it undoes the walk.
+
+- **Cause, from the Blueprint text:** `CompanionTick` writes the body's whole `CharacterInputState` every frame. When the player takes over, the last value stays, and only letting go of Shift clears WantsToSprint. The crew manager's hand-over function hasn't been read yet.
+- **Lasting fix:** Tony's, in the hand-over. Note: `note-for-tony-swap-sprint.md`.
+- **Stand-in (Proposed, not in Unreal yet):** `BP_MV_GB_WalkFirst` clears it on the swap unless Shift is held. Package: `SwapSprint.zip`.
+
 ## Good to know
 - A guard hears a walk from 320 cm and a jog from about 640.
 - GASP sets the speed from the pace every frame, so changing `MaxWalkSpeed` does nothing. Change `WalkToggle`.
