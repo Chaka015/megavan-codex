@@ -28,7 +28,7 @@ Jordan's order for this half (Dec 23, changed Dec 24): bar, pitch, go outside, m
 Updated Dec 24 ([[Prologue story]]). Scripts 1 to 5 are new drafts waiting on Jordan. The takeoff is older.
 
 1. **The glow and the late news** (cutscene). Ends on Gabe at the back window. Script: [[The glow and the late news]].
-2. **Declan's pitch** (dialogue tree). Drive a truck out of the docks; the driver is dead; keep your nose out of the back. Script: [[The Flying Otter: Declan's pitch]].
+2. **Declan's pitch** (dialogue tree). Drive a truck out of the docks; the driver is dead; keep your nose out of the back. Script: [[The Flying Otter: Declan's pitch]]. The TV in the background: [[The late news, under Declan's pitch]].
 3. **Meeting the team outside** (short cutscene). Wren and Lu are under the pub's canopy. Script: [[Outside the Otter]].
 4. **The walk to the checkpoint** (playable). All four walk and talk. At the security entrance: the window story, Declan's look and his goodbye. Then the player can explore. Script: [[The walk to the checkpoint]].
 5. **The seaplane checkpoint** (as playable as we can make it). Goblins, then the orc guard. Script: [[The seaplane checkpoint]].

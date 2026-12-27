@@ -33,6 +33,7 @@ Jordan, Dec 25: "We need material to go on the tv from there on. But we can move
 
 - The TV is in view for about 31 seconds of cutscene, NWS 020 to 060.
 - After that it only murmurs above Declan's pitch, which runs a bit over two minutes plus the player's own pauses, so the segment needs to loop.
+- Jordan, Dec 26: the TV goes the entire time, distant and muffled, with sound effects for the bulk of it. The extra lines play under the pitch, and the opening stays its length.
 
 ## The order (proposed)
 
@@ -56,8 +57,8 @@ Neither has a name.
 ## Open
 
 - Jordan's word on the two looks, and their names.
-- The words. The straps are suggestions. The skipper's lost hours come from the anchor's draft line about crews and lost time; the number three is made up. The same draft says crews saw things "they would not describe on camera", so the skipper should talk only about the lost time.
-- The interview has no script yet.
+- The words. The straps are suggestions. The strap “No danger to the public”: Pacific Crown is now wrong and has to be redrawn: Pacific Crown has closed those waters because of the danger (Jordan, Dec 26). The skipper's lost hours come from the anchor's draft line about crews and lost time; the number three is made up. The same draft says crews saw things "they would not describe on camera", so the skipper should talk only about the lost time.
+- The interview now has a draft, [[The late news, under Declan's pitch]] (Dec 26), waiting on Jordan. It runs longer than the lengths in the table above, so the pictures need re-timing once the words are settled.
 
 ## For the final version
 
