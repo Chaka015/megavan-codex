@@ -50,9 +50,11 @@ Ray's scene hasn't been measured through the link, and nobody has judged the fee
 ## A sprint that sticks after a swap
 Swap to a crew member who is sprinting to catch up and they keep sprinting on W alone until Shift is tapped (3 of 3 swaps in `LVL_MV_GB_Buttons`, Dec 27). It's older than the stand-in, and it undoes the walk.
 
-- **Cause, from the Blueprint text:** `CompanionTick` writes the body's whole `CharacterInputState` every frame. When the player takes over, the last value stays, and only letting go of Shift clears WantsToSprint. The crew manager's hand-over function hasn't been read yet.
+- **Cause, confirmed Dec 27:** `CompanionTick` writes the body's whole `CharacterInputState` every frame. When the player takes over, the last value stays, and only letting go of Shift clears WantsToSprint. `HandOff` in the crew manager and the player's unpossess event reset nothing.
 - **Lasting fix:** Tony's, in the hand-over. Note: `note-for-tony-swap-sprint.md`.
-- **Stand-in (Proposed, not in Unreal yet):** `BP_MV_GB_WalkFirst` clears it on the swap unless Shift is held. Package: `SwapSprint.zip`.
+- **Stand-in (Proposed, tested in Unreal but not confirmed saved):** `BP_MV_GB_WalkFirst` clears it on the swap unless Shift is held. In Unreal all three swaps then walked at 170. The newest version waits for Shift to be up for five frames; that wait hasn't run in Unreal. Package: `SwapSprint2.zip`.
+- **Testing it:** letting go of a simulated Tab makes a held simulated Shift read as up for a frame or two. Call `SwapCrew` directly to test a swap with Shift held. A real keyboard hasn't been tried.
+- **Maybe the same bug:** WantsToStrafe is left behind the same way. Not tested; it's in the note.
 
 ## Good to know
 - A guard hears a walk from 320 cm and a jog from about 640.
