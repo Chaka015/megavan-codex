@@ -111,7 +111,8 @@ Everything is ours and in `/Game/Megavan/Greybox/Stealth`: `BP_MV_GB_Searchlight
 Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees you only within 2 m, and a body there is never found.
 
 ## Gotchas
-- **Never change `r.CustomDepth` in the middle of Play.** Unreal registers every component again when it changes, so everything that was put to sleep starts updating: the two backup guards under the ground woke and fell without end (tested Dec 26). Set it once at the start of Play, before anybody sleeps.
+- **Never change `r.CustomDepth` in the middle of Play.** Unreal registers every component again when it changes, so everything that was put to sleep starts updating: the two backup guards under the ground woke and fell without end (tested Dec 26). Set it once at the start of Play, before anybody sleeps. The hack saved in the docks still switches it at each plug. On Dec 27 one run fell to about 2 frames a second with thousands of error traces from Epic's GameplayCameras plugin, starting in the same frame as the switch. That the switch causes them isn't proven. The fix is packed (`docks-stealth/GuardHit.zip`), not run yet.
+- **A guard who is hit but not killed doesn't react** (seen Dec 27). `BP_MV_GB_Patrol` only notices his death. Proposed, not run yet: he turns to where the shot came from, looks, and walks there if he can. The switch `FeelsHits` is off until Jordan says yes for the docks.
 - **A random number behind a `bind` rolls again at every read.** Put it in a variable first. Finished puzzle pieces kept coming back because of this.
 - Volumetric fog is off at the project's Medium shadow quality, so a light's beam doesn't show. The beam is a see-through cone instead (brightness 0.006; 0.05 is a solid cone).
 - Dark boxes must have no collision and must not cut the nav mesh, or guards walk round them.
