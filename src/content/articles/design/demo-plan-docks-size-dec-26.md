@@ -45,9 +45,9 @@ Jordan was offered a cut that would have started the player about halfway along,
 - **Her climb works.** It was tested in Unreal on Dec 27, and Jordan said yes to trying her shot in the test level. See below.
 
 ## Wren's job in the first yard (test level, Dec 27)
-While Guard One walks away, the player swaps to Wren, climbs two containers, crosses 28 m of roof and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. It is built outside Unreal and waits to be put in.** The real docks need another yes.
+The player swaps to Wren, climbs two containers next to Lu's box and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Three versions were tried in Unreal and not kept. The fourth is rehearsed outside Unreal and hasn't run in the game.** The real docks need another yes.
 
-**What the test showed** (Play in the docks with simulated keys, nothing saved, nobody has played it by hand):
+**What the first tests showed, with a 28 m roof walk** (Play in the docks with simulated keys, nothing saved, nobody has played it by hand):
 
 | Part | Result |
 |---|---|
@@ -73,14 +73,23 @@ Jordan, Dec 27: "Are the shots missing because our aim isn't tight enough?" and 
 - **The aim isn't the main reason.** Standing still it settles to 0.4° in 1.0 s, not the 2 s in our older notes, so the earlier tests did fire with settled aim. In ten runs the first shot hit in 9, and 19 of 25 shots hit in all.
 - **The tests only counted kills.** A torso hit takes 50 of 100 health, so one shot to the chest never kills. That is probably why the earlier shots looked like misses.
 - **The focused ring is about four times too wide.** At 0.4° it should be 6.7 pixels in radius, and the display never draws it smaller than 26. Jordan was right.
-- **There is no zoom.** The view stays at 90° while aiming.
+- **There was no zoom.** The view stayed at 90° while aiming. Full focus adds one in the test copy.
 - **Jordan's rule since then (Dec 27):** fully zoomed in, every shot hits, for everyone and every gun. See [[Gameplay design: Shooting feel (decided Nov 25 to 26)]].
 - **A wounded guard doesn't react** before the next shot, 4 to 6 seconds later. Open: he probably should.
 - She fired the pistol. The rifle is a stand-in, 0.3° less accurate. There is no sharpshooter's rifle yet, though [[Gameplay design: Roles]] gives her a scope and a silenced shot.
 
-**Built for the test level, not yet run in Unreal:**
-- A ring that shows the true spread, in this level only.
-- On the roof Wren's settled aim is 0.15°, so one shot at the head should kill: 5 of 5 in Unreal. The full focus rule replaces this once it is in.
+**Why the third version failed, and the fourth (Proposed)**
+
+It passed every scripted test and failed both runs played with real keys, because the tests set Wren down on the roof and skipped the walk:
+- Guard One saw her on the roof walk, both times. He searched round to Lu's box and pulled Lu off it, 26 to 30 s after the shot. In a model of his round, that walk gets her seen in about 9 of 10 starts.
+- The pole of `Floodlight_WrenRoof` (Claude's own addition) stands in her line from part of the roof, and shots hit it.
+
+So the fourth version is simpler:
+- **No roof walk.** She climbs at the end by Lu's box, about yard (7950, 4290), from the south side. The two-high row hides her there.
+- **Two barriers on the roof's north edge** hide her from Guard One all the way round. Concrete `SM_Cover_Barrier` is a stand-in and would look wrong on a container roof in the real docks.
+- **The lamp pole is hidden**, only in Play and only in the test copy.
+- **Aim and ring come from full focus**, saved in the test copy on Dec 27: 1.04 s to focus, view 90 to 65 degrees. Fired at guards, pistol and rifle hit 52 of 52 and the shotgun 63 of 64 pellets.
+- **Quiet or loud is one setting.** It is built quiet for now: nobody hears the shot or finds the body. Jordan has been asked.
 - While Wren is played, the goal's marker shows where to climb, then the guard. There is only ever one marker.
 - She stays on the roof when the player swaps away. Once Lu's gate is open she is put on the ground while out of view, because she can't find her own way down.
 
