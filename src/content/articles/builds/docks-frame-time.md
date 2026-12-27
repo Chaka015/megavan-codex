@@ -2,20 +2,23 @@
 title: "Docks frame time"
 type: "build"
 canon: "Draft"
-summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. First fix saved Dec 24, second tried Dec 26."
+summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. Two fixes saved, Dec 24 and Dec 26. Slower again since late Dec 26, cause being measured."
 aliases: ["Docks performance", "Docks frame rate"]
 tags: ["production", "docks", "performance"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "First fix saved, second tried and waiting on Jordan", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-26"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Both fixes saved; a new slowdown is being measured", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-26"}
 related: ["Docks greybox build", "Docks stealth test build"]
+decisions: [{"date": "2026-12-26", "text": "Save the resting guards in the docks: people nobody can see, or who are far off, stop animating.", "quote": "Yes, save it"}]
 ---
 ## Now
-Standing still in the editor at Medium, since the first fix was saved on Dec 24:
+**Slower again since Dec 26, and the cause isn't known yet.** Both fixes are in the docks. Standing still in the editor at Medium, middle frame:
 
-| Place | Before | Now |
-|---|---|---|
-| The truck lot | 20.7 ms | 18.1 ms |
-| The yard from Gate 1 | 20.5 ms | 18.1 ms |
-| The long leg past Gate 2 | 20.2 ms | 18.5 ms |
+| Place | Dec 24, after the first fix | Dec 26 just after midnight, second fix on trial | Dec 26 late evening, both saved |
+|---|---|---|---|
+| The truck lot | 18.1 ms | 18.8 ms | 23.2 ms |
+| The yard from Gate 1 | 18.1 ms | 16.5 ms | 22.0 ms |
+| The long leg past Gate 2 | 18.5 ms | 15.7 ms | 21.6 ms |
+
+It is as much slower with the resting switched off, so the resting isn't the cause. Between the last two columns the docks got Lu's hack, the warp keys and changes to the dwarf, and the project got Tony's HeadLook (commit 112). A long editor session or a busier PC could also do it. Lu's hack is worth checking first: its own trial read 18.9 ms before and 22.8 ms after at Lu's box, from single runs. `DocksPerf_job6.zip` switches each one off by turns.
 
 60 frames a second needs 16.7. The graphics card needs only 4.4 to 4.7 ms, so the limit is the processor.
 
@@ -41,10 +44,10 @@ The frame time drifts by up to 1 ms on its own.
 ## First fix: the doubles (saved Dec 24)
 The seven doubles moved to a sublevel, `LVL_MV_Prologue_Docks_ShotCast`, that Play doesn't load. In the editor they stay where they were, for Jordan to restage. A cutscene that needs them has to load that sublevel first. All docks tests and the linked prologue passed afterwards.
 
-## Second fix: people rest while nobody can tell (Proposed, waiting on Jordan)
-`BP_MV_GB_Rest`, one in the docks, turns updates off and on in Play. Nothing of Tony's is edited. It was tried in Unreal on Dec 26 without saving the map. Jordan decides whether it goes in.
+## Second fix: people rest while nobody can tell (saved Dec 26)
+`BP_MV_GB_Rest`, one in the docks, turns updates off and on in Play. Nothing of Tony's is edited. Jordan said "Yes, save it" on Dec 26, and it is saved in the docks as `GB_Rest`.
 
-Switched off and on by turns, five times each, middle frame in the editor:
+In the trial, switched off and on by turns, five times each, middle frame in the editor:
 
 | Place | Off | On | Saves |
 |---|---|---|---|
@@ -53,6 +56,8 @@ Switched off and on by turns, five times each, middle frame in the editor:
 | The long leg past Gate 2 | 17.3 ms | 15.7 ms | 1.6 ms |
 
 With it on, 26 to 30 people were resting. The resting test passed 14 of 14, docks 7 of 7, crew hide 7 of 7, first guard 9 of 9 and alarm guards 15 of 15. The dwarf and Guard Shot noticed Gabe in 0.9 seconds with it on or off. A resting guard out of view, 23 m from the camera, woke at once and came when the dwarf was shot. A placed guard at 45 m and the dwarf at 5 m look the same in both states. Guard Two's pictures don't show it, because he was awake in both.
+
+After saving, the same measurement gave 1.4 ms in the lot, 1.8 in the yard and 1.9 on the long leg. All docks tests and the linked prologue passed.
 
 What rests, with savings from the Dec 24 trial of the separate parts:
 
@@ -68,10 +73,12 @@ The dwarf's and the workers' finished bodies never rest. The two alarm guards ar
 A guard's own mesh, brain, senses, walking and sounds never rest. One who notices something, is down, or has a gun in hand has everything on. Freezing all eight completely would save about 3.3 ms, so that is the most there is to win from them.
 
 ## Still open
+- Why the docks got 3 to 6 ms slower during Dec 26.
 - The slow patch seen once on the long leg after the first fix, one frame in twenty at 85 ms, didn't come back in a three-minute recording on Dec 26. The only two frames over 40 ms were single ones of about 74 ms; the recording has the memory clearing for one of them. The cause of the first patch was never found.
 - How fast the game runs without the editor around it.
 
 ## Gotchas
+- A guard knocked out near the dwarf gets woken by him within two seconds, as he should in the game. A test that knocks someone out has to keep the others busy first.
 - Hidden in game doesn't mean free. A hidden character still animates, moves and thinks.
 - Don't set "only animate when seen" on Tony's characters. The visible MetaHuman copies its pose from a hidden mesh, `RetargetProxy`, which is never seen, so it would stop for good.
 - In Python, `set_editor_property` on a person in Play rebuilds them, and guards lose their brain. Pass `PropertyAccessChangeNotifyMode.NEVER`.
@@ -80,4 +87,4 @@ A guard's own mesh, brain, senses, walking and sounds never rest. One who notice
 - When actors move between maps, a camera's editor helper parts (`BillboardComponent`, `CameraProxyMeshComponent`, `DrawFrustumComponent`) get new numbers. That is harmless.
 
 ## Files
-Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saves the second, only after Jordan's yes), and `results1/`, `results2/`, `results4/`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`.
+Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saved the second), `DocksPerf_job6.zip` (measures the new slowdown), and `results1/`, `results2/`, `results4/`, `results5/`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`, and from before the second in `Saved/Backups/DocksRest_20261226_231120`.
