@@ -6,13 +6,16 @@ summary: "The glowing seafloor ore that is the source of magic: raw, radioactive
 aliases: ["The ore", "Glow", "Ore"]
 tags: ["magic"]
 fields: {"kind": "Seafloor material, source of magic"}
-related: ["Magic", "Refining machines", "Lightning fusion", "Dosing", "The discovery of the glow"]
+related: ["The Hearthwood", "Magic", "Refining machines", "Lightning fusion", "Dosing", "The discovery of the glow"]
 source: "World Bible, section 5"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 featured: true
 gallery: [{"src": "/images/the-glow/shallow-pocket.jpg", "caption": "Scavengers harvesting glowing cracks in a shallow cove", "kind": "concept", "status": "Exploration", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}, {"src": "/images/the-glow/first-sighting-deep.jpg", "caption": "The glow far below a fishing boat (first sighting)", "kind": "concept", "status": "Approved", "source": "Concept Art doc", "source_url": "https://docs.google.com/document/d/100C10pcMf8TSMmtgKTgHXEYZK6vw2KrCCWMyyh60HMg"}]
 ---
 The glow is why the story happens here. Small earthquakes follow a rhythm, the seafloor is cracking around the islands, and something glows down there, visible only from below. It causes hallucinations in human sailors and boats that go near it. Humans find it first because dwarves and orcs can't swim well and rarely go on the water.
+
+## Where it comes from
+> [!secret] The glow is what grew from the roots of [[The Hearthwood]], the great tree destroyed thousands of years ago in [[The last age of magic]]. The roots grew into lines of deposits under the ocean floor until they became too powerful and ruptured (Jordan, Dec 26). Nobody in the news or on the street knows this when the story opens.
 
 ## Where it is
 Mostly in the deepest water, which makes it hard to reach and easy for megacorps and the [[The Dominion|Dominion]] to block off, with a few shallow pockets that anyone can reach. The ore surfaces in the open, so nobody owns it.
