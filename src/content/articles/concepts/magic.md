@@ -5,12 +5,14 @@ canon: "Canon"
 summary: "Raw, untethered and brutal, in the tone of Chronicle. Refined from the glow, dosed, and themed by people: mind, body, earth and memory."
 tags: ["magic"]
 fields: {"kind": "Power system"}
-related: ["The glow", "Lightning fusion", "Imbued eyes", "Cyber", "Dosing", "Trolls"]
+related: ["The glow", "The Hearthwood", "The Reset", "Lightning fusion", "Imbued eyes", "Cyber", "Dosing", "Trolls"]
 source: "World Bible, section 5"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 featured: true
 ---
 [[The glow]] is the source of magic. The tone is the film Chronicle, an anti-superhero take: raw, untethered and brutal, and radioactive. With process and refinement it can be dosed, and then any species can learn magic.
+
+Magic was in the world once before, thousands of years ago, until [[The Hearthwood]] was destroyed and [[The Reset]] followed (Jordan, Dec 26).
 
 ## How it behaves
 Refined magic starts with a small radius that grows as the user does. Users grow dependent and it ultimately corrupts them, physically and mentally, in every race, as they chase Palpatine-level power.
