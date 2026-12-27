@@ -2,18 +2,21 @@
 title: "Docks goals test: the walk and Gate 1"
 type: "build"
 canon: "Proposed"
-summary: "A test copy of the docks where the walk from the plane and the quiet way through Gate 1 have goals, markers and draft talk. It runs in Unreal; Jordan hasn't played it yet."
+summary: "A test copy of the docks where the walk from the plane and both ways through Gate 1, quiet and loud, have goals, markers and draft talk. It runs in Unreal; Jordan hasn't played it yet."
 aliases: ["Docks goals test level", "LVL_MV_GB_DocksGoals"]
 tags: ["production", "gameplay", "prologue"]
 fields: {"area": "Docks, test copy", "level": "LVL_MV_GB_DocksGoals", "status": "Passed in Unreal with simulated keys, Dec 27; waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2026-12-27"}
 related: ["Demo plan: Docks goals (Dec 26)", "The walk in", "The first gate", "Docks greybox build"]
-unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_DocksGoals", "/Game/Megavan/Greybox/Mission/LVL_MV_GB_DocksGoals_Stealth", "/Game/Megavan/Greybox/Mission/MC_GB_DocksGoals"]}
-gallery: [{"src": "/images/docks-goals-test/landing.jpg", "caption": "The landing: the goal, its marker and the first talk.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/plan.jpg", "caption": "Gabe's plan with Gate 1 in view, before the fix: the amber arc covers the subtitle.", "kind": "capture", "status": "Superseded", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/plan-fixed.jpg", "caption": "Gabe's plan after the fix: the arc for a guard behind the player sits above the subtitle.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-fix1/plan_after.jpg"}, {"src": "/images/docks-goals-test/green-light.jpg", "caption": "Lu at the green light, with the prompt.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/gate-open.jpg", "caption": "Through the gate: get past the two guards.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}]
+unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_DocksGoals", "/Game/Megavan/Greybox/Mission/LVL_MV_GB_DocksGoals_Stealth", "/Game/Megavan/Greybox/Mission/MC_GB_DocksGoals", "/Game/Megavan/Greybox/Stealth/BP_MV_GB_GateGuards"]}
+gallery: [{"src": "/images/docks-goals-test/landing.jpg", "caption": "The landing: the goal, its marker and the first talk.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/plan.jpg", "caption": "Gabe's plan with Gate 1 in view, before the fix: the amber arc covers the subtitle.", "kind": "capture", "status": "Superseded", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/plan-fixed.jpg", "caption": "Gabe's plan after the fix: the arc for a guard behind the player sits above the subtitle.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-fix1/plan_after.jpg"}, {"src": "/images/docks-goals-test/green-light.jpg", "caption": "Lu at the green light, with the prompt.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/gate-open.jpg", "caption": "Through the gate: get past the two guards.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/aim.jpg", "caption": "The loud way: Wren at the top of the stairs, with the two guards behind Gate 1.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-loud/docksgoals_loud3_results.zip"}, {"src": "/images/docks-goals-test/loud-out.jpg", "caption": "The loud way: the other guard has opened the gate and comes out shooting.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-loud/docksgoals_loud3_results.zip"}]
 ---
 A test copy of the docks for the first half of [[Demo plan: Docks goals (Dec 26)]]. The real docks are unchanged, and change only after Jordan has played this and said yes. The lines are the unreviewed drafts on [[The walk in]] and [[The first gate]], as subtitles with no voices.
 
 ## Try it
-Open `LVL_MV_GB_DocksGoals` and press Play. W walks, Left Alt jogs, Shift sprints. At the green light, Tab swaps to Lu and holding L opens the gate. Slip past the two goblins on the water side, or knock them out with F.
+Open `LVL_MV_GB_DocksGoals` and press Play. W walks, Left Alt jogs, Shift sprints. Climb the yellow stairs at Gate 1 for the look over it, then choose.
+
+- **Quiet:** Tab to Lu, go to the green light and hold L. Slip past the two goblins on the water side, or knock them out with F.
+- **Loud:** Tab to Wren, go up the stairs and shoot one of the two guards behind the gate (two hits). The other opens the gate after about 6 seconds and comes out shooting. Shoot both quickly and the gate stays shut, so Lu has to open it.
 
 ## How it works
 - The mission chart `MC_GB_DocksGoals` runs the goals and the talk. Tony's assets and our shared Blueprints aren't changed.
@@ -34,7 +37,20 @@ Simulated keys only: the test passes 15 of 15, and 11 of 11 at a fast pace. Five
 
 Nobody has tried the knockout crouched.
 
+## The loud way (third try, saved Dec 27)
+Simulated keys only: 15 of 15, 11 of 11, 22 of 22 and 20 of 20, and seven runs up and down the stairs without Wren getting stuck on anybody.
+
+- `BP_MV_GB_GateGuards` runs the two guards and reports facts; the chart decides what they mean.
+- The gate opens 5.5 to 7 s after the first shot. The guard stops 12 m from Wren and shoots. Standing still for 26 s cost Wren 10 to 60 of 100 health.
+- If the guards see Lu on the quiet way, both notice but nobody shoots.
+- No guard in the yard reacts to the shots.
+- `GB_Gate1_Block`, the invisible wall over Gate 1, stops bullets. This copy lets them through in Play only. The docks still stop them, and need Jordan's yes to change.
+- Near the stairs the crew can walk through each other, because they blocked Wren there in the second try.
+
 ## Known faults
+- **Crew left on the stairs:** swap away from somebody on the stairs or at the top, or walk off while they are on the steps, and they can stay there. The navigation has no ground on the steps, only one link from bottom to top (`GB_Perch_NavLink_Stairs`), so from a step they find no path. The docks have the same fault. A fix for this copy is waiting to run in Unreal (`StairsGround.zip`).
+- **Gabe and Lu don't shoot** at the guard who comes out. Tony's crew only shoot for about 2 s after the player's own shot hits somebody. Whether they should do more is Jordan's call.
+- **Nothing on screen says how to swap to Wren.**
 - **Crew late on the stairs:** Wren and Lu start up late, so Lu is about 21 m behind at the green light when walking. Not fixed, cause not measured.
 - **Sprint after a swap:** a crew member who was sprinting to catch up keeps sprinting until Shift is pressed and let go. It also happens in `LVL_MV_GB_Buttons`, so this test didn't cause it.
 - The view from the stairs is dark, and Wren's lines there describe goblins the player can't make out.
@@ -44,8 +60,5 @@ Nobody has tried the knockout crouched.
 - **Meter on the subtitles:** the arc for a guard behind the player now stays above them, as long as subtitles are two lines or fewer. It is a switch on the display, `RoomForWords`, on only in this copy's stealth sublevel. If that sublevel is ever rebuilt from the docks, set it again. The docks need Jordan's yes for it.
 - **Lu's reminder at the green light** should no longer play once the player has left the stairs. The tests pass, but nobody has checked this one by itself.
 
-## Not in yet
-The loud way: Wren shooting from the stairs, and a guard opening the gate to come at you.
-
 ## Files
-`/mnt/project-files/docks-goals/`: `DocksGoals.zip` (as run), `DocksGoals_fix1.zip` (the fixes, in), `results/` (film, pictures, readings from before the fixes), `results-fix1/`.
+`/mnt/project-files/docks-goals/`: `DocksGoals.zip` (as run), `DocksGoals_fix1.zip` (the fixes, in), `results/` (film, pictures, readings from before the fixes), `results-fix1/`, `DocksGoals_loud3.zip` (the loud way, in), `results-loud/`, `StairsGround.zip` (not run yet).
