@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What the Otter's TV shows after the glow: an anchor with the glow in a corner picture, a hand-over to the reporter at the pier, and her talk with a fishing skipper. The layout is in; looks for the anchor and skipper are painted and waiting on Jordan."
 aliases: ["Late news segment", "TV news segment", "Bar TV footage"]
 tags: ["production", "cinematics", "prologue", "screens"]
-fields: {"area": "Prologue: the pier", "level": "None yet. The Otter's TVs are in the pier level", "status": "Anchor and skipper looks painted and reviewed, Dec 26. Waiting on Jordan", "lead": "Graphic Designer and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-26"}
+fields: {"area": "Prologue: the pier", "level": "None yet. The Otter's TVs are in the pier level", "status": "Anchor and skipper looks painted and reviewed, Dec 26. Waiting on Jordan. Spoken words agreed", "lead": "Graphic Designer and Cinematics Leads (Claude); Art Director reviewed", "updated": "2026-12-26"}
 related: ["Opening seafloor shot", "HARBOUR 11", "The glow and the late news", "Opening pier storyboards", "The glow"]
 gallery:
   - src: /images/late-news-on-the-bar-tv/people.jpg
@@ -15,13 +15,13 @@ gallery:
     date: 2026-12-26
     source: "project-files/seafloor-shot/tv-news/people/. Painted in Gemini to match the approved reporter; graphics, the skipper's cap colour and the mic's 11 are added by script."
   - src: /images/late-news-on-the-bar-tv/painted.jpg
-    caption: "Proposed: the six TV pictures with the painted people. All words are suggestions."
+    caption: "Proposed: the six TV pictures with the painted people. The words on screen are suggestions."
     kind: concept
     status: Working
     date: 2026-12-26
     source: "project-files/seafloor-shot/tv-news/people/"
   - src: /images/late-news-on-the-bar-tv/layouts.jpg
-    caption: "Proposed: the six TV pictures in order. The anchor and skipper are drawing stand-ins, the reporter is the approved painting, and all words are suggestions."
+    caption: "Proposed: the six TV pictures in order. The anchor and skipper are drawing stand-ins, the reporter is the approved painting, and all words are suggestions. The anchor's strap here is wrong and has been redrawn."
     kind: concept
     status: Superseded
     date: 2026-12-25
@@ -57,8 +57,8 @@ Neither has a name.
 ## Open
 
 - Jordan's word on the two looks, and their names.
-- The words. The straps are suggestions. The strap “No danger to the public”: Pacific Crown is now wrong and has to be redrawn: Pacific Crown has closed those waters because of the danger (Jordan, Dec 26). The skipper's lost hours come from the anchor's draft line about crews and lost time; the number three is made up. The same draft says crews saw things "they would not describe on camera", so the skipper should talk only about the lost time.
-- The interview now has a draft, [[The late news, under Declan's pitch]] (Dec 26), waiting on Jordan. It runs longer than the lengths in the table above, so the pictures need re-timing once the words are settled.
+- The words on screen are suggestions. The anchor's strap now reads "Pacific Crown has closed those waters", because Pacific Crown closed them for the danger (Jordan, Dec 26). The older layout picture and the rough film still show the wrong strap, "No danger to the public".
+- The spoken words are agreed: [[The late news, under Declan's pitch]] (Jordan, Dec 26). They run longer than the lengths in the table above, so the pictures need re-timing to them.
 
 ## For the final version
 
