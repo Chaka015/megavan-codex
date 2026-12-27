@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Replacing the computer voices in Tony's staged Declan's pitch with our own through Wwise, in a separate copy: what matches, what was reworded, how the sound is hooked up, and how the other pier scenes would play their lines."
 aliases: ["Pitch voices", "Real voices in Declan's pitch"]
 tags: ["production", "audio", "wwise", "voice", "prologue", "unreal"]
-fields: {"area": "Declan's pitch at the Flying Otter, then the other pier scenes", "level": "A copy of Tony's test map, not made yet", "status": "The trial passed in Unreal. The build of the full copy is written and has not run", "lead": "Audio Lead", "updated": "2026-12-27"}
+fields: {"area": "Declan's pitch at the Flying Otter, then the other pier scenes", "level": "LVL_DeclanPitch_Voices, a copy of Tony's test map", "status": "The full copy works in Unreal. Next: Jordan plays it, then Jordan and Tony decide on the swap", "lead": "Audio Lead", "updated": "2026-12-27"}
 related: ["The Flying Otter: Declan's pitch", "Voice line pipeline build", "Conversation player build", "Prologue link: pier to boat in one Play", "Pier walk build"]
 source: "Tony's pitch assets and the Wwise plug-in source, read on Dec 26, 2026"
 decisions: [{"date": "2026-12-26", "text": "Declan's pitch gets the real voices in place of the computer ones.", "quote": "is that scene the official scene? if so - it needs the real vo"}, {"date": "2026-12-26", "text": "The voiced copy of Declan's pitch uses the current script, not the older wording Tony staged. This doesn't mark the script as reviewed.", "quote": "current script."}]
@@ -15,13 +15,21 @@ Jordan, Dec 26, on Tony's staged pitch: "is that scene the official scene? if so
 ## Where it stands
 | Who | Voice | In the copy |
 |---|---|---|
-| [[Gabe]], Carrick, [[Declan]] | Approved and recorded Dec 26 | Faces made in Unreal. They go in with the full copy |
+| [[Gabe]], Carrick, [[Declan]] | Approved and recorded Dec 26 | In, with new face animation |
 
 Tony staged 45 lines. **33 match our current script word for word**, 11 have older wording and 1 has been cut. 8 of our lines aren't staged. The script itself is still an unreviewed draft.
 
-**The trial passed in Unreal (Dec 26, Vancouver time).** Three lines played from a sequence through Wwise within 12 ms of the picture, and a skip stopped the voice. All 52 recordings have a face animation in `/Game/Megavan/Audio/PitchVoices/Lines`. One beat was copied and bound to the copied map's own Gabe and Declan. Nobody has watched the faces or the copied beat yet.
+**The full copy works in Unreal (Dec 26, Vancouver time).** All 52 lines play through Wwise in time and at full volume, five test skips cut the voice cleanly, and every speaker's mouth moves. Tony's files are unchanged. No person has judged the moving faces yet. Nothing of this is in Diversion.
 
-**Next:** the full copy, in `/Game/Megavan/Audio/PitchVoices/Scene`. The build can run again after a line or a recording changes, and it leaves alone any sequence somebody has saved since.
+**To play it:**
+1. Open `/Game/Megavan/Audio/PitchVoices/Scene/LVL_DeclanPitch_Voices`.
+2. Press Play. The talk starts by itself.
+3. Hold E (L1), point at a reply and let go. Space (Cross) skips to the next line.
+4. After taking the job, walk more than 3 m away and come back to hear the last lines.
+
+**For Tony:** when Carrick says "All of it?" (`OTR080_0070`), Gabe's shoulder hides most of Carrick's face. It's the framing of Tony's shot, so the copy leaves it alone.
+
+**When a line or a recording changes,** the build runs again and leaves alone any sequence somebody has saved since.
 
 ## Wording that differs
 Tony built the scene from the script before the truck story. **The copy follows the current script** (Jordan, Dec 26). The old lines describe a break-in and name Lu, who should surprise Gabe in [[Outside the Otter]].
@@ -47,13 +55,14 @@ Tony built the scene from the script before the truck story. **The copy follows 
 
 Three beats get a new edit from Tony's existing angles: "What's the job?", "Who's on it?" and the yes. With the new recordings all nine beats together run about 143 s, against 134 s in Tony's version. The yes grows most, from 24 s to 37 s.
 
-## How the copy will work
+## How the copy works
 - One chart state plays one master sequence, as Tony built it. Each line gets the Wwise event `Play_VO_<voice ID>` in place of the computer recording.
 - **A Wwise track must sit on the character's actor, never on Tony's `Voice` component.** `WwiseEventTracking.cpp` treats anything that isn't an AkComponent as an actor, with a hard check. By our reading, an ordinary audio component there stops the editor. The sound then comes from the middle of the actor instead of the head.
-- Each line's section ends with its recording and stops the event there, so a skip cuts the voice, as measured in the trial.
+- Each line's section ends with its recording and stops the event there, so a skip cuts the voice, as measured in Unreal.
+- Wwise muffles a voice when a person or the bar stands between the speaker and the camera. In this copy each speaker has an AkComponent called `VoiceOut` with its occlusion refresh interval at 0, set before Play. Changing it during Play has no effect. A rule for all dialogue isn't settled.
 - Faces: MetaHuman audio-driven animation from each recording, Neutral mood, on the same face skeleton as Tony's, with `HeadControlSwitch` left at 0.
 - Timing: every line starts as long after the one before as in Tony's version. Cuts move with the lines. The body idles are loops, so shots can grow. Camera angles stay Tony's.
-- The masters and shots are bound to the people in Tony's test map by path, so a copied level needs copied sequences bound to its own people.
+- The masters and shots are bound to the people in Tony's test map by path, so a copied level needs copied sequences bound to its own people. Remove the old bindings first (`remove_all_bindings`), then add ours: `replace_binding_with_actors` kept the link to Tony's map.
 - The copy keeps using Tony's shared cameras, so a new framing there shows in both. Two cameras are our own copies: the focus pull to Carrick waits for the longer line, and the last one lasts through the longer goodbye.
 - Carrick's behaviour chart stays Tony's. Only the talk's chart and the level chart are copied.
 - The recordings can be shorter or longer when a take changes, so the build has to be run again rather than edited by hand.
@@ -75,4 +84,4 @@ None of these plays a voice today. The proposal changes nothing in the pier leve
 - The nine `[trim]` lines of the film argument play during the walk today. In the script they come after the goodbye.
 
 ## Files
-`/mnt/project-files/pitch-voices/`: `PitchVoiceTrial_v2.zip` (the trial) and `results/`, `PitchVoicesScene.zip` (the full copy), `source/` (the new timing, worked out from the recordings' lengths) and `note-for-tony.txt`.
+`/mnt/project-files/pitch-voices/`: `declans-pitch-real-voices.mp4` (stills with the recorded sound), `PitchVoiceTrial_v2.zip` (the trial) and `results/`, `PitchVoicesScene.zip` (the full copy), `source/` (the new timing, worked out from the recordings' lengths) and `note-for-tony.txt`.
