@@ -9,7 +9,7 @@ fields: {"topic": "Music", "applies_to": "Any music made for the game with Gemin
 related: ["The Flying Otter: Declan's pitch", "The glow and the late news", "Sound shot list", "Wwise integration build"]
 source: "Jordan, Dec 26, 2026; Google's Gemini and Lyria pages, read the same day"
 source_url: "https://support.google.com/gemini/answer/16901237"
-decisions: [{"date": "2026-12-26", "text": "Music is made in Gemini from our own written descriptions, instead of searching for existing tracks. The influences are HEALTH, Nine Inch Nails, Hans Zimmer, Jóhann Jóhannsson, Max Richter, Jon Hopkins and Howard Shore.", "quote": "I would rather be coming up with the right descriptions rather than trying to find already written music."}, {"date": "2026-12-26", "text": "The music has to be able to reach the grand heights of an epic fantasy score, beyond what industrial music reaches alone.", "quote": "because this is an epic fantasy, ultimately, we need to hit the grand heights of things of music beyond Health."}, {"date": "2026-12-26", "text": "Jordan already has a temp piece for the opening shot. The talk between Gabe and Declan is the first piece to make.", "quote": "I have a little piece of music that is fine for temp for the opening shot, but I need something for the conversation between Gabe and Declan"}]
+decisions: [{"date": "2026-12-26", "text": "Music is made in Gemini from our own written descriptions, instead of searching for existing tracks. The influences are HEALTH, Nine Inch Nails, Hans Zimmer, Jóhann Jóhannsson, Max Richter, Jon Hopkins and Howard Shore.", "quote": "I would rather be coming up with the right descriptions rather than trying to find already written music."}, {"date": "2026-12-26", "text": "The music has to be able to reach the grand heights of an epic fantasy score, beyond what industrial music reaches alone.", "quote": "because this is an epic fantasy, ultimately, we need to hit the grand heights of things of music beyond Health."}, {"date": "2026-12-26", "text": "Jordan already has a temp piece for the opening shot. The talk between Gabe and Declan is the first piece to make.", "quote": "I have a little piece of music that is fine for temp for the opening shot, but I need something for the conversation between Gabe and Declan"}, {"date": "2026-12-26", "text": "The Gemini music work uses a notebook, with any extra material that helps put in it.", "quote": "gemini is going to work better if we use 'notebooks' - so if there's additional materials you think we should put in there, we should."}]
 ---
 The influences and the goal are Jordan's. The scene reading, the shared settings and every prompt are proposals, and none of the prompts has been run yet.
 
@@ -81,6 +81,27 @@ Compose a full-length instrumental track, about 3 minutes. Epic fantasy orchestr
 0:00 a solo cello plays a slow rising three-note phrase that falls back before it arrives. 0:32 low strings and pipe organ take up the phrase, over a dark sixteenth-note analogue synth pulse. 1:04 huge slow drums and struck steel enter, with distorted bass guitar under the double basses. 1:36 French horns carry the phrase in full, strings surging around them. 2:08 full orchestra, organ, wordless choir and a wall of distorted guitar together, and the phrase finally completes in D major. 2:48 sudden silence, then the cello alone.
 
 One theme throughout, growing by adding layers. Majestic, sorrowful, physical. No lyrics, no solo singer, no rapid string clichés, no dubstep drops.
+```
+
+## The Gemini notebook
+Jordan, Dec 26: the music work goes in a Gemini notebook, with any material that helps. The files are ready in `/mnt/project-files/music/notebook/`: a score brief with the whole prologue's feelings, the pitch scene, the starting prompts, and three pictures (the bar, the pitch storyboard, the glow).
+
+- **Tracks can't be sources.** A notebook turns audio into a transcript and doesn't accept audio without speech. [Source types](https://support.google.com/gemininotebook/answer/16215270) To use a melody or track as a reference, attach it in Create music itself, which needs Google AI Ultra.
+- **The music tool may not read the notebook.** Google says any Gemini tool can be used there, but not whether Create music sees the sources. [Notebooks help](https://support.google.com/gemini/answer/16972047) So the notebook writes a complete prompt first, and that prompt makes the track.
+- The files are copies. When a scene or this page changes, replace the matching file.
+
+Paste this into the notebook's custom instructions:
+
+```text
+You help the director of the game Megavan write prompts for the Create music tool. Use the score brief, the scene file and the starting prompts in this notebook.
+
+When I describe a scene or give notes on a track, write one complete, standalone music prompt that I can paste into Create music. Do not refer to the notebook or its files inside the prompt, because the music tool may not see them.
+
+Every prompt must state: length, mood in plain words, tempo, key, each instrument and how it is played, what happens at which time, what to leave out, and whether it is instrumental. Default to D minor, 60 BPM, 4/4 and "Instrumental only, no vocals".
+
+Never name an artist, band, composer, film or song in a music prompt. Describe the sound instead.
+
+When I give notes on a result, change as little of the prompt as possible, then tell me in one line what you changed. Do not make music until I say go.
 ```
 
 ## If the result is wrong
