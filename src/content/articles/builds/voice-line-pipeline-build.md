@@ -53,7 +53,7 @@ Jordan's notes behind them: Gabe is a Han Solo type and not aggressive. Declan m
 The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py` redoes lines that drift from a voice's pitch, and `7b_wwise_swap_many.py` puts many new recordings into Wwise at once. The new lines went into Wwise, Unreal and Diversion (`dv.commit.113`) on Dec 26. `11_generate_banks.py` rebuilds the sounds Unreal plays after a change. Nobody has listened to the new lines in Unreal yet.
 
 ## Keeping dialogue clear (Proposed, not decided)
-**Proposed by Claude, Dec 26. Jordan hasn't decided, and nothing in the project has changed.**
+**Proposed by Claude, Dec 26. Jordan hasn't decided.** A trial of the recommended way is set up in the Wwise project on Jordan's PC. It is not in the built sounds yet, not tested in Unreal and not in Diversion.
 
 **The problem.** The Wwise plug-in checks five times a second whether anything stands between the camera and a sound. If so, it muffles the sound. In our copy of Declan's pitch this made one of Carrick's lines silent and another about 27 dB too quiet. Any scene that plays a voice through Wwise can hit it.
 
@@ -66,10 +66,12 @@ The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py
 | A shared component on each speaker, with Refresh Interval 0 | Proven: it fixed all three lines in our copy | Every speaker needs one. Miss it and the plug-in makes its own with the check on. It also clears that character's barks |
 
 **How the recommended way works.** Since Wwise 2022.1, each attenuation can [inherit the project's obstruction and occlusion curves, use its own, or use none](https://www.audiokinetic.com/en/community/blog/wwise2022.1-whats-new/). Dialogue and barks now share one attenuation, `ATT_VO`, which inherits them.
-1. Copy `ATT_VO` to `ATT_Dialogue`, with the same distance curve. Set obstruction, occlusion, diffraction and transmission to None. Give it to the Dialogue container.
-2. Copy it to `ATT_Barks` for the Barks container, with softer curves of its own that never reach silence. Jordan sets these by ear.
+1. `ATT_Dialogue`, for the Dialogue container: the same distance curve as `ATT_VO`, with obstruction, occlusion, diffraction and transmission all set to None. Set up on Dec 26.
+2. `ATT_Barks`, for the Barks container: the same distance curve, and at most 6 dB quieter with a low-pass of 30 when fully blocked. Set up on Dec 26 as a starting point. Jordan sets the final amounts by ear.
 3. Test in our copy of Declan's pitch: turn the check back on for its speakers and play `CAR_OTR_050`, `CAR_OTR_051` and `DEC_OTR_055`. All three must come out at full level. Then check that a world sound behind a wall is still muffled.
 4. Rebuild the SoundBanks and commit them.
+
+`12_dialogue_clear.py` in `E:\QWEN\pier` makes both. Two traps in Wwise 2026.1.5: its API checks these 0 to 100% curves against the radius, so the script sets the radius to 100 for a moment. It also can't switch off the dual-shelf curve (`DSF`), which we set to None in the work unit file with the project closed. To undo it all, point both containers back at `ATT_VO`, which is unchanged.
 
 **Until then,** give each speaker an AkComponent on the actor's root with Refresh Interval 0, set in the editor. The Blueprint node Set Occlusion Refresh Interval doesn't work during Play in this version: it changes the component but doesn't pass the value on.
 
