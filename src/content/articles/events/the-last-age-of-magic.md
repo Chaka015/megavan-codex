@@ -22,7 +22,25 @@ The rest of this page is still a draft.
 >
 > After it the houses waited out of penance and fear, which hardened into patience, and the truth was buried as a shame. That is why memory-editing is the elves' gravest crime and why the keepers curate.
 
+## Proposed: how the tree was destroyed
+Jordan's leading idea (Dec 26), raised as a "what if" and not settled. It replaces Claude's earlier suggestion that the elves broke the tree by accident.
+
+- A great evil was about to claim [[The Hearthwood]] as its own, which would have meant ruling forever.
+- There was no other option left. Destroying the tree was also the way to destroy the evil.
+- A great wizard reached deep into the Hearthwood and summoned all of its power for one final blow, while taking their own death blow.
+- The tree exploded, and the blast went out across the land. [[The Reset]] followed.
+
+> "a great wizard reached deep into the hearthwood and summoned all of it's power to deliver a final blow, as they were delivered their own death blow" (Jordan, Dec 26)
+
+## How it fits the older draft
+The older draft above says the elves caused the catastrophe themselves, that it was a shame worth burying, and that their most noble house fell. A wizard's heroic sacrifice doesn't explain the shame. Suggested fixes (Claude's, Proposed):
+
+- **The wizard was an elf.** The elven elders know one of their own destroyed the tree, and they hide it.
+- **The great evil was an elf too, from the same house.** The older draft already says the defenders grew dependent and corrupted. If the evil and the wizard both came from [[The fallen house]], the wound stays self-inflicted, and the name that was struck out belonged to the villain and the hero alike.
+- **The final blow used memory and time magic.** That is the elven theme, and it would explain why the fog took time and memory.
+- **The world remembers the sacrifice wrongly, or not at all.**
+
 ## Open
-- **Who destroyed the Hearthwood?** Suggested (Proposed): the elves did, while trying to save it. The memory and time magic they used to defend the tree is the thing that broke it. That would explain why the fog took time and memory, and it would turn the elves' need to protect the forest into buried guilt.
-- **Who was the battle against?**
+- **Is the great evil fully gone?** Either it was destroyed with the tree, or a trace of it went into the roots. A trace would mean it is in the glow, and would give a reason why magic corrupts everyone who uses it.
+- **Who or what was the great evil?**
 - **How did the secret last thousands of years?** Elves live about 350 years, so many generations of elders have had to pass it on.
