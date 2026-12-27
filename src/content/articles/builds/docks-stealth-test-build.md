@@ -136,6 +136,7 @@ Dark places are hidden boxes tagged `GB_Dark`. Crouched inside one, a guard sees
 - **The guard's hands are stretched.** On `BP_Megavan_NPC_Guard_02` both hands pull out into long spikes that meet on the floor between his feet, standing and lying down. They look like two rifles from a distance; his real rifle is on his back. Our tests attach nothing to him and only move him, so it seems to come from the character. Likely cause, not checked in Unreal: the hands or gloves are weighted to finger bones the body doesn't have.
 - He already has his own footstep sounds.
 - **The dwarf guard's turn and fall are temporary**, and his to replace: `BS_DwarfGuard`, `PHYS_DwarfGuard` and `BP_MV_GB_DwarfBody`.
+- Wren and Lu can stop following beside a big prop, for up to 20 seconds by the parked truck. The follow code picks a spot 3.2 m from the player on the companion's side without checking that it's walkable, and with the truck in between, that spot is inside the truck. By position this fits all seven stops measured beside the truck on Dec 26; that the engine refuses those spots hasn't been measured. One stop of Wren's, 22 seconds in the open lane south of the truck, isn't explained yet. A note with a possible fix is written, not sent.
 
 ## Open
 - In the joined yard, jogging along the quay sets off the light and a guard, but you still reach Lu's box. Rushing may be too cheap.
