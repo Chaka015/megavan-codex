@@ -5,10 +5,10 @@ canon: "Canon"
 summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 148 temp lines from the pier scenes are in Wwise; tested in Unreal on Dec 25, including swapping a recording."
 aliases: ["VO pipeline", "Voice pipeline", "Qwen3-TTS", "Temp pier voices"]
 tags: ["production", "audio", "wwise", "voice", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Tested on Jordan's PC; Wwise files are in Diversion (commit 105)", "lead": "Audio Lead", "updated": "2026-12-26"}
+fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Tested on Jordan's PC; lines, sounds and events are in Diversion (commit 113)", "lead": "Audio Lead", "updated": "2026-12-26"}
 related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
 source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
-unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "Both stay out of Diversion until everyone has the Wwise plug-in."}
+unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "The events are in Diversion since commit 113. The test folder stays out."}
 decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}, {"date": "2026-12-26", "text": "Gabe, Carrick and the goblins have approved temp voices. Their lines are remade and go into Wwise.", "quote": "Gabe - 5B. Goblins - B"}, {"date": "2026-12-26", "text": "Carrick's temp voice is approved.", "quote": "Carrick - B is approved."}, {"date": "2026-12-26", "text": "Declan's temp voice is approved: old, mid to low, with no accent.", "quote": "forget the accent - this is a mid to low register voice"}]
 ---
 ## Now
@@ -50,7 +50,7 @@ The temp voices Jordan has picked so far. The others are still placeholders.
 
 Jordan's notes behind them: Gabe is a Han Solo type and not aggressive. Declan must sound old, in a mid to low register, with no accent. Carrick is natural, deep and hoarse. Goblins must not sound like children or like men. The ages in these descriptions only steer the voice and are not lore.
 
-The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py` redoes lines that drift from a voice's pitch, and `7b_wwise_swap_many.py` puts many new recordings into Wwise at once. The new lines went into Wwise on Dec 26. They are not in Unreal or Diversion yet.
+The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py` redoes lines that drift from a voice's pitch, and `7b_wwise_swap_many.py` puts many new recordings into Wwise at once. The new lines went into Wwise, Unreal and Diversion (`dv.commit.113`) on Dec 26. `11_generate_banks.py` rebuilds the sounds Unreal plays after a change. Nobody has listened to the new lines in Unreal yet.
 
 ## Test results, Dec 25
 | Check | Result |
@@ -64,6 +64,5 @@ The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py
 Nobody has listened to the five newest takes yet.
 
 ## Open
-- Tony's setup hasn't been tried yet. The 152 Wwise files (4 work units and 148 recordings) went into Diversion on Dec 25 as `dv.commit.105`, so Tony can start: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
-- The Wwise project has no licence key. [Audiokinetic says](https://blog.audiokinetic.com/free-wwise-for-indie-developers/) unregistered projects stop at 200 sounds. We are at 149, so register it before adding many more.
+- Tony has everything needed since `dv.commit.113` (Dec 26), without installing Wwise. It hasn't been tried on Tony's PC yet: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
 - Declan's pitch as staged in Unreal has older wording in 11 lines. Its new voices are planned on [[Declan's pitch voices build]].
