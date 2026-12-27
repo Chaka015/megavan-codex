@@ -55,17 +55,20 @@ While Guard One walks away, the player swaps to Wren, climbs two containers, cro
 | Second climb | 4 of 4 |
 | Roof walk and both drops | Work |
 | Gaps past this row | 355 and 341 cm need a sprint with Space in the air; 146 and 51 cm also work at a jog |
-| Shot from the planned spot, yard (7800, 3988) | Missed. The pole of `Floodlight_WrenRoof` is in the way |
-| Shot from (7800, 4060) | Killed the guard, one shot |
+| Shot from the first planned spot, yard (7800, 3988) | One shot, missed |
+| Shot from a second spot, (7800, 3915) | Four shots, all missed |
+| Shot from (7800, 4060) | One shot, killed the guard |
+| Seen by Guard One | In two of three roof walks along d 3915, in none of three along d 4070 |
 
 **What it needs**
 - **Climb blocks.** The containers can only be climbed where Tony's `LevelBlock_Traversable` is placed on them. Any of the crew can then climb, so nothing makes the climb Wren's by itself.
-- **A new spot, (7800, 3915).** It is 75 cm nearer the water and about 70 cm clear of the pole, so the floodlight can stay. Calculated, not tried.
-- **A lamp over the standing guard.** At 34 m he is almost invisible. One 8 m lamp should show him and leave the hiding place beside him dark. Calculated, not tried.
+- **The spot (7800, 4060), reached along d 4070.** This is the spot whose one shot hit. A single container at yard (5577, 4890), 2.4 m high, stands between her and the guard and hides him from the chest down. On paper the lowest point she can hit is about 83 cm above the ground from here, and about 105 cm from (7800, 3915), so a shot at the chest has more room. The bullets themselves were never traced, and this spot needs repeat shots.
+- **A lamp and a marker.** A trial lamp at 900 candela showed the guard's head and chest as a small spot of light. At 1800 he was no easier to find. So the lamp helps but isn't enough by itself, and a goal marker should point at him. The hiding place beside him stayed dark at every setting.
+- **No new mast.** The trial mast stood 2.1 m from `Floodlight_03_Gate2_Guard` and the two looked like a mistake. Put a second lamp head on that mast instead. Not tried.
 - **Wren held in place.** Left alone, she walks about 17 m back along the roof to follow the player.
 
 **What the guards do.** From the saved guard rules, not a full play-through:
-- Guard One can see her on the roof. In the test he did, at the end of the walk and after the first shot.
+- Guard One can see her on the roof. He did in the first test, and in two of the three walks nearer the water. He didn't in the three along d 4070, but three walks don't cover his whole round.
 - Shots are heard within 25 m of the guard who is hit. Guard One is too far away, Guard Two is in range on most of his round, and the dwarf looks but stays at his post.
 - Because she shoots from above, the guards go to the body, not to her.
 - **Not known yet:** a found body calls every free guard, Guard One included, and he could pass Lu's box while Lu is hacking. The lane behind the gate may be busier, not emptier. Both need a test before this is saved anywhere.
@@ -83,4 +86,4 @@ In the loud way through Gate 1, Wren already shoots from a height a few minutes 
 - "Make every docks goal clear" owns the talk, the goals and the Gate 1 choice.
 - "Design docks stealth and hacking" owns Lu's hack. "Play the docks story moments" owns how Ray leads the walk.
 
-On Miro: [Docks size: today and proposed](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694334221315). [Wren's job in the first yard](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694346248794). Files: `/mnt/project-files/docks-size/`, with the climb results in `wren-path/results/`.
+On Miro: [Docks size: today and proposed](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694334221315). [Wren's job in the first yard](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694346861500). Files: `/mnt/project-files/docks-size/`, with the climb results in `wren-path/results/`.
