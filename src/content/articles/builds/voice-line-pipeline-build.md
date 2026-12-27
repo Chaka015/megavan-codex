@@ -24,7 +24,7 @@ The permanent voice ID ties everything together. For `WRN_WTC_009`:
 | Wwise event | `Play_VO_WRN_WTC_009`, under Events > VO > WTC |
 | Unreal event | `/Game/WwiseAudio/Events/VO/WTC/Play_VO_WRN_WTC_009` |
 
-Dialogue goes to the bus `VO_Dialogue` and barks to `VO_Barks`, both under `VO`. Dialogue uses the attenuation `ATT_Dialogue` and barks use `ATT_Barks`. Both are at full level to 3 m and silent at 30 m, a starting guess for Jordan to tune. They differ only in [what happens when something is in the way](#keeping-dialogue-clear).
+Dialogue goes to the bus `VO_Dialogue` and barks to `VO_Barks`, both under `VO`. Jordan added two more buses beside `VO` on Dec 26, `SFX` and `Music`, both empty so far. They are only on Jordan's PC until the first sound effects are pushed. Dialogue uses the attenuation `ATT_Dialogue` and barks use `ATT_Barks`. Both are at full level to 3 m and silent at 30 m, a starting guess for Jordan to tune. They differ only in [what happens when something is in the way](#keeping-dialogue-clear).
 
 ## How a chart plays it
 The mission chart's Play Lines box hands our presenter the voice ID. The presenter (`BP_VO_Presenter`, a copy of `BP_PW_Subtitles`) shows the subtitle, finds the event by its name and posts it on the speaker. Tony's plug-in doesn't change. The chart times each line from a normal Unreal sound, so the recording is also imported there for its length.
