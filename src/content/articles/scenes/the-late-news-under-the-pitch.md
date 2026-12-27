@@ -1,17 +1,31 @@
 ---
-title: "The late news, under Declan's pitch"
+title: The late news, under Declan's pitch
 type: scene
-voice: {code: LAT, used: {ANC: 3, REP: 5, SKI: 6}}
+voice:
+  code: LAT
+  used:
+    ANC: 3
+    REP: 5
+    SKI: 6
 canon: Canon
 summary: "What the bar TV says in the background while Declan talks to Gabe: the reporter at the pier and a fishing skipper who lost three hours. Distant and muffled, no subtitles."
-tags: ["prologue"]
+tags:
+  - prologue
 fields:
   mission: "[[Prologue: the pier]]"
   kind: background audio
   location: "[[The Flying Otter]], the TV above the bar"
-  cast: "News anchor, reporter and fishing skipper, all on TV"
+  cast: News anchor, reporter and fishing skipper, all on TV
   status: Written
-decisions: [{"date": "2026-12-26", "text": "The background news lines are agreed as written. They play under Declan's pitch and do not lengthen the opening.", "quote": "yes"}]
+decisions:
+  - date: 2026-12-26
+    text: The background news lines are agreed as written. They play under Declan's pitch and do not lengthen the opening.
+    quote: yes
+review:
+  state: Reviewed
+  by: Jordan
+  on: 2026-12-26
+  hash: w0e57aa22765b540c
 ---
 ## Overview
 
