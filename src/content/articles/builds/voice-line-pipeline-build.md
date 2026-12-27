@@ -55,7 +55,7 @@ The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py
 ## Keeping dialogue clear
 **Decided by Jordan, Dec 27:** story dialogue is never muffled by people or objects. Barks still are, but gently: 6 dB quieter behind a wall, never silent. World sounds keep the full effect.
 
-It passed in Unreal on Dec 26 and is in place on Jordan's PC. Jordan has approved the push to Diversion, which hasn't happened yet. Commit 113 still muffles dialogue.
+It passed in Unreal on Dec 26 and is in Diversion from commit 114 (Dec 27). Commit 113 still muffles dialogue.
 
 **The problem.** The Wwise plug-in checks five times a second whether anything stands between the camera and a sound. If so, it muffles the sound. In our copy of Declan's pitch this made one of Carrick's lines silent and another about 27 dB too quiet. Any scene that plays a voice through Wwise can hit it.
 
@@ -63,7 +63,7 @@ It passed in Unreal on Dec 26 and is in place on Jordan's PC. Jordan has approve
 
 | Where to do it | For | Against |
 |---|---|---|
-| **In Wwise, on the dialogue's distance settings (chosen)** | One change covers every dialogue line, in our scenes and Tony's, including lines added later. Nobody has to set up a character. World sounds aren't touched | Needs a SoundBank rebuild and a commit to reach Tony |
+| **In Wwise, on the dialogue's distance settings (chosen)** | One change covers every dialogue line, in our scenes and Tony's, including lines added later. Nobody has to set up a character. World sounds aren't touched | Changing it needs a SoundBank rebuild and a commit |
 | A project setting in Unreal (Default Collision Channel) | One place | It changes world sounds too. It picks what counts as a blocker, so it can't tell dialogue from an engine |
 | A shared component on each speaker, with Refresh Interval 0 | Proven: it fixed all three lines in our copy | Every speaker needs one. Miss it and the plug-in makes its own with the check on. It also clears that character's barks |
 
@@ -83,7 +83,7 @@ Not tested: world sounds, because Wwise has none yet. Their settings weren't cha
 
 `12_dialogue_clear.py` in `E:\QWEN\pier` makes both. Two traps in Wwise 2026.1.5: its API checks these 0 to 100% curves against the radius, so the script sets the radius to 100 for a moment. It also can't switch off the dual-shelf curve (`DSF`), which we set to None in the work unit file with the project closed. To undo it all, point both containers back at `ATT_VO`, which is unchanged.
 
-**On a PC without this change,** give each speaker an AkComponent on the actor's root with Refresh Interval 0, set in the editor. The Blueprint node Set Occlusion Refresh Interval doesn't work during Play in this version: it changes the component but doesn't pass the value on.
+**On a PC without commit 114,** give each speaker an AkComponent on the actor's root with Refresh Interval 0, set in the editor. The Blueprint node Set Occlusion Refresh Interval doesn't work during Play in this version: it changes the component but doesn't pass the value on.
 
 ## Test results, Dec 25
 | Check | Result |
