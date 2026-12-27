@@ -2,7 +2,7 @@
 title: "The last age of magic"
 type: "event"
 canon: "Draft"
-summary: "The catastrophe the elves are hiding: elven memory and time magic, used defensively at scale, broke something. The most noble house fell."
+summary: "The war of magic, thousands of years ago, that ended with the Hearthwood destroyed. A great evil, a great wizard, and an elven secret that is still being worked out."
 tags: ["history", "elves", "spoilers"]
 fields: {"date": "Thousands of years ago", "era": "The last age of magic", "location": "", "participants": "[[Elves]], [[The fallen house]]", "outcome": "The Hearthwood destroyed and the Reset; the fallen house struck from the record; the houses begin to wait"}
 related: ["The Hearthwood", "The Reset", "The fallen house", "The doctrine of waiting", "Lineage keepers"]
@@ -32,7 +32,7 @@ The rest of this page is still a draft.
 Jordan's leading idea (Dec 26), raised as a "what if" and not settled. It replaces Claude's earlier suggestion that the elves broke the tree by accident.
 
 - A great evil was about to claim [[The Hearthwood]] as its own, which would have meant ruling forever.
-- There was no other option left. Destroying the tree was also the way to destroy the evil.
+- There was no other option left. Destroying the tree was also the way to destroy the evil, or so it seemed (see the next section).
 - A great wizard reached deep into the Hearthwood and summoned all of its power for one final blow, while taking their own death blow.
 - The tree exploded, and the blast went out across the land. [[The Reset]] followed.
 
