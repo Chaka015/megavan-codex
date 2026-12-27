@@ -24,7 +24,7 @@ The permanent voice ID ties everything together. For `WRN_WTC_009`:
 | Wwise event | `Play_VO_WRN_WTC_009`, under Events > VO > WTC |
 | Unreal event | `/Game/WwiseAudio/Events/VO/WTC/Play_VO_WRN_WTC_009` |
 
-Dialogue goes to the bus `VO_Dialogue` and barks to `VO_Barks`, both under `VO`. All lines share the attenuation `ATT_VO` (full level to 3 m, silent at 30 m), a starting guess for Jordan to tune.
+Dialogue goes to the bus `VO_Dialogue` and barks to `VO_Barks`, both under `VO`. Dialogue uses the attenuation `ATT_Dialogue` and barks use `ATT_Barks`. Both are at full level to 3 m and silent at 30 m, a starting guess for Jordan to tune. They differ only in [what happens when something is in the way](#keeping-dialogue-clear).
 
 ## How a chart plays it
 The mission chart's Play Lines box hands our presenter the voice ID. The presenter (`BP_VO_Presenter`, a copy of `BP_PW_Subtitles`) shows the subtitle, finds the event by its name and posts it on the speaker. Tony's plug-in doesn't change. The chart times each line from a normal Unreal sound, so the recording is also imported there for its length.
@@ -52,22 +52,24 @@ Jordan's notes behind them: Gabe is a Han Solo type and not aggressive. Declan m
 
 The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py` redoes lines that drift from a voice's pitch, and `7b_wwise_swap_many.py` puts many new recordings into Wwise at once. The new lines went into Wwise, Unreal and Diversion (`dv.commit.113`) on Dec 26. `11_generate_banks.py` rebuilds the sounds Unreal plays after a change. Nobody has listened to the new lines in Unreal yet.
 
-## Keeping dialogue clear (Proposed, not decided)
-**Proposed by Claude, Dec 26. Jordan hasn't decided.** A trial of the recommended way **passed in Unreal on Dec 26** and stays in place on Jordan's PC. It is not in Diversion, so commit 113 still muffles dialogue.
+## Keeping dialogue clear
+**Decided by Jordan, Dec 27:** story dialogue is never muffled by people or objects. Barks still are, but gently: 6 dB quieter behind a wall, never silent. World sounds keep the full effect.
+
+It passed in Unreal on Dec 26 and is in place on Jordan's PC. Jordan has approved the push to Diversion, which hasn't happened yet. Commit 113 still muffles dialogue.
 
 **The problem.** The Wwise plug-in checks five times a second whether anything stands between the camera and a sound. If so, it muffles the sound. In our copy of Declan's pitch this made one of Carrick's lines silent and another about 27 dB too quiet. Any scene that plays a voice through Wwise can hit it.
 
-**Proposed rule:** story dialogue is never muffled by people or objects. Barks still are, but gently. World sounds keep the full effect.
+**The ways we compared.** We use the first.
 
 | Where to do it | For | Against |
 |---|---|---|
-| **In Wwise, on the dialogue's distance settings (recommended)** | One change covers every dialogue line, in our scenes and Tony's, including lines added later. Nobody has to set up a character. World sounds aren't touched | Tested on Jordan's PC only. Tony gets it with the next commit |
+| **In Wwise, on the dialogue's distance settings (chosen)** | One change covers every dialogue line, in our scenes and Tony's, including lines added later. Nobody has to set up a character. World sounds aren't touched | Needs a SoundBank rebuild and a commit to reach Tony |
 | A project setting in Unreal (Default Collision Channel) | One place | It changes world sounds too. It picks what counts as a blocker, so it can't tell dialogue from an engine |
 | A shared component on each speaker, with Refresh Interval 0 | Proven: it fixed all three lines in our copy | Every speaker needs one. Miss it and the plug-in makes its own with the check on. It also clears that character's barks |
 
-**How the recommended way works.** Since Wwise 2022.1, each attenuation can [inherit the project's obstruction and occlusion curves, use its own, or use none](https://www.audiokinetic.com/en/community/blog/wwise2022.1-whats-new/). Dialogue and barks now share one attenuation, `ATT_VO`, which inherits them.
+**How it works.** Since Wwise 2022.1, each attenuation can [inherit the project's obstruction and occlusion curves, use its own, or use none](https://www.audiokinetic.com/en/community/blog/wwise2022.1-whats-new/). Dialogue and barks used to share one attenuation, `ATT_VO`, which inherits them. Now each has its own.
 1. `ATT_Dialogue`, for the Dialogue container: the same distance curve as `ATT_VO`, with obstruction, occlusion, diffraction and transmission all set to None. Set up on Dec 26.
-2. `ATT_Barks`, for the Barks container: the same distance curve, and at most 6 dB quieter with a low-pass of 30 when fully blocked. Set up on Dec 26 as a starting point. Jordan sets the final amounts by ear.
+2. `ATT_Barks`, for the Barks container: the same distance curve, and at most 6 dB quieter with a low-pass of 30 when fully blocked. Set up on Dec 26. Jordan approved the 6 dB on Dec 27.
 
 **Test, Dec 26,** in our copy of Declan's pitch, with the line-of-sight check back on for Gabe, Declan and Carrick:
 
@@ -82,8 +84,6 @@ Not tested: world sounds, because Wwise has none yet. Their settings weren't cha
 `12_dialogue_clear.py` in `E:\QWEN\pier` makes both. Two traps in Wwise 2026.1.5: its API checks these 0 to 100% curves against the radius, so the script sets the radius to 100 for a moment. It also can't switch off the dual-shelf curve (`DSF`), which we set to None in the work unit file with the project closed. To undo it all, point both containers back at `ATT_VO`, which is unchanged.
 
 **On a PC without this change,** give each speaker an AkComponent on the actor's root with Refresh Interval 0, set in the editor. The Blueprint node Set Occlusion Refresh Interval doesn't work during Play in this version: it changes the component but doesn't pass the value on.
-
-Waiting on Jordan: the rule itself, how much walls should muffle barks, and the commit for Tony.
 
 ## Test results, Dec 25
 | Check | Result |
