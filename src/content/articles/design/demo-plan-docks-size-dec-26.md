@@ -8,10 +8,10 @@ tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 351, "updated": "2026-12-27"}
 related: ["Demo plan: Docks port layout (Dec 24)", "Demo plan: Docks stealth and hacking (Dec 23)", "The quiet walk", "Docks last run: truck to boat"]
 source: "Proposal by Claude, Dec 26, 2026, after Jordan played the linked prologue"
-decisions: [{"date": "2026-12-26", "text": "Keep the walk with Ray after Gate 2 at its full length, about 150 m. Ray's scene does not end further along.", "quote": "Keep all 150 m (picked on a card)"}]
-gallery: [{"src": "/images/demo-plan-docks-size-dec-26/docks-size.jpg", "caption": "The route today and as proposed, coloured by what happens on it.", "kind": "map", "status": "Working", "date": "2026-12-26", "source": "/mnt/project-files/docks-size/"}, {"src": "/images/demo-plan-docks-size-dec-26/wren-job.jpg", "caption": "Proposed: Wren climbs the first yard's containers and shoots the standing guard.", "kind": "map", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-size/"}]
+decisions: [{"date": "2026-12-26", "text": "Keep the walk with Ray after Gate 2 at its full length, about 150 m. Ray's scene does not end further along.", "quote": "Keep all 150 m (picked on a card)"}, {"date": "2026-12-27", "text": "Try Wren's rooftop shot in the docks test level, as a choice: sneaking past the guard still works. The real docks need another yes after Jordan has played it.", "quote": "Yes, as a choice (picked on a card)"}]
+gallery: [{"src": "/images/demo-plan-docks-size-dec-26/docks-size.jpg", "caption": "The route today and as proposed, coloured by what happens on it.", "kind": "map", "status": "Working", "date": "2026-12-26", "source": "/mnt/project-files/docks-size/"}, {"src": "/images/demo-plan-docks-size-dec-26/wren-job.jpg", "caption": "Approved for the test level: Wren climbs the first yard's containers and shoots the standing guard.", "kind": "map", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-size/"}]
 ---
-Jordan, Dec 26, after playing the whole linked prologue: "the docks could be too big right now - but the gameplay isn't there yet and we need to hone that in." This page answers the size question. **Jordan has decided one thing: the walk with Ray keeps its full length (Dec 26).** The rest is a proposal, and nothing in the docks changes until Jordan says yes.
+Jordan, Dec 26, after playing the whole linked prologue: "the docks could be too big right now - but the gameplay isn't there yet and we need to hone that in." This page answers the size question. **Jordan has decided two things: the walk with Ray keeps its full length (Dec 26), and Wren's rooftop shot gets tried in the test level (Dec 27).** The rest is a proposal, and nothing in the real docks changes until Jordan says yes.
 
 ## The answer
 The port isn't too big where you play. It is empty on the walks between. The direct route is about 770 m, and nothing happens on about 380 m of it.
@@ -42,10 +42,10 @@ Jordan was offered a cut that would have started the player about halfway along,
 
 ## What the yards still need
 - **Nothing between Gate 1 and Gate 2 needs Wren today.** The guard at yard (48, 54) can be avoided.
-- **Her climb works.** It was tested in Unreal on Dec 27, so her shot can become a job if Jordan wants it. See below.
+- **Her climb works.** It was tested in Unreal on Dec 27, and Jordan said yes to trying her shot in the test level. See below.
 
-## Wren's job in the first yard (proposed, Dec 27)
-While Guard One walks away, the player swaps to Wren, climbs two containers, crosses 28 m of roof and shoots the guard who stands watching the way in. It would be a choice: sneaking past him still works. **Jordan has been asked and hasn't answered. Nothing is built.** A yes covers the test copy `LVL_MV_GB_DocksGoals` only.
+## Wren's job in the first yard (test level, Dec 27)
+While Guard One walks away, the player swaps to Wren, climbs two containers, crosses 28 m of roof and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Nothing is built yet.** The real docks need another yes.
 
 **What the test showed** (Play in the docks with simulated keys, nothing saved, nobody has played it by hand):
 
@@ -62,10 +62,20 @@ While Guard One walks away, the player swaps to Wren, climbs two containers, cro
 
 **What it needs**
 - **Climb blocks.** The containers can only be climbed where Tony's `LevelBlock_Traversable` is placed on them. Any of the crew can then climb, so nothing makes the climb Wren's by itself.
-- **The spot (7800, 4060), reached along d 4070.** This is the spot whose one shot hit. A single container at yard (5577, 4890), 2.4 m high, stands between her and the guard and hides him from the chest down. On paper the lowest point she can hit is about 83 cm above the ground from here, and about 105 cm from (7800, 3915), so a shot at the chest has more room. The bullets themselves were never traced, and this spot needs repeat shots.
+- **The spot (7800, 4060), reached along d 4070.** This is the spot whose one shot hit. A single container at yard (5577, 4890), 2.4 m high, stands between her and the guard and hides him from the chest down. On paper the lowest point she can hit is about 83 cm above the ground from here, and about 105 cm from (7800, 3915), so a shot at the chest has more room. This spot needs repeat shots.
 - **A lamp and a marker.** A trial lamp at 900 candela showed the guard's head and chest as a small spot of light. At 1800 he was no easier to find. So the lamp helps but isn't enough by itself, and a goal marker should point at him. The hiding place beside him stayed dark at every setting.
 - **No new mast.** The trial mast stood 2.1 m from `Floodlight_03_Gate2_Guard` and the two looked like a mistake. Put a second lamp head on that mast instead. Not tried.
 - **Wren held in place.** Left alone, she walks about 17 m back along the roof to follow the player.
+
+**Why the shots missed**
+
+Jordan, Dec 27: "Are the shots missing because our aim isn't tight enough?" and "The scope on firing is too wide at focused". Most likely yes. These numbers come from [[Gameplay systems: Shooting prototype: how it is built (Nov 25 to 26)]] and the display's own code. None is measured in Unreal yet.
+- **The tests fired too early.** Aim settles over about 2 seconds of standing still, from 4° to 0.4°. The tests fired after about 1.6 s, at about 1.1°: a circle 65 cm in radius at 34 m, wider than the guard. That gives about a 1 in 4 chance from (7800, 4060), and less from the older spots, where the container takes more of the shots. The one kill may have been luck.
+- **The tests only counted kills.** A torso hit takes 50 of 100 health, so some misses may have been wounds.
+- **The ring on screen is wider than the real spread.** The display never draws it smaller than 26 pixels, about 1.3°, while the focused pistol is at 0.4°.
+- **She fired the pistol.** The rifle is a stand-in and is 0.3° less accurate than the pistol. There is no sharpshooter's rifle yet, though [[Gameplay design: Roles]] gives her a scope and a silenced shot.
+
+Next is a measuring run that logs the spread, the ring and each hit's damage and saves nothing. Then, in the test level only: a ring that shows the true spread, and a tighter, faster-settling aim for Wren (Claude's idea, to try out). Aim that sharpens over about two seconds is Jordan's own call of November, so it stays for everyone else until Jordan has felt this one.
 
 **What the guards do.** From the saved guard rules, not a full play-through:
 - Guard One can see her on the roof. He did in the first test, and in two of the three walks nearer the water. He didn't in the three along d 4070, but three walks don't cover his whole round.
