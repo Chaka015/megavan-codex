@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "The approved docks gameplay route (Dec 18) and its greybox sublevel: gates, checkpoints, guard pockets, the getaway boat, timings and what's still open."
 aliases: ["Docks route", "Docks blockout", "Docks route survey"]
 tags: ["production", "docks", "prologue", "gameplay"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks (+ LVL_MV_Prologue_Docks_Gameplay)", "status": "Blockout", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-26"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks (+ LVL_MV_Prologue_Docks_Gameplay)", "status": "Blockout", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-27"}
 related: ["Prologue demo blockout", "Container liveries build", "Container paint build", "Docks kit build", "SEA SEC boat build"]
 source: "Route written into TDD: Environment and GDD: Gameplay Design section 16 (Dec 18)"
 source_url: "https://docs.google.com/document/d/1CKhwt20tsQaDL0g99PBu49N7Sho7AffYSxnxfpbo3a0/edit"
@@ -15,7 +15,7 @@ gallery:
     caption: "The walk in from the landing before and after the train track moved inland, from the view Jordan marked. Unreal."
     kind: capture
     date: 2026-12-26
-    source: "/mnt/project-files/docks-kit/track-move/results/train_track_before_after.jpg"
+    source: "/mnt/project-files/docks-kit/track-move/results-fix1/train_track_finished.jpg"
 decisions: [{"date": "2026-12-26", "text": "On the walk in from the landing, the train track beside the water moves inland, past the other track, so the crew walks on open quay.", "quote": "pleaes move the green traintracks to the red line - when we get from the dock and walk along the tracks, there shouldn't be a track SO CLOSE to the edge."}, {"date": "2026-12-24", "text": "The nine tall docks floodlights are three times brighter, so the run to the boat can be read.", "quote": "Three times brighter"}, {"date": "2026-12-24", "text": "The docks yard is lit by nine tall floodlights and two low ones, at the drawn spots.", "quote": "Yes, use these spots"}, {"date": "2026-12-24", "text": "The docks level review's six fixes are approved.", "quote": "Approved fixes to both"}, {"date": "2026-12-21", "text": "Yes to uploading the docks greybox screenshots to Miro, and yes to renaming the PACIFICA containers (full PACIFIC CROWN logo)."}, {"date": "2026-12-18", "text": "All 13 route recommendations approved.", "quote": "1-13 yes"}]
 ---
 ## Now
@@ -25,7 +25,7 @@ Greybox passes 1-3 built Dec 18 and play-tested. Pass 4 (Dec 21): climb markup (
 
 The route is being reworked: on Dec 22 Jordan asked for more exploration and variety. The proposal is [[Demo plan: Docks route options (Dec 22)]]. Until it's settled, the finished cover, shack, fence and door from [[Docks kit build]] stay unplaced.
 
-**Train track moved off the water's edge (Dec 26, saved).** Both tracks on the walk in now lie inland, at y 34400 and y 35100; the one by the water was at y 33700. The crew walks about 6.5 m of clear quay (y 33590 to 34240) from the landing to the truck lot without crossing a track. That strip has the yard's own quay edge, kerb, bollards and tyres, and its three lamps stand at the edge with their arms over the walk. The trams, both talk triggers and the crossing check moved with it. Tram, docks, crew hide and first guard tests all pass, and Gabe, Wren and Lu can still walk over both tracks. Three small clean-ups are packed but not run yet: a straight seam in the concrete between the tracks, old slab showing through the new quay wall, and light leaking through that wall's joints. Files: `/mnt/project-files/docks-kit/track-move/`.
+**Train track moved off the water's edge (Dec 26, saved).** Both tracks on the walk in now lie inland, at y 34400 and y 35100; the one by the water was at y 33700. The crew walks about 6.5 m of clear quay (y 33590 to 34240) from the landing to the truck lot without crossing a track. That strip has the yard's own quay edge, kerb, bollards and tyres, and its three lamps stand at the edge with their arms over the walk. The trams, both talk triggers and the crossing check moved with it. Tram, docks, crew hide and first guard tests all pass, and Gabe, Wren and Lu can still walk over both tracks. A straight seam in the concrete between the tracks and old slab showing through the new quay wall were fixed on Dec 27. Thin light lines remain in that wall's joints, faint from the landing and out of sight from the walk; lamp shadows only dimmed them, so they stay off. Files: `/mnt/project-files/docks-kit/track-move/`.
 
 ## Route (approved Dec 18)
 Second gate fence (33375, 18992)-(29487, 27330); quay gate (33122, 19535); shack (33019, 20701); Wren's perch (45000, 27600); Lu's panel (43650, 28250). Guard pockets E1 gate (3 guards), E2 pinned lane (a dwarf heavy and a goblin), E3 (2 goblins); 11 guards in all. Checkpoints CP1 (41824, 28559), CP2 (35540, 26180), CP3 (32759, 19366). Ladder (19781, 12652); getaway boat, now the moored [[SEA SEC boat build|SEA SEC boat]], at (19711, 12388, -300); the canal mouth on the south shore across the inlet. Walk speed 150 cm/s. Estimated docks play 11-14 minutes.
