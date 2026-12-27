@@ -5,11 +5,11 @@ canon: "Proposed"
 summary: "Is the docks level too big? Measured stretch by stretch from plane to boat: about half the route has nothing on it, nearly all of it on two walks. Nothing gets shorter: Jordan kept the walk with Ray at its full length, so the walks get filled instead."
 aliases: ["Docks size", "Docks pacing"]
 tags: ["design", "gameplay", "prologue"]
-fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 351, "updated": "2026-12-26"}
+fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 351, "updated": "2026-12-27"}
 related: ["Demo plan: Docks port layout (Dec 24)", "Demo plan: Docks stealth and hacking (Dec 23)", "The quiet walk", "Docks last run: truck to boat"]
 source: "Proposal by Claude, Dec 26, 2026, after Jordan played the linked prologue"
 decisions: [{"date": "2026-12-26", "text": "Keep the walk with Ray after Gate 2 at its full length, about 150 m. Ray's scene does not end further along.", "quote": "Keep all 150 m (picked on a card)"}]
-gallery: [{"src": "/images/demo-plan-docks-size-dec-26/docks-size.jpg", "caption": "The route today and as proposed, coloured by what happens on it.", "kind": "map", "status": "Working", "date": "2026-12-26", "source": "/mnt/project-files/docks-size/"}]
+gallery: [{"src": "/images/demo-plan-docks-size-dec-26/docks-size.jpg", "caption": "The route today and as proposed, coloured by what happens on it.", "kind": "map", "status": "Working", "date": "2026-12-26", "source": "/mnt/project-files/docks-size/"}, {"src": "/images/demo-plan-docks-size-dec-26/wren-job.jpg", "caption": "Proposed: Wren climbs the first yard's containers and shoots the standing guard.", "kind": "map", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-size/"}]
 ---
 Jordan, Dec 26, after playing the whole linked prologue: "the docks could be too big right now - but the gameplay isn't there yet and we need to hone that in." This page answers the size question. **Jordan has decided one thing: the walk with Ray keeps its full length (Dec 26).** The rest is a proposal, and nothing in the docks changes until Jordan says yes.
 
@@ -42,7 +42,35 @@ Jordan was offered a cut that would have started the player about halfway along,
 
 ## What the yards still need
 - **Nothing between Gate 1 and Gate 2 needs Wren today.** The guard at yard (48, 54) can be avoided.
-- **Her climb over the containers has never been walked in Play.** Test it before making her shot a job.
+- **Her climb works.** It was tested in Unreal on Dec 27, so her shot can become a job if Jordan wants it. See below.
+
+## Wren's job in the first yard (proposed, Dec 27)
+While Guard One walks away, the player swaps to Wren, climbs two containers, crosses 28 m of roof and shoots the guard who stands watching the way in. It would be a choice: sneaking past him still works. **Jordan has been asked and hasn't answered. Nothing is built.** A yes covers the test copy `LVL_MV_GB_DocksGoals` only.
+
+**What the test showed** (Play in the docks with simulated keys, nothing saved, nobody has played it by hand):
+
+| Part | Result |
+|---|---|
+| First climb | Walking at it and pressing Space worked 3 of 3. Pressing Space while standing still did nothing; cause unknown |
+| Second climb | 4 of 4 |
+| Roof walk and both drops | Work |
+| Gaps past this row | 355 and 341 cm need a sprint with Space in the air; 146 and 51 cm also work at a jog |
+| Shot from the planned spot, yard (7800, 3988) | Missed. The pole of `Floodlight_WrenRoof` is in the way |
+| Shot from (7800, 4060) | Killed the guard, one shot |
+
+**What it needs**
+- **Climb blocks.** The containers can only be climbed where Tony's `LevelBlock_Traversable` is placed on them. Any of the crew can then climb, so nothing makes the climb Wren's by itself.
+- **A new spot, (7800, 3915).** It is 75 cm nearer the water and about 70 cm clear of the pole, so the floodlight can stay. Calculated, not tried.
+- **A lamp over the standing guard.** At 34 m he is almost invisible. One 8 m lamp should show him and leave the hiding place beside him dark. Calculated, not tried.
+- **Wren held in place.** Left alone, she walks about 17 m back along the roof to follow the player.
+
+**What the guards do.** From the saved guard rules, not a full play-through:
+- Guard One can see her on the roof. In the test he did, at the end of the walk and after the first shot.
+- Shots are heard within 25 m of the guard who is hit. Guard One is too far away, Guard Two is in range on most of his round, and the dwarf looks but stays at his post.
+- Because she shoots from above, the guards go to the body, not to her.
+- **Not known yet:** a found body calls every free guard, Guard One included, and he could pass Lu's box while Lu is hacking. The lane behind the gate may be busier, not emptier. Both need a test before this is saved anywhere.
+
+In the loud way through Gate 1, Wren already shoots from a height a few minutes earlier. Watch whether this feels like practice or a repeat.
 
 ## How this was measured
 - From the placing plan of Dec 24 and the guard, camera and light positions in the docks, outside Unreal. Along the direct way through each yard, one point every metre.
@@ -55,4 +83,4 @@ Jordan was offered a cut that would have started the player about halfway along,
 - "Make every docks goal clear" owns the talk, the goals and the Gate 1 choice.
 - "Design docks stealth and hacking" owns Lu's hack. "Play the docks story moments" owns how Ray leads the walk.
 
-On Miro: [Docks size: today and proposed](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694334221315). Files: `/mnt/project-files/docks-size/`.
+On Miro: [Docks size: today and proposed](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694334221315). [Wren's job in the first yard](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694346248794). Files: `/mnt/project-files/docks-size/`, with the climb results in `wren-path/results/`.
