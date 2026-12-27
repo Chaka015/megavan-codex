@@ -5,10 +5,16 @@ canon: "Draft"
 summary: "The on-screen display in Unreal: health, guard awareness, alarm, goals, prompts, orders and restarting at the last gate. In the docks and saved since Dec 25, after Jordan's yes, and in two grey test levels."
 aliases: ["HUD build", "On-screen display build"]
 tags: ["production", "gameplay", "ui", "prologue"]
-fields: {"area": "Docks, and grey test levels", "level": "LVL_MV_Prologue_Docks_Stealth, LVL_MV_GB_Screens, LVL_MV_GB_ScreensMission", "status": "In the docks, saved", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Docks, and grey test levels", "level": "LVL_MV_Prologue_Docks_Stealth, LVL_MV_GB_Screens, LVL_MV_GB_ScreensMission", "status": "In the docks, saved", "lead": "Gameplay Lead", "updated": "2026-12-27"}
 related: ["Gameplay design: In-game screens (Dec 24)", "Docks stealth test build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Screens"]}
 gallery:
+  - src: /images/in-game-screens-build/clear-of-subtitles.jpg
+    caption: "The docks goals test copy: a guard behind Gabe is noticing, and his meter stays above the subtitles. Right, the prompt at Gate 1's reader."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-27
+    source: "project-files/ingame-screens/unreal-results/"
   - src: /images/in-game-screens-build/docks-trial.jpg
     caption: "The trial in the docks: a goal behind you, a guard noticing, Lu's gate as Gabe and as Lu, the alarm, giving orders."
     kind: "capture"
@@ -35,7 +41,10 @@ The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in
 - **Films:** it shows nothing over the flight or the black cards. The first goal waits, then shows for its full 6 seconds.
 - **All three down:** YOU DIED, then back on the landing with the goal up again.
 - **Alarm countdown:** joined to the extra guards in the docks on Dec 25, so "More guards in 0:43" is their real clock.
-- **Not played by hand yet.** Jordan hasn't commented on how it feels.
+- **No comment from Jordan yet** on how the display itself feels.
+- **Clear of the subtitles (Dec 27), test copy only:** the meter for a guard behind you used to cover the subtitles. With the switch `RoomForWords` on, the bottom of its ring sits higher, above a two-line subtitle. The switch is on in `LVL_MV_GB_DocksGoals` and off everywhere else. Turning it on in the docks waits for Jordan's yes to the docks goals. The red meter was measured, not seen, because no guard saw Gabe in those runs.
+- **Hold prompts (Dec 27):** when a goal points at a spot to hold a button at (`BP_MV_GB_UsePoint`), its marker stays until the prompt takes over, with E or Square and a ring. In use in Ray's scene, `LVL_MV_GB_RayScene`, where Jordan had got stuck on Dec 26. See [[Docks story moments: Ray's gate and the truck]].
+- **Meter height:** each guard has his own (`HeadUp` on `BP_MV_GB_Patrol`), so the dwarf's sits just over his cap. Saved in the docks on Dec 26.
 - **Works in Unreal (Dec 24 night):** 5 of 5 of its own checks and 4 of 4 with goals from one of Tony's mission charts. Everything else was tried with simulated keys and worked: noticing, alarm, searching, last seen, pinned, swap, orders, reviving, and restarting at the last gate. Nobody has played it by hand.
 - **Cost:** about 0.55 ms a frame, measured once in the editor.
 - **Art Director review:** right look, lock after fixes. The rings had cracks between their pieces, the crew panel was missing when somebody is down, and some parts sat too close together.
@@ -61,6 +70,9 @@ Open `LVL_MV_GB_Screens` and press Play. Walk until a guard notices you, go to L
 - The old display stays, because reviving runs through it. The display holds it at opacity 0.001. At 0.01 it still showed as faint words on dark ground. 0 is kept for the prologue link, which uses it to say "no display now".
 
 ## Gotchas
+- **Test a goal within its 6 seconds.** A test that starts later finds an empty screen. The docks test now brings the goal back and logs the times.
+- **From Python during Play,** set the display's own variables with `SetDoublePropertyByName`. `set_editor_property` is refused.
+- **Frame cost:** don't search the level every frame. Looking for the pinned area did, for 0.34 ms, and now stops when no lane guard is set. Play in its own window reads about 3 ms slower than in the level view, so compare like with like.
 - **Rings and curves:** draw one joined line. Many short lines leave cracks when Unreal smooths their ends.
 - A pure node wired to several places is read again each time it is used. Remove an item from a list last, or the later reads get the wrong one.
 - "No Instruction Presenter is set" appears once at the start, because the chart shows its first card before the display is ready. The card still shows.
