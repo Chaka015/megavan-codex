@@ -32,7 +32,7 @@ These are Claude's suggestions, waiting on Jordan.
 - **Why the crack looks the way it does.** The approved [[Opening seafloor shot]] is one long winding line with a bright heart. It already reads as a root.
 
 ## Open
-- **Who destroyed it?** See [[The last age of magic]].
+- **Who destroyed it?** The leading idea is a great wizard, to stop a great evil from claiming it. It isn't settled: see [[The last age of magic]].
 - **Where did it stand?** The first cracks are around [[The islands]], so either it stood near here or the roots are thickest here.
 - What it looked like.
 
