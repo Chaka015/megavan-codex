@@ -5,7 +5,7 @@ canon: "Draft"
 summary: "The war of magic, thousands of years ago, that ended with the Hearthwood destroyed. A great evil, a great wizard, and an elven secret that is still being worked out."
 tags: ["history", "elves", "spoilers"]
 fields: {"date": "Thousands of years ago", "era": "The last age of magic", "location": "", "participants": "[[Elves]], [[The fallen house]]", "outcome": "The Hearthwood destroyed and the Reset; the fallen house struck from the record; the houses begin to wait"}
-related: ["The Hearthwood", "The Reset", "The fallen house", "The doctrine of waiting", "Lineage keepers"]
+related: ["The great evil", "The Hearthwood", "The Reset", "The fallen house", "The doctrine of waiting", "Lineage keepers"]
 source: "World Bible, section 7"
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 timeline: {"order": -2, "when": "Thousands of years ago"}
@@ -39,7 +39,7 @@ Jordan's leading idea (Dec 26), raised as a "what if" and not settled. It replac
 > "a great wizard reached deep into the hearthwood and summoned all of it's power to deliver a final blow, as they were delivered their own death blow" (Jordan, Dec 26)
 
 ## The evil is never gone for good
-The great evil was not ended forever (Jordan, Dec 26). Where and how it survives is open.
+[[The great evil]] had taken its own form before the blast. It was not ended forever: it still whispers to people and tempts them, but it hasn't had the strength to take form since (Jordan, Dec 26). It has no part in the current story.
 
 ## The scale
 The evil and the wizard are not both elves. That makes the story too small, and it has to be bigger than one people or one house (Jordan, Dec 26).
@@ -54,6 +54,8 @@ These are Claude's suggestions, waiting on Jordan.
 - **The evil survives in the roots.** Then a trace of it is in [[The glow]], and that is why magic corrupts everyone who uses it.
 
 ## Open
+Parked: Jordan has decided enough here for now (Dec 26). Leave these until Jordan raises them.
+
 - **What is the great evil, and does it have a name?**
 - **Where did it survive?**
 - **What did the elves' memory and time magic do in the battle?** The older draft says it broke something. It may be why the fog took time and memory.
