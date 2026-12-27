@@ -45,7 +45,7 @@ Jordan was offered a cut that would have started the player about halfway along,
 - **Her climb works.** It was tested in Unreal on Dec 27, and Jordan said yes to trying her shot in the test level. See below.
 
 ## Wren's job in the first yard (test level, Dec 27)
-The player swaps to Wren, climbs two containers next to Lu's box and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Three versions were tried in Unreal and not kept. The fourth is rehearsed outside Unreal and hasn't run in the game.** The real docks need another yes.
+The player swaps to Wren, climbs two containers next to Lu's box and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Four versions were tried in Unreal and none was kept. No fifth is being built until Jordan chooses between the two ways below.** The real docks need another yes.
 
 **What the first tests showed, with a 28 m roof walk** (Play in the docks with simulated keys, nothing saved, nobody has played it by hand):
 
@@ -78,20 +78,36 @@ Jordan, Dec 27: "Are the shots missing because our aim isn't tight enough?" and 
 - **A wounded guard doesn't react** before the next shot, 4 to 6 seconds later. Open: he probably should.
 - She fired the pistol. The rifle is a stand-in, 0.3° less accurate. There is no sharpshooter's rifle yet, though [[Gameplay design: Roles]] gives her a scope and a silenced shot.
 
-**Why the third version failed, and the fourth (Proposed)**
+**Why the third and fourth versions failed**
 
-It passed every scripted test and failed both runs played with real keys, because the tests set Wren down on the roof and skipped the walk:
+The third passed every scripted test and failed both runs played with real keys, because the tests set Wren down on the roof and skipped the walk:
 - Guard One saw her on the roof walk, both times. He searched round to Lu's box and pulled Lu off it, 26 to 30 s after the shot. In a model of his round, that walk gets her seen in about 9 of 10 starts.
 - The pole of `Floodlight_WrenRoof` (Claude's own addition) stands in her line from part of the roof, and shots hit it.
 
-So the fourth version is simpler:
+The fourth was simpler:
 - **No roof walk.** She climbs at the end by Lu's box, about yard (7950, 4290), from the south side. The two-high row hides her there.
 - **Two barriers on the roof's north edge** hide her from Guard One all the way round. Concrete `SM_Cover_Barrier` is a stand-in and would look wrong on a container roof in the real docks.
 - **The lamp pole is hidden**, only in Play and only in the test copy.
 - **Aim and ring come from full focus**, saved in the test copy on Dec 27: 1.04 s to focus, view 90 to 65 degrees. Fired at guards, pistol and rifle hit 52 of 52 and the shotgun 63 of 64 pellets.
-- **Quiet or loud is one setting.** It is built quiet for now: nobody hears the shot or finds the body. Jordan has been asked.
+- **Quiet or loud is one setting.** It was built quiet: nobody hears the shot or finds the body. Jordan has been asked.
 - While Wren is played, the goal's marker shows where to climb, then the guard. There is only ever one marker.
 - She stays on the roof when the player swaps away. Once Lu's gate is open she is put on the ground while out of view, because she can't find her own way down.
+
+It ran on Dec 27. The climb, one head shot and staying out of Guard One's sight all worked. It failed on the climbing itself:
+- Lu followed Wren onto the low container in all three runs. The way from there to the gate is only partial, and in two runs the crew stayed behind.
+- Space often did nothing at the second container, because the first climb lands Wren about 2 m to the side and at an angle to the wall.
+- Left on the low container, Wren stays there after the gate opens.
+- In one run the game fell to about 2 frames a second after Lu plugged in, with about 8,300 errors from Epic's GameplayCameras plug-in. Cause unknown.
+
+**Two ways on (Proposed, waiting on Jordan)**
+
+| | From the ground, after Lu's gate | Fix the climb |
+|---|---|---|
+| Feel | Lu opens the gate, then Wren clears the way to Gate 2. No high ground, and nothing for Wren during the hack | Wren is up high and covers the yard before the hack |
+| Risks | Camera Two reaches to about 1.5 m from the spot, and the clear strip is only about 1.8 m deep | Four tries failed, each on something new |
+| Work | Small, mostly parts of the fourth version | Large: Lu and Gabe held below, a new way up, a way down |
+
+Claude recommends the ground. The spot is yard (7600, 5870), 28 m from the guard. No place on the ground sees him before the gate opens. This is worked out from the Dec 24 placement list and not checked in Unreal. Picture: `/mnt/project-files/docks-size/wren-no-climb.png`.
 
 **What the guards do.** From the saved guard rules, not a full play-through:
 - Guard One can see her on the roof. He did in the first test, and in two of the three walks nearer the water. He didn't in the three along d 4070, but three walks don't cover his whole round.
