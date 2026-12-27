@@ -48,7 +48,8 @@ Simulated keys only: 15 of 15, 11 of 11, 22 of 22 and 20 of 20, and seven runs u
 - Near the stairs the crew can walk through each other, because they blocked Wren there in the second try.
 
 ## Known faults
-- **Crew left on the stairs:** swap away from somebody on the stairs or at the top, or walk off while they are on the steps, and they can stay there. The navigation has no ground on the steps, only one link from bottom to top (`GB_Perch_NavLink_Stairs`), so from a step they find no path. The docks have the same fault. A fix for this copy is waiting to run in Unreal (`StairsGround.zip`).
+- **Crew left on the stairs:** swap away from somebody on the stairs or at the top, or walk off while they are on the steps, and they can stay there. The navigation has no ground on the steps, only one link from bottom to top (`GB_Perch_NavLink_Stairs`), so from a step they find no path. The docks have the same fault. **The fix works, but waits for the docks:** an unseen slope gives all 20 steps ground, and nobody was left behind in 6 of 6 swaps (Dec 27, one session). It is lost on a reload, because the navigation is stored inside `LVL_MV_Prologue_Docks_Gameplay`, which has to be rebuilt and saved. That needs Jordan's yes. The slope itself is saved in this copy and does nothing until then.
+- **Wren waits at the foot** when Gabe goes up for the look, about 13 m away, but the draft lines have Wren describe what is in the scope.
 - **Gabe and Lu don't shoot** at the guard who comes out. Tony's crew only shoot for about 2 s after the player's own shot hits somebody. Whether they should do more is Jordan's call.
 - **Nothing on screen says how to swap to Wren.**
 - **Crew late on the stairs:** Wren and Lu start up late, so Lu is about 21 m behind at the green light when walking. Not fixed, cause not measured.
@@ -61,4 +62,4 @@ Simulated keys only: 15 of 15, 11 of 11, 22 of 22 and 20 of 20, and seven runs u
 - **Lu's reminder at the green light** should no longer play once the player has left the stairs. The tests pass, but nobody has checked this one by itself.
 
 ## Files
-`/mnt/project-files/docks-goals/`: `DocksGoals.zip` (as run), `DocksGoals_fix1.zip` (the fixes, in), `results/` (film, pictures, readings from before the fixes), `results-fix1/`, `DocksGoals_loud3.zip` (the loud way, in), `results-loud/`, `StairsGround.zip` (not run yet).
+`/mnt/project-files/docks-goals/`: `DocksGoals.zip` (as run), `DocksGoals_fix1.zip` (the fixes, in), `results/` (film, pictures, readings from before the fixes), `results-fix1/`, `DocksGoals_loud3.zip` (the loud way, in), `results-loud/`, `stairs/StairsGround/` (the stairs fix, as it ran), `results-stairs/`.
