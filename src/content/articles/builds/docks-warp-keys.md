@@ -32,6 +32,6 @@ Jordan asked for this on Dec 26, while testing Lu's hack: a few buttons that war
 - **Gotcha:** Unreal takes one `elif` per `if` in Blueprint text. Put further ones inside the one before.
 
 ## State
-Saved in the docks on Dec 26. It works there and in the linked prologue. Drawing the list every frame cost about 0.8 ms. A version that draws only when something changes is waiting to run in Unreal.
+Saved in the docks on Dec 26. It works there and in the linked prologue. Drawing the list every frame cost about 0.8 ms, so since Dec 27 it draws only when something changes. Its Play test passes, 45 of 45. In that run some simulated key taps didn't register; the key code hadn't changed, and the cause isn't proven.
 
 Files: `docks-warps/` in the project's files, newest source in `docks-warps/source/`.
