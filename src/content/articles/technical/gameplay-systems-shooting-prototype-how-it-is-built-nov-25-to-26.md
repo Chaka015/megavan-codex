@@ -9,6 +9,8 @@ related: ["Gameplay systems"]
 source: "Moved from Google Docs on Dec 21, 2026 (Jordan: the Codex holds everything, GDD and TDD included)"
 source_url: "https://docs.google.com/document/d/1P0MS0CSFxvjVcw5yVJ_F79ME9T7jk5Gga3rTIaAZbnI/edit"
 ---
+**Measured in Unreal, Dec 27:** the pistol's settled aim is 0.4 degrees (half angle), reached after 1.0 s of standing still, not 2 s. It tightens 3.6 degrees a second, or 5.4 between 0.15 and 0.9 s after a shot. The rifle adds 0.3 and the shotgun 3.0. The view stays at 90 degrees while aiming. The numbers are in `UpdateWeapon` and `FireShot` of `BPC_Megavan_Weapon`. See [[Demo plan: Docks size and pacing (Dec 26)]].
+
 **Shape.** The ability is the gate and the pawn does the work. GA\_Megavan\_Shoot only commits and ends (it is the tag gate; fire rate is on the pawn); it is granted once at BeginPlay and fired with Try Activate Ability by Class. If that returns true, BP\_Megavan\_Gabe\_Player\_ChildActor runs its FireShot event. This keeps the shot logic in an ordinary Blueprint and avoids the ability referencing the pawn.  
 **Pieces, all in /Game/Megavan unless noted.**
 

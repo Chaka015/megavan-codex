@@ -45,7 +45,7 @@ Jordan was offered a cut that would have started the player about halfway along,
 - **Her climb works.** It was tested in Unreal on Dec 27, and Jordan said yes to trying her shot in the test level. See below.
 
 ## Wren's job in the first yard (test level, Dec 27)
-While Guard One walks away, the player swaps to Wren, climbs two containers, crosses 28 m of roof and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Nothing is built yet.** The real docks need another yes.
+While Guard One walks away, the player swaps to Wren, climbs two containers, crosses 28 m of roof and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. It is built outside Unreal and waits to be put in.** The real docks need another yes.
 
 **What the test showed** (Play in the docks with simulated keys, nothing saved, nobody has played it by hand):
 
@@ -55,27 +55,33 @@ While Guard One walks away, the player swaps to Wren, climbs two containers, cro
 | Second climb | 4 of 4 |
 | Roof walk and both drops | Work |
 | Gaps past this row | 355 and 341 cm need a sprint with Space in the air; 146 and 51 cm also work at a jog |
-| Shot from the first planned spot, yard (7800, 3988) | One shot, missed |
-| Shot from a second spot, (7800, 3915) | Four shots, all missed |
-| Shot from (7800, 4060) | One shot, killed the guard |
+| Shot from the first planned spot, yard (7800, 3988) | One shot, no kill |
+| Shot from a second spot, (7800, 3915) | Four shots, no kill |
+| Shot from (7800, 4060) | One shot, killed the guard. Later 19 of 25 hit, see below |
 | Seen by Guard One | In two of three roof walks along d 3915, in none of three along d 4070 |
 
 **What it needs**
 - **Climb blocks.** The containers can only be climbed where Tony's `LevelBlock_Traversable` is placed on them. Any of the crew can then climb, so nothing makes the climb Wren's by itself.
 - **The spot (7800, 4060), reached along d 4070.** This is the spot whose one shot hit. A single container at yard (5577, 4890), 2.4 m high, stands between her and the guard and hides him from the chest down. On paper the lowest point she can hit is about 83 cm above the ground from here, and about 105 cm from (7800, 3915), so a shot at the chest has more room. This spot needs repeat shots.
 - **A lamp and a marker.** A trial lamp at 900 candela showed the guard's head and chest as a small spot of light. At 1800 he was no easier to find. So the lamp helps but isn't enough by itself, and a goal marker should point at him. The hiding place beside him stayed dark at every setting.
-- **No new mast.** The trial mast stood 2.1 m from `Floodlight_03_Gate2_Guard` and the two looked like a mistake. Put a second lamp head on that mast instead. Not tried.
+- **No new mast.** The trial mast stood 2.1 m from `Floodlight_03_Gate2_Guard` and the two looked like a mistake. A second lamp head on that mast lit the guard well in a trial and left the hiding place dark, but it hung 1.6 m above the mast, which is 6 m high, not 8. It is now set lower.
 - **Wren held in place.** Left alone, she walks about 17 m back along the roof to follow the player.
 
 **Why the shots missed**
 
-Jordan, Dec 27: "Are the shots missing because our aim isn't tight enough?" and "The scope on firing is too wide at focused". Most likely yes. These numbers come from [[Gameplay systems: Shooting prototype: how it is built (Nov 25 to 26)]] and the display's own code. None is measured in Unreal yet.
-- **The tests fired too early.** Aim settles over about 2 seconds of standing still, from 4° to 0.4°. The tests fired after about 1.6 s, at about 1.1°: a circle 65 cm in radius at 34 m, wider than the guard. That gives about a 1 in 4 chance from (7800, 4060), and less from the older spots, where the container takes more of the shots. The one kill may have been luck.
-- **The tests only counted kills.** A torso hit takes 50 of 100 health, so some misses may have been wounds.
-- **The ring on screen is wider than the real spread.** The display never draws it smaller than 26 pixels, about 1.3°, while the focused pistol is at 0.4°.
-- **She fired the pistol.** The rifle is a stand-in and is 0.3° less accurate than the pistol. There is no sharpshooter's rifle yet, though [[Gameplay design: Roles]] gives her a scope and a silenced shot.
+Jordan, Dec 27: "Are the shots missing because our aim isn't tight enough?" and "The scope on firing is too wide at focused". Measured in Unreal the same day, with the pistol from (7800, 4060), 33 m from the guard:
+- **The aim isn't the main reason.** Standing still it settles to 0.4° in 1.0 s, not the 2 s in our older notes, so the earlier tests did fire with settled aim. In ten runs the first shot hit in 9, and 19 of 25 shots hit in all.
+- **The tests only counted kills.** A torso hit takes 50 of 100 health, so one shot to the chest never kills. That is probably why the earlier shots looked like misses.
+- **The focused ring is about four times too wide.** At 0.4° it should be 6.7 pixels in radius, and the display never draws it smaller than 26. Jordan was right.
+- **There is no zoom.** The view stays at 90° while aiming.
+- **A wounded guard doesn't react** before the next shot, 4 to 6 seconds later. Open: he probably should.
+- She fired the pistol. The rifle is a stand-in, 0.3° less accurate. There is no sharpshooter's rifle yet, though [[Gameplay design: Roles]] gives her a scope and a silenced shot.
 
-Next is a measuring run that logs the spread, the ring and each hit's damage and saves nothing. Then, in the test level only: a ring that shows the true spread, and a tighter, faster-settling aim for Wren (Claude's idea, to try out). Aim that sharpens over about two seconds is Jordan's own call of November, so it stays for everyone else until Jordan has felt this one.
+**Built for the test level, not yet run in Unreal:**
+- A ring that shows the true spread, in this level only.
+- On the roof Wren's settled aim is 0.15°, so one shot at the head should kill. Claude's idea, to try out. Everyone else's aim stays as it is.
+- While Wren is played, the goal's marker shows where to climb, then the guard. There is only ever one marker.
+- She stays on the roof when the player swaps away. Once Lu's gate is open she is put on the ground while out of view, because she can't find her own way down.
 
 **What the guards do.** From the saved guard rules, not a full play-through:
 - Guard One can see her on the roof. He did in the first test, and in two of the three walks nearer the water. He didn't in the three along d 4070, but three walks don't cover his whole round.
