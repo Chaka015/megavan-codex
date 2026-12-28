@@ -19,9 +19,11 @@ kept anywhere else: the /dialogue/ pages, the game story and the CSVs are all bu
 ## Pages
 
 - `/dialogue/` hub: every scene in play order with lines, choices, flags and checks.
-- `/dialogue/<slug>/`: branch map, Play it (set flags first, start at any knot, step back), Lines,
-  Flags, Checks, and Edit (live map and checks while typing; draft kept in localStorage; Save commits
-  the scene to main through the GitHub API, the same token as the article editor).
+- `/dialogue/<slug>/`: the scene's words, editable where they stand (Jordan, Dec 28: no second window of condensed
+  text). Click a line, direction, choice, place heading or bark and type; change the speaker or how it's said; add,
+  delete and move lines. Conversations also have a Branch map, Play it, Flags, Checks, and Ink code for branches and
+  flags. One draft per scene is kept in the browser with one Undo; Save commits the scene to main through the GitHub
+  API, the same sign-in as the article editor. Until the site rebuilds, that browser shows what it saved.
 - `/types/thread/`: the story threads tracker. Each thread is an article in `threads/` with one core `person`,
   the relationship it plays out in (`with`), the scenes that carry it (`planted_in`), `pays_off` (leave empty
   until Jordan has agreed it) and `status` (Planned, Planted, Growing, Resolved). Scene pages list the threads
@@ -36,7 +38,9 @@ kept anywhere else: the /dialogue/ pages, the game story and the CSVs are all bu
   diverts, loop-backs), VARs, sets, reads, line table, barks parser, game story builder. Runs in the
   build and in the browser. inkjs still compiles and plays; its errors win.
 - `src/lib/dialogue-data.ts`: build-time index of all scenes, flags and the game story.
-- `src/lib/convo-map.ts` (dagre layout), `convo-player.ts`, `convo-view.ts` (tabs + live editor).
+- `src/lib/convo-map.ts` (dagre layout), `convo-player.ts`, `convo-view.ts` (tabs + Ink code).
+- `src/lib/script-rows.mjs`: a script as editable rows and back to text. An untouched line is written back exactly as it
+  was. `script-editor.ts` draws the rows; `scene-store.ts` holds the draft, undo and save for the whole scene.
 
 ## Voice IDs
 

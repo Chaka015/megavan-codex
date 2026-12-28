@@ -552,3 +552,42 @@ table.lt.hub td:last-child { min-width: 7rem; }
 .rv-who { flex-basis: 100%; } .rv-who input { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: .3rem .5rem; font: inherit; }
 
 .tokbox .err { color: var(--red); margin: .5rem 0 0; }
+
+/* The script, editable where it stands, on /dialogue/ (Dec 28) */
+.se-tip { margin: .2rem 0 .7rem; } .se-tip label { margin-left: .8rem; white-space: nowrap; }
+.se kbd { font-family: var(--mono); font-size: .72rem; border: 1px solid var(--line); border-radius: 3px; padding: 0 .3rem; background: var(--panel-2); }
+.se-list { max-width: 66rem; }
+.se-row { position: relative; display: flex; align-items: baseline; gap: .7rem; padding: .22rem 15rem .22rem .5rem; margin-left: calc(var(--d, 0) * 1.6rem); border-radius: 4px; line-height: 1.55; }
+.se-row:hover, .se-row:focus-within { background: var(--panel); }
+.se-row.flash { background: #2a2216; }
+.se-body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.se [data-f], .se-bark [data-f] { outline: none; border-radius: 3px; padding: .05rem .2rem; margin: 0 -.2rem; cursor: text; white-space: pre-wrap; }
+.se [data-f]:hover, .se-bark [data-f]:hover { background: var(--panel-2); }
+.se [data-f]:focus, .se-bark [data-f]:focus { background: var(--bg); box-shadow: 0 0 0 1px var(--amber-dim); }
+.se [data-f]:empty::before, .se-bark [data-f]:empty::before { content: attr(data-ph); color: #66707a; font-style: italic; }
+.se-who { flex: 0 0 7.5rem; width: 7.5rem; appearance: none; background: none; border: 1px solid transparent; border-radius: 3px; color: var(--head); font: 600 .8rem/1.5 var(--mono); letter-spacing: .03em; padding: 0 .2rem; cursor: pointer; text-overflow: ellipsis; }
+.se-who:hover, .se-who:focus { border-color: var(--line); background: var(--panel-2); outline: none; } .se-who:focus-visible { border-color: var(--amber-dim); }
+.se-who option { background: var(--panel); color: var(--text); }
+.se .se-paren { color: var(--dim); font-style: italic; margin-right: .3rem; }
+.se-paren:not(:empty)::before { content: '('; } .se-paren:not(:empty)::after { content: ')'; }
+.se-paren:empty { display: none; } .se-row:hover .se-paren:empty, .se-row:focus-within .se-paren:empty { display: inline; }
+.se-act .se-text { color: var(--dim); font-style: italic; }
+.se-slug { margin-top: 1rem; } .se-slug .se-text { font-weight: 600; color: var(--head); }
+.se-knot { margin-top: 1.1rem; border-bottom: 1px solid var(--line); border-radius: 0; } .se-label { flex: 1; font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+.se-choice { margin-top: .6rem; } .se-choice .se-text { color: var(--amber); font-weight: 600; }
+.se-tag { flex: none; font-size: .72rem; color: var(--amber); border: 1px solid var(--amber-dim); border-radius: 3px; padding: 0 .35rem; }
+.se-cond, .se-jump { font-size: .75rem; color: var(--dim); } .se-jump { color: var(--teal); } .se-jump::before { content: '→ '; }
+.se-code { display: none; color: var(--dim); font-size: .8rem; } .se-cond { display: none; } .se.logic .se-code { display: flex; } .se.logic .se-cond { display: inline; }
+.se-vo { flex: none; position: absolute; right: .4rem; top: .4rem; font-size: .68rem; color: #66707a; }
+.se-tools { position: absolute; right: .2rem; top: .1rem; z-index: 2; display: none; gap: .2rem; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: .15rem; box-shadow: 0 2px 6px #0006; }
+.se-row:hover > .se-tools, .se-row:focus-within > .se-tools { display: flex; } body:has(.se-row:hover) .se-row:focus-within:not(:hover) > .se-tools { display: none; }
+.se-tools button { background: var(--panel-2); color: var(--text); border: 0; border-radius: 3px; font: inherit; font-size: .75rem; padding: .15rem .45rem; cursor: pointer; white-space: nowrap; } .se-tools button:hover { background: var(--amber); color: #111; }
+table.lt.barks td:first-child { width: 28%; } .se-bark { padding: .1rem 8rem .1rem .3rem; }
+.savebar { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 40; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; width: max-content; max-width: calc(100vw - 1.5rem); background: var(--panel); border: 1px solid var(--amber); border-radius: 6px; padding: .5rem .8rem; box-shadow: 0 4px 18px #000a; font-size: .88rem; }
+.savebar[hidden] { display: none; } .savebar > span { margin-right: .6rem; }
+.savebar button { background: var(--panel-2); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: .3rem .75rem; font: inherit; cursor: pointer; } .savebar button:disabled { opacity: .45; cursor: default; }
+.savebar .sb-save { background: var(--amber); border-color: var(--amber); color: #111; font-weight: 600; }
+body:has(.savebar:not([hidden])) { padding-bottom: 5rem; } body:has(.savebar:not([hidden])) .toast { bottom: 5rem; }
+.reader .se [data-f], .reader .se-bark [data-f], .reader .se-who { pointer-events: none; }
+@media (hover: none) { .se-row { padding-right: 7rem; } .se-tools { position: static; } .se-row:hover:not(:focus-within) > .se-tools { display: none; } .se-row:focus-within { flex-wrap: wrap; } }
+@media (max-width: 640px) { .se-row, .se-bark { padding-right: .4rem; } .se-say .se-vo, .se-bark .se-vo { position: static; } .se-bark { flex-wrap: wrap; } .se-row { gap: .1rem .5rem; margin-left: calc(var(--d, 0) * .7rem); } .se-say { flex-wrap: wrap; } .se-say .se-body { flex-basis: 100%; order: 3; } .se-who { flex: 1; } .se-tools { order: 4; } }

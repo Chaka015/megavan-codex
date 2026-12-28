@@ -19,7 +19,7 @@ export function identsIn(expr) {
 // Split "text # tag # tag" and pull out vo:, shot: and other tags.
 function splitTags(s) {
   const parts = s.split(/(?<!\\)#/);
-  const text = parts.shift();
+  const text = parts.shift().replace(/\\#/g, '#');
   const tags = parts.map((t) => t.trim()).filter(Boolean);
   const named = {};
   for (const t of tags) { const m = t.match(/^([a-z_]+)\s*:\s*(.*)$/i); if (m) named[m[1].toLowerCase()] = m[2].trim(); }
@@ -358,13 +358,13 @@ export function barkCells(body) {
         : [...cell.text.matchAll(/(?:^|\s\/\s)\s*((?:(?!\s\/\s).)+)/g)].map((m) => ({ raw: m[1].trimEnd(), text: m[1].replace(/#\s*vo:.*$/, '').trim(), from: m.index + m[0].length - m[1].length })).filter((v) => v.text && !/^\(.*\)$/.test(v.text));
       const ends = [...cell.text.matchAll(/\(([^()]+)\)/g)].filter((m) => list.includes(m[1].trim()));
       const rows = found.map((v) => ({ ...v, from: cell.at + v.from, vo: (v.raw.match(/#\s*vo:[ \t]*([^\s#"/|]*)/) || [])[1] || '', speaker: ends.find((e) => e.index > v.from)?.[1].trim() || names }));
-      out.push({ group, trigger, speaker: names, lines: rows, line: i + 1 });
+      out.push({ group, trigger, speaker: names, hasSpeaker: !!head[1], lines: rows, line: i + 1 });
     }
   }
   return out;
 }
 export function parseBarks(body) {
-  return barkCells(body).map(({ group, trigger, speaker, lines, line }) => ({ group, trigger, speaker, line, variants: lines.map((l) => l.text), lines: lines.map(({ text, vo, speaker: who }) => ({ text, vo, speaker: who })) }));
+  return barkCells(body).map(({ group, trigger, speaker, hasSpeaker, lines, line }) => ({ group, trigger, speaker, hasSpeaker, line, variants: lines.map((l) => l.text), lines: lines.map(({ text, vo, speaker: who }) => ({ text, vo, speaker: who })) }));
 }
 
 // Fingerprint of a scene's words (Ink, scripts and barks, not the notes around them). Stored when a

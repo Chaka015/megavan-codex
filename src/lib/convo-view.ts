@@ -1,20 +1,19 @@
-// One conversation on the page: branch map, playtest, line table and the live editor.
-// The editor re-reads the Ink as you type (map, errors and playtest update), keeps a draft in
-// this browser, and saves by committing the scene article to the Codex repo.
+// One conversation on the page: the script (editable in place), branch map, playtest and the Ink code.
+// Everything re-reads the Ink as you type. The scene store keeps the draft and saves it.
 import { Compiler, CompilerOptions } from 'inkjs/full';
-import { parseInk, lineTable, replaceBlock, blocksIn } from './dialogue.mjs';
+import { parseInk, lineTable } from './dialogue.mjs';
 import { drawMap, type MapApi } from './convo-map';
 import { mountPlayer } from './convo-player';
-import { withToken, readDoc, stampScene, writeDoc, toast } from './gh';
+import { mountScript } from './script-editor';
+import type { SceneStore } from './scene-store';
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 
 export type ConvoData = {
-  slug: string; title: string; file: string; n: number; src: string;
+  slug: string; file: string; n: number; speakers: string[];
   who: Record<string, string>;
   flags: Record<string, string>;   // every story flag in the game: name -> starting value
   flagHome: Record<string, string>; // flag -> scene slug that declares it
-  canSave: boolean;
 };
 
 export function compileLive(src: string, flags: Record<string, string>) {
@@ -33,17 +32,17 @@ export function compileLive(src: string, flags: Record<string, string>) {
 
 const lineOf = (msg: string) => Number((msg.match(/line (\d+)/) || [])[1] || 0);
 
-export function mountConversation(root: HTMLElement, d: ConvoData) {
+export function mountConversation(root: HTMLElement, d: ConvoData, store: SceneStore) {
+  const part = `ink:${d.n}`;
   root.innerHTML = `
   <div class="cv-tabs" role="tablist">
-    <button type="button" data-t="map" class="on">Branch map</button><button type="button" data-t="play">Play it</button>
-    <button type="button" data-t="lines">Lines</button><button type="button" data-t="flags">Flags</button><button type="button" data-t="checks">Checks <span class="cv-n"></span></button>
-    <button type="button" data-t="edit" data-wo>Edit</button>
+    <button type="button" data-t="lines" class="on">Script</button><button type="button" data-t="map">Branch map</button><button type="button" data-t="play">Play it</button>
+    <button type="button" data-t="flags">Flags</button><button type="button" data-t="checks">Checks <span class="cv-n"></span></button>
+    <button type="button" data-t="edit" data-wo>Ink code</button>
   </div>
   <div class="cv-body">
     <div class="cv-edit" hidden>
-      <div class="cv-ebar"><b>Editing the Ink</b> <span class="dim small cv-state"></span>
-        <span class="sp"></span><button type="button" class="cv-revert">Undo my changes</button><button type="button" class="cv-save">Save to the Codex</button></div>
+      <div class="cv-ebar"><b>The Ink behind this conversation</b> <span class="dim small">For branches and story flags. Lines are easier to change in Script.</span></div>
       <textarea class="cv-src" spellcheck="false"></textarea>
       <details class="cv-help"><summary>How to write branches</summary><div>
         <p><code>* [What's the job?]</code> a choice (picked once). <code>+ [Leave]</code> a choice that stays on offer. <code>** </code> a choice inside a choice.</p>
@@ -53,22 +52,19 @@ export function mountConversation(root: HTMLElement, d: ConvoData) {
         <p><code>GABE: line # vo: GAB_OTR_001</code> a spoken line with its voice ID. Leave the ID off a new line: saving adds it. When you reword a line, keep its ID, so its recording stays attached. A line with no NAME: is action or direction.</p>
       </div></details>
     </div>
-    <div class="cv-pane" data-p="map"><div class="cv-map"></div></div>
+    <div class="cv-pane" data-p="map" hidden><div class="cv-map"></div></div>
     <div class="cv-pane" data-p="play" hidden><div class="cv-play"></div></div>
-    <div class="cv-pane" data-p="lines" hidden><div class="cv-lines"></div></div>
+    <div class="cv-pane" data-p="lines"><div class="cv-lines"></div></div>
     <div class="cv-pane" data-p="flags" hidden><div class="cv-flags"></div></div>
     <div class="cv-pane" data-p="checks" hidden><div class="cv-checks"></div></div>
   </div>`;
   const $ = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
   const ta = $<HTMLTextAreaElement>('.cv-src');
-  const key = `mv-dlg:${d.slug || 'example'}:${d.n}`;
-  let src = d.src;
-  const draft = localStorage.getItem(key);
-  if (draft && draft !== d.src) { src = draft; setTimeout(() => toast('Your unsaved draft of this conversation was restored. Undo my changes drops it.'), 300); }
+  const src = store.src(part);
   ta.value = src;
   let cur = compileLive(src, d.flags);
   let map: MapApi | null = null;
-  let tab = 'map';
+  let tab = 'lines';
   let mapDirty = true, playDirty = true;
 
   const selectLine = (line: number) => {
@@ -99,10 +95,6 @@ export function mountConversation(root: HTMLElement, d: ConvoData) {
         map.mark([...ids, ...picked], 'hit');
       },
     });
-  };
-  const renderLines = () => {
-    const rows = lineTable(cur.graph);
-    $('.cv-lines').innerHTML = rows.length ? `<table class="lt"><thead><tr><th>Ink line</th><th>Voice ID</th><th>Speaker</th><th>Line</th><th>Where</th><th>Only if</th></tr></thead><tbody>${rows.map((r: any) => `<tr class="${r.kind}"><td class="dim"><a href="#" data-line="${r.line}">${r.line}</a></td><td><code>${esc(r.vo)}</code></td><td><b>${r.kind === 'say' ? esc(r.who.toUpperCase()) : ''}</b>${r.paren ? ` <i>(${esc(r.paren)})</i>` : ''}</td><td>${r.kind === 'act' ? `<i class="dim">${esc(r.text)}</i>` : esc(r.text)}</td><td class="dim small">${esc(r.knot)}${r.where ? `, ${esc(r.where)}` : ''}</td><td class="small">${esc(r.cond || '')}</td></tr>`).join('')}</tbody></table>` : '<p class="dim">No lines yet.</p>';
   };
   const renderFlags = () => {
     const g = cur.graph;
@@ -138,12 +130,12 @@ export function mountConversation(root: HTMLElement, d: ConvoData) {
   };
   const refresh = () => {
     mapDirty = true; playDirty = true;
-    renderLines(); renderFlags(); renderChecks();
+    renderFlags(); renderChecks();
     if (tab === 'map') renderMap(); else if (tab === 'play') renderPlay();
   };
   root.querySelector('.cv-tabs')!.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest('button'); if (!b) return;
-    if (b.dataset.t === 'edit') { const ed = $('.cv-edit'); ed.hidden = !ed.hidden; root.classList.toggle('editing', !ed.hidden); b.classList.toggle('on', !ed.hidden); mapDirty = true; show(tab === 'edit' ? 'map' : tab); return; }
+    if (b.dataset.t === 'edit') { const ed = $('.cv-edit'); ed.hidden = !ed.hidden; root.classList.toggle('editing', !ed.hidden); b.classList.toggle('on', !ed.hidden); mapDirty = true; show(tab); return; }
     show(b.dataset.t!);
   });
   root.addEventListener('click', (e) => {
@@ -151,46 +143,20 @@ export function mountConversation(root: HTMLElement, d: ConvoData) {
     e.preventDefault();
     if (a.dataset.node) { show('map'); map?.clear('sel'); map?.mark([a.dataset.node], 'sel'); map?.nodeEl(a.dataset.node)?.scrollIntoView({ block: 'center', inline: 'center' }); const n = cur.graph.nodes.find((x: any) => x.id === a.dataset.node); if (editing() && n) selectLine(n.line); return; }
     const line = Number(a.dataset.line);
-    if (!editing()) { $('.cv-edit').hidden = false; root.classList.add('editing'); }
+    if (!editing()) { show('lines'); if (script.goLine(line)) return; $('.cv-edit').hidden = false; root.classList.add('editing'); show('lines'); }
     selectLine(line);
   });
 
-  // Live editing.
+  // Live editing. The Ink code and the script rows change the same words.
+  const script = mountScript($('.cv-lines'), { store, part, lang: 'ink', speakers: d.speakers });
   let timer = 0;
-  const state = () => { $('.cv-state').textContent = ta.value === d.src ? 'No changes.' : 'Unsaved changes (kept in this browser until you save).'; };
-  ta.addEventListener('input', () => {
-    clearTimeout(timer);
-    timer = window.setTimeout(() => {
-      if (ta.value === d.src) localStorage.removeItem(key); else localStorage.setItem(key, ta.value);
-      cur = compileLive(ta.value, d.flags); refresh(); state();
-    }, 350);
+  ta.addEventListener('input', () => store.set(part, ta.value, 'ink', 'code'));
+  store.on(part, (now, by) => {
+    if (by !== 'ink') ta.value = now;
+    clearTimeout(timer); timer = window.setTimeout(() => { cur = compileLive(now, d.flags); refresh(); }, by === 'ink' || by.startsWith('rows') ? 350 : 0);
   });
   ta.addEventListener('keydown', (e) => { if (e.key === 'Tab') { e.preventDefault(); const s = ta.selectionStart; ta.setRangeText('  ', s, ta.selectionEnd, 'end'); ta.dispatchEvent(new Event('input')); } });
-  $('.cv-revert').addEventListener('click', () => { if (ta.value !== d.src && !confirm('Drop your changes to this conversation?')) return; ta.value = d.src; localStorage.removeItem(key); cur = compileLive(d.src, d.flags); refresh(); state(); });
-  $('.cv-save').addEventListener('click', async () => {
-    if (!d.canSave) { toast('This page is a preview. Saving works on the live Codex once this scene is published there.'); return; }
-    if (cur.errors.some((e) => e.type === 'error') && !confirm('The Ink has errors, so it won\'t play until they are fixed. Save anyway?')) return;
-    const note = prompt('What did you change? (one line for the change log)', 'dialogue edit'); if (note === null) return;
-    const btn = $<HTMLButtonElement>('.cv-save'); btn.disabled = true; btn.textContent = 'Saving…';
-    try {
-      await withToken('save this conversation', async (tok) => {
-        const doc = await readDoc(d.file, tok);
-        const onMain = blocksIn(doc.body).filter((b: any) => b.lang === 'ink')[d.n]?.src;
-        if (onMain !== undefined && onMain !== d.src && onMain !== ta.value && !confirm('Someone changed this conversation on the Codex since this page was built. Save over their version?')) return;
-        const typed = ta.value;
-        const s = await stampScene(d.file, doc.data, replaceBlock(doc.body, 'ink', d.n, typed), doc);
-        await writeDoc(d.file, s.data, s.body, `Codex edit: ${d.slug}: ${note || 'dialogue edit'}`, tok, doc.sha);
-        // Show the voice IDs the save added, unless more was typed while it ran.
-        d.src = blocksIn(s.body).filter((b: any) => b.lang === 'ink')[d.n].src;
-        if (ta.value === typed) { ta.value = d.src; localStorage.removeItem(key); cur = compileLive(d.src, d.flags); refresh(); }
-        state();
-        toast('Saved. The Codex and the game story update in about a minute.');
-      });
-    } catch (e: any) { toast(`Couldn't save: ${e.message}`); }
-    btn.disabled = false; btn.textContent = 'Save to the Codex';
-  });
-  if (!d.file) { $('.cv-save').hidden = true; $('.cv-revert').textContent = 'Reset the example'; }
-  state();
-  refresh(); show('map');
-  if (!d.file) $<HTMLButtonElement>('.cv-tabs [data-t=edit]').click();
+  const others = store.hasErrors; store.hasErrors = () => others() || compileLive(store.src(part), d.flags).errors.some((e) => e.type === 'error');
+  refresh(); show('lines');
+  if (!d.file) { show('map'); $<HTMLButtonElement>('.cv-tabs [data-t=edit]').click(); }
 }
