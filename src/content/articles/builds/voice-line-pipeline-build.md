@@ -55,7 +55,7 @@ Jordan's notes behind them: Gabe is a Han Solo type and not aggressive. Declan m
 The goblins are recorded dry and treated by `2b_effects.py`. `2c_retake_lines.py` redoes lines that drift from a voice's pitch, and `7b_wwise_swap_many.py` puts many new recordings into Wwise at once. The new lines went into Wwise, Unreal and Diversion (`dv.commit.113`) on Dec 26. `11_generate_banks.py` rebuilds the sounds Unreal plays after a change. Nobody has listened to the new lines in Unreal yet.
 
 ## Keeping dialogue clear
-**Decided by Jordan, Dec 27:** story dialogue is never muffled by people or objects. Barks still are, but gently: 6 dB quieter behind a wall, never silent. World sounds keep the full effect.
+**Decided by Jordan, Dec 27:** story dialogue is never muffled by people or objects. Barks still are, but gently: 6 dB quieter behind a wall, never silent. World sounds keep the full effect. Guards' footsteps are the one exception (Jordan, Dec 28): [[Footsteps and cloth build]].
 
 It passed in Unreal on Dec 26 and is in Diversion from commit 114 (Dec 27). Commit 113 still muffles dialogue.
 
