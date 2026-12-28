@@ -2,10 +2,10 @@
 title: "Footsteps and cloth build"
 type: "build"
 canon: "Proposed"
-summary: "How footsteps and cloth work in Wwise: three thin layers per step (ground, shoes, water), one cloth swish per step, driven by the footfall marks already in the animations. 50 placeholder sounds and a grey test level are packed, not run yet."
+summary: "How footsteps and cloth work in Wwise: three thin layers per step (ground, shoes, water), one cloth swish per step, driven by the footfall marks already in the animations. 50 placeholder sounds are in the Wwise project and the grey test level works. Not in the docks."
 aliases: ["Footsteps", "Foley", "Cloth movement", "Footstep sounds"]
 tags: ["production", "prologue", "audio", "wwise"]
-fields: {"area": "Everybody who walks", "level": "LVL_MV_GB_Footsteps (test level, not made yet)", "status": "Both packages checked outside Wwise and Unreal, waiting for a slot on Jordan's PC", "lead": "Audio Lead", "updated": "2026-12-28"}
+fields: {"area": "Everybody who walks", "level": "LVL_MV_GB_Footsteps (test level)", "status": "Saved in Wwise and Unreal on Dec 28, not in Diversion. All 11 results pass. Waiting for Jordan to listen", "lead": "Audio Lead", "updated": "2026-12-28"}
 files: "/mnt/project-files/footsteps/: GBFootstepsWwise.zip, GBFootsteps.zip, source/, footsteps-sketch.mp3, note-for-tony.md"
 related: ["Wwise integration build", "Sound shot list", "Docks placeholder sound build", "Walk first: why Gabe jogs, and the stand-in"]
 source: "Thread \"Add footsteps and cloth sounds\" (Dec 28)"
@@ -32,7 +32,7 @@ Jordan asked on Dec 28 for footsteps for everybody and "maybe some cloth movemen
 - **Distance:** 12 m for the crew, about 22 m for guards, because hearing one coming matters in stealth.
 - **Buses:** `SFX > Foley > Fol_Steps` and `Fol_Cloth`. Guards have no bus of their own, because every ground sound would then be in the project twice. `Fol_Guard` is their level control.
 - **Limit:** 32 sounds at once, and the farthest feet drop out first.
-- **Behind walls:** steps are muffled like other world sounds, by Jordan's rule of Dec 27 ([[Voice line pipeline build]]). Whether a guard behind a container can still be heard has to be checked in the test level.
+- **Behind walls:** steps are muffled like other world sounds, by Jordan's rule of Dec 27 ([[Voice line pipeline build]]). In the test that leaves a guard behind a wall almost silent, see below.
 
 **Ground names.** An actor tag wins: `Surface.Concrete`, `Surface.Metal`, `Surface.Wood`, `Surface.Gravel`. Then words in the mesh's name, such as "plank" or "grating". Anything else is concrete.
 
@@ -41,12 +41,39 @@ Tony's animations and Epic's component stay as they are. In Play, our `BP_MV_GB_
 
 It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`; the note for Tony is written, not sent.
 
+## Test results, Dec 28
+`LVL_MV_GB_Footsteps`, in `/Game/Megavan/Greybox/Footsteps`: a strip of metal, wood, gravel and concrete with a puddle, three walkers, and the guards' yard beside it.
+
+| Check | Result |
+|---|---|
+| Steps follow the ground, for Gabe, goblin, dwarf and orc | Pass |
+| Puddle splashes, both feet, no double steps, walkers 50 m away still step | Pass |
+| Old sneaker sounds | None played |
+| A guard in the open, about 8 m away | Heard. Loudest 50 ms between -29 and -40 dB |
+| The same guard behind a wall, 9 to 11 m away | Almost silent, about 40 dB down |
+| Walk, jog and sprint speeds | 170, 340 and up to 550 cm/s |
+| Frame time | One reading says 1.8 ms with nine characters, another disagrees. Not settled |
+
+**Not settled yet:** crouch (the first try mostly caught running steps), jump and landing, the shoe change on Wren and Lu, and the most sounds at once.
+
+**Guards behind cover.** The docks' placeholder rain and yard bed sit at about -32 dB. Mixed with the test recordings, a guard in the open pokes through and a guard behind a wall is lost. We proposed to Jordan: guards' steps 6 dB louder, and at most 8 dB quieter behind cover. That would be an exception to Jordan's rule of Dec 27 that world sounds keep the full effect, so it waits for an answer.
+
+**To fix before the docks:**
+- The recording hits full scale in its first 0.2 seconds. Probably everybody lands at once when Play starts. Ignore the first second, then check.
+- The Blueprint checks every character every frame. Skip anyone more than 25 m away, because their steps can't be heard past 22 m. Then measure the cost again.
+
+## Gotchas
+- `AC_FoleyEvents` has no attenuation or concurrency setting to change, and its sounds start at the root with no foot named. We take the foot that is lower at that moment.
+- `GetOrCreateAkComponent` never made a component in Wwise 2026.1.5. Use Add Component by Class with `AkComponent`, then attach it.
+- Unreal doesn't start a sound of 1 second or less that is out of earshot, so the silent markers are 1.2 seconds long.
+- Wwise's API refuses several unnamed actions in one `object.set`. Add an event's actions one at a time.
+
 ## Sounds
-- The 50 placeholders are made in code, so there is no licence to record. They bring the project from 148 sounds to 198.
-- Jordan, Dec 28, on the number of sounds: "i don't believe we're limited." So there's no cap in the plan. The next SoundBank rebuild will confirm it.
+- The 50 placeholders are made in code, so there is no licence to record. They brought the project from 148 sounds to 198.
+- Jordan, Dec 28, on the number of sounds: "i don't believe we're limited." So there's no cap in the plan.
 - **First recordings,** about 160 short files: 8 walk and 8 run per ground, 8 per shoe, 8 per outfit, about 14 for water. Drop them into the matching random container and delete the placeholders. The [[Sound shot list]] has the wider list.
 
 ## Next
-1. Run the Wwise package, rebuild the SoundBanks, then run the Unreal one. The test has 11 results.
-2. Jordan listens in the test level.
-3. Real docks only after Jordan's yes. It needs the tags on the ground pieces and the puddle spots.
+1. Jordan listens in the test level and answers the question about guards behind cover.
+2. The two fixes above, and the open checks.
+3. The docks, only after Jordan's yes: one `BP_MV_GB_Footsteps` in a sublevel of its own, tags on the metal, wood and gravel pieces, the five puddles, and no text at the feet. Tried without saving first, with the docks tests.
