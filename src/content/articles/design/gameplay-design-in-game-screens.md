@@ -58,7 +58,7 @@ They match the state lamps on the security cameras and searchlights. Colour is n
 ## What shows, and when
 | Part | Where | When |
 |---|---|---|
-| Objective | Top left, with a marker in the world | A few seconds when it changes. Touchpad or O brings it back (new) |
+| Objective | Top left, with a marker in the world | Until it is done, in the docks (Jordan, Dec 28). Before, a few seconds when it changed |
 | Crew health | Bottom left. Ten segments each, the character you play on top | Someone is hurt, a gun is out, or a guard is near |
 | Guard awareness | Over the guard's head. Five segments | He sees or hears something. Matches Idle, Suspect and Alert |
 | A guard you can't see | The same meter bent on a ring around the centre (new) | As above |
