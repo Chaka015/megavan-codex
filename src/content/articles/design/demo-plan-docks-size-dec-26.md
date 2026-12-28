@@ -76,7 +76,7 @@ Jordan, Dec 27: "Are the shots missing because our aim isn't tight enough?" and 
 - **There was no zoom.** The view stayed at 90° while aiming. Full focus adds one in the test copy.
 - **Jordan's rule since then (Dec 27):** fully zoomed in, every shot hits, for everyone and every gun. See [[Gameplay design: Shooting feel (decided Nov 25 to 26)]].
 - **A wounded guard doesn't react** before the next shot, 4 to 6 seconds later. Open: he probably should.
-- She fired the pistol. The rifle is a stand-in, 0.3° less accurate. There is no sharpshooter's rifle yet, though [[Gameplay design: Roles]] gives her a scope and a silenced shot.
+- She fired the pistol. The rifle is a stand-in, 0.3° less accurate. There is no sharpshooter's rifle yet, though hers has a scope and a silencer ([[Gameplay design: Roles]]).
 
 **Why the third and fourth versions failed**
 
@@ -89,7 +89,7 @@ The fourth was simpler:
 - **Two barriers on the roof's north edge** hide her from Guard One all the way round. Concrete `SM_Cover_Barrier` is a stand-in and would look wrong on a container roof in the real docks.
 - **The lamp pole is hidden**, only in Play and only in the test copy.
 - **Aim and ring come from full focus**, saved in the test copy on Dec 27: 1.04 s to focus, view 90 to 65 degrees. Fired at guards, pistol and rifle hit 52 of 52 and the shotgun 63 of 64 pellets.
-- **Quiet or loud is one setting.** It was built quiet: nobody hears the shot or finds the body. Jordan has been asked.
+- **Quiet or loud is one setting.** It was built quiet: nobody hears the shot or finds the body. Jordan settled the sound on Dec 27: "wrens rifle has a silencer", so nobody hears it. A found body still follows the rules Jordan approved on Dec 24 ([[Demo plan: Docks stealth and hacking (Dec 23)]]): a guard found dead is called in at once, unless he fell in the dark. Hiding every body from the guards, as the fourth version did, breaks that rule, so the next version drops it.
 - While Wren is played, the goal's marker shows where to climb, then the guard. There is only ever one marker.
 - She stays on the roof when the player swaps away. Once Lu's gate is open she is put on the ground while out of view, because she can't find her own way down.
 
