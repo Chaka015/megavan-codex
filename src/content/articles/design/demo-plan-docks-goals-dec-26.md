@@ -7,6 +7,9 @@ tags: ["design", "prologue", "docks"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 347, "updated": "2026-12-26"}
 related: ["Prologue: the docks", "The walk in", "The truck lot", "The first gate", "Demo plan: Docks stealth and hacking (Dec 23)", "Gameplay design: In-game screens (Dec 24)", "Gate 1 build"]
 decisions:
+  - date: 2026-12-28
+    text: "Put four fixes in the real docks: walkable ground on the Gate 1 stairs so the crew don't get stranded, goals that stay on screen until done instead of 6 seconds, one swap per press, and the guard meter off the subtitles. The rest of the docks goals wait for the redrawn front."
+    quote: "Put all four in (picked on a card)"
   - date: 2026-12-26
     text: "Build a grey test of the walk from the plane and the quiet way through Gate 1 first. The loud way follows. The real docks wait for another yes."
     quote: "Walk and quiet way first (picked on a card)"
