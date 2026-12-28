@@ -1,16 +1,25 @@
 ---
-title: "The glow and the late news"
+title: The glow and the late news
 type: scene
-voice: {code: NWS, used: {ANC: 4}}
+voice:
+  code: NWS
+  used:
+    ANC: 4
 canon: Proposed
 summary: "Writer pass 2 (Dec 23): the cold open. The camera sinks to the glow on the seafloor, cuts to the same pictures on the Flying Otter's TV, then finds Gabe staring out the back window into the dark."
-tags: ["prologue"]
+tags:
+  - prologue
 fields:
   mission: "[[Prologue: the pier]]"
   kind: cutscene
-  location: "The strait, then [[The Flying Otter]]"
-  cast: "News anchor (on TV), [[Gabe]]"
+  location: The strait, then [[The Flying Otter]]
+  cast: News anchor (on TV), [[Gabe]]
   status: Written
+review:
+  state: Reviewed
+  by: jordan
+  on: 2026-12-28
+  hash: w95016363afa031dd
 ---
 ## Overview
 
