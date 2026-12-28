@@ -37,7 +37,7 @@ These never play by themselves. Each file carries its own level and distance, so
 | A dead guard is found, until the search ends | `Sec_Alarm_Klaxon` (loop) |
 | Lu's gate opens | `Door_Gate2_Slide` |
 
-Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own footsteps, so these would double them.
+Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own footsteps, so these would double them. Since Dec 28 the plan is to replace those with Wwise steps for everybody: [[Footsteps and cloth build]].
 
 ## How it's built
 
