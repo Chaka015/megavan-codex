@@ -2,15 +2,30 @@
 title: "Docks goals test: the walk and Gate 1"
 type: "build"
 canon: "Proposed"
-summary: "A test copy of the docks where the walk from the plane and both ways through Gate 1, quiet and loud, up to Lu's own gate, have goals, markers and draft talk. It runs in Unreal; Jordan hasn't played it yet."
+summary: "A test copy of the docks where the walk from the plane and both ways through Gate 1, quiet and loud, up to Lu's own gate, have goals, markers and draft talk. It runs in Unreal, and Jordan played it on Dec 28."
 aliases: ["Docks goals test level", "LVL_MV_GB_DocksGoals"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, test copy", "level": "LVL_MV_GB_DocksGoals", "status": "Passed in Unreal with simulated keys, Dec 27; waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2026-12-27"}
+fields: {"area": "Docks, test copy", "level": "LVL_MV_GB_DocksGoals", "status": "Played by Jordan, Dec 28; the front is being redrawn, and a card asks about four fixes for the real docks", "lead": "Gameplay Lead", "updated": "2026-12-28"}
 related: ["Demo plan: Docks goals (Dec 26)", "The walk in", "The first gate", "Docks greybox build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_DocksGoals", "/Game/Megavan/Greybox/Mission/LVL_MV_GB_DocksGoals_Stealth", "/Game/Megavan/Greybox/Mission/MC_GB_DocksGoals", "/Game/Megavan/Greybox/Stealth/BP_MV_GB_GateGuards"]}
 gallery: [{"src": "/images/docks-goals-test/landing.jpg", "caption": "The landing: the goal, its marker and the first talk.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/plan.jpg", "caption": "Gabe's plan with Gate 1 in view, before the fix: the amber arc covers the subtitle.", "kind": "capture", "status": "Superseded", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/plan-fixed.jpg", "caption": "Gabe's plan after the fix: the arc for a guard behind the player sits above the subtitle.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-fix1/plan_after.jpg"}, {"src": "/images/docks-goals-test/green-light.jpg", "caption": "Lu at the green light, with the prompt.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/gate-open.jpg", "caption": "Through the gate: get past the two guards.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/aim.jpg", "caption": "The loud way: Wren at the top of the stairs, with the two guards behind Gate 1.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-loud/docksgoals_loud3_results.zip"}, {"src": "/images/docks-goals-test/loud-out.jpg", "caption": "The loud way: the other guard has opened the gate and comes out shooting.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-loud/docksgoals_loud3_results.zip"}, {"src": "/images/docks-goals-test/yard-goal.jpg", "caption": "The first yard, with the goal and marker for Lu's box. A test run: the player was put here, so Gabe is still telling the plan.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-lugate/docksgoals_lugate_results.zip"}, {"src": "/images/docks-goals-test/lus-box.jpg", "caption": "Lu at the box of the second gate, with the prompt for the camera hack.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-lugate/docksgoals_lugate_results.zip"}]
 ---
-A test copy of the docks for the first half of [[Demo plan: Docks goals (Dec 26)]]. The real docks are unchanged, and change only after Jordan has played this and said yes. The lines are the unreviewed drafts on [[The walk in]] and [[The first gate]], as subtitles with no voices.
+A test copy of the docks for the first half of [[Demo plan: Docks goals (Dec 26)]]. The real docks are unchanged, and change only when Jordan says yes on a card. The lines are the unreviewed drafts on [[The walk in]] and [[The first gate]], as subtitles with no voices.
+
+## Jordan played it (Dec 28)
+What they said about this part of the docks:
+
+- **The entrance** "doesn't really have a logic to it": lines for parked trucks, other parking lines, and a clear road in and out of the security gate.
+- **The orcs with the container:** "We're lacking clarity in this moment of breaking it down. It really feels like it's more of a cutscene moment." More orcs moving around, with stand-ins for now.
+- **The stairs, as Wren:** "Lou and Gabe stayed at the foot of the stairs... are they supposed to be up here with me, looking over?"
+- **The guards:** what state they are in isn't clear. Jordan wants it as text above their heads, with their lines.
+- **Voices:** none are heard, and Jordan expected them.
+
+What follows from it:
+
+- The truck entrance and the orc moment are being redrawn, so the goals, markers and draft lines there stay as they are until the new plans are settled.
+- A card asks Jordan about four fixes for the real docks that don't depend on the new front: ground on the Gate 1 stairs, goals that stay up until done, one swap per press near Lu's box, and the guard meter off the subtitles.
+- Wren's rifle has a silencer, but goal 7 and two draft lines call the shot loud. New words wait for the redrawn moment.
 
 ## Try it
 Open `LVL_MV_GB_DocksGoals` and press Play. W walks, Left Alt jogs, Shift sprints. To get through faster, X skips to the next goal, 4 is safe and 5 is fast ([[Docks test keys: skip, safe, fast and warp]]). Climb the yellow stairs at Gate 1 for the look over it, then choose.
@@ -57,7 +72,7 @@ Simulated keys only: 17 of 17, 13 of 13, 24 of 24 and 22 of 22, and one quiet an
 - With the gate open there is a way on foot from the box to Gate 2, 94 m. With it shut there is none, which is meant.
 
 ## Known faults
-- **Marker gap at Lu's box:** as Lu the marker stops at 2.3 m and the hack's prompt starts at 1.7 m. A fix is built and waits until Jordan has played.
+- **Marker gap at Lu's box:** as Lu the marker stops at 2.3 m and the hack's prompt starts at 1.7 m. A fix is built and is queued for this copy.
 - **Closing note too early:** it starts while the player still looks through the camera. Same fix.
 - **Two sleeping guards can fall out of the level** after the hack, with errors in `BP_MV_GB_MoreGuards`. Seen in one run; it comes from the hack as saved, and its fix isn't saved yet.
 - **Crew left on the stairs:** swap away from somebody on the stairs or at the top, or walk off while they are on the steps, and they can stay there. The navigation has no ground on the steps, only one link from bottom to top (`GB_Perch_NavLink_Stairs`), so from a step they find no path. The docks have the same fault. **The fix works, but waits for the docks:** an unseen slope gives all 20 steps ground, and nobody was left behind in 6 of 6 swaps (Dec 27, one session). It is lost on a reload, because the navigation is stored inside `LVL_MV_Prologue_Docks_Gameplay`, which has to be rebuilt and saved. That needs Jordan's yes. The slope itself is saved in this copy and does nothing until then. As saved now, this copy passes every test (15, 11, 22 and 20) and both ways reach the yard. On the loud way Gabe and Lu are left on the stairs every time, 49 m behind; on the quiet way Wren and Gabe keep up, 6 m behind.
@@ -74,4 +89,4 @@ Simulated keys only: 17 of 17, 13 of 13, 24 of 24 and 22 of 22, and one quiet an
 - **Lu's reminder at the green light** should no longer play once the player has left the stairs. The tests pass, but nobody has checked this one by itself.
 
 ## Files
-`/mnt/project-files/docks-goals/`: `DocksGoals.zip` (as run), `DocksGoals_fix1.zip` (the fixes, in), `results/` (film, pictures, readings from before the fixes), `results-fix1/`, `DocksGoals_loud3.zip` (the loud way, in), `results-loud/`, `stairs/StairsGround/` (the stairs fix, as it ran), `results-stairs/`, `DocksGoals_lugate.zip` (Lu's gate, in), `results-lugate/`, `after-play/` (the two small fixes, not run yet).
+`/mnt/project-files/docks-goals/`: `DocksGoals.zip` (as run), `DocksGoals_fix1.zip` (the fixes, in), `results/` (film, pictures, readings from before the fixes), `results-fix1/`, `DocksGoals_loud3.zip` (the loud way, in), `results-loud/`, `stairs/StairsGround/` (the stairs fix, as it ran), `results-stairs/`, `DocksGoals_lugate.zip` (Lu's gate, in), `results-lugate/`, `after-play/` (the two small fixes and goal 31's new words, sent to Unreal Dec 28 as `DocksGoals_afterplay.zip`, not run yet).
