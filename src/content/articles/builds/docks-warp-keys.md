@@ -5,8 +5,8 @@ canon: "Proposed"
 summary: "Test keys for getting through the docks fast: X skips to the next part, 4 is safe, 5 is fast, 6 to 0 warp the crew."
 aliases: ["Docks warp keys", "Warp keys", "Skip key", "Debug keys", "God mode", "Debug teleport", "Test keys"]
 tags: ["production", "gameplay", "docks", "debug"]
-fields: {"area": "Docks, alone and in the linked prologue", "level": "LVL_MV_Prologue_Docks", "status": "Saved and working in the docks, the test copy and the linked prologue", "lead": "Gameplay Lead", "updated": "2026-12-27"}
-related: ["Prologue link: pier to boat in one Play"]
+fields: {"area": "Docks, alone and in the linked prologue", "level": "LVL_MV_Prologue_Docks", "status": "Saved and working in the docks, the test copy and the linked prologue", "lead": "Gameplay Lead", "updated": "2026-12-28"}
+related: ["Prologue link: pier to boat in one Play", "Text above enemies in the docks"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Tools"]}
 ---
 Jordan asked for warps on Dec 26, while testing Lu's hack, and on Dec 27 for a button "to skip to the next part of sequences" and ways to get through faster. The choice of keys and points is Claude's.
@@ -16,6 +16,7 @@ Jordan asked for warps on Dec 26, while testing Lu's hack, and on Dec 27 for a b
 | **X**, or Options on a pad | On to the next part: a film, a card, talk, a walk, a goal or Lu's hack | Docks, test copy, linked prologue |
 | **4** | Safe: the crew can't be hurt, and guards don't notice them. Shots are still heard | Same |
 | **5** | Fast: the crew moves at twice the speed. The level doesn't | Same |
+| **=** | Text above enemies: off, people only, everything. See [[Text above enemies in the docks]] | Docks, test copy |
 
 Press 4 or 5 again to turn it off. Both are off when a level opens. Options on a real pad hasn't been tried yet.
 
