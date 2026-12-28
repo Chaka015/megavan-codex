@@ -8,7 +8,7 @@ tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 351, "updated": "2026-12-27"}
 related: ["Demo plan: Docks port layout (Dec 24)", "Demo plan: Docks stealth and hacking (Dec 23)", "The quiet walk", "Docks last run: truck to boat"]
 source: "Proposal by Claude, Dec 26, 2026, after Jordan played the linked prologue"
-decisions: [{"date": "2026-12-26", "text": "Keep the walk with Ray after Gate 2 at its full length, about 150 m. Ray's scene does not end further along.", "quote": "Keep all 150 m (picked on a card)"}, {"date": "2026-12-27", "text": "Try Wren's rooftop shot in the docks test level, as a choice: sneaking past the guard still works. The real docks need another yes after Jordan has played it.", "quote": "Yes, as a choice (picked on a card)"}]
+decisions: [{"date": "2026-12-27", "text": "Wren goes high for her shot in the first yard, to show off verticality and strategy. A rough climb is fine as long as it works; Tony will polish it.", "quote": "no we want her to go high to show off vertacality/stratedgy. if it's crass right now, tony will fix it. just functional is all we need."}, {"date": "2026-12-26", "text": "Keep the walk with Ray after Gate 2 at its full length, about 150 m. Ray's scene does not end further along.", "quote": "Keep all 150 m (picked on a card)"}, {"date": "2026-12-27", "text": "Try Wren's rooftop shot in the docks test level, as a choice: sneaking past the guard still works. The real docks need another yes after Jordan has played it.", "quote": "Yes, as a choice (picked on a card)"}]
 gallery: [{"src": "/images/demo-plan-docks-size-dec-26/docks-size.jpg", "caption": "The route today and as proposed, coloured by what happens on it.", "kind": "map", "status": "Working", "date": "2026-12-26", "source": "/mnt/project-files/docks-size/"}, {"src": "/images/demo-plan-docks-size-dec-26/wren-job.jpg", "caption": "Approved for the test level: Wren climbs the first yard's containers and shoots the standing guard.", "kind": "map", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-size/"}]
 ---
 Jordan, Dec 26, after playing the whole linked prologue: "the docks could be too big right now - but the gameplay isn't there yet and we need to hone that in." This page answers the size question. **Jordan has decided two things: the walk with Ray keeps its full length (Dec 26), and Wren's rooftop shot gets tried in the test level (Dec 27).** The rest is a proposal, and nothing in the real docks changes until Jordan says yes.
@@ -45,7 +45,7 @@ Jordan was offered a cut that would have started the player about halfway along,
 - **Her climb works.** It was tested in Unreal on Dec 27, and Jordan said yes to trying her shot in the test level. See below.
 
 ## Wren's job in the first yard (test level, Dec 27)
-The player swaps to Wren, climbs two containers next to Lu's box and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Four versions were tried in Unreal and none was kept. No fifth is being built until Jordan chooses between the two ways below.** The real docks need another yes.
+The player swaps to Wren, climbs two containers next to Lu's box and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Four versions were tried in Unreal and none was kept. A fifth, without any container climbing, is rehearsed outside Unreal and hasn't run in the game.** The real docks need another yes.
 
 **What the first tests showed, with a 28 m roof walk** (Play in the docks with simulated keys, nothing saved, nobody has played it by hand):
 
@@ -89,7 +89,7 @@ The fourth was simpler:
 - **Two barriers on the roof's north edge** hide her from Guard One all the way round. Concrete `SM_Cover_Barrier` is a stand-in and would look wrong on a container roof in the real docks.
 - **The lamp pole is hidden**, only in Play and only in the test copy.
 - **Aim and ring come from full focus**, saved in the test copy on Dec 27: 1.04 s to focus, view 90 to 65 degrees. Fired at guards, pistol and rifle hit 52 of 52 and the shotgun 63 of 64 pellets.
-- **Quiet or loud is one setting.** It was built quiet: nobody hears the shot or finds the body. Jordan settled the sound on Dec 27: "wrens rifle has a silencer", so nobody hears it. A found body still follows the rules Jordan approved on Dec 24 ([[Demo plan: Docks stealth and hacking (Dec 23)]]): a guard found dead is called in at once, unless he fell in the dark. Hiding every body from the guards, as the fourth version did, breaks that rule, so the next version drops it.
+- **Quiet or loud is one setting.** It was built quiet: nobody hears the shot or finds the body. Jordan settled the sound on Dec 27: "wrens rifle has a silencer", so nobody hears it. A found body still follows the rules Jordan approved on Dec 24 ([[Demo plan: Docks stealth and hacking (Dec 23)]]): a guard found dead is called in at once, unless he fell in the dark. The fourth and fifth versions make one exception, which is Claude's choice for the test copy: nobody finds this one body. Without it, guards came to Lu's box during the hack, so the shot made the hack harder. Jordan hasn't been asked.
 - While Wren is played, the goal's marker shows where to climb, then the guard. There is only ever one marker.
 - She stays on the roof when the player swaps away. Once Lu's gate is open she is put on the ground while out of view, because she can't find her own way down.
 
@@ -99,15 +99,9 @@ It ran on Dec 27. The climb, one head shot and staying out of Guard One's sight 
 - Left on the low container, Wren stays there after the gate opens.
 - In one run the game fell to about 2 frames a second after Lu plugged in, with about 8,300 errors from Epic's GameplayCameras plug-in. Cause unknown.
 
-**Two ways on (Proposed, waiting on Jordan)**
+**She goes high (Jordan, Dec 27).** Asked whether Wren could shoot from the ground after Lu's gate instead, Jordan said no: going high shows off verticality and strategy, a rough version is fine, Tony will polish it, and it only has to work.
 
-| | From the ground, after Lu's gate | Fix the climb |
-|---|---|---|
-| Feel | Lu opens the gate, then Wren clears the way to Gate 2. No high ground, and nothing for Wren during the hack | Wren is up high and covers the yard before the hack |
-| Risks | Camera Two reaches to about 1.5 m from the spot, and the clear strip is only about 1.8 m deep | Four tries failed, each on something new |
-| Work | Small, mostly parts of the fourth version | Large: Lu and Gabe held below, a new way up, a way down |
-
-Claude recommends the ground. The spot is yard (7600, 5870), 28 m from the guard. No place on the ground sees him before the gate opens. This is worked out from the Dec 24 placement list and not checked in Unreal. Picture: `/mnt/project-files/docks-size/wren-no-climb.png`.
+**The fifth version (Proposed).** Wren walks to a marker at the wall by Lu's box and holds E, or Square on a pad. The picture fades, and she stands on the roof facing the guard. Once he is down, the same key brings her down. Nobody else can go up, so Lu can't get stuck, and no press can miss. The fade is a stand-in for a real climb or ladder. It keeps the fourth version's barriers, quiet shots and lamp.
 
 **What the guards do.** From the saved guard rules, not a full play-through:
 - Guard One can see her on the roof. He did in the first test, and in two of the three walks nearer the water. He didn't in the three along d 4070, but three walks don't cover his whole round.
