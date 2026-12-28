@@ -13,7 +13,7 @@ All of this is Jordan's call from the Nov 25 discussion.
 
 * **Camera:** third-person over-the-shoulder, Mass Effect style. Not first-person, not top-down. Shots line up between camera and muzzle, with a shoulder swap and a camera that works in cover.  
 * **Hitscan** guns.  
-* **Noise:** gunshots alert guards, and suppressors change that. The player chooses between guns blazing and sneaky sneaky. This is the noise rule behind the quiet-versus-loud choice.  
+* **Noise:** gunshots alert guards, and suppressors change that. The player chooses between guns blazing and sneaky sneaky. This is the noise rule behind the quiet-versus-loud choice. Wren's rifle has a silencer (Jordan, Dec 27).  
 * **Crew health:** crew are downed, not killed. A downed crew member can be revived once; downed a second time, they are dead for the rest of the mission. Nobody dies permanently. Since Nov 26 a downed character also bleeds out after 15 seconds (section 12).  
 * **Suppression, version 1:** feedback only (screen effect and whiz-by audio on near-misses). No aim penalty and no pinned-in-cover meter. It can grow later. (Superseded Nov 26: being pinned down and needing a companion is now a featured mechanic, see section 11.)  
 * **Single-player, no paid kits, Blueprint with one small C++ module.** The framework approach is in Megavan TDD: Gameplay Systems.  

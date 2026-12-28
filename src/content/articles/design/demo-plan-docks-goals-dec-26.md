@@ -63,6 +63,8 @@ Today the gate opens by itself when Gabe reaches it, so the card reader and the 
 4. **Loud.** Lu jams the radios and Wren shoots from the stairs. The second goblin opens the gate himself and comes out shooting, because the gate is solid and nothing else explained how a loud crew gets in.
 5. **If the player stands still for 20 seconds:** Lu "That green light isn't going to open itself." Wren "I could be up those stairs by now."
 
+**Open since Dec 27:** Jordan said "wrens rifle has a silencer", so her rifle can't be what makes this way loud. In the test copy she fires a pistol. What could still start the fight (Claude's proposal): the second goblin sees the first one fall beside him.
+
 The two goblins, and one of them opening the gate, are Claude's additions.
 
 ## The rest of the run
