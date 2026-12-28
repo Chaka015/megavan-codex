@@ -13,7 +13,7 @@ gallery: [{"src": "/images/docks-goals-test/landing.jpg", "caption": "The landin
 A test copy of the docks for the first half of [[Demo plan: Docks goals (Dec 26)]]. The real docks are unchanged, and change only after Jordan has played this and said yes. The lines are the unreviewed drafts on [[The walk in]] and [[The first gate]], as subtitles with no voices.
 
 ## Try it
-Open `LVL_MV_GB_DocksGoals` and press Play. W walks, Left Alt jogs, Shift sprints. Climb the yellow stairs at Gate 1 for the look over it, then choose.
+Open `LVL_MV_GB_DocksGoals` and press Play. W walks, Left Alt jogs, Shift sprints. To get through faster, X skips to the next goal, 4 is safe and 5 is fast ([[Docks test keys: skip, safe, fast and warp]]). Climb the yellow stairs at Gate 1 for the look over it, then choose.
 
 - **Quiet:** Tab to Lu, go to the green light and hold L. Slip past the two goblins on the water side, or knock them out with F.
 - **Loud:** Tab to Wren, go up the stairs and shoot one of the two guards behind the gate (two hits). The other opens the gate after about 6 seconds and comes out shooting. Shoot both quickly and the gate stays shut, so Lu has to open it.
