@@ -1,6 +1,6 @@
 ---
-// One scene's words: the branch map, playtest, lines, flags and checks for its Ink; its screenplay
-// lines; its barks. The scene article is the source, and the editor here saves back into it.
+// One scene's words: the branch map, playtest, flags and checks for its Ink; its screenplay
+// lines; its barks. All of it is editable in place, and saving writes the scene article, which is the source.
 import Base from '../../layouts/Base.astro';
 import { dialogue, stats } from '../../lib/dialogue-data';
 import { index, threads } from '../../lib/data';
@@ -26,6 +26,9 @@ const flagHome = Object.fromEntries(d.flags.map((f: any) => [f.name, f.scene]));
 // Saving writes to main, so only the live site (built from main) can save; branch previews can't.
 const branch = process.env.CF_PAGES_BRANCH;
 const canSave = !branch || branch === 'main';
+const cast = s.cast.replace(/\[\[|\]\]/g, '').split(',').map((x: string) => x.trim().toUpperCase()).filter((x: string) => /^[A-Z][A-Z .'’-]{0,30}$/.test(x) && !/^(AN?|THE|TWO|THREE) /.test(x));
+const names = [...new Set([...speakers, ...cast])];
+const store = { slug: s.slug, file: s.file, canSave, parts: s.parts };
 const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
 ---
 <Base title={`${s.title}: conversation`}>
@@ -57,30 +60,26 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
     <section class="convo-sec">
       <h2>Conversation{s.inks.length > 1 ? ` ${n + 1}` : ''} <span class="dim small">· the game starts it at <code>{ink.entry}</code></span></h2>
       {s.compile[n].errors.length > 0 && <p class="ink-err small">{s.compile[n].errors.length} Ink problem{s.compile[n].errors.length > 1 ? 's' : ''} at the last build (see Checks).</p>}
-      <div class="convo" data-convo={json({ slug: s.slug, title: s.title, file: s.file, n, src: ink.src, who, flags, flagHome, canSave })}></div>
+      <div class="convo" data-convo={json({ slug: s.slug, file: s.file, n, who, speakers: names, flags, flagHome })}></div>
     </section>
   ))}
 
   {s.scripts.map((sc: any, n: number) => (
     <section class="convo-sec">
-      <h2>Script{s.scripts.length > 1 ? ` ${n + 1}` : ''} <span class="dim small">· screenplay, plays straight through · the game starts it at <code>{sc.entry}</code></span> <a class="editlink" href={`/wiki/${s.slug}/#edit`} data-wo>Edit</a></h2>
-      <table class="lt"><thead><tr><th>Line</th><th>Voice ID</th><th>Speaker</th><th>Line</th></tr></thead><tbody>
-        {sc.lines.map((l: any) => l.kind === 'slug'
-          ? <tr class="slug"><td class="dim">{l.line}</td><td></td><td colspan="2"><b>{l.text}</b></td></tr>
-          : <tr class={l.kind}><td class="dim">{l.line}</td><td><code>{l.vo}</code></td><td><b>{l.kind === 'say' ? l.who.toUpperCase() : ''}</b>{l.paren && <i> ({l.paren})</i>}</td><td>{l.kind === 'act' ? <i class="dim">{l.text}</i> : l.text}{l.optional && <span class="dim small"> (can be trimmed)</span>}</td></tr>)}
-      </tbody></table>
+      <h2>Script{s.scripts.length > 1 ? ` ${n + 1}` : ''} <span class="dim small">· screenplay, plays straight through · the game starts it at <code>{sc.entry}</code></span></h2>
+      <div data-script={json({ part: `script:${n}`, speakers: names })}></div>
       <p class="dim small">Cutscene scripts can't branch. If this scene should change with an earlier choice, rewrite it as Ink (a ```ink block) and check the flag there.</p>
     </section>
   ))}
 
   {s.barks.length > 0 && (
     <section class="convo-sec">
-      <h2>Barks <span class="dim small">· {s.barks.length} triggers, {st.barkLines} lines</span> <a class="editlink" href={`/wiki/${s.slug}/#edit`} data-wo>Edit</a></h2>
+      <h2>Barks <span class="dim small">· {s.barks.length} triggers, {st.barkLines} lines</span></h2>
       {[...new Set(s.barks.map((b: any) => b.group))].map((g: any) => (
         <>
           <h3>{g || 'Barks'}</h3>
           <table class="lt barks"><thead><tr><th>Trigger</th><th>Variants (one plays at random)</th></tr></thead><tbody>
-            {s.barks.filter((b: any) => b.group === g).map((b: any) => <tr><td><b>{b.trigger}</b></td><td>{b.lines.map((v: any) => <div>“{v.text}” <span class="dim small">{b.speaker.includes('/') && `${v.speaker} `}<code>{v.vo}</code></span></div>)}</td></tr>)}
+            {s.barks.filter((b: any) => b.group === g).map((b: any) => <tr><td><b>{b.trigger}</b></td><td><div data-bark={json({ part: `bark:${s.barks.indexOf(b)}`, group: b.group, hasSpeaker: b.hasSpeaker })}></div></td></tr>)}
           </tbody></table>
         </>
       ))}
@@ -94,10 +93,16 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
     {prev ? <a href={`/dialogue/${prev.slug}/`}>← {prev.title}</a> : <span></span>}
     {next ? <a href={`/dialogue/${next.slug}/`}>{next.title} →</a> : <span></span>}
   </nav>
+  <div id="scene-store" data-store={json(store)} hidden></div>
 </Base>
 <script>
   import { mountConversation } from '../../lib/convo-view';
+  import { mountScript, mountBark } from '../../lib/script-editor';
+  import { SceneStore } from '../../lib/scene-store';
   import { mountReview } from '../../lib/review-edit';
   document.querySelectorAll<HTMLElement>('[data-review]').forEach((el) => mountReview(el, JSON.parse(el.dataset.review!)));
-  document.querySelectorAll<HTMLElement>('.convo').forEach((el) => mountConversation(el, JSON.parse(el.dataset.convo!)));
+  const store = new SceneStore(JSON.parse(document.getElementById('scene-store')!.dataset.store!));
+  document.querySelectorAll<HTMLElement>('.convo').forEach((el) => mountConversation(el, JSON.parse(el.dataset.convo!), store));
+  document.querySelectorAll<HTMLElement>('[data-script]').forEach((el) => mountScript(el, { ...JSON.parse(el.dataset.script!), store, lang: 'script' }));
+  document.querySelectorAll<HTMLElement>('[data-bark]').forEach((el) => mountBark(el, { ...JSON.parse(el.dataset.bark!), store }));
 </script>

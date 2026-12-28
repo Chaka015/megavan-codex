@@ -3,6 +3,7 @@
 import { articles, index, type Article } from './data';
 import { resolve, linksIn } from './wiki.mjs';
 import { compileInk } from './ink.mjs';
+import { partsOf } from './script-rows.mjs';
 import { parseInk, parseScript, parseBarks, blocksIn, lineTable, gameStory, entryKnot, scriptKnot, scriptHash } from './dialogue.mjs';
 
 export type Flag = {
@@ -53,7 +54,7 @@ export async function dialogue() {
       kind: kindOf(a, blocks.map((b) => b.lang), barks.length), status: String(a.data.fields.status || ''),
       cast: String(a.data.fields.cast || ''), file: `src/content/articles/${a.filePath?.split('/articles/')[1] || `scenes/${a.id}.md`}`,
       review: reviewOf(a), voice: a.data.voice || null,
-      order: sceneOrder.get(a.id) ?? 99999, inks, scripts, barks,
+      order: sceneOrder.get(a.id) ?? 99999, inks, scripts, barks, parts: partsOf(a.body),
       compile: [] as { errors: any[] }[],
     };
   }).sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));

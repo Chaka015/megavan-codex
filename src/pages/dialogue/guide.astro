@@ -56,12 +56,14 @@ At the docks, hours later.
 }
 -> END
 `;
-const data = { slug: '', title: 'Example', file: '', n: 0, src: example, who: Object.fromEntries(['DECLAN', 'GABE', 'WREN'].map((n) => [n, resolve(index(), n)]).filter(([, v]) => v)), flags: {}, flagHome: {}, canSave: false };
+const data = { slug: '', file: '', n: 0, speakers: ['DECLAN', 'GABE', 'WREN'], who: Object.fromEntries(['DECLAN', 'GABE', 'WREN'].map((n) => [n, resolve(index(), n)]).filter(([, v]) => v)), flags: {}, flagHome: {} };
+const store = { slug: '', file: '', canSave: false, parts: { 'ink:0': example } };
 ---
 <Base title="How to write a conversation">
   <p class="crumbs"><a href="/dialogue/">Conversations</a></p>
   <h1>How to write a conversation</h1>
   <p>Conversations are written in <a href="https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md" target="_blank" rel="noopener">Ink</a>, inside a <code>```ink</code> block in the scene's article. It reads like a script with a few marks for choices. The same text runs in the game.</p>
+  <p>To change words, you don't need any of this: open the scene and click a line under Script. The marks below are for branches and story flags, under Ink code.</p>
   <table class="lt">
     <tbody>
       <tr><td><code>GABE: Line. # vo: GAB_OTR_001</code></td><td>A spoken line, with its voice ID. Leave the ID off a new line: saving adds it. When you reword a line, keep the ID, so its recording stays attached. A line with no <code>NAME:</code> is action or direction.</td></tr>
@@ -79,9 +81,10 @@ const data = { slug: '', title: 'Example', file: '', n: 0, src: example, who: Ob
   <p class="small dim">Part names (knots) and flag names must be unique across the whole game, because Unreal loads every conversation as one story. Checks warns you if two scenes clash.</p>
   <h2>Try it</h2>
   <p class="small dim">An example, not canon, and nothing here saves. Pick "Push him" in Play it and the docks line changes. Break something in the Ink and Checks shows where.</p>
-  <div class="convo" data-convo={JSON.stringify(data).replace(/</g, '\\u003c')}></div>
+  <div class="convo" data-convo={JSON.stringify(data).replace(/</g, '\\u003c')} data-store={JSON.stringify(store).replace(/</g, '\\u003c')}></div>
 </Base>
 <script>
   import { mountConversation } from '../../lib/convo-view';
-  document.querySelectorAll<HTMLElement>('.convo').forEach((el) => mountConversation(el, JSON.parse(el.dataset.convo!)));
+  import { SceneStore } from '../../lib/scene-store';
+  document.querySelectorAll<HTMLElement>('.convo').forEach((el) => mountConversation(el, JSON.parse(el.dataset.convo!), new SceneStore(JSON.parse(el.dataset.store!))));
 </script>
