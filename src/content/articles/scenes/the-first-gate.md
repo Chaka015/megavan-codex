@@ -20,7 +20,7 @@ Beat 8 (concept pro.06). From the container roof above the first gate, Wren scop
 
 Then the player's call. Each companion pushes the way that suits them, and the choice itself is made in play, not in a menu (Gameplay Design, section 6): have Wren shoot from the roof (loud), or put Lu on the gate panel (quiet). The two short knots at the end play when the player commits to one.
 
-**The look is now one cutscene of about 47 seconds** (Jordan, Dec 28: "Cutscene, then play"). It runs from the top of the stairs through `plan`; the shots are on [[Gate 1: the orcs and the container]]. Play returns with Wren on the roof and Gabe and Lu at the green light.
+**The look is now one cutscene of 50 seconds** (Jordan, Dec 28: "Cutscene, then play"). It runs from the top of the stairs through `plan`; the shots are on [[Gate 1: the orcs and the container]]. Play returns with Wren on the roof and Gabe and Lu at the green light.
 
 ## Dialogue tree
 
