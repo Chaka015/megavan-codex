@@ -2,17 +2,21 @@
 title: "Gate 1: the orcs and the container"
 type: "build"
 canon: "Proposed"
-summary: "Plan for the look over the yard at Gate 1: a cutscene of about 47 seconds on the roof, with play before and after it, and four pairs of dosed orcs who never stop carrying containers. Outline boards and a plan from above. Waiting on Jordan."
+decisions:
+  - date: 2026-12-28
+    text: "The look over the yard at Gate 1 is a cutscene of about 47 seconds, with play before and after it. Block it out with stand-ins in the docks test copy only."
+    quote: "Cutscene, then play (picked on a card)"
+summary: "Plan for the look over the yard at Gate 1: a cutscene of about 47 seconds on the roof, with play before and after it, and four pairs of dosed orcs who never stop carrying containers. Jordan chose this version on Dec 28; the stand-in blocking for the test copy is being built."
 aliases: ["Gate 1 orc scene", "The orcs and the container"]
 tags: ["production", "cinematics", "storyboards", "prologue", "docks"]
-fields: {"area": "Prologue: the docks", "level": "LVL_MV_GB_DocksGoals (test copy), after a yes", "status": "Drawn, waiting on Jordan. Nothing is built", "lead": "Cinematics Lead", "updated": "2026-12-28"}
+fields: {"area": "Prologue: the docks", "level": "LVL_MV_GB_DocksGoals (test copy), after a yes", "status": "Approved for the test copy, Dec 28. Being built outside Unreal", "lead": "Cinematics Lead", "updated": "2026-12-28"}
 related: ["The first gate", "Docks cutscene storyboards", "Docks goals test: the walk and Gate 1", "Demo plan: Docks goals (Dec 26)"]
 gallery: [{"src": "/images/gate-one-orcs-scene/boards.jpg", "caption": "Nine outline boards: what is a cutscene and what is played.", "kind": "concept", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-storyboards/gate1-orcs/"}, {"src": "/images/gate-one-orcs-scene/plan.jpg", "caption": "The same scene from above: who moves where.", "kind": "map", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-storyboards/gate1-orcs/"}]
 ---
 ## Why
 Jordan played the test copy on Dec 28: "we've got to plot out this whole scene these orcs moving around and more of the orcs moving around with the container", "we're lacking clarity in this moment", "part of that whole thing should have a cutscene". Jordan also climbed up as Wren, saw Gabe and Lu stay at the foot of the stairs, and asked if they should be up there too.
 
-Today three stand-in orcs stand still there, and the crew talk about a container that isn't on screen. Everything below is Claude's proposal. On Miro: [the boards](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694424504432) and [the plan](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694424504433).
+Today three stand-in orcs stand still there, and the crew talk about a container that isn't on screen. On Dec 28 Jordan chose "Cutscene, then play" for the test copy. The details below are Claude's. On Miro: [the boards](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694424504432) and [the plan](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694424504433).
 
 ## Beats
 | # | | What happens | Seconds |
@@ -27,7 +31,7 @@ Today three stand-in orcs stand still there, and the crew talk about a container
 | 8 | Cutscene | Gabe and Lu go down to the green light, Wren stays up. Play returns with the goal to open Gate 1. | 9 |
 | 9 | Play | The orcs keep working and ignore the player. A crossing container can hide somebody who walks beside it. | |
 
-It uses the lines of [[The first gate]] as drafted, with none added. If the player is Gabe or Lu, that one stays on the roof until the player moves. If approved, it replaces boards GT1 010 to 070 on [[Docks cutscene storyboards]].
+It uses the lines of [[The first gate]] as drafted, with none added; four are reworded there for the silencer and because Wren is already on the roof. If the player is Gabe or Lu, that one stays on the roof until the player moves. It replaces boards GT1 010 to 070 on [[Docks cutscene storyboards]].
 
 ## Who moves where
 Yard cm: s along the quay, d inland.
@@ -64,7 +68,8 @@ Unreal cm in the docks, lens as full-frame mm.
 - The goals chart starts the lines itself at the top of the stairs. The scene has to be started there instead, and goal 7 given when it ends.
 - Gabe and Lu's walk down needs the stairs fix on [[Docks goals test: the walk and Gate 1]].
 - The drawing uses the Dec 24 actor list. Check the strip for anything placed since.
-- Wren's silencer: "Then it's loud" in the draft still disagrees with Jordan's Dec 27 call. Open.
+- The scene has to put all three on the roof itself: Wren still waits at the foot when somebody else climbs.
+- Trucks that use Gate 1 turn inland at about d 7000 in the entrance proposal, so none cross the carry strip.
 
 ## Files
 `/mnt/project-files/docks-storyboards/gate1-orcs/`: both sheets, single boards, the art review and the drawing scripts.
