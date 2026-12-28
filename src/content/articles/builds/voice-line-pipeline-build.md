@@ -9,10 +9,12 @@ fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan'
 related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
 source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
 unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "The events are in Diversion since commit 113. The test folder stays out."}
-decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}, {"date": "2026-12-26", "text": "Gabe, Carrick and the goblins have approved temp voices. Their lines are remade and go into Wwise.", "quote": "Gabe - 5B. Goblins - B"}, {"date": "2026-12-26", "text": "Carrick's temp voice is approved.", "quote": "Carrick - B is approved."}, {"date": "2026-12-26", "text": "Declan's temp voice is approved: old, mid to low, with no accent.", "quote": "forget the accent - this is a mid to low register voice"}]
+decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}, {"date": "2026-12-26", "text": "Gabe, Carrick and the goblins have approved temp voices. Their lines are remade and go into Wwise.", "quote": "Gabe - 5B. Goblins - B"}, {"date": "2026-12-26", "text": "Carrick's temp voice is approved.", "quote": "Carrick - B is approved."}, {"date": "2026-12-26", "text": "Declan's temp voice is approved: old, mid to low, with no accent.", "quote": "forget the accent - this is a mid to low register voice"}, {"date": "2026-12-28", "text": "Temp voices may be recorded for the docks lines Jordan hasn't reviewed yet. Any line that changes later is redone.", "quote": "yes you can"}]
 ---
 ## Now
 All 148 lines of the pier scenes have a temp recording and a Wwise event. In Unreal, an 18-line scene run by a mission chart plays them in order with subtitles. Skipping a line cuts its voice, and a replaced recording plays with nothing rewired. The voices are AI placeholders and the scripts are still unreviewed drafts.
+
+The 461 docks lines are next, as 590 temp recordings, because guards and workers share lines. See [[Demo voices build]] for how the demo plays them.
 
 ## How a line is named
 The permanent voice ID ties everything together. For `WRN_WTC_009`:
