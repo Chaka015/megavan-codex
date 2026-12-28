@@ -80,6 +80,8 @@ Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click i
 | The last run | 1 to 2 min | Stay behind the cab, Tab to Wren, shoot the gunner, then run to the green light |
 | The getaway, the name, Declan's phone | 2 min 10 s | Watch |
 
+**To get through faster:** X, or Options on the controller, skips to the next part anywhere in the prologue. In play, 4 makes the crew safe and 5 makes them fast. See [[Docks test keys: skip, safe, fast and warp]].
+
 **Docks keys:** C crouch or cover, F tap behind a guard to knock him out (keep holding to kill), hold H as Lu to zap a camera, right mouse aim, left mouse fire, Shift sprint, Left Alt walk or jog (W alone walks, except in the last run).
 
 **Two traps in the last run:** Left Ctrl rolls Gabe out from behind the cab, and O starts it again as the loud version.
