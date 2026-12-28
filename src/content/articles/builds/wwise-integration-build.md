@@ -24,7 +24,7 @@ Wwise 2026.1.5 (build 9357) is installed in MEGAVAN_5.9 on Jordan's PC and build
 
 ## Still on Unreal audio (move these before going Wwise only)
 From a reference check on Dec 21:
-- Footsteps and foley from GASP: AC_FoleyEvents on SandboxCharacter_CMC (the crew's parent), BP_Megavan_NPC, BP_AnimNotify_FoleyEvent and the Mover characters.
+- Footsteps and foley from GASP: AC_FoleyEvents on SandboxCharacter_CMC (the crew's parent), BP_Megavan_NPC, BP_AnimNotify_FoleyEvent and the Mover characters. The plan to move them to Wwise: [[Footsteps and cloth build]].
 - Weapons: BPC_Megavan_Weapon, BP_Megavan_Sentry, and the pistol dry fire, equip and reload montages.
 - Doors: BP_Megavan_Door (lock buzz) and AM_Megavan_PanelPress (panel click), both placeholders.
 - Tony's: MC_Tutorial (wind), Megavan_Staging_Test, LS_Tut_Sequence.
