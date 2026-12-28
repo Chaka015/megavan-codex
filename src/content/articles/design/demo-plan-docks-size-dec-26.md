@@ -45,7 +45,7 @@ Jordan was offered a cut that would have started the player about halfway along,
 - **Her climb works.** It was tested in Unreal on Dec 27, and Jordan said yes to trying her shot in the test level. See below.
 
 ## Wren's job in the first yard (test level, Dec 27)
-The player swaps to Wren, climbs two containers next to Lu's box and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Four versions were tried in Unreal and none was kept. A fifth, without any container climbing, is rehearsed outside Unreal and hasn't run in the game.** The real docks need another yes.
+The player swaps to Wren, climbs two containers next to Lu's box and shoots the guard who stands watching the way in. It is a choice: sneaking past him still works. **Jordan said yes on Dec 27, for the test copy `LVL_MV_GB_DocksGoals` only. Four versions were tried in Unreal and none was kept. The fifth, without any container climbing, passed and is saved there since Dec 27. Jordan hasn't played it yet.** The real docks need another yes.
 
 **What the first tests showed, with a 28 m roof walk** (Play in the docks with simulated keys, nothing saved, nobody has played it by hand):
 
@@ -101,7 +101,14 @@ It ran on Dec 27. The climb, one head shot and staying out of Guard One's sight 
 
 **She goes high (Jordan, Dec 27).** Asked whether Wren could shoot from the ground after Lu's gate instead, Jordan said no: going high shows off verticality and strategy, a rough version is fine, Tony will polish it, and it only has to work.
 
-**The fifth version (Proposed).** Wren walks to a marker at the wall by Lu's box and holds E, or Square on a pad. The picture fades, and she stands on the roof facing the guard. Once he is down, the same key brings her down. Nobody else can go up, so Lu can't get stuck, and no press can miss. The fade is a stand-in for a real climb or ladder. It keeps the fourth version's barriers, quiet shots and lamp.
+**The fifth version (in the test copy, waiting for Jordan to play it).** Wren walks to a marker at the wall by Lu's box and holds E, or Square on a pad. The picture fades, and she stands on the roof facing the guard. Once he is down, the same key brings her down. Nobody else can go up, so Lu can't get stuck, and no press can miss. The fade is a stand-in for a real climb or ladder. It keeps the fourth version's barriers, quiet shots and lamp.
+
+It ran in Unreal on Dec 27: 11 of 11 climbs, all four whole runs, the docks goals tests, and two runs with real key presses from the yard to Gate 2. Known faults, none of which stops a run:
+
+- On a slow frame, a short press of E may not count. Holding E until the picture fades works. A shorter hold (0.1 s instead of 0.35 s) is written and rehearsed outside Unreal, not run in the game.
+- On the roof, before the shot, the prompt also says "Lu can open this", because the gate box is right below and the display ignores height.
+- A crew left far behind can end up on the first guard's side of the containers, where he may see Lu if the player swaps to Lu.
+- The barriers on the roof were checked in Lu's Camera 1 only.
 
 **What the guards do.** From the saved guard rules, not a full play-through:
 - Guard One can see her on the roof. He did in the first test, and in two of the three walks nearer the water. He didn't in the three along d 4070, but three walks don't cover his whole round.
