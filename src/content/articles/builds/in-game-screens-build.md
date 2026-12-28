@@ -44,13 +44,13 @@ The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in
 
 ## Now
 - **In the docks and saved (Dec 25):** its own docks checks 8 of 8, docks 7 of 7, crew hide 7 of 7, first guard 9 of 9, and the prologue link 63 of 63. It adds about 0.25 ms a frame.
-- **Films:** it shows nothing over the flight or the black cards. The first goal waits, then shows for its full 6 seconds.
+- **Films:** it shows nothing over the flight or the black cards. The first goal waits, then shows until it is done (6 seconds before Dec 28).
 - **All three down:** YOU DIED, then back on the landing with the goal up again.
 - **Alarm countdown:** joined to the extra guards in the docks on Dec 25, so "More guards in 0:43" is their real clock.
 - **No comment from Jordan yet** on how the display itself feels.
-- **Clear of the subtitles (Dec 27), test copy only:** the meter for a guard behind you used to cover the subtitles. With the switch `RoomForWords` on, the bottom of its ring sits higher, above a two-line subtitle. The switch is on in `LVL_MV_GB_DocksGoals` and off everywhere else. Turning it on in the docks waits for Jordan's yes to the docks goals. The red meter has since been seen clear of a one-line subtitle.
+- **Clear of the subtitles (Dec 27; in the real docks since Dec 28):** the meter for a guard behind you used to cover the subtitles. With the switch `RoomForWords` on, the bottom of its ring sits higher, above a two-line subtitle. The switch is on in the docks and in `LVL_MV_GB_DocksGoals`, and off everywhere else. The red meter has since been seen clear of a one-line subtitle.
 - **Smaller aim ring (Dec 27), test copy only:** Jordan found the ring too wide at full focus. It was never drawn under 26 pixels, about three times the pistol's real spread. `RingLeast` on the display sets that smallest size: 26 everywhere, 6 in `LVL_MV_GB_DocksGoals`, set during Play. While the ring is small, the goal's marker hides when Gabe aims right at it.
-- **One press, one swap (Dec 27), test copy only:** swapping to somebody who stands at Lu's box used to go straight on to Lu with the same press. The switch `FreshOffer` stops that: the first press stops at Wren, the next goes to Lu. It is on in `LVL_MV_GB_DocksGoals` and off everywhere else, so **the real docks still have the fault**. Claude suggests turning it on there together with `RoomForWords`.
+- **One press, one swap (Dec 27; in the real docks since Dec 28):** swapping to somebody who stands at Lu's box used to go straight on to Lu with the same press. The switch `FreshOffer` stops that: the first press stops at Wren, the next goes to Lu. It is on in the docks and in `LVL_MV_GB_DocksGoals`, on Jordan's yes of Dec 28, and off everywhere else.
 - **Lu's box counts only from its own height (Dec 27):** Wren on the container roof 4.9 m above the box was offered "Swap to Lu". The prompt now needs the player within 2.5 m of the panel's height. Saved in the shared display, so it covers the real docks too, where nothing on the ground changed.
 - **Hold prompts (Dec 27):** when a goal points at a spot to hold a button at (`BP_MV_GB_UsePoint`), its marker stays until the prompt takes over, with E or Square and a ring. In use in Ray's scene, `LVL_MV_GB_RayScene`, where Jordan had got stuck on Dec 26. See [[Docks story moments: Ray's gate and the truck]].
 - **Meter height:** each guard has his own (`HeadUp` on `BP_MV_GB_Patrol`), so the dwarf's sits just over his cap. Saved in the docks on Dec 26.
@@ -79,7 +79,7 @@ Open `LVL_MV_GB_Screens` and press Play. Walk until a guard notices you, go to L
 - The old display stays, because reviving runs through it. The display holds it at opacity 0.001. At 0.01 it still showed as faint words on dark ground. 0 is kept for the prologue link, which uses it to say "no display now".
 
 ## Gotchas
-- **Test a goal within its 6 seconds.** A test that starts later finds an empty screen. The docks test now brings the goal back and logs the times.
+- **Goals in the docks stay up until they are done** (`GoalSeconds` 100000 on `GB_Display`, Dec 28). `test_screens_docks` fails its case "then nothing is on screen" because of that; use `test_screens_stay`. Levels that still use 6 seconds need the goal read within that time.
 - **From Python during Play,** set the display's own variables with `SetDoublePropertyByName`. `set_editor_property` is refused.
 - **Frame cost:** don't search the level every frame. Looking for the pinned area did, for 0.34 ms, and now stops when no lane guard is set. Play in its own window reads about 3 ms slower than in the level view, so compare like with like.
 - **Line thickness doesn't shrink with the Play view.** Positions and sizes do. In a small view the small ring filled in until its lines were thinned to match.
