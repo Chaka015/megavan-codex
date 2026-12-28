@@ -55,8 +55,8 @@ Carrick, the orc behind the bar, takes the empty glass and leaves the tap alone.
 DECLAN: Buddy, I need your help. # vo: DEC_OTR_003
 GABE: You haven't needed my help in a while. # vo: GAB_OTR_003
 DECLAN: You haven't exactly been reliable lately. But regardless, I need you. # vo: DEC_OTR_004
-GABE: It's great to see you, Declan, but it's been a long time. This is a little weird. # vo: GAB_OTR_004
-DECLAN: Fair enough. I should have been around more, and I wasn't. That's on me. # vo: DEC_OTR_005
+GABE: It's great to see you too, Declan. It's been a long time. # vo: GAB_OTR_004
+DECLAN: Fair enough. I should have checked in. I didn't. # vo: DEC_OTR_005
 He means it. For a second there is no charm in it at all.
 Declan leans in. Carrick drifts down to the far end of the bar.
 DECLAN: Listen up. It has to be tonight. # vo: DEC_OTR_006
@@ -69,18 +69,18 @@ DECLAN: Listen up. It has to be tonight. # vo: DEC_OTR_006
   DECLAN: There's a truck on the Pac docks, over in Mega Van. Loaded and ready to go. You drive it out. # vo: DEC_OTR_010
   GABE: Loaded with what? # vo: GAB_OTR_131
   DECLAN: Prototype cyberware. Next-gen neural jacks. # vo: DEC_OTR_071
-  GABE: Oh, more of that shit, eh. # vo: GAB_OTR_011
-  DECLAN: I've an address in the city. You park it, you leave the keys, you walk away. # vo: DEC_OTR_011
+  GABE: Oh, more of that shit, eh? # vo: GAB_OTR_011
+  DECLAN: I've got an address in the city. Park it, leave the keys and walk away to a payday. # vo: DEC_OTR_011
 + {not asked_tonight} [Why tonight?]
   ~ asked_tonight = true
   GABE: Why tonight? Why the rush? # vo: GAB_OTR_020
-  DECLAN: I had a driver lined up. He died a couple of hours ago. Went out a window. # vo: DEC_OTR_020
+  DECLAN: I had a driver lined up. He died a few hours ago. Went out a window. # vo: DEC_OTR_020
   GABE: Went out, or got put out? # vo: GAB_OTR_021
   DECLAN: Fell. My shooter saw it happen. # vo: DEC_OTR_021
   DECLAN: You weren't my first pick. But you're my number one pick for living candidates. # vo: DEC_OTR_022
 + {not asked_why_me} [Why me?]
   ~ asked_why_me = true
-  GABE: Why me? You know people. # vo: GAB_OTR_030
+  GABE: Why me? You know reliable people. # vo: GAB_OTR_030
   DECLAN: I know people who can drive a truck. I need one who knows when to walk away from it. # vo: DEC_OTR_030
   GABE: That used to be me. # vo: GAB_OTR_031
   DECLAN: It still is. Sober. # vo: DEC_OTR_031
