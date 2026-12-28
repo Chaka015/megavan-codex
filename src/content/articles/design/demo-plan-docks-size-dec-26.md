@@ -103,12 +103,10 @@ It ran on Dec 27. The climb, one head shot and staying out of Guard One's sight 
 
 **The fifth version (in the test copy, waiting for Jordan to play it).** Wren walks to a marker at the wall by Lu's box and holds E, or Square on a pad. The picture fades, and she stands on the roof facing the guard. Once he is down, the same key brings her down. Nobody else can go up, so Lu can't get stuck, and no press can miss. The fade is a stand-in for a real climb or ladder. It keeps the fourth version's barriers, quiet shots and lamp.
 
-It ran in Unreal on Dec 27: 11 of 11 climbs, all four whole runs, the docks goals tests, and two runs with real key presses from the yard to Gate 2. Known faults, none of which stops a run:
+It ran in Unreal on Dec 27: 11 of 11 climbs, all four whole runs, the docks goals tests, and two runs with real key presses from the yard to Gate 2. Two faults were fixed and saved in the test copy the same night: a short press of E now counts on a slow frame (0.1 s instead of 0.35 s), and the prompt "Lu can open this" no longer shows on the roof. Still to know:
 
-- On a slow frame, a short press of E may not count. Holding E until the picture fades works. A shorter hold (0.1 s instead of 0.35 s) is written and rehearsed outside Unreal, not run in the game.
-- On the roof, before the shot, the prompt also says "Lu can open this", because the gate box is right below and the display ignores height.
 - A crew left far behind can end up on the first guard's side of the containers, where he may see Lu if the player swaps to Lu.
-- The barriers on the roof were checked in Lu's Camera 1 only.
+- The barriers on the roof don't stand out in Lu's Cameras 1 and 2. Cameras 3 and 4, about 60 m away, weren't checked.
 
 **What the guards do.** From the saved guard rules, not a full play-through:
 - Guard One can see her on the roof. He did in the first test, and in two of the three walks nearer the water. He didn't in the three along d 4070, but three walks don't cover his whole round.
