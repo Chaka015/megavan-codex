@@ -1,10 +1,16 @@
 ---
-title: "Takeoff and landing"
+title: Takeoff and landing
 type: scene
-voice: {code: FLY, used: {GAB: 1, LU: 1, PIL: 2}}
+voice:
+  code: FLY
+  used:
+    GAB: 1
+    LU: 1
+    PIL: 2
 canon: Proposed
 summary: "Writer pass 1 (Dec 17): the seaplane takes off past the fair while Declan watches, flies the strait toward the spire, and lands dark beside the Pac docks."
-tags: ["prologue"]
+tags:
+  - prologue
 fields:
   mission: "[[Prologue: the docks]]"
   kind: cutscene
@@ -17,31 +23,31 @@ gallery:
     kind: concept
     status: Working
     date: 2026-12-23
-    source: "project-files/flight-scene/storyboard/"
+    source: project-files/flight-scene/storyboard/
   - src: /images/takeoff-and-landing/board-040.jpg
     caption: "Storyboard 040: Mega Van far off, from between the back seats. The skyline is the real level; people are stand-ins."
     kind: concept
     status: Working
     date: 2026-12-23
-    source: "project-files/flight-scene/storyboard/"
+    source: project-files/flight-scene/storyboard/
   - src: /images/takeoff-and-landing/board-080.jpg
     caption: "Storyboard 080: one small plane against the whole tower. The skyline is the real level; people are stand-ins."
     kind: concept
     status: Working
     date: 2026-12-23
-    source: "project-files/flight-scene/storyboard/"
+    source: project-files/flight-scene/storyboard/
   - src: /images/takeoff-and-landing/board-090.jpg
     caption: "Storyboard 090: Mega Van fills the glass. The skyline is the real level; people are stand-ins."
     kind: concept
     status: Working
     date: 2026-12-23
-    source: "project-files/flight-scene/storyboard/"
+    source: project-files/flight-scene/storyboard/
   - src: /images/takeoff-and-landing/board-100.jpg
     caption: "Storyboard 100: the lights go out on the water. The skyline is the real level; people are stand-ins."
     kind: concept
     status: Working
     date: 2026-12-23
-    source: "project-files/flight-scene/storyboard/"
+    source: project-files/flight-scene/storyboard/
 ---
 ## Overview
 
@@ -55,7 +61,7 @@ The level changes here, from the Victoria pier to the docks.
 EXT. TERMINAL FLOAT, VICTORIA - NIGHT
 
 The seaplane idles at the end of the gated float. The elf PILOT stands on the float, headset round her neck.
-PILOT: Three of you. Sit where I put you. # vo: PIL_FLY_001
+PILOT: Three of you - lets go - you're not my only job tonight... # vo: PIL_FLY_001
 EXT. THE INNER HARBOUR - NIGHT
 The plane runs down the water lane past the lit fair, throwing a wake, and lifts.
 On the Otter's public deck, under a single warm lamp, DECLAN watches it climb.
@@ -65,7 +71,7 @@ INT. SEAPLANE CABIN - NIGHT
 
 Engine drone. From behind the PILOT, the windshield wraps from the roof down to the pilot's feet, with black water sliding under it. Gabe is up front in the other seat. Behind them, Lu has his eyes closed and Wren watches Gabe.
 Mega Van rises on the horizon and keeps growing until it fills the glass. Above everything, the Pacific Crown spire, its blades in low cloud. Lightning flickers inside the cloud.
-GABE: Never gets any smaller. # vo: GAB_FLY_001
+WREN: Never gets any smaller. # vo: GAB_FLY_001
 LU (eyes still closed): It isn't meant to. # vo: LU_FLY_001
 
 EXT. THE PAC DOCKS, A SMALL FLOAT - NIGHT
