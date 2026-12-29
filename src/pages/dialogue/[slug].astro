@@ -45,9 +45,9 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
       : s.review.state === 'In rewrite' ? 'Someone is rewriting this scene. Don\'t record or stage it yet.'
       : 'Nobody has read and passed these words yet. Don\'t record or stage them.'}</span>
     <span class="rv-btns">
-      {!s.review.done && <button type="button" data-set="Reviewed">Mark reviewed</button>}
-      {s.review.state !== 'In rewrite' && <button type="button" data-set="In rewrite">Mark in rewrite</button>}
-      {s.review.state !== 'Draft' && <button type="button" data-set="Draft">Back to draft</button>}
+      <button type="button" data-set="Reviewed" hidden={s.review.done}>Mark reviewed</button>
+      <button type="button" data-set="In rewrite" hidden={s.review.state === 'In rewrite'}>Mark in rewrite</button>
+      <button type="button" data-set="Draft" hidden={s.review.state === 'Draft'}>Back to draft</button>
     </span>
   </div>
   {s.summary && <p class="dim">{s.summary}</p>}
@@ -100,8 +100,9 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
   import { mountScript, mountBark } from '../../lib/script-editor';
   import { SceneStore } from '../../lib/scene-store';
   import { mountReview } from '../../lib/review-edit';
-  document.querySelectorAll<HTMLElement>('[data-review]').forEach((el) => mountReview(el, JSON.parse(el.dataset.review!)));
   const store = new SceneStore(JSON.parse(document.getElementById('scene-store')!.dataset.store!));
+  const bar = document.querySelector<HTMLElement>('[data-review]')!;
+  store.onSaved = mountReview(bar, JSON.parse(bar.dataset.review!), () => store.changed().length > 0, () => store.save(true));
   document.querySelectorAll<HTMLElement>('.convo').forEach((el) => mountConversation(el, JSON.parse(el.dataset.convo!), store));
   document.querySelectorAll<HTMLElement>('[data-script]').forEach((el) => mountScript(el, { ...JSON.parse(el.dataset.script!), store, lang: 'script' }));
   document.querySelectorAll<HTMLElement>('[data-bark]').forEach((el) => mountBark(el, { ...JSON.parse(el.dataset.bark!), store }));

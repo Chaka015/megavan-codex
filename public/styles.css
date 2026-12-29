@@ -591,3 +591,4 @@ body:has(.savebar:not([hidden])) { padding-bottom: 5rem; } body:has(.savebar:not
 .reader .se [data-f], .reader .se-bark [data-f], .reader .se-who { pointer-events: none; }
 @media (hover: none) { .se-row { padding-right: 7rem; } .se-tools { position: static; } .se-row:hover:not(:focus-within) > .se-tools { display: none; } .se-row:focus-within { flex-wrap: wrap; } }
 @media (max-width: 640px) { .se-row, .se-bark { padding-right: .4rem; } .se-say .se-vo, .se-bark .se-vo { position: static; } .se-bark { flex-wrap: wrap; } .se-row { gap: .1rem .5rem; margin-left: calc(var(--d, 0) * .7rem); } .se-say { flex-wrap: wrap; } .se-say .se-body { flex-basis: 100%; order: 3; } .se-who { flex: 1; } .se-tools { order: 4; } }
+.rv-bar button[hidden] { display: none; } .savebar .rv-who { order: 9; }

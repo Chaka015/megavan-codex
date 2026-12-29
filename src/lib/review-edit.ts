@@ -7,7 +7,7 @@ export type ReviewData = { slug: string; file: string; hash: string; canSave: bo
 const NAME = 'mv-reviewer';
 
 // Ask who is reviewing, once per browser. Shown inline, next to the buttons.
-function askName(root: HTMLElement): Promise<string | null> {
+export function askName(root: HTMLElement): Promise<string | null> {
   root.querySelector('.rv-who')?.remove();
   return new Promise((res) => {
     const f = document.createElement('form'); f.className = 'rv-who';
@@ -19,13 +19,24 @@ function askName(root: HTMLElement): Promise<string | null> {
   });
 }
 
-const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+export const reviewer = () => localStorage.getItem(NAME) || '';
+export const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
-export function mountReview(root: HTMLElement, d: ReviewData) {
+// `unsaved` hands a "Mark reviewed" over to the scene's save when there are edits that aren't saved yet.
+export function mountReview(root: HTMLElement, d: ReviewData, unsaved: () => boolean = () => false, saveReviewed: () => void = () => {}) {
+  let passed = root.classList.contains('rv-reviewed') || root.classList.contains('rv-changed');
+  const show = (state: string, note: string) => {
+    root.className = `rv-bar rv-${state === 'Changed since review' ? 'changed' : state.toLowerCase().replace(/\s+/g, '-')}`;
+    root.querySelector('.rv-msg')!.innerHTML = '<b></b> <span></span>';
+    root.querySelector('.rv-msg b')!.textContent = `${state}.`; root.querySelector('.rv-msg span')!.textContent = note;
+    passed = state === 'Reviewed' || state === 'Changed since review';
+    buttons.forEach((b) => (b.hidden = b.dataset.set === state));
+  };
   const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-set]')];
   buttons.forEach((b) => b.addEventListener('click', async () => {
     if (!d.canSave) { toast('This is a preview. Set the review on the live Codex.'); return; }
     const state = b.dataset.set!;
+    if (state === 'Reviewed' && unsaved()) { saveReviewed(); return; }
     const by = await askName(root); if (!by) return;
     buttons.forEach((x) => (x.disabled = true));
     try {
@@ -36,12 +47,16 @@ export function mountReview(root: HTMLElement, d: ReviewData) {
         const review = state === 'Draft' ? undefined : { state, by, on: today(), ...(state === 'Reviewed' ? { hash: d.hash } : {}) };
         const { review: _old, ...rest } = doc.data;
         await writeDoc(d.file, review ? { ...rest, review } : rest, doc.body, `Codex review: ${d.slug}: ${state} (${by})`, tok, doc.sha);
-        root.querySelector('.rv-msg')!.innerHTML = '<b></b> Saved. The page updates in about a minute.';
-        root.querySelector('.rv-msg b')!.textContent = state === 'Draft' ? 'Back to draft.' : `${state}.`;
-        root.className = `rv-bar rv-${state.toLowerCase().replace(/\s+/g, '-')}`;
+        show(state, 'Saved. The rest of the Codex updates in about a minute.');
         toast('Review saved.');
       });
     } catch (e: any) { toast(`Couldn't save: ${e.message}`); }
     buttons.forEach((x) => (x.disabled = false));
   }));
+  // The scene was saved from this page: the words on it are the saved ones, so they can be passed without a reload.
+  return (hash: string, by: string) => {
+    if (hash) d.hash = hash;
+    if (by) show('Reviewed', `Passed by ${by} just now.`);
+    else if (passed) show('Changed since review', 'The words were edited after they were passed.');
+  };
 }
