@@ -11,7 +11,7 @@ kept anywhere else: the /dialogue/ pages, the game story and the CSVs are all bu
   - barks as markdown tables whose header is `| Trigger | Variants |`, variants in quotes split by ` / `
     (a Speaker column between the two is fine).
 - **Review:** every scene is an unreviewed draft until a person reads it and presses "Mark reviewed" on its
-  /dialogue/ page. That writes `review: {state, by, on, hash}` in the scene's front matter. If the words change
+  /dialogue/ page, or "Save and mark reviewed" after editing it there. That writes `review: {state, by, on, hash}` in the scene's front matter. If the words change
   afterwards the scene shows "Changed since review". Claude never sets `review` or copies a hash: only a person
   passes a script. Don't record voice or build cutscenes from a scene that isn't Reviewed.
 - **Order:** missions sort by `fields.order`; scenes sort by the order their mission article links them.
