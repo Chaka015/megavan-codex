@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "How footsteps and cloth work in Wwise: three thin layers per step (ground, shoes, water), one cloth swish per step, driven by the footfall marks already in the animations. 50 placeholder sounds are in the Wwise project and the grey test level works. Not in the docks."
 aliases: ["Footsteps", "Foley", "Cloth movement", "Footstep sounds"]
 tags: ["production", "prologue", "audio", "wwise"]
-fields: {"area": "Everybody who walks", "level": "LVL_MV_GB_Footsteps (test level)", "status": "Saved in Wwise and Unreal on Dec 28, not in Diversion. All results pass, guards behind cover included. A small fix for jumps that sound twice is packed. Waiting for Jordan to listen", "lead": "Audio Lead", "updated": "2026-12-28"}
+fields: {"area": "Everybody who walks", "level": "LVL_MV_GB_Footsteps (test level)", "status": "Saved in Wwise and Unreal on Dec 28, not in Diversion. All results pass, guards behind cover included. Jumps and landings sound once. Waiting for Jordan to listen", "lead": "Audio Lead", "updated": "2026-12-28"}
 files: "/mnt/project-files/footsteps/: GBFootstepsWwise.zip, GBFootsteps.zip, source/, footsteps-sketch.mp3, note-for-tony.md"
 related: ["Wwise integration build", "Sound shot list", "Docks placeholder sound build", "Walk first: why Gabe jogs, and the stand-in"]
 decisions: [{"date": "2026-12-28", "text": "Guards' footsteps stay audible behind cover: 6 dB louder, and at most 8 dB quieter behind a wall. An exception to the full muffling of world sounds, for guards' steps and cloth only.", "quote": "Keep guards audible"}]
@@ -59,7 +59,7 @@ It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`
 | Shoes on Wren and Lu | Change correctly when their bodies are put on the player. Not heard on the crew walking along |
 | Nine people moving within 8 m | No clipping. At most 6 steps in half a second |
 | Frame time | Too small to measure |
-| Jumps and landings | Each sounds twice, once per foot. Fix packed, not run |
+| Jumps and landings | Each sounds once: 4 of 4 jumps and 4 of 4 landings |
 
 **Guards behind cover.** The docks' placeholder rain and yard bed sit at about -32 dB. Mixed with the test recordings, a guard in the open pokes through and a guard behind a wall is lost. Jordan chose to keep guards audible. How it works, saved on Dec 28:
 - Crew and guards share one distance setting in Wwise, so `ATT_Foley` has the gentle muffling for everybody: 7 dB and a low-pass of 30, for obstruction, occlusion, diffraction and transmission. The project's high-pass and shelf muffling are off for it. The shelf had to be set in the work unit file, as for `ATT_Barks`; its name there is `DSF`.
@@ -68,7 +68,7 @@ It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`
 
 **Far away.** The Blueprint skips anyone more than 25 m from the camera, because steps can't be heard past 22 m.
 
-**One sound per jump.** The animations mark both feet, 0.02 to 0.05 seconds apart. In `OneLanding.zip` the first mark speaks for both, and for a step within 0.15 seconds after it.
+**One sound per jump.** The animations mark both feet, 0.02 to 0.05 seconds apart. The first mark speaks for both, and for a step within 0.15 seconds after it.
 
 **A burst in some recordings.** Some test recordings have a loud burst where they start or stop, and others have none. It looks like Wwise's recorder, not the game. Jordan's ears settle it: is there a click when nothing is being recorded?
 
@@ -84,6 +84,5 @@ It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`
 - **First recordings,** about 160 short files: 8 walk and 8 run per ground, 8 per shoe, 8 per outfit, about 14 for water. Drop them into the matching random container and delete the placeholders. The [[Sound shot list]] has the wider list.
 
 ## Next
-1. `OneLanding.zip` in the test level.
-2. Jordan listens in the test level.
-3. The docks, only after Jordan's yes: one `BP_MV_GB_Footsteps` in a sublevel of its own, tags on the metal, wood and gravel pieces, the five puddles, and no text at the feet. Tried without saving first, with the docks tests.
+1. Jordan listens in the test level.
+2. The docks, only after Jordan's yes: one `BP_MV_GB_Footsteps` in a sublevel of its own, tags on the metal, wood and gravel pieces, the five puddles, and no text at the feet. Tried without saving first, with the docks tests.
