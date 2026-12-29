@@ -5,17 +5,17 @@ canon: "Proposed"
 summary: "A grey level with ten bays, one per security device: what it does, why, a key to set it off, a key to start over, and its numbers to tune while playing."
 aliases: ["Security test area", "Security tour", "LVL_MV_GB_Security", "Security test level"]
 tags: ["production", "gameplay", "docks", "debug"]
-fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved, tests pass. Jordan played it on Dec 29; an update from those notes is packed and hasn't run in Unreal yet", "lead": "Gameplay Lead", "updated": "2026-12-29"}
+fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved, tests pass. Jordan played it on Dec 29, and the update from those notes is saved since that day; Jordan hasn't played the update yet", "lead": "Gameplay Lead", "updated": "2026-12-29"}
 related: ["Text above enemies in the docks", "Docks stealth test build", "Docks guards fire test build", "Docks boss light build"]
 decisions: [{"date": "2026-12-28", "text": "Build all ten bays of the security test area.", "by": "Jordan"}, {"date": "2026-12-29", "text": "When a guard sees you he first shouts at you, investigates for a moment, then radios it in. If other guards are near he quickly shouts to them instead.", "by": "Jordan"}, {"date": "2026-12-29", "text": "The boss light needs to be a lot bigger and move a lot slower.", "by": "Jordan"}, {"date": "2026-12-29", "text": "A guard or camera that sees you leaves a shadow at your last known location. Being seen by a searchlight alone doesn't.", "by": "Jordan"}]
-gallery: [{"src": "/images/docks-security-test-area/bay-3-dark-and-bodies.jpg", "caption": "Bay 3: the finder sees Gabe, the other man is knocked out. The lines on the floor show how far and how wide each guard sees.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}, {"src": "/images/docks-security-test-area/bay-10-boss-light.jpg", "caption": "Bay 10: the boss light has Gabe, and both guards run in.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}]
+gallery: [{"src": "/images/docks-security-test-area/bay-3-dark-and-bodies.jpg", "caption": "Bay 3: the finder sees Gabe, the other man is knocked out. The lines on the floor show how far and how wide each guard sees.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}, {"src": "/images/docks-security-test-area/bay-10-boss-light.jpg", "caption": "Bay 10: the boss light has Gabe, and both guards run in.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}, {"src": "/images/docks-security-test-area/bay-4-worker-list.jpg", "caption": "Bay 4: the worker is on the phone, and the list on the left shows which step is on.", "kind": "capture", "status": "Working", "date": "2026-12-29", "source": "/mnt/project-files/docks-security/tour/results/security_play_results.zip"}, {"src": "/images/docks-security-test-area/bay-5-alarm-clock.jpg", "caption": "Bay 5: the alarm clock runs in red while the guard sees Gabe.", "kind": "capture", "status": "Working", "date": "2026-12-29", "source": "/mnt/project-files/docks-security/tour/results/security_play_results.zip"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Stealth/Security"]}
 ---
 Jordan, Dec 28: "set up an area that have a test area that shows how all of the security apparatuses work, so we can fine tune them. Because right now I'm not 100% sure the what and why of that." They saw the layout and chose all ten bays. The rules on the boards, the keys and which numbers can be changed are Claude's.
 
 ## Jordan's play notes, Dec 29
 
-| Bay | Note | In the update |
+| Bay | Note | Changed, saved Dec 29 |
 |---|---|---|
 | 4, worker | "a little bit confusing" | The five steps listed on screen with the current one lit, a hint, a marked phone, a clearer board |
 | 5, alarm | "if there's a clock running, I should be able to see it"; needs an alarm sound, "even just a temp one" | A big clock at the top (red running, yellow stopped), its six steps listed. The sound comes in a package of its own: [[Docks security sound cues build]] |
@@ -24,7 +24,7 @@ Jordan, Dec 28: "set up an area that have a test area that shows how all of the 
 | 10, boss light | "a lot bigger and move a lot slower" | 24 degrees wide instead of 11, a sweep in 24 s instead of 8, follows at 3 m/s instead of 7.5, locks after 3 s instead of 1. These values are proposals |
 | All | "We're missing a lot of sound effects cues" | [[Docks security sound cues build]] |
 
-The update also shows the new guard steps in bays 1 to 8, with a second guard in bay 2 to shout to. **None of it has run in Unreal yet**, so the rest of this page describes what is saved today.
+Also in since then: in bays 1 to 8 a guard who sees you shouts, comes closer, then radios. Bay 2 has a second, walking guard, so the post guard shouts to him instead. The clock, the lists and all numbers are Claude's proposals. The sounds and the last known location shadow come in packages of their own.
 
 ## The bays
 
@@ -45,6 +45,7 @@ The update also shows the new guard steps in bays 1 to 8, with a second guard in
 - **Enter** sets the device off, **Backspace** starts the bay over. Leaving for 4 seconds also resets it.
 - **Page Up, Page Down** choose one of the bay's numbers, **[** and **]** change it, **Delete** puts it back.
 - **=** is the text above enemies.
+- While Lu looks through a camera in bay 8 these keys are off, because the hack uses some of them.
 - Changed numbers are remembered between Plays on that computer. They never reach the docks by themselves.
 
 ## How it's built
@@ -56,10 +57,10 @@ The update also shows the new guard steps in bays 1 to 8, with a second guard in
 - A shot that hits nobody makes no noise in the game today, so Enter plays one.
 - Plain guards stand in for the dwarf and the goblins.
 - How wide a guard sees (`cone` on `MCSensesComponent`, 120 degrees), walking speed and damage per hit aren't on the list of numbers.
-- Bay 8 has the old hold L. The new hack is in the waiting update.
+- In bays 4 and 5 a guard's label can slide behind the list on the left. The fix is packed (`ListFix.zip`) and hasn't run yet.
 - At the start Lu says a line about a light that isn't there.
 
 ## State
-Saved on Dec 28, then made brighter the same day, with bigger words on the boards. Its test passes 73 of 73 over all ten bays, run again after that change. The keys were tried with simulated input. In bays 5 and 10 a frame took about 13.5 ms, measured before the change. Not in Diversion.
+Saved on Dec 28, made brighter the same day, and updated on Dec 29 from Jordan's notes. Its test passes 86 of 86 over all ten bays. The hack in bay 8 was played to the end and stopped in the middle in four ways with simulated keys, and nothing stayed behind. In bays 5, 8 and 10 a frame took about 17 ms. Not in Diversion.
 
 `BP_MV_GB_Voices` is in the level, so guards speak and their words show above their heads. It makes one subtitle actor that stays when a bay is cleared; the test allows one and fails on a second.
