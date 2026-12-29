@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "One actor of ours, BP_MV_GB_Voices, that plays the recorded voices in the demo: story lines, guard and worker barks, and the rough films. Works in the docks, the docks test copy and the linked prologue since Dec 28."
 aliases: ["BP_MV_GB_Voices", "DemoVoices", "Voices in the demo", "Guard barks build"]
 tags: ["production", "audio", "wwise", "voice", "docks", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_MV_GB_DocksGoals, LVL_MV_Prologue_Docks, and the linked prologue", "status": "Saved and playing in the demo, Dec 28. The talk on the last run is built, not run yet", "lead": "Audio Lead", "updated": "2026-12-28"}
+fields: {"area": "Audio (voice)", "level": "LVL_MV_GB_DocksGoals, LVL_MV_Prologue_Docks, and the linked prologue", "status": "Saved and playing in the demo, Dec 28. All 737 lines are recorded. The talk on the last run and Ray's quiet walk are built, not run yet", "lead": "Audio Lead", "updated": "2026-12-28"}
 related: ["Voice line pipeline build", "Declan's pitch voices build", "Prologue link: pier to boat in one Play"]
 source: "Claude's build of Dec 28, 2026, after Jordan's playthrough notes"
 unreal: {"assets": ["/Game/Megavan/Audio/DemoVoices/BP_MV_GB_Voices"], "notes": "Saved in Unreal since Dec 28. Not in Diversion."}
@@ -14,14 +14,14 @@ unreal: {"assets": ["/Game/Megavan/Audio/DemoVoices/BP_MV_GB_Voices"], "notes": 
 Jordan, Dec 28, playing the demo: "why can't I hear any VO?" The pier recordings were in Wwise, but no demo level played them. Only the voiced copy of Declan's pitch did.
 
 ## What you hear today
-Counted on Dec 28, late afternoon, with 486 of 737 recordings in Unreal.
+Checked on Dec 28, late afternoon, with 486 recordings in Unreal. That evening the other 251 went into Wwise, so all 737 on the recording list are recorded. The lines marked "silent" below are heard once those are in Unreal and `m.lines()` has run.
 
 | Where | Heard | Still silent |
 |---|---|---|
 | Linked prologue, key 1 | The late news, the opening of Declan's pitch, the questions you pick | Nothing known |
 | Linked prologue, key 2, the pier walk | Every line of the walk that has a recording | |
-| The docks, `LVL_MV_Prologue_Docks` | Guards, orc workers, and the crew's short reactions | Ray's scene and the truck (batch 2). The crew's talk on the walk in and at Gate 1 isn't on a chart there yet |
-| Docks test copy, `LVL_MV_GB_DocksGoals` | Guards, orc workers, and the crew's short reactions | The walk in, the truck lot and Gate 1 have subtitles, but no recordings yet (batch 3) |
+| The docks, `LVL_MV_Prologue_Docks` | Guards, orc workers, and the crew's short reactions | Ray's scene and the truck (recorded, not in Unreal yet). The crew's talk on the walk in and at Gate 1 isn't on a chart there yet |
+| Docks test copy, `LVL_MV_GB_DocksGoals` | Guards, orc workers, and the crew's short reactions | The walk in, the truck lot and Gate 1 have subtitles. Their 57 lines are recorded, and all match by their words, so the chart needs no change |
 
 **Declan's pitch goes quiet after about 28 seconds on purpose.** The opening has ten lines, 27.6 s with their pauses, and the recording of the run holds 27.9 s of talk. Then the game waits for the player: hold E (L1), point at a question and let go.
 
@@ -38,7 +38,7 @@ Counted on Dec 28, late afternoon, with 486 of 737 recordings in Unreal.
 ## Which lines have a moment
 A line needs a recording and something that triggers it. Counted Dec 28 from the scripts, the charts' data and the films:
 
-- **Docks, landing to getaway:** 462 lines are on the recording list, and 194 of them have no moment yet. The crew's reactions count as in. The talk on the last run (22 lines, below) will bring it to 172.
+- **Docks, landing to getaway:** 462 lines are on the recording list, and 194 of them have no moment yet. The crew's reactions count as in. The talk on the last run (22 lines, below) will bring it to 172, and Ray's quiet walk (27, below) to 145.
 - **The biggest groups:** barks that need a system or a rule (62), riding the cameras (38, waits for Lu's new hack), Ray's quiet walk (27), the headlights (22, some may be alternatives) and the late news under the pitch (14).
 
 ## Gotchas
@@ -60,7 +60,8 @@ Dec 28 in Unreal: the docks test copy 10 of 10, the real docks 9 of 10 (the miss
 ## Open
 - **A refused order gets a wrong answer.** "Move there" with no ground under the aim is refused by the game, and Wren or Lu then says a hold or follow line. No recorded line fits, so the fix makes them silent. Built in `LastRunTalk.zip`, not run in Unreal yet.
 - **The run from the truck to the boat** (22 lines of [[The headlights]]): a chart of its own, `MC_GB_LastRunTalk`, in `LVL_MV_GB_LastRun`. It only listens to the facts `MC_GB_LastRun` sets, and one person talks at a time. Same package, not run yet.
-- **Ray's quiet walk** has no moment yet. In `LVL_MV_GB_RayScene` Tony's `BP_ChartDialogue` shows the lines, not our subtitles, so it needs another way in.
+- **Ray's quiet walk** (27 lines of [[The quiet walk]]): a chart of its own, `MC_GB_QuietWalkTalk`, in `LVL_MV_GB_RayScene`. Tony's `BP_ChartDialogue` shows chart lines in that level, so ours sit in nine Level Sequences that hold only subtitles, no camera (`QUI_*_Edit`). The voices start from the sequence's name but come from the people's own bodies. A jogging player misses the part about colleagues, which the script marks as the one to trim; a sprinting player hears only the first two parts. Built in `QuietWalk.zip`, not run in Unreal yet.
+- **The same words twice:** "LU: Gabriel." is said on the walk in and outside the pub. Matching is by words, so the walk in plays the wrong take until `QuietWalk.zip` is in.
 - `LU_CTN_002` isn't recorded, because it says the island's name, which isn't settled.
 - **Declan's pitch still has the old recordings for six lines Jordan reworded on Dec 28:** `GAB_OTR_004`, `DEC_OTR_005`, `GAB_OTR_011`, `DEC_OTR_011`, `DEC_OTR_020` and `GAB_OTR_030`. The scene is timed to its recordings, so new takes go in together with it: see [[Declan's pitch voices build]].
 - Files: `/mnt/project-files/demo-voices/` (packages, `source/`, `record/` with the recording list, `results/`).
