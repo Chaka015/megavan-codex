@@ -1,17 +1,27 @@
 ---
-title: "Outside the Otter"
+title: Outside the Otter
 type: scene
-voice: {code: OUT, used: {DEC: 5, GAB: 7, LU: 4, WRN: 4}}
+voice:
+  code: OUT
+  used:
+    DEC: 6
+    GAB: 7
+    LU: 5
+    WRN: 4
 canon: Proposed
 summary: "Writer pass 3 (Dec 24): Declan brings Gabe outside, where Wren and Lu are waiting. A short meeting at the pub door, then all four set off and the player has control."
-tags: ["prologue"]
+tags:
+  - prologue
 fields:
   mission: "[[Prologue: the pier]]"
   kind: cutscene
   location: "[[The Flying Otter]] public pier, [[Victoria harbourfront]]"
   cast: "[[Gabe]], [[Declan]], [[Wren]], [[Lu]]"
   status: Written
-decisions: [{"date": "2026-12-24", "text": "Gabe meets Wren and Lu outside the Otter, not in a booth. The conversation is a walk and talk to the security entrance, where Declan leaves them. Mostly the same content. The idea was Tony's.", "quote": "after talking with declan you go outside and meet wren and lu. your conversation is then a walk and talk to the secutiry entrance where declan leaves you. mostly the same content - but just outside."}]
+decisions:
+  - date: 2026-12-24
+    text: Gabe meets Wren and Lu outside the Otter, not in a booth. The conversation is a walk and talk to the security entrance, where Declan leaves them. Mostly the same content. The idea was Tony's.
+    quote: after talking with declan you go outside and meet wren and lu. your conversation is then a walk and talk to the secutiry entrance where declan leaves you. mostly the same content - but just outside.
 ---
 ## Overview
 
@@ -36,15 +46,17 @@ Gabe turns to Declan.
 GABE: You could've said. # vo: GAB_FOB_002
 DECLAN: I could have. # vo: DEC_FOB_001
 Wren steps in between them with her hand out before it can get any worse.
-WREN: You must be Gabe. I'm Wren. # vo: WRN_FOB_002
+WREN (pleasntly): You must be Gabriel. I'm Wren. # vo: WRN_FOB_002
 He shakes it. She has a good grip.
 GABE: The shooter. # vo: GAB_FOB_003
-WREN: Only when somebody asks nicely. # vo: WRN_FOB_003
+WREN (chipper): Only when somebody asks nicely! # vo: WRN_FOB_003
 Behind her is the pub's lit window, and through it, the whole length of the bar to his empty stool.
 GABE: How long have you been watching me? # vo: GAB_FOB_004
 WREN: Two stouts. You nurse the second one. # vo: WRN_FOB_004
 She picks up the case. Declan is already moving.
-DECLAN: Come on. I'll walk you over. # vo: DEC_OUT_005
+DECLAN: Come on kids, I'll walk you over. # vo: DEC_OUT_005
+LU (to Declan): I'm older than you. Significantly. # vo: LU_OUT_005
+DECLAN (Smirking): Not in Human years, son. # vo: DEC_OUT_006
 (Control passes to the player. All four walk.)
 ```
 
