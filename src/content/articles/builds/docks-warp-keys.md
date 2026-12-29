@@ -23,7 +23,9 @@ Press 4 or 5 again to turn it off. Both are off when a level opens. Options on a
 - From the landing to the end of the docks takes five presses of X, the test copy about nine, the whole linked prologue 31.
 - In Safe a camera still turns amber and a searchlight still follows you, but the alarm never comes.
 - At the truck, X picks the first answer, "For the money".
-- After a skip, a line that was cut off can stay on screen for a few seconds. Known, not fixed.
+- A line cut off by a skip loses its words and its voice straight away. A voice with about a second left finishes its last word.
+- In the test copy X also works during the Gate 1 cutscene and right after it, as Gabe, Wren or Lu.
+- Pressing 4 in the middle of that cutscene can leave god mode on or off afterwards. Press it twice to set it right.
 
 ## Warp keys
 Only in the real docks, alone or in the linked prologue.
@@ -47,6 +49,7 @@ Only in the real docks, alone or in the linked prologue.
 - It reads which boxes of the mission chart are active and looks up what to do in a list of rows (`parts.py`). The player really passes through the chart's zones, so the chart opens gates and ticks off goals itself. Lu's lock opens as the hack opens it. Talk passes on black at twelve times the speed, with Tony's own skip request.
 - **When a docks chart changes its box names, goals or facts, change the rows and run `make_skip.fill()`, then check the placed actors.** If one of those sublevels is rebuilt, run `make_skip.place()` again.
 - Safe is Tony's own god mode switch on all three, and it holds our guards', cameras' and lights' meters at zero. Fast is each character's own time dilation.
+- To end a cut-off line it sets `EndsAt` on `BP_PW_Subtitles`. `BP_MV_GB_Voices` stops the voice of any line that has one.
 
 ## How the warps are built
 - `BP_MV_GB_Warps`, one actor called `GB_Warps` in our sublevel `LVL_MV_GB_DocksMission`. Nothing of Tony's is changed. It is set to editor-only, so a build for players should leave it out. No build has been made to prove that.
@@ -57,6 +60,8 @@ Only in the real docks, alone or in the linked prologue.
 ## State
 **Skip, safe and fast:** saved on Dec 27, tested with simulated keys. The skip test passes 5 of 5 in the docks and in the test copy, and the linked prologue's own test 63 of 63. With Fast, the landing to Gate 1 takes 22.8 s instead of 45.6 s, and Wren and Lu keep up. Not in Diversion.
 
+**Cut-off lines and the Gate 1 cutscene:** saved on Dec 28. With simulated keys, voices with 2.4 to 4.1 s left were gone 0.2 s after the skip, in the test copy and on the pier walk. That was read from the voice tool's list, not listened to. `test_hush` only met voices that were nearly over, so on its own it doesn't prove that a long voice stops.
+
 **Warps:** saved in the docks on Dec 26. It works there and in the linked prologue. Drawing the list every frame cost about 0.8 ms, so since Dec 27 it draws only when something changes. Its Play test passes, 45 of 45. In that run some simulated key taps didn't register; the key code hadn't changed, and the cause isn't proven.
 
-Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` and `source-cheats/` (the newest skip Blueprint), pictures and logs in `results/`.
+Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the newest skip Blueprint), pictures and logs in `results/`.
