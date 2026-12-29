@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Replacing the computer voices in Tony's staged Declan's pitch with our own through Wwise, in a separate copy: what matches, what was reworded, how the sound is hooked up, and how the other pier scenes would play their lines."
 aliases: ["Pitch voices", "Real voices in Declan's pitch"]
 tags: ["production", "audio", "wwise", "voice", "prologue", "unreal"]
-fields: {"area": "Declan's pitch at the Flying Otter, then the other pier scenes", "level": "LVL_DeclanPitch_Voices, a copy of Tony's test map", "status": "The full copy works in Unreal. Next: Jordan plays it, then Jordan and Tony decide on the swap", "lead": "Audio Lead", "updated": "2026-12-27"}
+fields: {"area": "Declan's pitch at the Flying Otter, then the other pier scenes", "level": "LVL_DeclanPitch_Voices, a copy of Tony's test map", "status": "The full copy works in Unreal. Next: Jordan plays it, then Jordan and Tony decide on the swap", "lead": "Audio Lead", "updated": "2026-12-29"}
 related: ["The Flying Otter: Declan's pitch", "Voice line pipeline build", "Conversation player build", "Prologue link: pier to boat in one Play", "Pier walk build"]
 source: "Tony's pitch assets and the Wwise plug-in source, read on Dec 26, 2026"
 decisions: [{"date": "2026-12-26", "text": "Declan's pitch gets the real voices in place of the computer ones.", "quote": "is that scene the official scene? if so - it needs the real vo"}, {"date": "2026-12-26", "text": "The voiced copy of Declan's pitch uses the current script, not the older wording Tony staged. This doesn't mark the script as reviewed.", "quote": "current script."}]
@@ -27,11 +27,26 @@ Tony staged 45 lines. **33 match our current script word for word**, 11 have old
 3. Hold E (L1), point at a reply and let go. Space (Cross) skips to the next line.
 4. After taking the job, walk more than 3 m away and come back to hear the last lines.
 
+**Waiting for new recordings.** Jordan reworded seven lines on Dec 28 and one on Dec 26, and is still working on this script. No line was added or cut, so the shots keep their order and only their lengths change. The copy keeps the old words and recordings of these eight until Jordan is done with the script. Then they are recorded and go in together with new faces and timing.
+
+| Line | In the copy now | Script on Dec 29 |
+|---|---|---|
+| `GAB_OTR_004` | It's great to see you, Declan, but it's been a long time. This is a little weird. | It's great to see you too, Declan. It's been a long time. |
+| `DEC_OTR_005` | Fair enough. I should have been around more, and I wasn't. That's on me. | Fair enough. I should have checked in. I didn't. |
+| `DEC_OTR_071` | Prototype cyberware. Next-generation neural jacks. | Prototype cyberware. Next-gen neural jacks. (Recorded, not in Wwise yet) |
+| `GAB_OTR_011` | Oh, more of that shit, eh. | Oh, more of that shit, eh? |
+| `DEC_OTR_011` | I've an address in the city. You park it, you leave the keys, you walk away. | I've got an address in the city. Park it, leave the keys and walk away to a payday. |
+| `DEC_OTR_020` | I had a driver lined up. He died a couple of hours ago. Went out a window. | I had a driver lined up. He died a few hours ago. Went out a window. |
+| `GAB_OTR_030` | Why me? You know people. | Why me? You know reliable people. |
+| `DEC_OTR_074` | They'll know you. That's enough. | He'll find you at the second gate. |
+
 **For Tony:** when Carrick says "All of it?" (`OTR080_0070`), Gabe's shoulder hides most of Carrick's face. It's the framing of Tony's shot, so the copy leaves it alone.
 
 **When a line or a recording changes,** the build runs again and leaves alone any sequence somebody has saved since.
 
 ## Wording that differs
+This compares Tony's version with the script of Dec 26, which the copy uses now. The Dec 28 changes are in the list above.
+
 Tony built the scene from the script before the truck story. **The copy follows the current script** (Jordan, Dec 26). The old lines describe a break-in and name Lu, who should surprise Gabe in [[Outside the Otter]].
 
 | Question | Line | Staged now | Current script |
