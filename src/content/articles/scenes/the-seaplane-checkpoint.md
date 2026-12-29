@@ -1,10 +1,18 @@
 ---
-title: "The seaplane checkpoint"
+title: The seaplane checkpoint
 type: scene
-voice: {code: CHK, used: {GAB: 2, GOB: 9, LU: 2, WRN: 3, XRA: 6}}
+voice:
+  code: CHK
+  used:
+    GAB: 2
+    GOB: 9
+    LU: 2
+    WRN: 3
+    XRA: 6
 canon: Proposed
 summary: "Writer pass 2 (Dec 23): a joke, a hassle and a threat. Fussy goblin guards wave through a case with a rifle in it, then a hulking orc out the back checks every pass again and lets them go without a word."
-tags: ["prologue"]
+tags:
+  - prologue
 fields:
   mission: "[[Prologue: the pier]]"
   kind: cutscene
@@ -57,7 +65,6 @@ GOBLIN GUARD: That's what's bothering me. # vo: GOB_CHK_009
 GOBLIN GUARD: Go. # vo: GOB_CHK_003
 The rotor turnstile clunks round, once for each of them.
 GOBLIN GUARD (proudly, by rote): Pacific Crown thanks you for flying safe. # vo: GOB_CHK_004
-GABE (under his breath, grinning): Fly safe. # vo: GAB_CHK_001
 EXT. THE SEAPLANE FLOAT - CONTINUOUS
 The door shuts behind them and the noise stops. Rain on dark water. The plane's lamp at the far end.
 An ORC GUARD stands between them and it. He is enormous. He is not on a stool.
