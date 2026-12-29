@@ -61,6 +61,8 @@ Don't use `Fol_Goblin_Step` (6 files): Tony's guards already make their own foot
 
 ## The second set, Dec 25
 
+**Newer, Dec 29:** [[Docks security sound cues build]] replaces both sound Blueprints below with one, for the security test level. `BP_MV_GB_MoreSounds` no longer fits Lu's new hack.
+
 The event files above are played in the docks by `BP_MV_GB_Sounds`, saved on Dec 24. What stayed silent was a guard being sure of you, the end of a search, the clock to more guards, the worker's phone and all of Lu's hack. Twenty-nine more sounds fill those gaps. They are proposals, saved in two test levels only. Nobody has judged them by ear.
 
 | Moment | File, after `SW_TMP_` |
