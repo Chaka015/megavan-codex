@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "Wwise 2026.1.5 installed by hand into MEGAVAN_5.9 (Dec 21) and shared with Tony through Diversion (Dec 26, commit 113): how it was done, what is committed and what stays out, gotchas and what is still open."
 aliases: ["Wwise", "Wwise install", "Audio middleware", "Wwise Unreal Integration"]
 tags: ["production", "audio", "wwise", "unreal", "tooling"]
-fields: {"area": "Audio (whole project)", "level": "None (project plugin)", "status": "Works on Jordan's PC; plug-in, sounds and events in Diversion (commit 113), not tried on Tony's PC yet", "lead": "Audio Lead", "updated": "2026-12-26"}
+fields: {"area": "Audio (whole project)", "level": "None (project plugin)", "status": "Works on Jordan's PC; plug-in, sounds and events in Diversion (commit 113), not tried on Tony's PC yet", "lead": "Audio Lead", "updated": "2026-12-28"}
 related: ["Voice line pipeline build", "Sound shot list", "Collaborator onboarding", "C++ setup for collaborators"]
 source: "Audiokinetic documentation, read Dec 22, 2026; install logs on Jordan's PC"
 source_url: "https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=UE4&id=releasenotes_2026_1_5.html"
@@ -91,6 +91,8 @@ The Wwise project folder, `MEGAVAN_WwiseProject/`, and since commit 113 the plug
 - **Tested first in a clean copy** holding only these files: it built, the Wwise engine started, and all 149 events loaded. Built together with Tony's HeadLook plug-in, the project also loads. Not tested: a PC that has never had Wwise, and Wwise sound playing together with HeadLook.
 - Tony compiles the plug-in once, with Visual Studio 2026 (about 13 minutes on Jordan's PC, and about 4.5 GB of local build files). For Visual Studio 2022, add the same slice of `x64_vc170`.
 - **Licence**, from the EULA installed with Wwise (`EULAs/Eula.txt`, our reading, not legal advice): section 3.3 lets us share the rights with a third-party developer working on our game, if they agree in writing to terms as protective as Audiokinetic's. The Indie licence should be registered first, because the unregistered trial is for evaluation only.
+- **The licence in the project is an evaluation one** (read from Wwise on Dec 28: "Indie License for Windows (Evaluation)", until June 1, 2027). The game can't be given out on it, so the full Indie licence has to be in place before any build leaves the team.
+- **There is no 200-sound limit with it.** The project builds 787 sounds with no warning (Dec 28).
 - After that, Jordan's PC generates the SoundBanks and commits them with each sound change.
 
 To open the Wwise project itself, Tony would install Wwise 2026.1.5 (build 9357) from the Audiokinetic Launcher. Nothing in Unreal needs that.
@@ -113,6 +115,7 @@ Close the editor; move `Plugins/Wwise`, `Plugins/WwiseSoundEngine`, `MEGAVAN_Wwi
 
 ## Open
 - Move the Unreal sounds listed above to Wwise, then switch Audio Routing to Wwise only.
+- Change the evaluation licence to the full Indie one before a build is given to anyone. That is Jordan's to arrange.
 - Try commit 113 on Tony's PC.
 - In commit 113, voices get muffled when someone stands between them and the camera. Commit 114 fixes it for dialogue: see [Keeping dialogue clear](/wiki/voice-line-pipeline-build/#keeping-dialogue-clear).
 - The licence line above asks for Tony's agreement in writing. That is Jordan's to arrange.

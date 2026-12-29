@@ -47,7 +47,7 @@ A line needs a recording and something that triggers it. Counted Dec 28 from the
 - `LVL_MV_Prologue_Docks` has no `BP_PW_Subtitles`, because no chart there says a story line. The first test case fails there for that reason only.
 - On the pier walk, Wren, Lu and Declan are figures of their own (`BP_Megavan_NPC_*`), not crew. The first version didn't know that and played their lines at the camera. Fixed on Dec 28: they now speak from their own figures when they are within 8 m.
 - Never put a Wwise event track on Tony's Voice component. Post the event on the actor.
-- `ANC_NWS_004` was redone on Dec 28 with its new words. `DEC_OTR_071` still says "Next-generation" where the script says "Next-gen"; a new take is in batch 2.
+- `ANC_NWS_004` was redone on Dec 28 with its new words. `DEC_OTR_071` still says "Next-generation" where the script says "Next-gen"; a new take is recorded and waits outside Wwise for the scene.
 - After new recordings, run `m.lines()` in `make_voices.py`. It reads Wwise's own assets and lists what is missing.
 - Two pier lines run longer than their box on the chart: `LU_WTC_006` by 0.8 s and `TON_WTC_001` by 0.5 s. A line with under 1.2 s left is allowed to finish.
 

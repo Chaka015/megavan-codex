@@ -2,10 +2,10 @@
 title: "Voice line pipeline build"
 type: "build"
 canon: "Canon"
-summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 148 temp lines from the pier scenes are in Wwise; tested in Unreal on Dec 25, including swapping a recording."
+summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 737 temp lines, for the pier and the docks, are in Wwise since Dec 28; the pipeline was tested in Unreal on Dec 25, including swapping a recording."
 aliases: ["VO pipeline", "Voice pipeline", "Qwen3-TTS", "Temp pier voices"]
 tags: ["production", "audio", "wwise", "voice", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Tested on Jordan's PC; lines, sounds and events are in Diversion (commit 113)", "lead": "Audio Lead", "updated": "2026-12-26"}
+fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Pier lines are in Diversion (commit 113). Docks lines are in Wwise on Jordan's PC, not committed yet", "lead": "Audio Lead", "updated": "2026-12-28"}
 related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
 source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
 unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "The events are in Diversion since commit 113. The test folder stays out."}
@@ -14,7 +14,11 @@ decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise 
 ## Now
 All 148 lines of the pier scenes have a temp recording and a Wwise event. In Unreal, an 18-line scene run by a mission chart plays them in order with subtitles. Skipping a line cuts its voice, and a replaced recording plays with nothing rewired. The voices are AI placeholders and the scripts are still unreviewed drafts.
 
-The 461 docks lines are next, as 590 temp recordings, because guards and workers share lines. See [[Demo voices build]] for how the demo plays them.
+**The docks, Dec 28.** Every docks line on the recording list has a temp recording: 590 of them, because guards and workers share lines. 589 are new lines; the other replaces the anchor's `ANC_NWS_004`. They are in Wwise and in the built SoundBanks on Jordan's PC, which makes 737 voice lines in all. See [[Demo voices build]] for how the demo plays them.
+
+- All 11 Gate 1 cutscene lines with a time limit fit it. The tightest are `WRN_GT1_004` (3.96 s of 4.0) and `LU_GT1_002` (2.95 s of 3.0).
+- `DEC_OTR_071` has a new take with its new words. It stays out of Wwise until the pitch scene is ready for it, because the scene is timed to the old one.
+- Checked by script: length, level, silence, pitch against the character's voice, and speed. Nobody has listened to them, and no script checks the words.
 
 ## How a line is named
 The permanent voice ID ties everything together. For `WRN_WTC_009`:
@@ -37,6 +41,8 @@ The mission chart's Play Lines box hands our presenter the voice ID. The present
 - The species guides the voice: see the rules in [[ElevenLabs voice setup]].
 - To make a voice by hand: open `E:\QWEN\start_voice_designer.bat`, make a clip on its page, download it, and drag the file onto `E:\QWEN\pier\use_this_voice.bat`. The recorded lines keep the old voice until they are made again.
 - The lines and scripts are in `E:\QWEN\pier`: `4_wwise_import.py` brings lines in, `5_wwise_check.py` checks them, and `7_wwise_swap.py` replaces one recording and keeps its IDs. They talk to the open Wwise app, on port 8090.
+- The docks lines are in `E:\QWEN\docks`: `to_record.json` is the list, `make.py` records what is missing, `retake.py` makes several takes and keeps the best, `finish.py` treats, trims, levels and checks, and `import.py` puts them in Wwise. `raw/` holds the untreated takes.
+- A second copy of the voice work, without the voice engine, is in `C:\Users\jorda\MegavanVoiceSafety`, because the USB drive E: has dropped out under load. It stays on that PC: the Wwise backup in it holds the licence key.
 - To swap a take by hand, import the new file over the same sound in Wwise, then generate the SoundBanks again.
 
 ## Approved voices
@@ -49,6 +55,20 @@ The temp voices Jordan has picked so far. The others are still placeholders.
 | Carrick | Orc | Dec 26 | A deep, husky, gravel-throated bass voice. Large man, 60, lost half his voice years ago. Gruff but fond, low and rumbling, speaking softly and naturally to an old friend. Low pitch throughout. |
 | Goblin guard | Goblin | Dec 26 | Adult man, 40, harsh, scratchy, pinched nasal voice, rough East London accent. A small, mean, snarling thug with a petty bit of power. Gravelly, sneering, spitting his consonants, fast and aggressive. Then raised 8 semitones, so the body sounds small. |
 | X-ray operator | Goblin | Dec 26 | The guard's description from a different take, raised 7 semitones. |
+
+**Stand-ins, not approved.** Nine docks characters had no picked voice, so Claude chose one for each from the character's people. Ages only steer the voice.
+
+| Character | People | Stand-in |
+|---|---|---|
+| Ray | Orc | Very deep, thick and gravelly, tired, warm underneath. Fuller and less hoarse than Carrick |
+| Older orc worker | Orc | Deep, rough, slow and dazed |
+| Young orc worker | Orc | Deep and husky, nervous, words tumbling |
+| Dwarf guard | Dwarf | Low, hard and gravelly, blunt, clipped |
+| Human guard | Human | Flat, tired, mid register |
+| Duff | Not settled; human for now | Mid to low, hoarse from shouting, bossy |
+| Pilot | Elf | A cool, low, dry woman's voice |
+| Reporter | Human | A clear, practised woman's voice, a little too smooth |
+| Skipper | Human | Weathered, dry and flat |
 
 Jordan's notes behind them: Gabe is a Han Solo type and not aggressive. Declan must sound old, in a mid to low register, with no accent. Carrick is natural, deep and hoarse. Goblins must not sound like children or like men. The ages in these descriptions only steer the voice and are not lore.
 
@@ -98,6 +118,9 @@ Not tested: world sounds, because Wwise has none yet. Their settings weren't cha
 
 Nobody has listened to the five newest takes yet.
 
+The docks lines have not been played in Unreal yet.
+
 ## Open
-- Tony has everything needed since `dv.commit.113` (Dec 26), without installing Wwise. It hasn't been tried on Tony's PC yet: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
+- Jordan's verdict on the nine stand-in voices.
+- Tony has everything needed for the pier lines since `dv.commit.113` (Dec 26), without installing Wwise. It hasn't been tried on Tony's PC yet: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
 - Declan's pitch as staged in Unreal has older wording in 11 lines. Its new voices are planned on [[Declan's pitch voices build]].
