@@ -6,10 +6,10 @@ decisions:
   - date: 2026-12-28
     text: "The look over the yard at Gate 1 is a cutscene of about 47 seconds, with play before and after it. Block it out with stand-ins in the docks test copy only."
     quote: "Cutscene, then play (picked on a card)"
-summary: "The look over the yard at Gate 1: a cutscene of 50 seconds on the roof, with play before and after it, and four pairs of dosed orcs who never stop carrying containers. Jordan chose this version on Dec 28; the stand-in blocking is saved in the docks test copy, with one small lighting fix to come."
+summary: "The look over the yard at Gate 1: a cutscene of 50 seconds on the roof, with play before and after it, and four pairs of dosed orcs who never stop carrying containers. Jordan chose this version on Dec 28; the stand-in blocking is saved in the docks test copy."
 aliases: ["Gate 1 orc scene", "The orcs and the container"]
 tags: ["production", "cinematics", "storyboards", "prologue", "docks"]
-fields: {"area": "Prologue: the docks", "level": "LVL_MV_GB_DocksGoals_Orcs, in the test copy LVL_MV_GB_DocksGoals", "status": "Approved for the test copy, Dec 28. Saved there the same day. A second pass for light and framing is waiting to run", "lead": "Cinematics Lead", "updated": "2026-12-28"}
+fields: {"area": "Prologue: the docks", "level": "LVL_MV_GB_DocksGoals_Orcs, in the test copy LVL_MV_GB_DocksGoals", "status": "Approved for the test copy, Dec 28. Saved there the same day. A second pass for light and framing is saved too. Ready for Jordan to play", "lead": "Cinematics Lead", "updated": "2026-12-28"}
 related: ["The first gate", "Docks cutscene storyboards", "Docks goals test: the walk and Gate 1", "Demo plan: Docks goals (Dec 26)"]
 gallery: [{"src": "/images/gate-one-orcs-scene/boards.jpg", "caption": "Nine outline boards: what is a cutscene and what is played.", "kind": "concept", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-storyboards/gate1-orcs/"}, {"src": "/images/gate-one-orcs-scene/plan.jpg", "caption": "The same scene from above: who moves where.", "kind": "map", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-storyboards/gate1-orcs/"}]
 ---
@@ -56,7 +56,7 @@ Unreal cm in the docks, lens as full-frame mm.
 |---|---|---|---|
 | 2 | (45742, 27539, 900) | (41738, 26731, 60) | 30 |
 | 3 | (44786, 27578, 690) | (41833, 28480, 120) | 115 |
-| 4 | the same | (41068, 26275, 190) | 92 |
+| 4 | the same | (41068, 26275, 190) | 80 |
 | 5 | (43385, 27388, 430) | (40557, 26070, 210) | 18.5 |
 | 6 | (44786, 27578, 690) | (41226, 25985, 178) | 760 |
 | 7 | (44248, 27454, 672) | (44610, 27458, 702) | 34 |
@@ -81,7 +81,7 @@ Built by `gate1-orcs/unreal/Gate1Orcs.zip`. The mission chart in `docks-goals/Do
 ### First film (Dec 28)
 All eight orcs walk, the cutscene hides the loop's orcs and brings them back, no guard reacted, and the orcs cost no measurable frame time. Hands were within 13 cm of the container in 126 readings with the yard in view.
 
-The second pass, `Gate1Orcs_2.zip`, is rehearsed outside Unreal and not run yet. It refills the same sequence, still 50.0 s:
+The second pass, `Gate1Orcs_2.zip`, is saved in the test copy too (Dec 28). It refilled the same sequence, still 50.0 s, and all its checks passed:
 
 | Fault in the first film | Fix |
 |---|---|
@@ -92,6 +92,7 @@ The second pass, `Gate1Orcs_2.zip`, is rehearsed outside Unreal and not run yet.
 | One orc of the pair is cut off in board 4 | Lens 92 to 80 |
 
 Things to know when working on it:
+- A rendered film still shows the searchlight beam at the start of boards 2 and 8, because the hiding comes late in Movie Render Queue. It isn't there in Play. Cut those moments out of any film.
 - `EditorAssetLibrary.load_asset` loads nothing during Play. Use `unreal.load_asset`.
 - Moving a sequence's time and reading bones in the same tick gives the old pose for a body that is off screen. Wait a few ticks with it in view.
 - A lamp's light fades to nothing at its reach, so set the reach well past the face it lights.
