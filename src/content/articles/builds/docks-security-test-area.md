@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "A grey level with ten bays, one per security device: what it does, why, a key to set it off, a key to start over, and its numbers to tune while playing."
 aliases: ["Security test area", "Security tour", "LVL_MV_GB_Security", "Security test level"]
 tags: ["production", "gameplay", "docks", "debug"]
-fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved, tests pass, Jordan hasn't played it. A fix for light and boards is waiting for its turn in Unreal", "lead": "Gameplay Lead", "updated": "2026-12-28"}
+fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved, tests pass. Jordan hasn't played it yet", "lead": "Gameplay Lead", "updated": "2026-12-28"}
 related: ["Text above enemies in the docks", "Docks stealth test build", "Docks guards fire test build", "Docks boss light build"]
 decisions: [{"date": "2026-12-28", "text": "Build all ten bays of the security test area.", "by": "Jordan"}]
 gallery: [{"src": "/images/docks-security-test-area/bay-3-dark-and-bodies.jpg", "caption": "Bay 3: the finder sees Gabe, the other man is knocked out. The lines on the floor show how far and how wide each guard sees.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}, {"src": "/images/docks-security-test-area/bay-10-boss-light.jpg", "caption": "Bay 10: the boss light has Gabe, and both guards run in.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}]
@@ -47,6 +47,6 @@ Jordan, Dec 28: "set up an area that have a test area that shows how all of the 
 - At the start Lu says a line about a light that isn't there.
 
 ## State
-Saved on Dec 28. Its test passes 73 of 73 over all ten bays, and the keys were tried with simulated input. In bays 5 and 10 a frame takes about 13.5 ms. Not in Diversion.
+Saved on Dec 28, then made brighter the same day, with bigger words on the boards. Its test passes 73 of 73 over all ten bays, run again after that change. The keys were tried with simulated input. In bays 5 and 10 a frame took about 13.5 ms, measured before the change. Not in Diversion.
 
-The area is too dark and boards 6 to 10 are hard to read. A fix for that and for a help line that runs off the panel is written, and hasn't run in Unreal.
+`BP_MV_GB_Voices` is in the level, so guards speak and their words show above their heads. It makes one subtitle actor that stays when a bay is cleared; the test allows one and fails on a second.
