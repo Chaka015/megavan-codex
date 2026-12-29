@@ -6,10 +6,10 @@ decisions:
   - date: 2026-12-28
     text: "The look over the yard at Gate 1 is a cutscene of about 47 seconds, with play before and after it. Block it out with stand-ins in the docks test copy only."
     quote: "Cutscene, then play (picked on a card)"
-summary: "The look over the yard at Gate 1: a cutscene of 50 seconds on the roof, with play before and after it, and four pairs of dosed orcs who never stop carrying containers. Jordan chose this version on Dec 28; the stand-in blocking for the test copy is waiting to run in Unreal."
+summary: "The look over the yard at Gate 1: a cutscene of 50 seconds on the roof, with play before and after it, and four pairs of dosed orcs who never stop carrying containers. Jordan chose this version on Dec 28; the stand-in blocking is saved in the docks test copy, with one small lighting fix to come."
 aliases: ["Gate 1 orc scene", "The orcs and the container"]
 tags: ["production", "cinematics", "storyboards", "prologue", "docks"]
-fields: {"area": "Prologue: the docks", "level": "LVL_MV_GB_DocksGoals_Orcs, in the test copy LVL_MV_GB_DocksGoals", "status": "Approved for the test copy, Dec 28. Built and rehearsed outside Unreal, not run in Unreal yet", "lead": "Cinematics Lead", "updated": "2026-12-28"}
+fields: {"area": "Prologue: the docks", "level": "LVL_MV_GB_DocksGoals_Orcs, in the test copy LVL_MV_GB_DocksGoals", "status": "Approved for the test copy, Dec 28. Saved there the same day. A second pass for light and framing is waiting to run", "lead": "Cinematics Lead", "updated": "2026-12-28"}
 related: ["The first gate", "Docks cutscene storyboards", "Docks goals test: the walk and Gate 1", "Demo plan: Docks goals (Dec 26)"]
 gallery: [{"src": "/images/gate-one-orcs-scene/boards.jpg", "caption": "Nine outline boards: what is a cutscene and what is played.", "kind": "concept", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-storyboards/gate1-orcs/"}, {"src": "/images/gate-one-orcs-scene/plan.jpg", "caption": "The same scene from above: who moves where.", "kind": "map", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-storyboards/gate1-orcs/"}]
 ---
@@ -62,8 +62,8 @@ Unreal cm in the docks, lens as full-frame mm.
 | 7 | (44248, 27454, 672) | (44610, 27458, 702) | 34 |
 | 8 | (45133, 27520, 850) | (42744, 27531, 110) | 26 |
 
-## In Unreal (Dec 28, not run yet)
-The package is `gate1-orcs/unreal/Gate1Orcs.zip`, for the docks test copy only. It runs after the new truck entrance if that is ready, and before `docks-goals/DocksGateScene.zip`, whose mission chart plays the cutscene.
+## In Unreal (saved in the docks test copy, Dec 28)
+Built by `gate1-orcs/unreal/Gate1Orcs.zip`. The mission chart in `docks-goals/DocksGateScene.zip` plays the cutscene. The real docks have none of this.
 
 | Piece | What it is |
 |---|---|
@@ -77,6 +77,24 @@ The package is `gate1-orcs/unreal/Gate1Orcs.zip`, for the docks test copy only. 
 - **The chart** says the lines, hides the real crew, and at 38 s puts Wren on the roof and Gabe and Lu at the green light. The sequence has no subtitles, sounds or links to the crew.
 - **Nothing here is solid.** The orcs don't stop for the player, who can walk through them.
 - **The played character** must not stand in the carry strip during the scene.
+
+### First film (Dec 28)
+All eight orcs walk, the cutscene hides the loop's orcs and brings them back, no guard reacted, and the orcs cost no measurable frame time. Hands were within 13 cm of the container in 126 readings with the yard in view.
+
+The second pass, `Gate1Orcs_2.zip`, is rehearsed outside Unreal and not run yet. It refills the same sequence, still 50.0 s:
+
+| Fault in the first film | Fix |
+|---|---|
+| The orc's eyes are plain white | Glow 4.0 down to 0.4, a deeper yellow |
+| The crew's faces are black in board 7 | Their lamp reached 420 cm and they stand 338 to 410 cm away, so it had faded out. Now 1000 cm |
+| A searchlight washes out boards 2 and 8 | The two sweeping lights are hidden while the cutscene plays |
+| An orc crosses close behind the face in board 6 | The first pair waits out of sight for that shot |
+| One orc of the pair is cut off in board 4 | Lens 92 to 80 |
+
+Things to know when working on it:
+- `EditorAssetLibrary.load_asset` loads nothing during Play. Use `unreal.load_asset`.
+- Moving a sequence's time and reading bones in the same tick gives the old pose for a body that is off screen. Wait a few ticks with it in view.
+- A lamp's light fades to nothing at its reach, so set the reach well past the face it lights.
 
 ## Files
 `/mnt/project-files/docks-storyboards/gate1-orcs/`: both sheets, single boards, the art review, the drawing scripts, and in `source/motion/` the scripts that make the orcs move (`move.py` is the path and timing, `bake.py` makes the clips).
