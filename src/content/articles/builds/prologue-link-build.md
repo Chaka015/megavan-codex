@@ -5,11 +5,13 @@ canon: "Proposed"
 summary: "Every piece of the prologue in play order, whether it plays today, what is missing at each handover, and a first rough way to join them so one Play goes from the pier to the boat."
 aliases: ["Prologue chain", "One Play prologue", "Play-through test"]
 tags: ["production", "gameplay", "cinematics", "prologue"]
-fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2026-12-28"}
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
 > [!note] **In Unreal since Dec 25: version 6, ready to play.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk itself still has its older talk ([[Pier walk build]]). 
+>
+> **Voices since Dec 28.** The link now opens our copy of Tony's scene with the recorded voices, `/Game/Megavan/Audio/PitchVoices/Scene/LVL_DeclanPitch_Voices`, and makes the voices actor in levels that have none. 63 of 63 pass. What you hear where: [[Demo voices build]].
 
 Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
@@ -51,7 +53,7 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 
 **This is only a stand-in.** Jordan asked on Dec 24 that our missions run on Tony's mission charts. So the link gets no more story steps. It is there to show whether the levels join up and how long that takes. The proposal is that one mission chart per level then takes over its list of steps, using Tony's Play Level Sequence and Open Level boxes, once Tony has said how facts should survive a level change. The whole move is on [[Moving our missions onto Tony's architecture]].
 
-**Tony's pitch.** Tony's staged version, with all 35 lines on the charts, plays where our silent pitch film was. The link opens Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, and leaves its camera and controls alone. It goes on to the pier when `Conversation.Active` is false again and `Story.took_declans_job` is true. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
+**Tony's pitch.** Tony's staged version, with all 35 lines on the charts, plays where our silent pitch film was. The link opened Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, until Dec 28; now it opens our copy with the recorded voices. It leaves the scene's camera and controls alone. It goes on to the pier when `Conversation.Active` is false again and `Story.took_declans_job` is true. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
 
 ## How to play it
 Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click into the picture. It starts by itself after 12 seconds. Allow about 25 minutes; the docks are the guess in that. Use the keyboard and mouse: our own spots in the docks don't listen to a controller yet.
@@ -90,7 +92,7 @@ If all three go down, the docks start again on the landing. The last run starts 
 
 **What is temporary**
 - The films: held poses. The pier films are silent; the docks films have placeholder sounds and words on screen.
-- Every line: no script has been reviewed. The only voices are computer ones, in Tony's scene.
+- Every line: no script has been reviewed. The recorded voices are temporary ones from ElevenLabs.
 - Tony's bar is still a grey test room, and Ray's scene and the last run are grey levels.
 - On the pier walk the crew still have their older talk, and Declan stays at the pub door.
 - Black for 3 to 10 seconds while a level loads, longer the first time.
