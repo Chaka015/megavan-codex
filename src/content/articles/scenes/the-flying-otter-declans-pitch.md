@@ -17,6 +17,11 @@ fields:
   location: "[[The Flying Otter]]"
   cast: "[[Gabe]], [[Declan]], Carrick"
   status: Written
+review:
+  state: Reviewed
+  by: jordan
+  on: 2026-12-29
+  hash: w68b471efcf236f35
 ---
 ## Overview
 
