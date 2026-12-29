@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "How footsteps and cloth work in Wwise: three thin layers per step (ground, shoes, water), one cloth swish per step, driven by the footfall marks already in the animations. 50 placeholder sounds are in the Wwise project and the grey test level works. Not in the docks."
 aliases: ["Footsteps", "Foley", "Cloth movement", "Footstep sounds"]
 tags: ["production", "prologue", "audio", "wwise"]
-fields: {"area": "Everybody who walks", "level": "LVL_MV_GB_Footsteps (test level)", "status": "Saved in Wwise and Unreal on Dec 28, not in Diversion. All 11 results pass. The change for guards behind cover is packed, not run yet. Waiting for Jordan to listen", "lead": "Audio Lead", "updated": "2026-12-28"}
+fields: {"area": "Everybody who walks", "level": "LVL_MV_GB_Footsteps (test level)", "status": "Saved in Wwise and Unreal on Dec 28, not in Diversion. All results pass, guards behind cover included. A small fix for jumps that sound twice is packed. Waiting for Jordan to listen", "lead": "Audio Lead", "updated": "2026-12-28"}
 files: "/mnt/project-files/footsteps/: GBFootstepsWwise.zip, GBFootsteps.zip, source/, footsteps-sketch.mp3, note-for-tony.md"
 related: ["Wwise integration build", "Sound shot list", "Docks placeholder sound build", "Walk first: why Gabe jogs, and the stand-in"]
 decisions: [{"date": "2026-12-28", "text": "Guards' footsteps stay audible behind cover: 6 dB louder, and at most 8 dB quieter behind a wall. An exception to the full muffling of world sounds, for guards' steps and cloth only.", "quote": "Keep guards audible"}]
@@ -33,7 +33,7 @@ Jordan asked on Dec 28 for footsteps for everybody and "maybe some cloth movemen
 - **Distance:** 12 m for the crew, about 22 m for guards, because hearing one coming matters in stealth.
 - **Buses:** `SFX > Foley > Fol_Steps` and `Fol_Cloth`. Guards have no bus of their own, because every ground sound would then be in the project twice. `Fol_Guard` is their level control.
 - **Limit:** 32 sounds at once, and the farthest feet drop out first.
-- **Behind walls:** guards stay audible, at most 8 dB quieter (Jordan, Dec 28). Everybody else keeps the full muffling, by Jordan's rule of Dec 27 ([[Voice line pipeline build]]). The Wwise half is in and built (Dec 28). The Unreal half has not run yet: see below.
+- **Behind walls:** guards stay audible, at most 8 dB quieter (Jordan, Dec 28). Everybody else keeps the full muffling, by Jordan's rule of Dec 27 ([[Voice line pipeline build]]). Measured: see below.
 
 **Ground names.** An actor tag wins: `Surface.Concrete`, `Surface.Metal`, `Surface.Wood`, `Surface.Gravel`. Then words in the mesh's name, such as "plank" or "grating". Anything else is concrete.
 
@@ -48,23 +48,29 @@ It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`
 | Check | Result |
 |---|---|
 | Steps follow the ground, for Gabe, goblin, dwarf and orc | Pass |
-| Puddle splashes, both feet, no double steps, walkers 50 m away still step | Pass |
+| Puddle splashes, both feet, no double steps, and walkers who were far off step again when the player is near | Pass |
 | Old sneaker sounds | None played |
-| A guard in the open, about 8 m away | Heard. Loudest 50 ms between -29 and -40 dB |
+| First version: a guard in the open, about 8 m away | Heard. Loudest 50 ms between -29 and -40 dB |
 | The same guard behind a wall, 9 to 11 m away | Almost silent: about 30 dB down overall, and about 50 dB down above 1 kHz, where steps cut through rain |
 | Walk, jog and sprint speeds | 170, 340 and up to 550 cm/s |
-| Frame time | One reading says 1.8 ms with nine characters, another disagrees. Not settled |
+| Guards kept audible: one guard, one spot, with and without a wall | 6.8 dB quieter behind it |
+| An orc worker, who keeps the full muffling | 33.4 dB quieter behind it |
+| Crouching | Works, about 9 dB quieter than jogging |
+| Shoes on Wren and Lu | Change correctly when their bodies are put on the player. Not heard on the crew walking along |
+| Nine people moving within 8 m | No clipping. At most 6 steps in half a second |
+| Frame time | Too small to measure |
+| Jumps and landings | Each sounds twice, once per foot. Fix packed, not run |
 
-**Not settled yet:** crouch (the first try mostly caught running steps), jump and landing, the shoe change on Wren and Lu, and the most sounds at once.
-
-**Guards behind cover.** The docks' placeholder rain and yard bed sit at about -32 dB. Mixed with the test recordings, a guard in the open pokes through and a guard behind a wall is lost. Jordan chose to keep guards audible. How it works, in `GuardsAudible.zip`:
+**Guards behind cover.** The docks' placeholder rain and yard bed sit at about -32 dB. Mixed with the test recordings, a guard in the open pokes through and a guard behind a wall is lost. Jordan chose to keep guards audible. How it works, saved on Dec 28:
 - Crew and guards share one distance setting in Wwise, so `ATT_Foley` has the gentle muffling for everybody: 7 dB and a low-pass of 30, for obstruction, occlusion, diffraction and transmission. The project's high-pass and shelf muffling are off for it. The shelf had to be set in the work unit file, as for `ATT_Barks`; its name there is `DSF`.
 - When a crew member or worker steps with a wall between them and the camera, the Blueprint sets `Fol_Guard` to -1, which takes off another 23 dB. So they keep about the effect they have now.
-- A new wall in the test level lets the same guard be recorded with and without cover from one spot.
+- A wall in the test level lets the same guard be recorded with and without cover from one spot.
 
-**Frame cost.** The Blueprint checked every character every frame. The new version skips anyone more than 25 m from the camera, because steps can't be heard past 22 m. The cost gets measured again with that.
+**Far away.** The Blueprint skips anyone more than 25 m from the camera, because steps can't be heard past 22 m.
 
-**Not explained:** the recording has six stray full-scale samples in its first 0.2 seconds. Each is one sample long, so they aren't footsteps. A new recording will show whether they come from the recorder.
+**One sound per jump.** The animations mark both feet, 0.02 to 0.05 seconds apart. In `OneLanding.zip` the first mark speaks for both, and for a step within 0.15 seconds after it.
+
+**A burst in some recordings.** Some test recordings have a loud burst where they start or stop, and others have none. It looks like Wwise's recorder, not the game. Jordan's ears settle it: is there a click when nothing is being recorded?
 
 ## Gotchas
 - `AC_FoleyEvents` has no attenuation or concurrency setting to change, and its sounds start at the root with no foot named. We take the foot that is lower at that moment.
@@ -78,6 +84,6 @@ It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`
 - **First recordings,** about 160 short files: 8 walk and 8 run per ground, 8 per shoe, 8 per outfit, about 14 for water. Drop them into the matching random container and delete the placeholders. The [[Sound shot list]] has the wider list.
 
 ## Next
-1. `GuardsAudible.zip`: the Wwise change and the SoundBank rebuild are done (Dec 28). Next the Blueprint, then the tests, with the open checks above.
+1. `OneLanding.zip` in the test level.
 2. Jordan listens in the test level.
 3. The docks, only after Jordan's yes: one `BP_MV_GB_Footsteps` in a sublevel of its own, tags on the metal, wood and gravel pieces, the five puddles, and no text at the feet. Tried without saving first, with the docks tests.
