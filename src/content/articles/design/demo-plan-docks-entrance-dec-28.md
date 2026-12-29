@@ -2,7 +2,7 @@
 title: "Demo plan: Docks entrance layout (Dec 28)"
 type: "gdd"
 canon: "Proposed"
-summary: "A reason for every vehicle in front of Gate 1: a two-lane road to the gate, four numbered truck places, guards' and dock crew parking and a worn footpath. Paint, paving over the train tracks and four parked cars; no truck, guard or wall moves. Jordan chose to try it in the test copy first."
+summary: "A reason for every vehicle in front of Gate 1: a two-lane road to the gate, four numbered truck places, guards' and dock crew parking and a worn footpath. Paint, paving over the train tracks and four parked cars; no truck, guard or wall moves. In the docks test copy since Dec 28; the real docks wait for Jordan."
 aliases: ["Docks entrance layout", "Truck lot layout"]
 tags: ["design", "prologue", "docks"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 348, "updated": "2026-12-28"}
@@ -13,6 +13,12 @@ decisions:
     text: "Try the entrance layout in the docks test copy first. The real docks keep today's entrance until Jordan says yes again."
     source: "Jordan picked 'Test copy first' on a decision card, Dec 28, 4:00 PM Vancouver time"
 gallery:
+  - src: /images/demo-plan-docks-entrance-dec-28/in-game-before-after.jpg
+    caption: "In the game, test copy only. Left before, right after: up the road to Gate 1, and down from the Gate 1 stairs."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-28
+    source: "project-files/docks-kit/entrance-layout/results/"
   - src: /images/demo-plan-docks-entrance-dec-28/plan.jpg
     caption: "The lot in front of Gate 1 from above, with the trucks' way, the crew's way and the first guard's round."
     kind: "map"
@@ -29,7 +35,7 @@ gallery:
 ## Why
 Jordan played the docks on Dec 28: "This entrance here doesn't really have a logic to it", and asked for "lines for like parked transport trucks, and then other parking lines, and then a clear road in and out of the security gate. So there's a little bit more visual direction and clarity and understanding."
 
-Everything below is Claude's proposal. Jordan agreed to try it in the test copy, `LVL_MV_GB_DocksGoals`. The package for that is built and waiting for Unreal (Dec 28); nothing is placed yet. The real docks need another yes.
+Everything below is Claude's proposal. Jordan agreed to try it in the test copy, `LVL_MV_GB_DocksGoals`. It has been in there, saved, since Dec 28. The real docks need another yes.
 
 ## Why each vehicle is there
 | What | Where | Reason |
@@ -52,7 +58,10 @@ All words on the ground are placeholders.
 ## Checked, and still to check
 - A full-size truck was driven along every route on paper: road to each place, each place to the gate, straight in, and out. Nothing is hit. The tightest gap is about 15 cm, beside the precinct on the one-lane outside road.
 - The first check had a lamp post (`Docks_LotLamp_05`) in its old spot. With the right one, trucks swing wider into the road, and their wheels cross the tracks over a longer stretch. That is why the paving became one piece, about 90 m along the inland track and 55 m along the other.
-- The lot is very dark in the game. Whether the paint reads, and whether the hiding gaps stay dark, needs a test in the game.
+- In the game (test copy, Dec 28): the road, the arrows and the footpath read from the road and from the Gate 1 stairs. The hiding gaps are still dark. From the walk-in, where the crew arrive, the layout hardly shows yet: that part of the lot is too dark for paint. Two of the four parked cars are only dark shapes.
+- Tests in the copy: the crew walk through without getting stuck, goals 18 of 18 and 14 of 14, first guard 9 of 9, and the frame cost is the same (4.5 ms before, 4.4 ms after).
+- Being fixed: the trams don't run in the copy, because their sequence points at the real level's trams, and the paving has an open slot round one lamp post.
+- Open: a check finds no solid trailer beside the three hiding gaps. It may be a false alarm, since it looks for only one kind of solid object. The next run measures it.
 - The bay lines and walkways already on the yard floor don't match where the trucks stand, so they would be repainted.
 
 ## The build for the test copy
