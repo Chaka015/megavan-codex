@@ -18,11 +18,11 @@ Jordan, Dec 28: "set up an area that have a test area that shows how all of the 
 | Bay | Note | In the update |
 |---|---|---|
 | 4, worker | "a little bit confusing" | The five steps listed on screen with the current one lit, a hint, a marked phone, a clearer board |
-| 5, alarm | "if there's a clock running, I should be able to see it"; needs an alarm sound, "even just a temp one" | A big clock at the top (red running, yellow stopped), its six steps listed. The sound comes in a package of its own |
+| 5, alarm | "if there's a clock running, I should be able to see it"; needs an alarm sound, "even just a temp one" | A big clock at the top (red running, yellow stopped), its six steps listed. The sound comes in a package of its own: [[Docks security sound cues build]] |
 | 6, camera | "I like the camera as well" | The last known location shadow comes separately |
 | 7, 8 and 9 | Work well | Bay 8 gets the new hack, "Grab the code" ("works for now") |
 | 10, boss light | "a lot bigger and move a lot slower" | 24 degrees wide instead of 11, a sweep in 24 s instead of 8, follows at 3 m/s instead of 7.5, locks after 3 s instead of 1. These values are proposals |
-| All | "We're missing a lot of sound effects cues" | In the sound package |
+| All | "We're missing a lot of sound effects cues" | [[Docks security sound cues build]] |
 
 The update also shows the new guard steps in bays 1 to 8, with a second guard in bay 2 to shout to. **None of it has run in Unreal yet**, so the rest of this page describes what is saved today.
 
