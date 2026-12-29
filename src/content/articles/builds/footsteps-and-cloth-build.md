@@ -29,11 +29,11 @@ Jordan asked on Dec 28 for footsteps for everybody and "maybe some cloth movemen
 | Cloth: coat, leather, light, guard's kit. One swish per step, up to 60 ms late | What they wear | `Fol_Outfit` |
 
 - **Two events:** `Play_Fol_Step` plays the first three layers together, `Play_Fol_Cloth` the last.
-- **Game parameters:** `Fol_Speed` (cm/s) sets level and tone, `Fol_Crouch` makes it quieter and duller, `Fol_Guard` adds 3 dB for guards. The packed change makes it 9 dB.
+- **Game parameters:** `Fol_Speed` (cm/s) sets level and tone, `Fol_Crouch` makes it quieter and duller, `Fol_Guard` adds 9 dB for guards since Dec 28; it was 3.
 - **Distance:** 12 m for the crew, about 22 m for guards, because hearing one coming matters in stealth.
 - **Buses:** `SFX > Foley > Fol_Steps` and `Fol_Cloth`. Guards have no bus of their own, because every ground sound would then be in the project twice. `Fol_Guard` is their level control.
 - **Limit:** 32 sounds at once, and the farthest feet drop out first.
-- **Behind walls:** guards stay audible, at most 8 dB quieter (Jordan, Dec 28). Everybody else keeps the full muffling, by Jordan's rule of Dec 27 ([[Voice line pipeline build]]). Packed, not run yet: see below.
+- **Behind walls:** guards stay audible, at most 8 dB quieter (Jordan, Dec 28). Everybody else keeps the full muffling, by Jordan's rule of Dec 27 ([[Voice line pipeline build]]). The Wwise half is in and built (Dec 28). The Unreal half has not run yet: see below.
 
 **Ground names.** An actor tag wins: `Surface.Concrete`, `Surface.Metal`, `Surface.Wood`, `Surface.Gravel`. Then words in the mesh's name, such as "plank" or "grating". Anything else is concrete.
 
@@ -58,7 +58,7 @@ It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`
 **Not settled yet:** crouch (the first try mostly caught running steps), jump and landing, the shoe change on Wren and Lu, and the most sounds at once.
 
 **Guards behind cover.** The docks' placeholder rain and yard bed sit at about -32 dB. Mixed with the test recordings, a guard in the open pokes through and a guard behind a wall is lost. Jordan chose to keep guards audible. How it works, in `GuardsAudible.zip`:
-- Crew and guards share one distance setting in Wwise, so `ATT_Foley` gets the gentle muffling for everybody: 7 dB and a low-pass of 30.
+- Crew and guards share one distance setting in Wwise, so `ATT_Foley` has the gentle muffling for everybody: 7 dB and a low-pass of 30, for obstruction, occlusion, diffraction and transmission. The project's high-pass and shelf muffling are off for it. The shelf had to be set in the work unit file, as for `ATT_Barks`; its name there is `DSF`.
 - When a crew member or worker steps with a wall between them and the camera, the Blueprint sets `Fol_Guard` to -1, which takes off another 23 dB. So they keep about the effect they have now.
 - A new wall in the test level lets the same guard be recorded with and without cover from one spot.
 
@@ -78,6 +78,6 @@ It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`
 - **First recordings,** about 160 short files: 8 walk and 8 run per ground, 8 per shoe, 8 per outfit, about 14 for water. Drop them into the matching random container and delete the placeholders. The [[Sound shot list]] has the wider list.
 
 ## Next
-1. `GuardsAudible.zip`: the Wwise change, a SoundBank rebuild, the Blueprint, then the tests, with the open checks above.
+1. `GuardsAudible.zip`: the Wwise change and the SoundBank rebuild are done (Dec 28). Next the Blueprint, then the tests, with the open checks above.
 2. Jordan listens in the test level.
 3. The docks, only after Jordan's yes: one `BP_MV_GB_Footsteps` in a sublevel of its own, tags on the metal, wood and gravel pieces, the five puddles, and no text at the feet. Tried without saving first, with the docks tests.
