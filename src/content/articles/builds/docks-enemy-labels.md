@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "A test tool: over every guard, worker, camera and searchlight, what state it's in, what it's doing, why, and the line being said. The = key turns it off and on."
 aliases: ["Enemy labels", "Debug labels", "Guard debug text", "GB_Labels"]
 tags: ["production", "gameplay", "docks", "debug"]
-fields: {"area": "Docks and the docks test copy", "level": "LVL_MV_Prologue_Docks", "status": "Saved in both, tests pass. Small fixes written, not in Unreal yet", "lead": "Gameplay Lead", "updated": "2026-12-28"}
+fields: {"area": "Docks and the docks test copy", "level": "LVL_MV_Prologue_Docks", "status": "Saved in both, tests pass", "lead": "Gameplay Lead", "updated": "2026-12-28"}
 related: ["Docks test keys: skip, safe, fast and warp", "Docks stealth test build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Tools/BP_MV_GB_Labels"]}
 ---
@@ -24,6 +24,7 @@ It is on when the level opens. **=** goes round: off, people only, everything.
 - White is calm, amber is noticing or searching, red has you, blue is knocked out or zapped by Lu, grey is out of it or asleep.
 - Within 35 m you get everything. From there to 60 m, only the first line and any speech.
 - It shows through walls on purpose, so you can see what somebody out of sight is doing.
+- Guards asleep under the ground have no text. A guard who hasn't set off yet says WAITING FOR YOU.
 - It hides during films and in Lu's camera view.
 
 ## How it's built
@@ -34,6 +35,6 @@ It is on when the level opens. **=** goes round: off, people only, everything.
 - **Gotcha:** small windows draw this font about 6% wider than its own measurements.
 
 ## State
-Saved on Dec 28. Its test passes 14 of 14 in the docks and in the test copy, and = was tried with a real key. In the test copy a frame takes 25.9 ms with the text and 24.5 ms without. Not in Diversion.
+Saved on Dec 28, with a round of small fixes the same day. Its test passes 14 of 14 in the docks and in the test copy, and = was tried with a real key. After the fixes the test ran again in the test copy, 14 of 14; the docks were checked by picture. The text costs about 1 to 1.5 ms a frame there. Not in Diversion.
 
-Known flaws, with a fix written and checked outside Unreal only: the two extra guards asleep under the ground show text low on the screen, "CALLING IT IN" covers part of a phoning worker's text, and one line runs slightly past its box.
+With several people close together, the "CALLING IT IN" sign can still cover the text of somebody standing behind the worker on the phone.
