@@ -30,6 +30,7 @@ It is on when the level opens. **=** goes round: off, people only, everything.
 ## How it's built
 - `BP_MV_GB_Labels`, editor-only, one actor called `GB_Labels` in `LVL_MV_GB_DocksMission` and in `LVL_MV_GB_DocksGoals_Stealth`. It only reads our Patrol, Worker, Camera and Searchlight. Nothing of Tony's is changed.
 - `Say` in `BP_MV_GB_Patrol` and `BP_MV_GB_Worker` still prints, and now also keeps its words in `Why` and `WhyAt`.
+- A guard with the new steps switched on (`CallsFirst`, only in [[Docks security test area]]) also reads SHOUTING AT YOU, COMING CLOSER TO SEE WHO IT IS, SHOUTING TO THE GUARDS NEAR HIM and ON THE RADIO, each with its time left. After a shout only, it says how long until he radios. Saved Dec 29.
 - `BP_MV_GB_Voices` ([[Demo voices build]]) fills `Line`, `LineId` (the voice ID) and `LineUntil` (game time) on the Patrol or Worker.
 - **Gotcha:** a guard held back by `StartRange` has no `Think` timer yet, so `K2_IsTimerPaused` says no. Ask `K2_IsTimerActive` too.
 - **Gotcha:** small windows draw this font about 6% wider than its own measurements.
