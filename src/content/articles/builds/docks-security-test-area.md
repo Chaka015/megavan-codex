@@ -5,13 +5,26 @@ canon: "Proposed"
 summary: "A grey level with ten bays, one per security device: what it does, why, a key to set it off, a key to start over, and its numbers to tune while playing."
 aliases: ["Security test area", "Security tour", "LVL_MV_GB_Security", "Security test level"]
 tags: ["production", "gameplay", "docks", "debug"]
-fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved, tests pass. Jordan hasn't played it yet", "lead": "Gameplay Lead", "updated": "2026-12-28"}
+fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved, tests pass. Jordan played it on Dec 29; an update from those notes is packed and hasn't run in Unreal yet", "lead": "Gameplay Lead", "updated": "2026-12-29"}
 related: ["Text above enemies in the docks", "Docks stealth test build", "Docks guards fire test build", "Docks boss light build"]
-decisions: [{"date": "2026-12-28", "text": "Build all ten bays of the security test area.", "by": "Jordan"}]
+decisions: [{"date": "2026-12-28", "text": "Build all ten bays of the security test area.", "by": "Jordan"}, {"date": "2026-12-29", "text": "When a guard sees you he first shouts at you, investigates for a moment, then radios it in. If other guards are near he quickly shouts to them instead.", "by": "Jordan"}, {"date": "2026-12-29", "text": "The boss light needs to be a lot bigger and move a lot slower.", "by": "Jordan"}, {"date": "2026-12-29", "text": "A guard or camera that sees you leaves a shadow at your last known location. Being seen by a searchlight alone doesn't.", "by": "Jordan"}]
 gallery: [{"src": "/images/docks-security-test-area/bay-3-dark-and-bodies.jpg", "caption": "Bay 3: the finder sees Gabe, the other man is knocked out. The lines on the floor show how far and how wide each guard sees.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}, {"src": "/images/docks-security-test-area/bay-10-boss-light.jpg", "caption": "Bay 10: the boss light has Gabe, and both guards run in.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Stealth/Security"]}
 ---
 Jordan, Dec 28: "set up an area that have a test area that shows how all of the security apparatuses work, so we can fine tune them. Because right now I'm not 100% sure the what and why of that." They saw the layout and chose all ten bays. The rules on the boards, the keys and which numbers can be changed are Claude's.
+
+## Jordan's play notes, Dec 29
+
+| Bay | Note | In the update |
+|---|---|---|
+| 4, worker | "a little bit confusing" | The five steps listed on screen with the current one lit, a hint, a marked phone, a clearer board |
+| 5, alarm | "if there's a clock running, I should be able to see it"; needs an alarm sound, "even just a temp one" | A big clock at the top (red running, yellow stopped), its six steps listed. The sound comes in a package of its own |
+| 6, camera | "I like the camera as well" | The last known location shadow comes separately |
+| 7, 8 and 9 | Work well | Bay 8 gets the new hack, "Grab the code" ("works for now") |
+| 10, boss light | "a lot bigger and move a lot slower" | 24 degrees wide instead of 11, a sweep in 24 s instead of 8, follows at 3 m/s instead of 7.5, locks after 3 s instead of 1. These values are proposals |
+| All | "We're missing a lot of sound effects cues" | In the sound package |
+
+The update also shows the new guard steps in bays 1 to 8, with a second guard in bay 2 to shout to. **None of it has run in Unreal yet**, so the rest of this page describes what is saved today.
 
 ## The bays
 
@@ -43,7 +56,7 @@ Jordan, Dec 28: "set up an area that have a test area that shows how all of the 
 - A shot that hits nobody makes no noise in the game today, so Enter plays one.
 - Plain guards stand in for the dwarf and the goblins.
 - How wide a guard sees (`cone` on `MCSensesComponent`, 120 degrees), walking speed and damage per hit aren't on the list of numbers.
-- Bay 8 has the old hold L. The new hack goes in once Jordan has played and approved it.
+- Bay 8 has the old hold L. The new hack is in the waiting update.
 - At the start Lu says a line about a light that isn't there.
 
 ## State
