@@ -112,7 +112,7 @@ GABE: Fine. For the money. Nothing else. # vo: GAB_OTR_051
 DECLAN: For the money. That's all I'm asking. # vo: DEC_OTR_051
 DECLAN: Somebody'll meet you down there and see you to the truck. # vo: DEC_OTR_073
 GABE: Somebody got a name? # vo: GAB_OTR_132
-DECLAN: They'll know you. That's enough. # vo: DEC_OTR_074
+DECLAN: He'll find you at the second gate. # vo: DEC_OTR_074
 DECLAN: And keep your nose out of the back, if you know what's good for you. Keep it clean and get it done. # vo: DEC_OTR_075
 Declan puts a few bills on the bar.
 DECLAN: Put his tab on mine, Carrick. # vo: DEC_OTR_053
