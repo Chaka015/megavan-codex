@@ -13,6 +13,12 @@ decisions:
     text: "Try the entrance layout in the docks test copy first. The real docks keep today's entrance until Jordan says yes again."
     source: "Jordan picked 'Test copy first' on a decision card, Dec 28, 4:00 PM Vancouver time"
 gallery:
+  - src: /images/demo-plan-docks-entrance-dec-28/way-in-sign.jpg
+    caption: "Proposed: a lit truck sign on the lamp post at the turn. Game pictures with the sign drawn on; left today, right with the sign. Waiting for Jordan."
+    kind: "concept"
+    status: "Working"
+    date: 2026-12-28
+    source: "project-files/docks-kit/entrance-layout/way-in/"
   - src: /images/demo-plan-docks-entrance-dec-28/in-game-before-after.jpg
     caption: "In the game, test copy only. Left before, right after: up the road to Gate 1, and down from the Gate 1 stairs."
     kind: "capture"
@@ -60,9 +66,15 @@ All words on the ground are placeholders.
 - The first check had a lamp post (`Docks_LotLamp_05`) in its old spot. With the right one, trucks swing wider into the road, and their wheels cross the tracks over a longer stretch. That is why the paving became one piece, about 90 m along the inland track and 55 m along the other.
 - In the game (test copy, Dec 28): the road, the arrows and the footpath read from the road and from the Gate 1 stairs. The hiding gaps are still dark. From the walk-in, where the crew arrive, the layout hardly shows yet: that part of the lot is too dark for paint. Two of the four parked cars are only dark shapes.
 - Tests in the copy: the crew walk through without getting stuck, goals 18 of 18 and 14 of 14, first guard 9 of 9, and the frame cost is the same (4.5 ms before, 4.4 ms after).
-- Being fixed: the trams don't run in the copy, because their sequence points at the real level's trams, and the paving has an open slot round one lamp post.
-- Open: a check finds no solid trailer beside the three hiding gaps. It may be a false alarm, since it looks for only one kind of solid object. The next run measures it.
+- Fixed and saved in the copy on Dec 28: the trams run there (its `Tram_Sequence` now points at the copy's own trams; `LS_Docks_Trams` wasn't edited), and the paving closes round the lamp post. All tests passed again.
+- **Trucks as cover:** the trailers beside the three hiding gaps are solid. But at 60 and 100 cm, sight and bullets pass under two of them (`Veh_LotSemi_01` and `_03`), and those two stand in the real docks too. The trailers stay as they are: a player crouched in a dark place isn't noticed from more than 2 m, and the first guard's round stays 7 m away. It matters for a player standing up, for cameras and searchlights (not checked whether any see into the lot), and once the docks guards shoot.
 - The bay lines and walkways already on the yard floor don't match where the trucks stand, so they would be repainted.
+
+## Showing the way in from the landing
+- **Tried and dropped, Dec 28:** a lamp where the road starts. It kept the hiding gaps dark, but from where the crew arrive it hardly showed. It was never saved.
+- **Proposed, waiting for Jordan:** a lit truck sign on `Docks_LotLamp_05`, the lamp post at the turn, facing people and trucks coming from the east. 4.2 x 2.0 m, underside 4.6 m up, so trucks pass under it. Same family as the lit signs on [[Freight shed build]]. The words, "GATE 1, ALL TRUCKS", are placeholders. The face glows and adds no light of its own.
+- **How it reads:** from the landing, about 120 m away, it is a small bright patch at the end of the quay. On arriving at the lot it reads clearly, at the left of the view.
+- **If Jordan says yes:** look for parts we own first, then build it for the test copy. Check in the game that it clears a passing tram, that the hiding gaps stay dark and that its brightness matches the shed's signs.
 
 ## The build for the test copy
 - Our own sublevel, `LVL_MV_GB_DocksGoals_Entrance`: one flat paint mesh on the yard floor's paint material, the paving, and four `BP_Hatchback` cars.
