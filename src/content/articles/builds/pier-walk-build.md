@@ -12,6 +12,18 @@ source: "Thread \"Make the pier walk playable\" (Dec 23)"
 
 A rough version for judging pace and layout. The beats are Jordan's (see Prologue story). The route, triggers and grey pieces are Claude's working choices, and every spoken line is an unreviewed draft shown as text.
 
+## Version 5, ready but not in the level
+Jordan, Dec 29, after playing the linked prologue: "hwo do i get wrens scene at the start to trigger". Claude reads this as Wren and Lu's talk outside the Otter; Jordan hasn't confirmed it. The log shows the argument started by itself at the door and ran for 42 seconds while the two walked off, with Gabe never near them.
+
+What version 5 changes (Proposed):
+
+- Wren and Lu stand about 4.5 m in front of the pub door, facing it. Nobody sets off or argues until Gabe is within 3 m of Wren. A hint repeats until then.
+- If Gabe drops 8 m behind, they stop and turn to him, and the next line waits. They go on when he is within 4.5 m. Being ahead of them doesn't stop them.
+- If Gabe reaches the gate first, they still cut the argument short and run, now also if they had stopped or never set off.
+- The lines and their order don't change, so the recordings still match.
+
+It passes 15 simulated plays outside Unreal. It waits until Tony is done in the pier level. It covers point 3 of the list below for the version that is in the level today; the rest of the list is still to do.
+
 ## Out of date since Dec 24, late
 Jordan moved the crew's meeting outside, as a walk and talk that Declan joins ([[The walk to the checkpoint]]). Version 4 still plays the older version. Nothing changes in the level while Tony is working on the pier. What the next version needs:
 
@@ -72,6 +84,10 @@ Nobody can get into the water from the walk: 21 rails, edges and benches were tr
 - Before the scanner arch was widened on Dec 24, Gabe's arm passed through one side of it when he walked through off centre. Not checked again with the wider arch.
 
 ## Gotchas
+
+- The prologue link puts Gabe down within 3 m of where Wren and Lu stand in version 4, so a "wait until he is near" there starts at once.
+- Through the link Gabe walks at 170 cm/s, the same as Wren and Lu, so a player who falls behind can't catch up unless they wait.
+- The link waits for an on-screen line that starts with "(Walk with". Keep that beginning when the hint changes.
 
 - The Warden car is parked at (-8880, 10640), beside Wren and Lu's route. Check it before moving their market point.
 - The checkpoint's turnstiles have separate solid arms (`HB_PCK_V2_RotorS_Arms_Hero` and `HB_PCK_V2_RotorN_Arms_Hero`). Both parts must open.
