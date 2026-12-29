@@ -16,7 +16,7 @@ It is on when the level opens. **=** goes round: off, people only, everything.
 
 | Line | Example |
 |---|---|
-| What is being said, in quotes | Empty until the voices are in |
+| What is being said, in quotes | "Nobody's that stupid. Nobody." |
 | Name and state | Guard One: GOING TO LOOK |
 | What they are doing | 7 m to the spot |
 | Why, for a while after they change their mind | Last: a camera has somebody, going there, 1 s ago |
@@ -30,7 +30,7 @@ It is on when the level opens. **=** goes round: off, people only, everything.
 ## How it's built
 - `BP_MV_GB_Labels`, editor-only, one actor called `GB_Labels` in `LVL_MV_GB_DocksMission` and in `LVL_MV_GB_DocksGoals_Stealth`. It only reads our Patrol, Worker, Camera and Searchlight. Nothing of Tony's is changed.
 - `Say` in `BP_MV_GB_Patrol` and `BP_MV_GB_Worker` still prints, and now also keeps its words in `Why` and `WhyAt`.
-- Whoever plays a voice fills `Line`, `LineId` (the voice ID) and `LineUntil` (game time) on the Patrol or Worker.
+- `BP_MV_GB_Voices` ([[Demo voices build]]) fills `Line`, `LineId` (the voice ID) and `LineUntil` (game time) on the Patrol or Worker.
 - **Gotcha:** a guard held back by `StartRange` has no `Think` timer yet, so `K2_IsTimerPaused` says no. Ask `K2_IsTimerActive` too.
 - **Gotcha:** small windows draw this font about 6% wider than its own measurements.
 
