@@ -5,16 +5,19 @@ canon: "Proposed"
 summary: "A reason for every vehicle in front of Gate 1: a two-lane road to the gate, four numbered truck places, guards' and dock crew parking and a worn footpath. Paint, paving over the train tracks and four parked cars; no truck, guard or wall moves. In the docks test copy since Dec 28; the real docks wait for Jordan."
 aliases: ["Docks entrance layout", "Truck lot layout"]
 tags: ["design", "prologue", "docks"]
-fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 348, "updated": "2026-12-28"}
+fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 348, "updated": "2026-12-29"}
 related: ["The truck lot", "The first gate", "Gate 1 build", "Gate 1: the orcs and the container", "Demo plan: Docks goals (Dec 26)"]
 source: "Jordan's play notes of Dec 28, 2026"
 decisions:
   - date: 2026-12-28
     text: "Try the entrance layout in the docks test copy first. The real docks keep today's entrance until Jordan says yes again."
     source: "Jordan picked 'Test copy first' on a decision card, Dec 28, 4:00 PM Vancouver time"
+  - date: 2026-12-29
+    text: "Build the lit truck sign at the turn and save it in the docks test copy if its checks pass. The words are placeholders. The real docks stay as they are."
+    source: "Jordan picked 'Build the sign' on a decision card, Dec 29, 12:37 PM Vancouver time"
 gallery:
   - src: /images/demo-plan-docks-entrance-dec-28/way-in-sign.jpg
-    caption: "Proposed: a lit truck sign on the lamp post at the turn. Game pictures with the sign drawn on; left today, right with the sign. Waiting for Jordan."
+    caption: "The approved drawing: a lit truck sign on the lamp post at the turn. Game pictures with the sign drawn on; left today, right with the sign. The built one hangs 40 cm higher."
     kind: "concept"
     status: "Working"
     date: 2026-12-28
@@ -72,9 +75,12 @@ All words on the ground are placeholders.
 
 ## Showing the way in from the landing
 - **Tried and dropped, Dec 28:** a lamp where the road starts. It kept the hiding gaps dark, but from where the crew arrive it hardly showed. It was never saved.
-- **Proposed, waiting for Jordan:** a lit truck sign on `Docks_LotLamp_05`, the lamp post at the turn, facing people and trucks coming from the east. 4.2 x 2.0 m, underside 4.6 m up, so trucks pass under it. Same family as the lit signs on [[Freight shed build]]. The words, "GATE 1, ALL TRUCKS", are placeholders. The face glows and adds no light of its own.
-- **How it reads:** from the landing, about 120 m away, it is a small bright patch at the end of the quay. On arriving at the lot it reads clearly, at the left of the view.
-- **If Jordan says yes:** look for parts we own first, then build it for the test copy. Check in the game that it clears a passing tram, that the hiding gaps stay dark and that its brightness matches the shed's signs.
+- **Approved Dec 29, for the test copy:** a lit truck sign on `Docks_LotLamp_05`, the lamp post at the turn, facing people and trucks coming from the east. 4.2 x 2.0 m. Same family as the lit signs on [[Freight shed build]]. The words, "GATE 1, ALL TRUCKS", are placeholders. The face glows and adds no light of its own.
+- **How it should read, from the drawing:** from the landing, about 120 m away, it is a small bright patch at the end of the quay. On arriving at the lot it reads clearly, at the left of the view.
+- **State, Dec 29:** modelled and art-reviewed. Not in the game yet: the package waits for its turn in the Unreal editor.
+- **The model:** `SM_MV_GateSign`, one mesh, 11,738 triangles, clamped and stayed to the post. It reuses the shed signs' housing, post and lit-face materials and the dock cranes' steel; only the face (`MI_MV_GateSign`) and its two textures are new. The underside is 5.0 m up, 40 cm higher than drawn, because the paving under it is 31 cm high.
+- **To check in the game:** trams and trucks clear it, the hiding gaps stay dark, and which brightness fits (Glow 0.60, 0.85 or 1.15; the shed's signs are 0.6 to 0.9).
+- **To take it down:** `gate_sign.remove()`. Never `entrance.undo()`, which takes out the whole entrance. Files: `/mnt/project-files/docks-kit/entrance-layout/way-in/`.
 
 ## The build for the test copy
 - Our own sublevel, `LVL_MV_GB_DocksGoals_Entrance`: one flat paint mesh on the yard floor's paint material, the paving, and four `BP_Hatchback` cars.
