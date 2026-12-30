@@ -18,13 +18,15 @@ Jordan, Dec 28: "set up an area that have a test area that shows how all of the 
 | Bay | Note | Changed, saved Dec 29 |
 |---|---|---|
 | 4, worker | "a little bit confusing" | The five steps listed on screen with the current one lit, a hint, a marked phone, a clearer board |
-| 5, alarm | "if there's a clock running, I should be able to see it"; needs an alarm sound, "even just a temp one" | A big clock at the top (red running, yellow stopped), its six steps listed. The sound comes in a package of its own: [[Docks security sound cues build]] |
-| 6, camera | "I like the camera as well" | The last known location shadow comes separately |
+| 5, alarm | "if there's a clock running, I should be able to see it"; needs an alarm sound, "even just a temp one" | A big clock at the top (red running, yellow stopped), its six steps listed. The sound: [[Docks security sound cues build]] |
+| 6, camera | "I like the camera as well" | The last known location shadow is in |
 | 7, 8 and 9 | Work well | Bay 8 gets the new hack, "Grab the code" ("works for now") |
 | 10, boss light | "a lot bigger and move a lot slower" | 24 degrees wide instead of 11, a sweep in 24 s instead of 8, follows at 3 m/s instead of 7.5, locks after 3 s instead of 1. These values are proposals |
 | All | "We're missing a lot of sound effects cues" | [[Docks security sound cues build]] |
 
-Also in since then: in bays 1 to 8 a guard who sees you shouts, comes closer, then radios. Bay 2 has a second, walking guard, so the post guard shouts to him instead. The clock, the lists and all numbers are Claude's proposals. The sounds and the last known location shadow come in packages of their own.
+Also in since then: in bays 1 to 8 a guard who sees you shouts, comes closer, then radios. Bay 2 has a second, walking guard, so the post guard shouts to him instead. The clock, the lists and all numbers are Claude's proposals. The sounds and the last known location shadow are in the level too, and labels above heads stay clear of the lists on screen.
+
+The worker in bay 4 can be stopped with a shot, or with F from behind, before or during his call. F on a worker is Claude's proposal: the switch `CanTakeDown` on `BP_MV_GB_Worker` is on in bay 4 only, and stays off in the docks until Jordan has tried it. Nobody finds a worker who is down, because guards only look for other guards.
 
 ## The bays
 
@@ -57,10 +59,9 @@ Also in since then: in bays 1 to 8 a guard who sees you shouts, comes closer, th
 - A shot that hits nobody makes no noise in the game today, so Enter plays one.
 - Plain guards stand in for the dwarf and the goblins.
 - How wide a guard sees (`cone` on `MCSensesComponent`, 120 degrees), walking speed and damage per hit aren't on the list of numbers.
-- In bays 4 and 5 a guard's label can slide behind the list on the left. The fix is packed (`ListFix.zip`) and hasn't run yet.
 - At the start Lu says a line about a light that isn't there.
 
 ## State
-Saved on Dec 28, made brighter the same day, and updated on Dec 29 from Jordan's notes. Its test passes 86 of 86 over all ten bays. The hack in bay 8 was played to the end and stopped in the middle in four ways with simulated keys, and nothing stayed behind. In bays 5, 8 and 10 a frame took about 17 ms. Not in Diversion.
+Saved on Dec 28, made brighter the same day, and updated on Dec 29 from Jordan's notes. Waiting for Jordan to play it again. Its test passes 86 of 86 over all ten bays. The hack in bay 8 was played to the end and stopped in the middle in four ways with simulated keys, and nothing stayed behind. In bays 5, 8 and 10 a frame took about 17 ms. Not in Diversion.
 
 `BP_MV_GB_Voices` is in the level, so guards speak and their words show above their heads. It makes one subtitle actor that stays when a bay is cleared; the test allows one and fails on a second.
