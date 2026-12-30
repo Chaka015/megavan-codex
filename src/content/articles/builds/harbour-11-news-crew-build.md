@@ -19,6 +19,12 @@ decisions:
     text: "Download the reporter's new face textures from Epic's MetaHuman service, this once. Any other use of that service is asked first. Picked on a decision card."
     quote: "Download the new face"
 gallery:
+  - src: /images/harbour-11-news-crew-build/lower-hedge-saved.jpg
+    caption: "The live report from the plaza over the lower hedge, as saved on Dec 30."
+    kind: capture
+    status: Working
+    date: 2026-12-30
+    source: "project-files/vehicles/unreal-captures/dec30-hedge-saved/"
   - src: /images/harbour-11-news-crew-build/placed-near.jpg
     caption: "The live report in the pier car park at night, with the softened work light."
     kind: capture

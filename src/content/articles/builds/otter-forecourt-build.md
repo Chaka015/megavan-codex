@@ -13,7 +13,7 @@ decisions: [{"date": "2026-12-30", "text": "Lower the car park hedge beside the 
 ## Now
 Signed off on Dec 10. All saved in Unreal. Don't polish unless Jordan asks.
 
-**Hedge change, saved Dec 30 on Jordan's yes, not committed:** about 9.5 m of the car park's north hedge beside the [[HARBOUR 11 news crew build|news crew]] is 50 cm high instead of 120, so the live report shows from the plaza. Twelve hedge surfaces now use `M_FA_HedgeBox`. The old hedge `HB_WF_FA_Hedge_Screen_N_Hero` is hidden with its collision off, not deleted; two pieces ending `_News` replace it. New assets: `Forecourt/NewsHedge`. Backups on Jordan's PC: `Saved/HarbourBlockin/before_news_hedge/`. Undo: `hedge_save.undo()` in `vehicles/news-van/crew/unreal/job11-hedge-save/` (project files).
+**Hedge change, saved Dec 30 on Jordan's yes, on main as Diversion commit 127:** about 9.5 m of the car park's north hedge beside the [[HARBOUR 11 news crew build|news crew]] is 50 cm high instead of 120, so the live report shows from the plaza. Twelve hedge surfaces now use `M_FA_HedgeBox`. The old hedge `HB_WF_FA_Hedge_Screen_N_Hero` is hidden with its collision off, not deleted; two pieces ending `_News` replace it. New assets: `Forecourt/NewsHedge`. Backups on Jordan's PC: `Saved/HarbourBlockin/before_news_hedge/`. Undo: `hedge_save.undo()` in `vehicles/news-van/crew/unreal/job11-hedge-save/` (project files). The low hedge stops Gabe at the four places tried, and he can walk away freely. Three of the pier walk's eight test plays ran with it and passed; Jordan had the rest cut.
 
 ## What's there
 - **Layout:** lot X -10350..-9150, Y 6400..9400 (9 bays plus 1, six cars repainted); new green on the freed land; octagon fountain at (-7950, 9350); coffee cart on the promenade's south edge; market pitches P1 REPAIRS (Y 10300-10820), P2 fish and chips (11000-11460), P3 busker (11650-12650), P4 TONICS (12800-13240), booth line X -10600..-10050 with counters facing east.
@@ -36,4 +36,6 @@ Signed off on Dec 10. All saved in Unreal. Don't polish unless Jordan asks.
 - Save pattern: actors ending _Hero, plus retired labels from backup_forecourt_aaa.json, plus all assets under .../Waterfront/Forecourt, through EditorLoadingAndSavingUtils.save_packages.
 
 ## Open
+- **Parked car looks as if it floats** now that the hedge doesn't hide it: `MV_Hatchback_01` at (-10061, 8523) has its wheels 1 cm above the tarmac and hardly any shadow under them. Lowering it by about 1.5 cm is the likely fix, not tried. Wait until Tony is done in the pier. An older sedan, `HB_WF_Car_Sedan_Cream_02`, is hidden in the same spot.
+
 Polish only if asked: warmer festoon bulbs (copy the shared MI first), guy wires, nosing at 114k tris, wet kerbs and puddle decals, fountain weathering and bowl height, kiosk bevel and rust, sign copy beyond the plan (PAY HERE, 2 HR MAXIMUM) waiting on the Lead Writer, MC Sample pack to move under /Game/Fab.
