@@ -5,7 +5,7 @@ canon: "Draft"
 summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: the walk with Declan, Wren and Lu, Declan's goodbye, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 3 to 4 minutes."
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 6 in the level, not in Diversion. Version 7, two small fixes, is ready to go in", "lead": "Gameplay Lead", "updated": "2026-12-29"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 6 in the level, not in Diversion. Version 8, which holds version 7's fixes, is ready to go in", "lead": "Gameplay Lead", "updated": "2026-12-29"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
@@ -35,16 +35,23 @@ In Unreal, all six automatic plays reached the seaplane, and so did the prologue
 | Walking slowly behind | 68 s | 240 s |
 | Exploring the stalls after the goodbye | 80 s | 259 s |
 
-In the last one the crew were held up at the café steps for about 25 seconds: see version 7.
+In the last one the crew were held up at the café steps for about 25 seconds: see version 8.
 
-## Version 7, ready but not in the level
+## Version 8, ready to go in
+Version 7 ran in Unreal on Dec 29 and failed one play. Gabe stood just short of the crew's places at security, Declan stopped beside him, and Wren and Lu wedged themselves between the two, so the goodbye never started. Version 8 is version 7 with that fixed:
+
+- Wren and Lu no longer try to go round Gabe on a side where one of the others stands.
+- **A last way out.** If Gabe waits at security and one of them has been within 6 m of their place for 8 seconds, that counts as arrived. After 45 seconds of waiting it counts wherever they are. A walk that fails can't hold up the goodbye any more.
+- When they run after him, stopping within 4 m of their place counts as arrived.
+
+It passes 51 simulated plays outside Unreal, where version 7 gets stuck the same way.
+
+### What version 7 brought
 Two faults the version 6 test found, and one found while fixing them. The words, the film and the order don't change.
 
 - **The display during the goodbye.** Health, crew and the key list stayed on screen over the film. `BP_PW_FilmScreen` hides them while the fact `PW.FilmOn` is on.
 - **Standing in their way.** Wren and Lu pushed against Gabe for as long as he stood at the top of the café steps. `BP_PW_Way`, one for each of the three, reports when Gabe stands still within 1.5 m in front. The chart then sends them round him, or stops them short until he moves. It also covers Declan's walk home, but not security or the gangway.
 - **Waiting for each other.** If Gabe waited at the top of the steps while they were still in the market, they could stop for him as if he were behind. They now have a point at the top of the steps, and being ahead is judged for each stretch.
-
-It passes 30 simulated plays outside Unreal.
 
 **Subtitles.** Tony asked that the walk use the project subtitles. A refitted change is ready, to go in after version 6. The first one, from Dec 24, must not be run: it removes the variable `Screen`, which the prologue link uses. The change also reaches the docks, because `BP_MV_GB_Voices` places the same Blueprint there.
 
@@ -97,7 +104,7 @@ Nobody can get into the water from the walk: 21 rails, edges and benches were tr
 
 ## Known problems
 
-- Version 7 fixes three faults that are still in the level: see above.
+- The faults version 8 fixes are listed above.
 - In version 4, when Gabe ran straight to the gate, Wren and Lu are already 8 m along the forecourt when they started to hurry. They turned back for about 2 seconds before running round the benches. Not looked at again in version 6.
 - Before the scanner arch was widened on Dec 24, Gabe's arm passed through one side of it when he walked through off centre. Not checked again with the wider arch.
 
@@ -113,6 +120,7 @@ Nobody can get into the water from the walk: 21 rails, edges and benches were tr
 - Python must let go of saved packages before the level is reloaded, or those actors show at 0,0,0 in memory.
 - The nav mesh needed `RebuildNavigation` twice before it gave any paths.
 - A mission chart's Move To that fails can count as finished. Check the distance before treating it as an arrival.
+- The nav mesh doesn't know about people either: a free spot on it can have somebody standing on the way.
 - The nav mesh doesn't know about blocks added after it was built, so routes run straight into them.
 - Every Play marks Tony's 23 charts as changed. Don't save them; reload them from disk. Tony fixed this on Dec 24, but it needs the MissionCharts plugin rebuilt first.
 
