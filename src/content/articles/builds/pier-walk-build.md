@@ -5,12 +5,28 @@ canon: "Draft"
 summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: Wren and Lu's walk and argument, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 2 to 3 minutes."
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 4 in the level and playable, not in Diversion", "lead": "Gameplay Lead", "updated": "2026-12-24"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 4 in the level, not in Diversion. Versions 5 and 6 are ready to go in, in that order", "lead": "Gameplay Lead", "updated": "2026-12-29"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
 
 A rough version for judging pace and layout. The beats are Jordan's (see Prologue story). The route, triggers and grey pieces are Claude's working choices, and every spoken line is an unreviewed draft shown as text.
+
+## Version 6, the current script, ready but not in the level
+It goes in after version 5. Jordan opened the pier on Dec 29: "i believe pier is totally available so make all the updates needed there tonight". Everything here is Proposed. The words are the script's, as Jordan edited it on Dec 28 ([[The walk to the checkpoint]]).
+
+- **The start.** Declan, Wren and Lu wait in front of the pub door until Gabe comes over. The old goodbye there is gone.
+- **The walk.** Three of them, Declan first, by the same market route. Ten lines of sniping with 5 seconds of silence before the last, then eight about the film. The talk takes about 53 seconds.
+- **Gabe drops behind.** All three stop and the next line waits. Declan calls Gabe with `DEC_WTC_001`, then `DEC_WTC_002`, once each.
+- **Gabe runs ahead.** They cut the talk short and run. Security stays shut until Declan has said goodbye.
+- **The security entrance.** The camera takes over for `LS_PRO_Goodbye_Master` (34 s, held poses). The mission chart plays it and says its nine lines. One switch, `WATCHED` in `pw_charts.py`, plays the same talk with the player in control instead.
+- **Free time.** If Gabe stays, the last nine film lines play, then the talk at the gate. If Gabe goes more than 9 m away, the film talk stops for good, and coming back starts the talk at the gate.
+- **Two Declans.** The one on the Otter's deck (`HB_Declan_Watching`) is unseen until the walking one has gone in at the pub door. A small Blueprint, `BP_PW_Swap`, does this during Play only.
+- **Silent lines.** `LU_FOB_002`, `GAB_FOB_006` and `WRN_WTC_005` were reworded after they were recorded. The screen shows the new words and no voice plays until they are redone.
+
+It passes 23 simulated plays outside Unreal.
+
+**Subtitles.** Tony asked that the walk use the project subtitles. A refitted change is ready, to go in after version 6. The first one, from Dec 24, must not be run: it removes the variable `Screen`, which the prologue link uses. The change also reaches the docks, because `BP_MV_GB_Voices` places the same Blueprint there.
 
 ## Version 5, ready but not in the level
 Jordan, Dec 29, after playing the linked prologue: "hwo do i get wrens scene at the start to trigger". Claude reads this as Wren and Lu's talk outside the Otter; Jordan hasn't confirmed it. The log shows the argument started by itself at the door and ran for 42 seconds while the two walked off, with Gabe never near them.
@@ -22,19 +38,9 @@ What version 5 changes (Proposed):
 - If Gabe reaches the gate first, they still cut the argument short and run, now also if they had stopped or never set off.
 - The lines and their order don't change, so the recordings still match.
 
-It passes 15 simulated plays outside Unreal. It waits until Tony is done in the pier level. It covers point 3 of the list below for the version that is in the level today; the rest of the list is still to do.
+It passes 15 simulated plays outside Unreal. It goes in first, before version 6.
 
-## Out of date since Dec 24, late
-Jordan moved the crew's meeting outside, as a walk and talk that Declan joins ([[The walk to the checkpoint]]). Version 4 still plays the older version. Nothing changes in the level while Tony is working on the pier. What the next version needs:
-
-1. **Declan walks too.** He stands still today. He goes with them to the security entrance, then back to the Otter.
-2. **New lines on the walk:** ten of sniping, a silence, then eight of the film. The talk is about 52 seconds, and the present market route takes about 50, so the route can stay.
-3. **They wait for the player.** If Gabe drops behind, the others stop and the next line holds. Today they walk on without him. If Gabe runs ahead, security stays shut until Declan has gone.
-4. **A short watched moment at the security entrance:** the driver, Declan's look, the passes and the goodbye.
-5. **After that, as today:** free to explore, with the last nine lines of the film argument while they wait, the barks, and the gate talk when Gabe joins them.
-6. **The figure of Declan on the Otter's deck** (`HB_Declan_Watching`) shouldn't be seen until the walking Declan is out of sight.
-
-## How it plays
+## How it plays today (version 4)
 
 1. Open `LVL_MV_Prologue_Pier`, press Play and leave the bar by the front door.
 2. Walk up to Declan, Wren and Lu. After their lines, Wren and Lu set off through the market, arguing.
