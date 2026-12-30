@@ -5,7 +5,7 @@ canon: "Draft"
 summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: the walk with Declan, Wren and Lu, Declan's goodbye, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 3 to 4 minutes."
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 8 in the level, not in Diversion. Waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2026-12-29"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 8 in the level, not in Diversion. Waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2026-12-30"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
@@ -160,7 +160,7 @@ Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 3
 - **Now solid, saved in the level, not in Diversion:** the noticeboard, both gate piers, the hedge at Y 14950 and its two end piers, the lamp post `HB_WF_PG_Lamp_01` and `HB_Pac_CameraPole_1`. The automatic walk still boards the plane.
 - **Lamp shadows stay on.** Nine groups of lamps were tried in Play without shadows. Taking them off the Otter's 14 window pendants saved nothing (-0.03 ms from the hall, 0.17 ms from the bar stool, middle of three readings each). The groups by the front, end wall, fountain and kiosk showed no gain either. The booth lamps leak bright spots onto the deck outside without their shadows. Shadow memory still overflows now and then by 28 to 49 pages, so some shadows can go missing.
 - **Time frame rates more than once.** The first reading after Play starts can be about 3 ms too slow.
-- **The park beside the market stands twice.** 97 pieces of a first draft from Dec 10 are still inside the finished park (`HB_WF_PG_*`), and 27 of them differ from it. Whether to remove them is waiting on Jordan. Until then, a change to one of these pieces has to be made to both copies.
+- **The old park draft is gone (Dec 30).** 97 pieces of a first draft from Dec 10 stood inside the finished park (`HB_WF_PG_*`), so each change had to be made twice. Jordan approved removing them on Dec 24. They are out of the level and saved, not in Diversion. Every finished piece is untouched, there is ground everywhere there was before, and the automatic walk still boards the plane. The lower lawn is 5 to 8 cm lower at six measured points, where the draft lay on top. Copies are in `Saved/Backups/ParkDraft_before`; `undo()` in `job4/park_draft.py` puts them back.
 
 Files for these: `/mnt/project-files/pier-leftovers/`.
 
