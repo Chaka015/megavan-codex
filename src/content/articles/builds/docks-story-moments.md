@@ -61,7 +61,8 @@ Jordan got stuck at the truck on Dec 26, after "He isn't our man". The chart was
 - The marker stays on the doors or the cases until the hold prompt takes over. Holding for 0.4 seconds starts the scene.
 - The display ([[In-game screens build]]) draws the prompt when the newest card's marked actor is a `BP_MV_GB_UsePoint` in reach. In the docks those two spots need the tags `Goal.12` and `Goal.13` and their words in `Does`.
 - **Every wait in a chart needs a goal card, never a debug text.**
-- `MC_GB_Truck` is changed in place, not rebuilt, because `MC_GB_DocksStory` is wired to its exits. 
+- `MC_GB_Truck` is changed in place, not rebuilt, because `MC_GB_DocksStory` is wired to its exits.
+
 **Log warnings to ignore**, checked on Dec 30:
 - "No Instruction Presenter is set", once at the start. The chart shows its first card before the display is ready, and the card still shows.
 - `MC_GB_DocksStory`, seven branches ("already" and "still wanted") with no wire on True. They end there on purpose, because that step is done already.
