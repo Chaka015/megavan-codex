@@ -118,7 +118,7 @@ Also free: Quixel's [Tarped Crate](https://www.fab.com/listings/8aa1f000-e6b2-48
 
 ## Meshy facts (checked Dec 23, 2026)
 - **Price:** the subscription page showed Pro at C$28 a month with 1,000 credits and Premium at C$56 with 3,000. Jordan has Pro, which renews on January 1, 2027 at 3:12 PM.
-- **Two kinds of credits:** general credits work everywhere, the command-line tool included. Agent credits (300 on Dec 29) only work in chats with Meshy's agent on its site, and they end with the plan ([how credits work](https://help.meshy.ai/en/articles/9991981-how-do-meshy-credits-work)).
+- **Two kinds of credits:** general credits work everywhere, the command-line tool included. Agent credits (300 on Dec 29) only work in chats with Meshy's agent on its site, and they end with the plan. After the Dec 29 batch, 548 general and 30 agent credits were left ([how credits work](https://help.meshy.ai/en/articles/9991981-how-do-meshy-credits-work)).
 - **Cost:** about 30 to 35 credits for a textured model, so 1,000 credits is roughly 28 to 33 tries.
 - **End date:** paid credits refill on the date the plan started, not on the 1st, and unused ones are lost when the paid period ends. Meshy says to cancel a day or two before renewal. Purchased and bonus credits stay in the account. ([credits](https://help.meshy.ai/en/articles/9991991-when-will-my-credits-reset), [cancelling](https://help.meshy.ai/en/articles/9991951-how-to-cancel-your-meshy-subscription))
 - **Rights after the plan ends:** models made private on a paid plan stay private and ours. New ones after that are CC BY 4.0. ([licence](https://help.meshy.ai/en/articles/9992023-if-i-cancel-my-subscription-will-all-my-models-revert-to-a-cc-by-4-0-license))
