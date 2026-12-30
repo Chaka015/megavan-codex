@@ -77,7 +77,7 @@ gallery:
 Two background people for the live report in the pier car park. The player normally passes 5 to 15 m away. The approved mockup is on [[Prologue vehicles build]].
 
 ## State (Dec 30)
-- **Placed and saved** in `LVL_MV_Prologue_Pier`: `HB_NewsVan_Reporter`, `HB_NewsVan_Operator`, a hidden block in each so nobody walks through them, and `HB_NewsVan_CrewFill`, a 2 cd light on the operator's front. Tag `NewsVan_Crew`, Outliner folder `Harbour_Waterfront/NewsVan`. Not in Diversion.
+- **Placed and saved** in `LVL_MV_Prologue_Pier`: `HB_NewsVan_Reporter`, `HB_NewsVan_Operator`, a hidden block in each so nobody walks through them, and `HB_NewsVan_CrewFill`, a 2 cd light on the operator's front. Tag `NewsVan_Crew`, Outliner folder `Harbour_Waterfront/NewsVan`. On main since Diversion commit 127 (Dec 30).
 - **The people:** `BP_News_Reporter_Dressed` and `BP_News_Operator_Dressed` in `/Game/Megavan/Characters/NewsCrew/Job2`.
 - **Cost:** about 0.5 ms from the plaza and 1.1 ms from 3 m, on Jordan's PC at medium quality.
 - **Art Director, on the placed crew:** operator lock; reporter and scene lock with fixes. The microphone cable has passed. The coat was then made darker and a little dirty, and the hedges got a leafier surface (Dec 30).
