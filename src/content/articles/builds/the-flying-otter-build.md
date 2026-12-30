@@ -38,7 +38,7 @@ Call the ends "stair end" (faces the Pac checkpoint, high Y) and "balcony end"; 
 - Drive: captures folder 1HQTy2eL3FdUnsf1j7p14hB7zpaFitRfP; sheet PNG 1lXs73tWDDK9OXMEF5cBxP9hO_FbguW2u; locked interior L1 1a-EGnTGVG7C41zRa5iSR7rS9khCHZzM-; old bar bible (99 Archive) 1J84HJdxCCIYxHYAJKgfYcfKnWuxTQVIMZfXCDBB1F4E.
 
 ## Lamps (Dec 30)
-Tony put Carrick behind the bar, and he looked yellow and washed out. Our lamps were the cause, not Tony's materials: they were too strong and too orange. Jordan chose the dimmer set from test pictures. It is saved in the pier level and passed its check after a reload.
+Tony put Carrick behind the bar, and he looked yellow and washed out. Our lamps were the cause, not Tony's materials: they were too strong and too orange. Jordan chose the dimmer set from test pictures. It is saved in the pier level and in Diversion (commit 127, Dec 30). Pictures taken after saving match the test pictures.
 
 | Lamps | Before | Now |
 |---|---|---|
@@ -53,7 +53,7 @@ Tony put Carrick behind the bar, and he looked yellow and washed out. Our lamps 
 - Declan's lamp made his hat and collar glow white in the takeoff film. At 180 cd the hat is lost in the dark.
 - The level's PostProcessVolume, Tony's characters and the materials were not changed.
 - Undo: `undo()` in `otter_bar_lights.py` (project files, `otter-bar-lights/OtterBarLightsSave/`), or the copies in `Saved/Backups/OtterBarLights_before`.
-- Still open: Gabe keeps a bright spot in the pitch film. The Art Director suggests trying the lamp `GabeKey` on its own; not tested.
+- Still open: Gabe keeps a bright spot in the pitch film. The Art Director suggests trying the lamp `GabeKey` on its own; not tested. Save nothing more in the pier until Tony says which parts are being changed (Dec 30).
 
 ## Gotchas
 - One File Per Actor: edits to existing actors don't dirty their package. Save each one explicitly (see [[Unreal working rules]]).
