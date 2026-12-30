@@ -2,18 +2,18 @@
 title: "Pier walk build"
 type: "build"
 canon: "Draft"
-summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: Wren and Lu's walk and argument, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 2 to 3 minutes."
+summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: the walk with Declan, Wren and Lu, Declan's goodbye, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 3 to 4 minutes."
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 4 in the level, not in Diversion. Versions 5 and 6 are ready to go in, in that order", "lead": "Gameplay Lead", "updated": "2026-12-29"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 6 in the level, not in Diversion. Version 7, two small fixes, is ready to go in", "lead": "Gameplay Lead", "updated": "2026-12-29"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
 
 A rough version for judging pace and layout. The beats are Jordan's (see Prologue story). The route, triggers and grey pieces are Claude's working choices, and every spoken line is an unreviewed draft shown as text.
 
-## Version 6, the current script, ready but not in the level
-It goes in after version 5. Jordan opened the pier on Dec 29: "i believe pier is totally available so make all the updates needed there tonight". Everything here is Proposed. The words are the script's, as Jordan edited it on Dec 28 ([[The walk to the checkpoint]]).
+## Version 6, the current script, in the level since Dec 29
+Jordan opened the pier on Dec 29: "i believe pier is totally available so make all the updates needed there tonight". Everything here is Proposed. The words are the script's, as Jordan edited it on Dec 28 ([[The walk to the checkpoint]]).
 
 - **The start.** Declan, Wren and Lu wait in front of the pub door until Gabe comes over. The old goodbye there is gone.
 - **The walk.** Three of them, Declan first, by the same market route. Ten lines of sniping with 5 seconds of silence before the last, then eight about the film. The talk takes about 53 seconds.
@@ -24,38 +24,50 @@ It goes in after version 5. Jordan opened the pier on Dec 29: "i believe pier is
 - **Two Declans.** The one on the Otter's deck (`HB_Declan_Watching`) is unseen until the walking one has gone in at the pub door. A small Blueprint, `BP_PW_Swap`, does this during Play only.
 - **Silent lines.** `LU_FOB_002`, `GAB_FOB_006` and `WRN_WTC_005` were reworded after they were recorded. The screen shows the new words and no voice plays until they are redone.
 
-It passes 23 simulated plays outside Unreal.
+In Unreal, all six automatic plays reached the seaplane, and so did the prologue link's own test (63 of 63). Setting off to boarding:
+
+| Automatic play | Goodbye starts | Boards the plane |
+|---|---|---|
+| Straight to security | 29 s | 202 s |
+| Leaving them partway and running ahead | 45 s | 218 s |
+| Walking with them | 54 s | 225 s |
+| Wandering first | 63 s | 236 s |
+| Walking slowly behind | 68 s | 240 s |
+| Exploring the stalls after the goodbye | 80 s | 259 s |
+
+In the last one the crew were held up at the café steps for about 25 seconds: see version 7.
+
+## Version 7, ready but not in the level
+Two faults the version 6 test found, and one found while fixing them. The words, the film and the order don't change.
+
+- **The display during the goodbye.** Health, crew and the key list stayed on screen over the film. `BP_PW_FilmScreen` hides them while the fact `PW.FilmOn` is on.
+- **Standing in their way.** Wren and Lu pushed against Gabe for as long as he stood at the top of the café steps. `BP_PW_Way`, one for each of the three, reports when Gabe stands still within 1.5 m in front. The chart then sends them round him, or stops them short until he moves. It also covers Declan's walk home, but not security or the gangway.
+- **Waiting for each other.** If Gabe waited at the top of the steps while they were still in the market, they could stop for him as if he were behind. They now have a point at the top of the steps, and being ahead is judged for each stretch.
+
+It passes 30 simulated plays outside Unreal.
 
 **Subtitles.** Tony asked that the walk use the project subtitles. A refitted change is ready, to go in after version 6. The first one, from Dec 24, must not be run: it removes the variable `Screen`, which the prologue link uses. The change also reaches the docks, because `BP_MV_GB_Voices` places the same Blueprint there.
 
-## Version 5, ready but not in the level
-Jordan, Dec 29, after playing the linked prologue: "hwo do i get wrens scene at the start to trigger". Claude reads this as Wren and Lu's talk outside the Otter; Jordan hasn't confirmed it. The log shows the argument started by itself at the door and ran for 42 seconds while the two walked off, with Gabe never near them.
+## Version 5, waiting for Gabe, in the level since Dec 29
+Jordan, Dec 29, after playing the linked prologue: "hwo do i get wrens scene at the start to trigger". Claude reads this as the talk outside the Otter; Jordan hasn't confirmed it. The log shows the argument started by itself at the door and ran for 42 seconds, with Gabe never near them.
 
-What version 5 changes (Proposed):
+- Nobody sets off or talks until Gabe is within 3 m of Wren. A hint repeats until then.
+- If Gabe drops 8 m behind, they stop and turn to him, and the next line waits. They go on when he is within 4.5 m.
+- If Gabe reaches security first, they cut the talk short and run.
 
-- Wren and Lu stand about 4.5 m in front of the pub door, facing it. Nobody sets off or argues until Gabe is within 3 m of Wren. A hint repeats until then.
-- If Gabe drops 8 m behind, they stop and turn to him, and the next line waits. They go on when he is within 4.5 m. Being ahead of them doesn't stop them.
-- If Gabe reaches the gate first, they still cut the argument short and run, now also if they had stopped or never set off.
-- The lines and their order don't change, so the recordings still match.
+## How it plays today (version 6)
 
-It passes 15 simulated plays outside Unreal. It goes in first, before version 6.
-
-## How it plays today (version 4)
-
-1. Open `LVL_MV_Prologue_Pier`, press Play and leave the bar by the front door.
-2. Walk up to Declan, Wren and Lu. After their lines, Wren and Lu set off through the market, arguing.
-3. Walk with them or wander the stalls. They wait at the security gate, and reaching them starts security.
-4. Follow the goblins through the scanner arch, go down the gangway, wait for the orc, and walk to the plane.
-
-If Gabe runs ahead to the gate, Wren and Lu cut the argument short and run after him. The closing exchange, "So what happens at the end?", plays only if he kept up with them.
-
-Automatic plays from the Otter's hall to boarding take 2 to 3 minutes.
+1. Open `LVL_MV_PT_Start`, press Play, then press 2 to start at the pier walk. To play the pier alone, open `LVL_MV_Prologue_Pier`, press Play and leave the bar by the front door.
+2. Walk over to Declan, Wren and Lu. They set off through the market, talking.
+3. Stay with them, or run ahead to security. There the camera takes over for Declan's goodbye.
+4. Look round the stalls or stay with Wren and Lu. Walking up to them starts security.
+5. Follow the goblins through the scanner arch, go down the gangway, wait for the orc, and walk to the plane.
 
 ## What's in the level
 
 - Everything is named `PW_*`, in the folder `PierWalk_Gameplay` and on the layer `DL_PierWalk_Gameplay`. Assets are in `/Game/Megavan/Gameplay/PierWalk/`.
 - The draft lines show as large text at the bottom of the screen (`BP_PW_Subtitles`). It steps aside if the game sets its own subtitle display.
-- Seven mission charts run it: the walk, the wait at the gate, the checkpoint and four groups of passing remarks. Each speaking box is named after its line's voice ID.
+- Mission charts run it: the walk, the wait at the gate, the checkpoint and four groups of passing remarks. Each speaking box is named after its line's voice ID.
 - The finished market steps and gangway have replaced the grey ones: see [[Pier stalls, ramp and steps build]].
 - The turnstiles, the scanner arch and one invisible wall stop being solid only during Play. Two hidden posts stand in for the arch's sides, 134 cm apart since the wider arch went in on Dec 24. If the arch moves, move `PW_ArchPostW` and `PW_ArchPostE` with it. Nothing of Tony's was changed.
 - Invisible blocks make the three benches by the Otter's door solid. If a bench moves, its `PW_BenchBlock_*` has to move too. When Wren and Lu hurry, they run round them by two markers each.
@@ -85,13 +97,13 @@ Nobody can get into the water from the walk: 21 rails, edges and benches were tr
 
 ## Known problems
 
-- When Gabe runs straight to the gate, Wren and Lu are already 8 m along the forecourt when they start to hurry. They turn back for about 2 seconds before running round the benches.
-
+- Version 7 fixes three faults that are still in the level: see above.
+- In version 4, when Gabe ran straight to the gate, Wren and Lu are already 8 m along the forecourt when they started to hurry. They turned back for about 2 seconds before running round the benches. Not looked at again in version 6.
 - Before the scanner arch was widened on Dec 24, Gabe's arm passed through one side of it when he walked through off centre. Not checked again with the wider arch.
 
 ## Gotchas
 
-- The prologue link puts Gabe down within 3 m of where Wren and Lu stand in version 4, so a "wait until he is near" there starts at once.
+- The prologue link puts Gabe down within 3 m of where Wren and Lu stood in version 4, so a "wait until he is near" there starts at once.
 - Through the link Gabe walks at 170 cm/s, the same as Wren and Lu, so a player who falls behind can't catch up unless they wait.
 - The link waits for an on-screen line that starts with "(Walk with". Keep that beginning when the hint changes.
 
@@ -144,4 +156,4 @@ Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 3
 
 Files for these: `/mnt/project-files/pier-leftovers/`.
 
-Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` to `build-results-v4/` for the test runs).
+Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` to `build-results-v6/` for the test runs).

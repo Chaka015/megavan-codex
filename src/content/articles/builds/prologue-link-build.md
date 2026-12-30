@@ -9,7 +9,7 @@ fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
-> [!note] **In Unreal since Dec 25: version 6, ready to play.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk itself still has its older talk ([[Pier walk build]]). 
+> [!note] **In Unreal since Dec 25: version 6, ready to play.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk has the current talk since Dec 29 ([[Pier walk build]]). 
 >
 > **Voices since Dec 28.** The link now opens our copy of Tony's scene with the recorded voices, `/Game/Megavan/Audio/PitchVoices/Scene/LVL_DeclanPitch_Voices`, and makes the voices actor in levels that have none. 63 of 63 pass. What you hear where: [[Demo voices build]].
 
@@ -34,7 +34,7 @@ As of Dec 24, from the build pages and the Unreal reports. "Plays today" means w
 ## What is missing at each handover
 | Handover | Missing today | What the link does |
 |---|---|---|
-| Films to pier walk | Play starts at Gabe's seat in the bar. The walk's own opening lines are Declan's old goodbye, which Jordan's change replaced | Puts Gabe by the pub door and lets the old goodbye pass unseen on black. Play starts with Wren's first line |
+| Films to pier walk | Play starts at Gabe's seat in the bar. The walk waits for him outside | Puts Gabe by the pub door. Play starts when he walks over to Declan, Wren and Lu |
 | Boarding to takeoff | Nothing starts the film. Wren and Lu are walking characters here, not the playable crew | Waits for `PW.Boarded`, then plays it |
 | Pier to docks | Nothing opens the docks. Facts are lost when a level closes | Opens the level behind a black screen and sends the needed facts along |
 | Landing to play | The film parks the crew 100 m down while it plays | Holds the controls, checks that everybody is back, then hands over |
@@ -94,7 +94,6 @@ If all three go down, the docks start again on the landing. The last run starts 
 - The films: held poses. The pier films are silent; the docks films have placeholder sounds and words on screen.
 - Every line: no script has been reviewed. The recorded voices are temporary ones from ElevenLabs.
 - Tony's bar is still a grey test room, and Ray's scene and the last run are grey levels.
-- On the pier walk the crew still have their older talk, and Declan stays at the pub door.
 - Black for 3 to 10 seconds while a level loads, longer the first time.
 
 After Play, don't save Tony's mission charts if Unreal says they changed.
@@ -109,7 +108,7 @@ After Play, don't save Tony's mission charts if Unreal says they changed.
 - **Gate 2:** the link follows the docks' own mission chart, through its fact `Docks.Gate2.Open`.
 - **Films and the crew display:** Tony's key list, the health and the pad picture are one display, `WBP_Megavan_HUD`. The link makes it invisible during films and cards and brings it back when play starts. A film played without the link shows it on top.
 - **After Tony's last shot** it goes straight to black, and the card stays up until the pier opens. Then about a second of plain black.
-- **Declan's old goodbye:** the walk's chart needs those four lines to finish before Wren and Lu set off, so the link lets them pass unseen at eight times the speed, about a second, while the screen is black. Whether that second makes odd sounds isn't checked. The workaround goes when the new pier walk is in.
+- **Declan's old goodbye:** gone since pier walk version 6 (Dec 29). The step that let it pass unseen on black is still in the list, because removing it would renumber the later steps. It now ends at once.
 - **The ammo count** is a part of Gabe's own Blueprint, not of Tony's display. The link hides it too during films and cards.
 - **For anyone testing one piece:** `Step` in a level's address is a line number in the link's list, and the link never looks at the level's name. The number moves when the list changes, so read it from the game mode's variable `I`. The last run is 26 in version 6.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
