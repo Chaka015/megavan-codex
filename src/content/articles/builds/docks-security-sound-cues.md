@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "One Blueprint that gives every security device in the docks its placeholder sound cues, made for the security test level: guards, radio, bodies, worker, alarm clock, camera, lights, Lu's hack. Lists what is still silent."
 aliases: ["BP_MV_GB_SoundCues", "GBSoundCues", "Security sound cues", "Bay 5 alarm sound"]
 tags: ["production", "prologue", "docks", "audio", "unreal"]
-fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved in the security test level on Dec 29, waiting for Jordan to hear it. Not in the docks: that needs Jordan's yes after hearing it", "lead": "Audio Lead", "updated": "2026-12-29"}
+fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved in the security test level on Dec 29, waiting for Jordan to hear it. Not in the docks: that needs Jordan's yes after hearing it", "lead": "Audio Lead", "updated": "2026-12-30"}
 related: ["Docks placeholder sound build", "Docks security test area", "Demo voices build", "Footsteps and cloth build"]
 source: "Jordan's play notes of Dec 29, 2026; thread \"Give the docks their first sound\""
 ---
@@ -32,6 +32,7 @@ It is saved in `LVL_MV_GB_Security` since Dec 29. Every sound and level below is
 | 3 | Finds somebody on the floor | New. A dead man also starts the horn |
 | | Killed on the floor | New |
 | 4 | Worker saw the gun; on the phone; told them; stopped | New: a dropped crate, dialling and ringing, a hang-up, a dangling handset |
+| | The same call on an intercom (switch `Intercom` on the worker) | New, waiting to run: a harsh buzz, a high trill, a click and a low open line under both voices, a lower click at the end |
 | 5 | Alarm called in | A bell rings and a new two-note siren starts, loud for 5 seconds, then low |
 | | The clock | A slow bell, then a fast one in the last 10 seconds. It stops when the clock stops |
 | | Two more guards; all clear | A gate buzzer; two soft tones |
@@ -62,7 +63,10 @@ It is saved in `LVL_MV_GB_Security` since Dec 29. Every sound and level below is
 
 Outside Unreal, before that: every device by stand-ins, a bay thrown away in the middle of each loop, and four whole hacks against the hack's real text. A separate audio review gave twelve points, all dealt with. In the files, the bell's first ring is the loudest cue, about 28 dB over the rain (A-weighted), and the guard's open radio stands about 11 dB over it at 10 m.
 
+## The intercom, waiting to run
+Jordan replayed bay 4 on Dec 30 and wants the worker to call security on an intercom: he buzzes, it rings for half a second, security answers, he tells them. `GBIntercomSounds.zip` adds five sounds and makes `BP_MV_GB_SoundCues` follow the worker's `CallStep`. Nothing plays when the call gets through, because security is talking. Tested outside Unreal only.
+
 ## Before the docks
 Needs Jordan's yes, then two changes: use `Doors[0]` for the gate buzzer and none while `Ahead` is true, and give it Gates 1 and 2 as facts ([[Docks placeholder sound build]]). The two older sound Blueprints come out at the same time.
 
-Files: `/mnt/project-files/docks-sound/security/`: `GBSoundCues.zip`, `results/`, `security-sound-sketch.mp4` (76 seconds with captions, mixed outside Unreal) and `source/`.
+Files: `/mnt/project-files/docks-sound/security/`: `GBSoundCues.zip` (what is saved), `intercom/`, `results/`, `security-sound-sketch.mp4` (76 seconds with captions, mixed outside Unreal) and `source/`.
