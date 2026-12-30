@@ -7,6 +7,7 @@ aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
 fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 8 in the level, not in Diversion. Waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2026-12-30"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
+gallery: [{"src": "/images/pier-walk-build/second-review-dec-30.jpg", "caption": "The six findings of the second pier review, from Play: test figures, Gabe's hair, the coffee cart's back, the Otter's benches, the cafe tables and a lamp in the grass.", "kind": "capture", "status": "Working", "date": "2026-12-30", "source": "/mnt/project-files/level-review/round2/board/"}]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
 
@@ -165,3 +166,24 @@ Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 3
 Files for these: `/mnt/project-files/pier-leftovers/`.
 
 Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` to `build-results-v8/` for the test runs).
+
+## Second level review, Dec 30
+
+A fresh look at the pier with version 8 and Tony's new characters in, from 26 pictures in Play. The news crew went in just afterwards. Everything here is a proposal from Claude. Miro: [Level review 4](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694496599061).
+
+![The six findings in Play](/images/pier-walk-build/second-review-dec-30.jpg)
+
+| # | What the player notices | Fix | Who |
+|---|---|---|---|
+| 1 | Black test figures stand all along the walk. In the market one's arm crosses Gabe's back. | Try the finished people from [[Guards, dock workers and townsfolk (Dec 29)]] in the nearest spots, 3 m or more from the camera | Environment and Gameplay; Tony checks the skeletons |
+| 2 | Gabe's hair breaks into gold and white chips under every lamp. It was smooth on Dec 24, so it probably came with the new Gabe. Seen at Medium quality only. | Check the hair under the pier's lamps | Tony |
+| 3 | The coffee cart shows the Otter's steps a blank beige back. | Dress it: painted name, vents, gas bottle, menu. Picture first | Props, Graphic Designer |
+| 4 | The Otter's red benches (`SM_OTP_Settle2`) look strewn with splinters, and a small table cuts into one. | Clean seats, moved tables | Environment |
+| 5 | The tables and chairs by the promenade are bare and boxy. | A free Fab set, or a small set of our own | Props |
+| 6 | A grey floodlight (`HB_WF_FA_L_BedTree_Fix`) sits in stretched grass under the trees. | Paint it, hide it by the hedge, fix the grass scale | Environment |
+
+- **Where Gabe stopped, not faults:** the review walks him in straight lines, and three of them seem to run into things meant to be solid: the border hedge at (-8554, 9991), the parked hatchback at (-9346, 11676) and the waiting orc at (-4661, 15817). Read from the level survey, not yet confirmed in Unreal.
+- **Two bottles** in the security room (`HB_PierWalk2_Bottle0` and `_Bottle11`) show the engine's grid in one slot. The fix is packed, not run yet: `level-review/round2/fixes/PierReview2_fixes_dec30.zip`.
+- **Speed:** 20 to 24 ms a frame, up from 17 to 20 in the first review. The processor sets the pace. Worst single frame 71 ms, near the orc. 236 lights near the route, 72 with shadows. The first review's light counts were too low, because its script left out plain point lights.
+- **On purpose:** the pale square panel on Slack Tide's side is Jordan's mismatched panel.
+
