@@ -5,7 +5,7 @@ canon: "Draft"
 summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: the walk with Declan, Wren and Lu, Declan's goodbye, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 3 to 4 minutes."
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 6 in the level, not in Diversion. Version 8, which holds version 7's fixes, is ready to go in", "lead": "Gameplay Lead", "updated": "2026-12-29"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 8 in the level, not in Diversion. Waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2026-12-29"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
@@ -24,27 +24,27 @@ Jordan opened the pier on Dec 29: "i believe pier is totally available so make a
 - **Two Declans.** The one on the Otter's deck (`HB_Declan_Watching`) is unseen until the walking one has gone in at the pub door. A small Blueprint, `BP_PW_Swap`, does this during Play only.
 - **Silent lines.** `LU_FOB_002`, `GAB_FOB_006` and `WRN_WTC_005` were reworded after they were recorded. The screen shows the new words and no voice plays until they are redone.
 
-In Unreal, all six automatic plays reached the seaplane, and so did the prologue link's own test (63 of 63). Setting off to boarding:
-
-| Automatic play | Goodbye starts | Boards the plane |
-|---|---|---|
-| Straight to security | 29 s | 202 s |
-| Leaving them partway and running ahead | 45 s | 218 s |
-| Walking with them | 54 s | 225 s |
-| Wandering first | 63 s | 236 s |
-| Walking slowly behind | 68 s | 240 s |
-| Exploring the stalls after the goodbye | 80 s | 259 s |
-
-In the last one the crew were held up at the café steps for about 25 seconds: see version 8.
-
-## Version 8, ready to go in
-Version 7 ran in Unreal on Dec 29 and failed one play. Gabe stood just short of the crew's places at security, Declan stopped beside him, and Wren and Lu wedged themselves between the two, so the goodbye never started. Version 8 is version 7 with that fixed:
+## Version 8, in the level since Dec 30
+The words, the film and the order are version 6's. Version 7 ran in Unreal on Dec 29 and failed one play. Gabe stood just short of the crew's places at security, Declan stopped beside him, and Wren and Lu wedged themselves between the two, so the goodbye never started. Version 8 is version 7 with that fixed:
 
 - Wren and Lu no longer try to go round Gabe on a side where one of the others stands.
 - **A last way out.** If Gabe waits at security and one of them has been within 6 m of their place for 8 seconds, that counts as arrived. After 45 seconds of waiting it counts wherever they are. A walk that fails can't hold up the goodbye any more.
 - When they run after him, stopping within 4 m of their place counts as arrived.
 
-It passes 51 simulated plays outside Unreal, where version 7 gets stuck the same way.
+In Unreal, all eight automatic plays reached the seaplane, and the prologue link's test passed (63 of 63). Times are from the moment they set off:
+
+| Automatic play | Goodbye starts | Boards the plane |
+|---|---|---|
+| Straight to security | 31 s | 205 s |
+| Leaving them partway and running ahead | 43 s | 216 s |
+| Wandering first | 53 s | 226 s |
+| Walking with them | 57 s | 230 s |
+| Standing just short of their places at security | 58 s | 231 s |
+| Exploring the stalls after the goodbye | 58 s | 237 s |
+| Walking slowly behind | 72 s | 245 s |
+| Standing at the top of the café steps | 74 s | 237 s |
+
+Nobody needed the last way out when Gabe walked with them, walked slowly or stood on the steps. In the other five plays it counted in one or two of them. Nobody pushed against Gabe for longer than 1.8 seconds.
 
 ### What version 7 brought
 Two faults the version 6 test found, and one found while fixing them. The words, the film and the order don't change.
@@ -62,7 +62,7 @@ Jordan, Dec 29, after playing the linked prologue: "hwo do i get wrens scene at 
 - If Gabe drops 8 m behind, they stop and turn to him, and the next line waits. They go on when he is within 4.5 m.
 - If Gabe reaches security first, they cut the talk short and run.
 
-## How it plays today (version 6)
+## How it plays today (version 8)
 
 1. Open `LVL_MV_PT_Start`, press Play, then press 2 to start at the pier walk. To play the pier alone, open `LVL_MV_Prologue_Pier`, press Play and leave the bar by the front door.
 2. Walk over to Declan, Wren and Lu. They set off through the market, talking.
@@ -104,8 +104,8 @@ Nobody can get into the water from the walk: 21 rails, edges and benches were tr
 
 ## Known problems
 
-- The faults version 8 fixes are listed above.
-- In version 4, when Gabe ran straight to the gate, Wren and Lu are already 8 m along the forecourt when they started to hurry. They turned back for about 2 seconds before running round the benches. Not looked at again in version 6.
+- During the takeoff, Declan's hat and collar look very bright at the pub's rail.
+- In version 4, when Gabe ran straight to the gate, Wren and Lu are already 8 m along the forecourt when they started to hurry. They turned back for about 2 seconds before running round the benches. Not looked at again since.
 - Before the scanner arch was widened on Dec 24, Gabe's arm passed through one side of it when he walked through off centre. Not checked again with the wider arch.
 
 ## Gotchas
@@ -164,4 +164,4 @@ Measured: 17 to 20 ms a frame in the editor, graphics card 5 to 6 ms, textures 3
 
 Files for these: `/mnt/project-files/pier-leftovers/`.
 
-Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` to `build-results-v6/` for the test runs).
+Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results/` to `build-results-v8/` for the test runs).
