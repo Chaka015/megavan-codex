@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "How the last playable stretch of the docks could play, from Gabe pinned at the truck to the SEA SEC boat, and the grey test level for it. A proposal, playable in grey."
 aliases: ["Boat getaway test", "The last run"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_LastRun", "status": "Playable in grey, waiting on Jordan's notes", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_LastRun", "status": "Playable in grey, waiting on Jordan's notes", "lead": "Gameplay Lead", "updated": "2026-12-30"}
 related: ["The getaway", "Prologue story", "Docks stealth test build", "SEA SEC boat build", "Docks boss light build"]
 decisions: [{"date": "2026-12-24", "text": "Leave the last 60 m of quay to the boat open. No container stacks as cover from the boss light.", "quote": "Keep the quay open"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Getaway", "/Game/Megavan/Greybox/Mission"]}
@@ -29,7 +29,7 @@ Scripted and with simulated keys, so nobody has judged the feel yet.
 ## On Tony's mission chart
 **Ran in Unreal on Dec 25:** 29 of 29 checks, the older run test 8 of 8 on both ways, and it plays with simulated keys in 53 seconds. After a wipe past the split it starts again at the split with the light awake.
 
-`MC_GB_LastRun`, 24 boxes, in a copy of the grey level, `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun`. The older level `LVL_MV_GB_Getaway` stays as it was.
+`MC_GB_LastRun`, 22 boxes since Dec 30, in a copy of the grey level, `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun`. The older level `LVL_MV_GB_Getaway` stays as it was.
 
 | The chart decides | Our `BP_MV_GB_LastRun` keeps |
 |---|---|
@@ -43,6 +43,12 @@ Scripted and with simulated keys, so nobody has judged the feel yet.
 - **Facts it waits for from us:** `LastRun.Ready`, `Unpinned`, `FromCheckpoint`, `StartLoud`.
 - **Starting from a checkpoint:** the level option `cp` still says where. The chart then skips the truck, and the zones the player stands in set the rest. The general rule for charts waits for Tony's answer.
 - **Joining the docks' chart:** the goal cards are now 21 and 22. With `WaitForDocks` on, our Blueprint sleeps until the docks' chart sets `LastRun.Cue`, and only then reads quiet or loud. It is off in the grey level. On Dec 25 the waiting passed 4 of 4 and a trial join from the docks' chart 20 of 20. The join was not saved.
+
+**Goals on screen since Dec 30.** The level had no on-screen display, so the two goals never showed, only debug lines for 6 seconds. `BP_MV_GB_Display` is now in it. "Drop the gunner in the headlights" (21) and "Get to the boat" (22) stay up with a marker until they are done. Tests: goals 5 of 5, the last run 29 of 29. Undo: `LastRunGoals.zip` in `/mnt/project-files/mission-charts/ray-scene/`.
+
+Still a debug line: the hint "Swap to Wren (Tab)". It leaves after 6 seconds and names the wrong button for a pad.
+
+**A log warning to ignore:** "flow 3 entered 'More soldiers', where flow 2 was", in a loud run. The soldiers are already called at the truck, and the timer sets the same fact again. `CallMore` in our Blueprint answers only the first time.
 
 ## What is playable
 | Part | Playable or cutscene |

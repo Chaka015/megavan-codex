@@ -57,11 +57,15 @@ Jordan wants missions and conversations on Tony's system (Dec 24), so both scene
 ## Goals and prompts (in since Dec 27)
 Jordan got stuck at the truck on Dec 26, after "He isn't our man". The chart was waiting for hold E at the cut tape, and the only hint was a debug text that left after 10 seconds.
 
-- Each of the four waits now has a goal card: go to the gate (14), find the trucks (11), find the truck with the cut tape (12), open a case (13). It stays up until it's done. That is this level's own setting; in the docks a goal still leaves after 6 seconds.
+- Each of the four waits now has a goal card: go to the gate (14), find the trucks (11), find the truck with the cut tape (12), open a case (13). It stays up until it's done. The docks (since Dec 28) and the last run (since Dec 30) do the same.
 - The marker stays on the doors or the cases until the hold prompt takes over. Holding for 0.4 seconds starts the scene.
 - The display ([[In-game screens build]]) draws the prompt when the newest card's marked actor is a `BP_MV_GB_UsePoint` in reach. In the docks those two spots need the tags `Goal.12` and `Goal.13` and their words in `Does`.
 - **Every wait in a chart needs a goal card, never a debug text.**
-- `MC_GB_Truck` is changed in place, not rebuilt, because `MC_GB_DocksStory` is wired to its exits. That chart's seven "no wire on True" warnings are by design: those branches end there on purpose.
+- `MC_GB_Truck` is changed in place, not rebuilt, because `MC_GB_DocksStory` is wired to its exits. 
+**Log warnings to ignore**, checked on Dec 30:
+- "No Instruction Presenter is set", once at the start. The chart shows its first card before the display is ready, and the card still shows.
+- `MC_GB_DocksStory`, seven branches ("already" and "still wanted") with no wire on True. They end there on purpose, because that step is done already.
+- `BP_MV_GB_UsePoint` now carries the plugin's `MCUsable` interface, so "never reports a use" is gone. Its `GetUseLabel` is empty on purpose: the prompt's words come from `Does`.
 
 Still hard to see from a few metres, and proposed only: the cut tape is small and dark, and all three containers carry the same number.
 
