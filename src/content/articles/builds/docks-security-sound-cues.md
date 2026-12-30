@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "One Blueprint that gives every security device in the docks its placeholder sound cues, made for the security test level: guards, radio, bodies, worker, alarm clock, camera, lights, Lu's hack. Lists what is still silent."
 aliases: ["BP_MV_GB_SoundCues", "GBSoundCues", "Security sound cues", "Bay 5 alarm sound"]
 tags: ["production", "prologue", "docks", "audio", "unreal"]
-fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved in the security test level on Dec 29. One fault: the bay 5 siren goes silent after 5 seconds, fix waiting to run. Not in the docks: that needs Jordan's yes after hearing it", "lead": "Audio Lead", "updated": "2026-12-29"}
+fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved in the security test level on Dec 29, waiting for Jordan to hear it. Not in the docks: that needs Jordan's yes after hearing it", "lead": "Audio Lead", "updated": "2026-12-29"}
 related: ["Docks placeholder sound build", "Docks security test area", "Demo voices build", "Footsteps and cloth build"]
 source: "Jordan's play notes of Dec 29, 2026; thread \"Give the docks their first sound\""
 ---
@@ -58,11 +58,11 @@ It is saved in `LVL_MV_GB_Security` since Dec 29. Every sound and level below is
 ## Checked so far
 **In Unreal, Dec 29:** all ten bays 23 of 23, the whole hack 13 of 13, loudness 3 of 3, nothing clips. Bay 5 plays 4 sounds at once. Bays 2, 3, 7, 8 and 10 have no loudness reading. Nobody has judged it by ear yet.
 
-**Known fault:** in bay 5 the siren should drop to a low level after 5 seconds and stay. In the recording it goes silent instead, although the Blueprint still holds it. The likely cause is `AudioComponent.AdjustVolume`. `GBSirenFix.zip` lowers it with `SetVolumeMultiplier` and sets the low level to half; it hasn't run yet.
+**The bay 5 siren works as designed.** It is loud for 5 seconds, then about 10 dB lower for as long as they know where you are. After Enter in bay 5, if nobody sees you, it stops about 8 seconds in: the clock runs out at 5, and 3 seconds later the guards only search. An earlier note here called it broken. That was a mistake in the test, which walked out of the bay after 5 seconds and so stopped the siren itself. The test now stands still. If Jordan finds the low part too quiet, `SirenLow` 0.5 (now 0.3) makes it about 4 dB louder.
 
 Outside Unreal, before that: every device by stand-ins, a bay thrown away in the middle of each loop, and four whole hacks against the hack's real text. A separate audio review gave twelve points, all dealt with. In the files, the bell's first ring is the loudest cue, about 28 dB over the rain (A-weighted), and the guard's open radio stands about 11 dB over it at 10 m.
 
 ## Before the docks
 Needs Jordan's yes, then two changes: use `Doors[0]` for the gate buzzer and none while `Ahead` is true, and give it Gates 1 and 2 as facts ([[Docks placeholder sound build]]). The two older sound Blueprints come out at the same time.
 
-Files: `/mnt/project-files/docks-sound/security/`: `GBSoundCues.zip` (the siren fix is already in it), `GBSirenFix.zip`, `results/`, `security-sound-sketch.mp4` (76 seconds with captions, mixed outside Unreal) and `source/`.
+Files: `/mnt/project-files/docks-sound/security/`: `GBSoundCues.zip`, `results/`, `security-sound-sketch.mp4` (76 seconds with captions, mixed outside Unreal) and `source/`.
