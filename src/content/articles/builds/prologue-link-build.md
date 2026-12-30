@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Every piece of the prologue in play order, whether it plays today, what is missing at each handover, and a first rough way to join them so one Play goes from the pier to the boat."
 aliases: ["Prologue chain", "One Play prologue", "Play-through test"]
 tags: ["production", "gameplay", "cinematics", "prologue"]
-fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2026-12-28"}
+fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2026-12-29"}
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
@@ -109,6 +109,7 @@ After Play, don't save Tony's mission charts if Unreal says they changed.
 - **Films and the crew display:** Tony's key list, the health and the pad picture are one display, `WBP_Megavan_HUD`. The link makes it invisible during films and cards and brings it back when play starts. A film played without the link shows it on top.
 - **After Tony's last shot** it goes straight to black, and the card stays up until the pier opens. Then about a second of plain black.
 - **Declan's old goodbye:** gone since pier walk version 6 (Dec 29). The step that let it pass unseen on black is still in the list, because removing it would renumber the later steps. It now ends at once.
+- **No guns on the pier (Dec 29, saved).** Keys 1 to 3 on the start card are also the weapon keys, so holding 2 while the pier opened put the rifle in Gabe's hand. The link now puts his guns away there and blocks drawing, with Tony's own `SetDrawBlocked`. Checked with real keys; the docks still draw all three. The pier level played without the link still lets you draw. Aiming there still shows the crosshair over empty hands: the fix, `PierAim.zip`, hasn't run in Unreal yet.
 - **The ammo count** is a part of Gabe's own Blueprint, not of Tony's display. The link hides it too during films and cards.
 - **For anyone testing one piece:** `Step` in a level's address is a line number in the link's list, and the link never looks at the level's name. The number moves when the list changes, so read it from the game mode's variable `I`. The last run is 26 in version 6.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
