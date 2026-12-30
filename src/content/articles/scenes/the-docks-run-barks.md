@@ -1,7 +1,7 @@
 ---
 title: "The docks run: barks"
 type: scene
-voice: {code: BRK, used: {ANY: 1, CRW: 5, DWA: 8, DWK: 23, GAB: 12, GOB: 7, GRD: 49, HUM: 9, LU: 28, WRN: 25}}
+voice: {code: BRK, used: {ANY: 1, CRW: 5, DWA: 8, DWK: 25, GAB: 12, GOB: 7, GRD: 49, HUM: 9, LU: 28, SEC: 5, WRN: 25}}
 canon: Proposed
 summary: "Writer pass 2 (Dec 24): the short lines for the yard between the first and second gates: the split crew on comms, the guards, the orc dock workers, and the lines for being pinned at the truck."
 tags: ["prologue"]
@@ -97,6 +97,17 @@ New on Dec 24. Three orc workers in the yard aren't fighters. Point a gun at one
 | Running to the phone | "The phone. Where's the phone?" # vo: DWK_BRK_017 / "Not paid for this. Not paid for this!" # vo: DWK_BRK_018 |
 | On the phone | "Security? There's people. In the yard. With guns." # vo: DWK_BRK_019 / "He pointed it at me. Right at me. Come quick." # vo: DWK_BRK_020 / "I don't know who. I don't know! Just come." # vo: DWK_BRK_021 |
 | Afterwards, staying by the phone | "I called. I did what they said." # vo: DWK_BRK_022 / "Can I go home now?" # vo: DWK_BRK_023 |
+
+## The call on the intercom
+
+New on Dec 30, for the security test area only. Jordan asked for the worker to call security on an intercom, with both sides heard: a buzz, half a second of ringing, security says hello, he tells them, all in quick succession. These lines take the place of "On the phone" where the intercom is switched on. Security is one bored voice on a small speaker, the same person every time.
+
+| Trigger | Speaker | Variants |
+|---|---|---|
+| Security answers the intercom | Security desk | "Security. Hello?" # vo: SEC_BRK_001 / "Hello? Security." # vo: SEC_BRK_002 |
+| He tells them | Dock workers | "There's people in the yard. With guns!" # vo: DWK_BRK_024 / "Somebody pulled a gun on me! Come quick!" # vo: DWK_BRK_025 |
+| The call is through | Security desk | "Stay there. Somebody's coming." # vo: SEC_BRK_003 / "Okay. Sending one over." # vo: SEC_BRK_004 |
+| He is stopped partway, and nobody answers | Security desk | "Hello? ...Hello?" # vo: SEC_BRK_005 |
 
 ## After a worker's call
 
