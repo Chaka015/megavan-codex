@@ -85,6 +85,7 @@ The sizes were read from the saved widget file, not measured on screen.
 - **It doesn't cover** lines drawn by `WBP_Dialogue` (Inkpot, and a chart's Play Lines box), or the pier walk's own larger text, which has a dark box (`BP_PW_Subtitles`).
 - **Low on the screen on purpose:** in Tony's scenes the wheel is never up during a line. A scene that shows both at once needs the subtitles moved.
 - **Open:** Jordan's Dec 21 rule is that subtitles are always on, with the speaker's name in bold. Here the name isn't bold. The rule stands until Jordan says otherwise.
+- **Seen in Unreal, Dec 30:** over the pier's wet deck the text is hard to read. Proposed to Tony, not sent yet: a dark see-through box, larger text, and the name in bold.
 
 ## Tony's defaults (Dec 23, proposed)
 Tony has staged all of Declan's pitch as a chart playing Level Sequences, in the test map `Megavan_DeclanPitch_Test`. Since Dec 24 its charts and sequences are in the pier's mission folder, `Missions/ProloguePier`, and all 35 lines play in an automated run. `CONVERSATIONS.md` in the Unreal project says how to build one. Tony set these four along the way. None clashes with a decision here, so they stand as Tony's proposals until Jordan changes one.
