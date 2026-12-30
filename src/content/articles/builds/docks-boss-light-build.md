@@ -142,4 +142,8 @@ On the far crane's water side, under a deck carried by the lower beam. The flang
 - Assets go in `/Game/Megavan/Props/BossLight` and reuse the materials of the [[Docks camera and spotlight build]].
 - Art check on the model, Dec 24: lock with fixes, and the fix is made. Night test, Dec 25: it reads as an eye with armour round it from 30 m, and three of them cost 0.6 ms on the GPU (beams not counted). Colours and glows are on [[Docks camera and spotlight build]]. Later: check its shadow edges under the real docks lamps.
 
+## Review page
+
+Jordan, Dec 30: "I just really want to look at the asset and its different states." [Boss light review](https://claude.ai/artifact/58y1sNtDBUAxHY7veaATX7) shows this model in the browser (private to Jordan until shared). It has every state, the game's rules for hunting, and the numbers from bay 10 of the [[Docks security test area]]. The beam and glow are simpler than in Unreal. Numbers changed there reach no level by themselves. Source: `/mnt/project-files/docks-security/boss-light-page/`.
+
 Files: `/mnt/project-files/docks-cranes/camera-and-light/boss-light/`. See also [[Docks stealth test build]].
