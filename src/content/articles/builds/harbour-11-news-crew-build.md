@@ -2,12 +2,12 @@
 title: "HARBOUR 11 news crew build"
 type: "build"
 canon: "Canon"
-summary: "The HARBOUR 11 reporter and camera operator for the live report beside the news van: finished background people in Unreal with temporary poses, in no level yet. They wait for the pier to be free."
+summary: "The HARBOUR 11 reporter and camera operator for the live report beside the news van: background people with temporary poses, placed and saved in the pier car park."
 aliases: ["News crew", "HARBOUR 11 reporter", "HARBOUR 11 camera operator"]
 tags: ["production", "pier", "characters", "prologue"]
-fields: {"area": "The pier car park", "level": "None yet", "status": "In Unreal, not placed", "lead": "Character Art Lead, Art Director", "updated": "2026-12-27"}
+fields: {"area": "The pier car park", "level": "LVL_MV_Prologue_Pier", "status": "Placed in the pier, poses temporary", "lead": "Character Art Lead, Art Director", "updated": "2026-12-30"}
 related: ["Prologue vehicles build", "HARBOUR 11"]
-source: "Thread \"Mock up the HARBOUR 11 news van\" (Dec 24 to 27)"
+source: "Thread \"Mock up the HARBOUR 11 news van\" (Dec 24 to 30)"
 decisions:
   - date: 2026-12-24
     text: "The live report needs its reporter and camera operator. Made as background people; the main cast stays with Tony."
@@ -19,6 +19,30 @@ decisions:
     text: "Download the reporter's new face textures from Epic's MetaHuman service, this once. Any other use of that service is asked first. Picked on a decision card."
     quote: "Download the new face"
 gallery:
+  - src: /images/harbour-11-news-crew-build/placed-near.jpg
+    caption: "The live report in the pier car park at night, with the softened work light."
+    kind: capture
+    status: Working
+    date: 2026-12-30
+    source: "project-files/vehicles/unreal-captures/dec30-news-crew-cable/"
+  - src: /images/harbour-11-news-crew-build/placed-reporter.jpg
+    caption: "The reporter from about 3 m, in the car park."
+    kind: capture
+    status: Working
+    date: 2026-12-30
+    source: "project-files/vehicles/unreal-captures/dec30-news-crew-cable/"
+  - src: /images/harbour-11-news-crew-build/placed-operator.jpg
+    caption: "The camera operator from the front, in the car park."
+    kind: capture
+    status: Working
+    date: 2026-12-30
+    source: "project-files/vehicles/unreal-captures/dec30-news-crew-cable/"
+  - src: /images/harbour-11-news-crew-build/placed-plaza-zoom.jpg
+    caption: "Enlarged from the plaza at eye height: the hedge hides the crew from the chest down."
+    kind: capture
+    status: Working
+    date: 2026-12-30
+    source: "project-files/vehicles/unreal-captures/dec30-news-crew-cable/"
   - src: /images/harbour-11-news-crew-build/pair.jpg
     caption: "The reporter and camera operator with the live-report equipment, in a plain test scene."
     kind: capture
@@ -46,10 +70,12 @@ gallery:
 ---
 Two background people for the live report in the pier car park. The player normally passes 5 to 15 m away. The approved mockup is on [[Prologue vehicles build]].
 
-## State (Dec 27)
-- **In Unreal:** `/Game/Megavan/Characters/NewsCrew`. Use `BP_News_Reporter_Dressed` and `BP_News_Operator_Dressed` in `NewsCrew/Job2`. In no level, and not in Diversion.
-- **Art Director:** lock with fixes for both, for background use. The fixes were made after that review and haven't been reviewed again.
-- **Waiting on:** Tony finishing with the pier level.
+## State (Dec 30)
+- **Placed and saved** in `LVL_MV_Prologue_Pier`: `HB_NewsVan_Reporter`, `HB_NewsVan_Operator`, a hidden block in each so nobody walks through them, and `HB_NewsVan_CrewFill`, a 2 cd light on the operator's front. Tag `NewsVan_Crew`, Outliner folder `Harbour_Waterfront/NewsVan`. Not in Diversion.
+- **The people:** `BP_News_Reporter_Dressed` and `BP_News_Operator_Dressed` in `/Game/Megavan/Characters/NewsCrew/Job2`.
+- **Cost:** about 0.5 ms from the plaza and 1.1 ms from 3 m, on Jordan's PC at medium quality.
+- **Art Director, on the placed crew:** operator lock; reporter and scene lock with fixes. The microphone cable has passed. Still open: the coat reads too pale and clean, and the hedge behind looks like plastic when the work light hits it.
+- **From the plaza** the hedge hides them from the chest down, and the reporter's back is turned. Lowering the hedge there is a proposal, waiting on Jordan.
 
 ## Who they are
 - **Reporter:** 168 cm, honey-blonde layered hair with darker roots, long belted tan trench coat, cream shirt, and a stick microphone with a navy 11 cube.
@@ -59,11 +85,11 @@ Two background people for the live report in the pier car park. The player norma
 ## Poses are temporary
 `A_News_Reporter_Standin` and `A_News_Operator_Standin` are nearly still 4-second loops. Animation is Tony's; Tony can replace or delete them. Both people use their own copy of the MetaHuman Common files, so the cast's animations need a compatible-skeleton link first.
 
-## Placing them
-- The news van is at (-9700, 9040), ground 13, yaw -90. In the van's own space, in cm: reporter (200, 420) yaw 180, operator (220, 162) yaw 0.
-- Turn the umbrella -120 degrees about its own pivot, because its pole goes through the operator's head. Swap the case for `SM_LiveReport_Case_Bare`: they hold the microphone and headphones now.
-- At 60 cd the work light burns out her coat. Start at about 20 cd.
-- The operator is nearly a silhouette at night from 2 m. Give him some light from the side or behind.
+## Where they stand
+- The van's equipment is at (-9700, 9040), ground 13, yaw -90. In its own space, in cm: reporter (200, 420) yaw 180, operator (220, 162) yaw 0. In the level that is (-9280, 8840) and (-9538, 8820).
+- On `HB_NewsVan_LiveReport` the umbrella is turned -120 degrees, because its pole went through the operator's head, and the case is `SM_LiveReport_Case_Bare`: they hold the microphone and headphones now.
+- **Work light:** 14 cd, outer cone 28.5 degrees. It was 60 cd and 38 degrees, which burnt out the reporter's coat.
+- `place_news_crew.py` places, tunes, checks and undoes all of this. Stop Play first.
 
 ## Hair levels: check this on other MetaHumans
 - On medium quality (`r.SkeletalMeshLODBias` 1) a body starts at level 1 even at 2 m. With the usual hair mapping in LODSync, (3,5,7), she showed the rough far-away "helmet" hair up close. Pictures that force level 0 hide this.
@@ -71,10 +97,14 @@ Two background people for the live report in the pier car park. The player norma
 - In these hair assets only levels 3, 5 and 7 draw anything. Level 4 leaves her bald.
 - **For Tony:** the main cast may have the same problem on medium quality. Nobody has checked, and nothing of the cast was changed.
 
+## Thin parts: keep one mesh level
+The microphone cable had a gap at knee height, because Unreal's simpler mesh levels dropped part of the thin tube, and medium quality starts at the second level even close up. `SKM_News_Mic` now has only its full mesh (4,547 vertices). Do the same for any thin cable or strap on a character.
+
 ## Known faults
-- A small pale patch under the operator's raised arm. It isn't the normal map, and it stays grey whatever the jacket's material is. The guess is broken corner data on a few armpit triangles. Fix it together with the placing, not on its own.
+- The reporter's cuff covers part of the microphone hand. Best fixed with the final pose.
+- The pale patch under the operator's raised arm wasn't seen again after `M_News_Cloth2` got a specular of 0.1 (Dec 30).
 - A thin dark line on his upper sleeve, seen close up.
 - Her neck looks older than her face, his moustache droops at the ends, and the coat is a bit clean.
 
 ## Files
-`vehicles/news-van/crew/` in the project files. Each `unreal/job*` folder has its README; the newest Blender files and scripts are in `job6-last-fixes/source/` and `job5-cloth/source/`. The note for Tony is `note-for-tony-news-crew.md`.
+`vehicles/news-van/crew/` in the project files. Each `unreal/job*` folder has its README; the newest Blender files and scripts are in `job6-last-fixes/source/` and `job5-cloth/source/`. The newest placing script is in `job8-cable/`. The note for Tony is `note-for-tony-news-crew.md`.
