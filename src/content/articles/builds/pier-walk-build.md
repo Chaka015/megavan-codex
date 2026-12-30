@@ -5,9 +5,10 @@ canon: "Draft"
 summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: the walk with Declan, Wren and Lu, Declan's goodbye, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 3 to 4 minutes."
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 8 in the level, not in Diversion. Waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2026-12-30"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 8 in the level. In Diversion since commit 127 (Dec 30). Waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2026-12-30"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
-gallery: [{"src": "/images/pier-walk-build/second-review-dec-30.jpg", "caption": "The six findings of the second pier review, from Play: test figures, Gabe's hair, the coffee cart's back, the Otter's benches, the cafe tables and a lamp in the grass.", "kind": "capture", "status": "Working", "date": "2026-12-30", "source": "/mnt/project-files/level-review/round2/board/"}]
+gallery: [{"src": "/images/pier-walk-build/second-review-dec-30.jpg", "caption": "The six findings of the second pier review, from Play: test figures, Gabe's hair, the coffee cart's back, the Otter's benches, the cafe tables and a lamp in the grass.", "kind": "capture", "status": "Working", "date": "2026-12-30", "source": "/mnt/project-files/level-review/round2/board/"}, {"src": "/images/pier-walk-build/review-fixes-saved-dec-30.jpg", "caption": "The saved pier in Play: people by the coffee tables and in the market, the coffee cart's sign, and the new terrace tables.", "kind": "capture", "status": "Working", "date": "2026-12-30", "source": "/mnt/project-files/level-review/round2/"}]
+decisions: [{"date": "2026-12-30", "text": "Eight finished townspeople go on the pier in place of the nearest black test figures, and Tony is told (\"Put them in, tell Tony\")."}, {"date": "2026-12-30", "text": "The second review's four small fixes stay: the Black Seam sign on the coffee cart, clean bench seats, new terrace tables and the sunk lamp (\"Keep all four\")."}]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
 
@@ -169,11 +170,11 @@ Files: `/mnt/project-files/pier-walk/` (`build/` for the scripts, `build-results
 
 ## Second level review, Dec 30
 
-A fresh look at the pier with version 8 and Tony's new characters in, from 26 pictures in Play. The news crew went in just afterwards. Everything here is a proposal from Claude. Miro: [Level review 4](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694496599061).
+A fresh look at the pier with version 8 and Tony's new characters in, from 26 pictures in Play. The news crew went in just afterwards. The findings are Claude's. Jordan approved the fixes for 1 and 3 to 6 on Dec 30, and they are saved in the level. Miro: [Level review 4](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694496599061).
 
 ![The six findings in Play](/images/pier-walk-build/second-review-dec-30.jpg)
 
-| # | What the player notices | Fix | Who |
+| # | What the player notices | First idea | Who |
 |---|---|---|---|
 | 1 | Black test figures stand all along the walk. In the market one's arm crosses Gabe's back. | Try the finished people from [[Guards, dock workers and townsfolk (Dec 29)]] in the nearest spots, 3 m or more from the camera | Environment and Gameplay; Tony checks the skeletons |
 | 2 | Gabe's hair breaks into gold and white chips under every lamp. It was smooth on Dec 24, so it probably came with the new Gabe. Seen at Medium quality only. | Check the hair under the pier's lamps | Tony |
@@ -182,8 +183,25 @@ A fresh look at the pier with version 8 and Tony's new characters in, from 26 pi
 | 5 | The tables and chairs by the promenade are bare and boxy. | A free Fab set, or a small set of our own | Props |
 | 6 | A grey floodlight (`HB_WF_FA_L_BedTree_Fix`) sits in stretched grass under the trees. | Paint it, hide it by the hedge, fix the grass scale | Environment |
 
-- **Where Gabe stopped, not faults:** the review walks him in straight lines, and three of them seem to run into things meant to be solid: the border hedge at (-8554, 9991), the parked hatchback at (-9346, 11676) and the waiting orc at (-4661, 15817). Read from the level survey, not yet confirmed in Unreal.
-- **Two bottles** in the security room (`HB_PierWalk2_Bottle0` and `_Bottle11`) show the engine's grid in one slot. The fix is packed, not run yet: `level-review/round2/fixes/PierReview2_fixes_dec30.zip`.
+### In the level since Dec 30
+
+Saved, and in Diversion as commit 127. The checks pass after a reload and the pictures in Play look right. Three of the pier walk's eight test plays ran afterwards and passed (`in_the_way`, `explore`, `with_them`); Jordan had the other five cut. The pier is Tony's now, so nothing more of ours is saved there until Tony says which parts are being changed.
+
+![The saved pier in Play](/images/pier-walk-build/review-fixes-saved-dec-30.jpg)
+
+- **1, eight people** (`HB_PierPeople_*`): PromOffice, TownDwarfMan, PromSteward and TownElfMan by the coffee cart and tables, TownElfWoman by the fountain, PromDeckhand by the trees, TownOrcFishmonger and TownDwarfWoman in the market. They stand still, 3 m or more from the walk, with no cost in frame time (about 25 ms before and after). 22 of the 39 `HB_WF_FA_Crowd_*` figures are hidden in the game, not deleted. The eight under the new people still block Gabe. 17 further off and the walkers are unchanged. Temporary: arms hang off the body, and Tony still has to check the skeletons.
+- **2, Gabe's hair:** open, for Tony.
+- **3, coffee cart:** the approved Black Seam advert as an old enamel sign on the back door, and two milk crates.
+- **4, Otter benches:** the pads used a chipped vehicle paint. They now have a plain worn leather, `M_PierBench_Leather`. `MI_OTP_StoolPadOxblood` has the same chips, so don't use it for this. Three tables and a chair moved clear of the benches.
+- **5, terrace tables:** five folding sets from Poly Haven (free, CC0), with mugs and ashtrays, replace the nine plain pieces, which are hidden.
+- **6, lamp:** a sunk fitting like the fountain's replaces the bare floodlight, which is hidden.
+
+New pieces carry the tag `PierLooks` or `PierPeople`. Copies of the old actor files are in `Saved/Backups/PierLooks_before` and `PierPeople_before`. Scripts and pictures: `/mnt/project-files/level-review/round2/trial/` and `people-trial/`.
+
+### Also from this review
+
+- **Where Gabe stopped, not faults:** the review walks him in straight lines, and three of them run into things meant to be solid: the border hedge at (-8554, 9991), the parked hatchback at (-9346, 11676), and the corner between the foot rail and the waiting orc at (-4661, 15817). Confirmed in Unreal.
+- **Two bottles** in the security room (`HB_PierWalk2_Bottle0` and `_Bottle11`) showed the engine's grid in one slot. Fixed and saved.
 - **Speed:** 20 to 24 ms a frame, up from 17 to 20 in the first review. The processor sets the pace. Worst single frame 71 ms, near the orc. 236 lights near the route, 72 with shadows. The first review's light counts were too low, because its script left out plain point lights.
 - **On purpose:** the pale square panel on Slack Tide's side is Jordan's mismatched panel.
 
