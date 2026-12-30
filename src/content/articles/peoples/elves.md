@@ -28,6 +28,11 @@ relations:
     kind: controls
     note: secretly, through human fronts (working)
 gallery:
+  - src: /images/elves/elf-clothes-dec-30.jpg
+    caption: "Elf clothes, street first: a ferry steward and a night-club singer"
+    kind: concept
+    status: Approved
+    date: 2026-12-30
   - src: /images/elves/elven-docks.jpg
     caption: "The elven docks: elves frozen on their piers, staring into the glow"
     kind: concept
@@ -53,6 +58,10 @@ gallery:
     date: 2026-11-24
     source: Drive
     source_url: https://drive.google.com/file/d/1Zfp5bzJXbWv-WOGE0HfR72cQM5CAjJZi/view
+decisions:
+  - date: "2026-12-30"
+    text: "Elf clothes are street first: 1990 street shapes cut from traditional elven cloth, plus worn tech. Picked from two painted directions; A was street first. (3:41 PM PT)"
+    quote: "i like the dwarves in b and the elves in a"
 ---
 ## Overview
 Elves come from Vancouver Island, whose mountain spine and old-growth rainforest are a natural border and which sits near the glow pockets. Elves kept the peace inside strong borders. They are put off by orc brutishness but empathize with orcs, despise [[Humans]] as crude, crass conquerors, and came to see [[Dwarves]] as better because they didn't enslave other races to the same degree.
@@ -81,6 +90,15 @@ Elves are the natural magic people. Raw, the [[The glow|glow]] draws them almost
 
 ## Elves and tech
 Elven tech definitely exists (Nov 16); how it looks and where it shows is open, since the art rule keeps elven forms off machines. Working, not locked: new-money elves own and run tech and weapons companies while humans and dwarves supply the machinery. This sits against the line that elves make the core cyber tech, so the split is still open.
+
+## How elves dress
+Street first (Jordan, Dec 30, picked from two painted directions): bold 1990 street shapes cut from the elves' own cloth, with worn tech as part of the outfit.
+
+- **Traditional part:** long art nouveau curves, asymmetric fronts, tall sculpted collars, large leaf-vein quilting and seams, curved enamel clasps.
+- **1990 part:** big shoulders, cropped jackets, long coats over a zip-up track top.
+- **Tech:** slim wrap-around display glasses, a worn radio unit, a throat microphone.
+
+The details are Claude's reading of the approved painting. Curved clasps are for elves and straight stepped ones for dwarves, so the two can be told apart.
 
 ## Names
 Elf names are tied to memory, a living record of the line, with years as a hook. Whether the number means age, the length of the line or years since a defining memory is undecided; a softer option is a normal name with the years in a title.
