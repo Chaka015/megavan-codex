@@ -29,7 +29,7 @@ Scripted and with simulated keys, so nobody has judged the feel yet.
 ## On Tony's mission chart
 **Ran in Unreal on Dec 25:** 29 of 29 checks, the older run test 8 of 8 on both ways, and it plays with simulated keys in 53 seconds. After a wipe past the split it starts again at the split with the light awake.
 
-`MC_GB_LastRun`, 22 boxes since Dec 30, in a copy of the grey level, `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun`. The older level `LVL_MV_GB_Getaway` stays as it was.
+`MC_GB_LastRun`, 19 boxes since Dec 30, in a copy of the grey level, `/Game/Megavan/Greybox/Mission/LVL_MV_GB_LastRun`. The older level `LVL_MV_GB_Getaway` stays as it was.
 
 | The chart decides | Our `BP_MV_GB_LastRun` keeps |
 |---|---|
@@ -46,9 +46,12 @@ Scripted and with simulated keys, so nobody has judged the feel yet.
 
 **Goals on screen since Dec 30.** The level had no on-screen display, so the two goals never showed, only debug lines for 6 seconds. `BP_MV_GB_Display` is now in it. "Drop the gunner in the headlights" (21) and "Get to the boat" (22) stay up with a marker until they are done. Tests: goals 5 of 5, the last run 29 of 29. Undo: `LastRunGoals.zip` in `/mnt/project-files/mission-charts/ray-scene/`.
 
-Still a debug line: the hint "Swap to Wren (Tab)". It leaves after 6 seconds and names the wrong button for a pad.
+**"Swap to Wren" is a real prompt since Dec 30.** While you play Gabe in the empty bay and the gunner lives, the screen says PINNED DOWN and "Swap to Wren", with TAB or the pad's R1. It goes when you swap or the gunner dies, and comes back if you return to Gabe too early. While it is up, the swap button always goes to Wren, never to Lu. Tests: 6 of 6, then the last run 29 of 29. Undo: `LastRunSwapHint.zip`, same folder.
 
-**A log warning to ignore:** "flow 3 entered 'More soldiers', where flow 2 was", in a loud run. The soldiers are already called at the truck, and the timer sets the same fact again. `CallMore` in our Blueprint answers only the first time.
+- It needs two things, in the docks too: a hidden box tagged `GB_Pinned` over the bay, and the gunner set as `LaneGuard` on the display.
+- `MC_GB_LastRun` is changed in place. Don't rebuild it from an older `last_run_chart.py`, or the debug lines come back.
+
+**Log warnings to ignore:** "Loud at the truck" has no wire on False. In a quiet run that way ends on purpose, and the timer calls the soldiers. And "flow 3 entered 'More soldiers', where flow 2 was", in a loud run. The soldiers are already called at the truck, and the timer sets the same fact again. `CallMore` in our Blueprint answers only the first time.
 
 ## What is playable
 | Part | Playable or cutscene |
