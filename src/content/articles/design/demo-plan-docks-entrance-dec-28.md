@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "A reason for every vehicle in front of Gate 1: a two-lane road to the gate, four numbered truck places, guards' and dock crew parking and a worn footpath. Paint, paving over the train tracks and four parked cars; no truck, guard or wall moves. In the docks test copy since Dec 28; the real docks wait for Jordan."
 aliases: ["Docks entrance layout", "Truck lot layout"]
 tags: ["design", "prologue", "docks"]
-fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 348, "updated": "2026-12-29"}
+fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 348, "updated": "2026-12-30"}
 related: ["The truck lot", "The first gate", "Gate 1 build", "Gate 1: the orcs and the container", "Demo plan: Docks goals (Dec 26)"]
 source: "Jordan's play notes of Dec 28, 2026"
 decisions:
@@ -16,8 +16,14 @@ decisions:
     text: "Build the lit truck sign at the turn and save it in the docks test copy if its checks pass. The words are placeholders. The real docks stay as they are."
     source: "Jordan picked 'Build the sign' on a decision card, Dec 29, 12:37 PM Vancouver time"
 gallery:
+  - src: /images/demo-plan-docks-entrance-dec-28/sign-in-game.jpg
+    caption: "The lit truck sign in the game, test copy only: arriving at the lot before and with it, from the landing, and close. The words are placeholders."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-30
+    source: "project-files/docks-kit/entrance-layout/way-in/results/"
   - src: /images/demo-plan-docks-entrance-dec-28/way-in-sign.jpg
-    caption: "The approved drawing: a lit truck sign on the lamp post at the turn. Game pictures with the sign drawn on; left today, right with the sign. The built one hangs 40 cm higher."
+    caption: "The approved drawing: a lit truck sign on the lamp post at the turn. Game pictures with the sign drawn on; left today, right with the sign. The built one hangs 1.3 m higher."
     kind: "concept"
     status: "Working"
     date: 2026-12-28
@@ -76,10 +82,10 @@ All words on the ground are placeholders.
 ## Showing the way in from the landing
 - **Tried and dropped, Dec 28:** a lamp where the road starts. It kept the hiding gaps dark, but from where the crew arrive it hardly showed. It was never saved.
 - **Approved Dec 29, for the test copy:** a lit truck sign on `Docks_LotLamp_05`, the lamp post at the turn, facing people and trucks coming from the east. 4.2 x 2.0 m. Same family as the lit signs on [[Freight shed build]]. The words, "GATE 1, ALL TRUCKS", are placeholders. The face glows and adds no light of its own.
-- **How it should read, from the drawing:** from the landing, about 120 m away, it is a small bright patch at the end of the quay. On arriving at the lot it reads clearly, at the left of the view.
-- **State, Dec 29:** modelled and art-reviewed. Not in the game yet: the package waits for its turn in the Unreal editor.
-- **The model:** `SM_MV_GateSign`, one mesh, 11,738 triangles, clamped and stayed to the post. It reuses the shed signs' housing, post and lit-face materials and the dock cranes' steel; only the face (`MI_MV_GateSign`) and its two textures are new. The underside is 5.0 m up, 40 cm higher than drawn, because the paving under it is 31 cm high.
-- **To check in the game:** trams and trucks clear it, the hiding gaps stay dark, and which brightness fits (Glow 0.60, 0.85 or 1.15; the shed's signs are 0.6 to 0.9).
+- **State, Dec 30:** saved in the docks test copy. The hiding gaps are as dark as before, and the frame cost rose by about 0.1 ms.
+- **How it reads in the game:** from the landing it is a small lit sign with a right arrow, and "GATE 1" is only just readable. From about 75 m it is clear, and at the lot it can't be missed.
+- **The model:** `SM_MV_GateSign`, one mesh, 11,950 triangles, clamped and stayed to the post. It reuses the shed signs' housing, post and lit-face materials and the dock cranes' steel; only the face (`MI_MV_GateSign`) and its two textures are new. The underside is 5.86 m up, 1.3 m higher than drawn: the truck cabs are 5.0 m tall and stand on 31 cm of paving, and the tram's roof is at 5.65 m. Measured air: 41 cm over the cabs, 19 cm over the tram.
+- **Waiting for its turn in the editor:** a dimmer face (Glow 0.60, now 0.85) and a darker paint of its own for the case, because the lamp above burns the back out. Also a look at whether its thin edges shimmer while walking.
 - **To take it down:** `gate_sign.remove()`. Never `entrance.undo()`, which takes out the whole entrance. Files: `/mnt/project-files/docks-kit/entrance-layout/way-in/`.
 
 ## The build for the test copy
