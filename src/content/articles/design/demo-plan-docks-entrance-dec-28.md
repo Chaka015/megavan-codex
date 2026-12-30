@@ -17,7 +17,7 @@ decisions:
     source: "Jordan picked 'Build the sign' on a decision card, Dec 29, 12:37 PM Vancouver time"
 gallery:
   - src: /images/demo-plan-docks-entrance-dec-28/sign-in-game.jpg
-    caption: "The lit truck sign in the game, test copy only: arriving at the lot before and with it, from the landing, and close. The words are placeholders."
+    caption: "The lit truck sign in the game, test copy only: arriving at the lot before and with it, close, and its plain back from the road. The words are placeholders."
     kind: "capture"
     status: "Working"
     date: 2026-12-30
@@ -85,7 +85,8 @@ All words on the ground are placeholders.
 - **State, Dec 30:** saved in the docks test copy. The hiding gaps are as dark as before, and the frame cost rose by about 0.1 ms.
 - **How it reads in the game:** from the landing it is a small lit sign with a right arrow, and "GATE 1" is only just readable. From about 75 m it is clear, and at the lot it can't be missed.
 - **The model:** `SM_MV_GateSign`, one mesh, 11,950 triangles, clamped and stayed to the post. It reuses the shed signs' housing, post and lit-face materials and the dock cranes' steel; only the face (`MI_MV_GateSign`) and its two textures are new. The underside is 5.86 m up, 1.3 m higher than drawn: the truck cabs are 5.0 m tall and stand on 31 cm of paving, and the tram's roof is at 5.65 m. Measured air: 41 cm over the cabs, 19 cm over the tram.
-- **Waiting for its turn in the editor:** a dimmer face (Glow 0.60, now 0.85) and a darker paint of its own for the case, because the lamp above burns the back out. Also a look at whether its thin edges shimmer while walking.
+- **Finished after two small fixes, Dec 30:** the face glows at 0.60, and the lamp's light skips the sign. The lamp hangs about a metre away and burned the back white, even with darker paint, and made the thin edges shimmer. The placed sign is on lighting channel 1 while the lamps are on channel 0. This works on a Nanite mesh in our engine version.
+- **If it's ever placed again,** in the real docks for example, set the lighting channel on the placed sign, because it isn't stored in the mesh (`gate_sign_fix2.shield()`).
 - **To take it down:** `gate_sign.remove()`. Never `entrance.undo()`, which takes out the whole entrance. Files: `/mnt/project-files/docks-kit/entrance-layout/way-in/`.
 
 ## The build for the test copy
