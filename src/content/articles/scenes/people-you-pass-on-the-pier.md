@@ -1,0 +1,130 @@
+---
+title: "People you pass on the pier"
+type: scene
+voice: {code: PPL, used: {NEW: 2}}
+canon: Proposed
+summary: "The background characters Gabe mildly interacts with, all on one page: who they are, what they do, the spot they're in and how it's built, and every line they say. Starts with the pier; the newsstand man is the first who talks to Gabe directly."
+aliases: ["Background characters", "Environmental characters", "Background people", "Newsstand man"]
+tags: ["prologue", "pier", "characters"]
+fields:
+  mission: "[[Prologue: the pier]]"
+  kind: barks
+  location: "[[Victoria harbourfront]]: the forecourt plaza, the promenade and the market row"
+  cast: "The newsstand man, market sellers, passers-by, the busker, the HARBOUR 11 news crew"
+  status: Written
+related: ["The walk to the checkpoint", "Patched jacket man (Shark Cop cap)", "Guards, dock workers and townsfolk (Dec 29)", "HARBOUR 11 news crew build", "Otter forecourt build"]
+decisions:
+  - date: 2026-12-31
+    text: "Background characters the player mildly interacts with share one organized page, instead of a page each: what they do, their area and how it's built."
+    quote: "just grouping all of the characters that make up the sort of environmental characters that you mildly interact with should all kind of belong on one page in an organized manner"
+  - date: 2026-12-31
+    text: "The newsstand man looks up when Gabe comes close, says his first line and goes back to reading. If Gabe stands there much longer he says his second. Those are his only two lines. Jordan records them."
+    quote: "And those will be the 2 lines. And then after that, it'll just be that."
+  - date: 2026-12-31
+    text: "Once the new cat model is ready, it goes where the present cat is, with a lot of purring."
+    quote: "Then once we have the cat model, we'll put the cat where it is now, and a lot of purring sound."
+---
+## Overview
+
+One page for everybody who makes the pier feel lived in without being part of the story. A new background character gets a row and their lines here, not a page of their own. Longer build notes stay on the build pages linked below.
+
+The newsstand man's words and behaviour are Jordan's. The other lines here are unreviewed drafts, moved from [[The walk to the checkpoint]] on Dec 31 with the same words and voice IDs.
+
+State on Dec 31, 2026:
+
+| Who | Where | What they do | In the game? |
+| :-- | :-- | :-- | :-- |
+| Newsstand man | The newsstand | Reads, looks up, looks at the cat. Will speak to Gabe | He is. His reaction and lines are being built |
+| The cat | The newsstand | Sits by the counter | A stand-in cat is. The new cat and its purring aren't |
+| Noodle seller | Noodle cart, promenade | Calls out as Gabe passes | Voice only |
+| Tonics seller | TONICS booth, market | Calls out as Gabe passes | Voice only |
+| Fishmonger | Fresh fish stall, market | Calls out as Gabe passes | Voice at the stall. The orc fishmonger figure stands elsewhere in the market |
+| Passer-by | In the crowd | Talks about the glow | Voice only |
+| Eight townspeople | Coffee cart, fountain, trees, market | Stand still | Yes, no lines |
+| Busker | Market row | Plays a keyboard | A plain mannequin, no sound |
+| Reporter and camera operator | Car park | Film a live report | Yes, no lines here |
+
+"Voice only" means the line plays but no finished figure has been made or placed for that person.
+
+## The newsstand
+
+![Gabe on the plaza and the newsstand man at work](/images/patched-jacket-man/at-the-newsstand.jpg)
+
+**The spot.** A small steel news kiosk on the cobbled plaza outside the Otter, south of the fountain. It is 2.2 by 3 m, with a timber counter, a propped-up flap, shelves of magazines, a strip light inside and a lit NEWS sign above. A payphone and two news boxes stand beside it. The stand's name is MILE ZERO NEWS ([[The Mile Zero Gazette]]). Jordan signed the corner off on Dec 9: see [[Otter forecourt build]].
+
+**The man.** Human, long grey hair, full grey beard, a black denim jacket covered in band patches, and a Shark Cop cap. He has no name yet. He leans on the counter over an open magazine in a 12 second loop: he reads, looks up, then looks toward the cat. His look, files and known faults are on [[Patched jacket man (Shark Cop cap)]]. He is in the pier level as `HB_WF_FA_Kiosk_SharkCop`, saved, not in Diversion.
+
+**What he does when Gabe comes over** (being built, not in the game yet):
+
+1. Gabe comes close. He looks up, says his first line and goes back to reading.
+2. Gabe is still standing in front of him a good while later. He says his second line, once.
+3. After that he just reads.
+
+| Trigger | Speaker | Variants |
+| :-- | :-- | :-- |
+| Gabe comes close | NEWSSTAND MAN | "Hey, how's it going? Let me know if I can help you." # vo: NEW_PPL_001 |
+| Gabe stays in front of him much longer | NEWSSTAND MAN | "Well, let me know if you need anything." # vo: NEW_PPL_002 |
+
+**The cat.** The present one is `HB_WF_FA_Kiosk_Cat_Hero`, on the paper stack. A tortoiseshell based on Jordan's own cat is being made to take the same place, with a lot of purring.
+
+**To watch:** his model was passed for about 3 m away, not for dialogue close-ups, and Gabe will stand nearer than that when he talks.
+
+## The market row
+
+**The spot.** A line of pitches along the Wharf Street side of the forecourt, counters facing the walk: REPAIRS, fish and chips, the busker, then TONICS. Three finished stalls stand across the lane: tapes and paperbacks, luck and charms, and fresh fish. The noodle cart is on the promenade, by the planted bed. How they're built: [[Booth and cart upgrade]], [[Pier stalls, ramp and steps build]].
+
+**What the sellers do.** Each calls out as Gabe walks past. Nobody needs an answer. Their lines play in the pier walk ([[Pier walk build]]).
+
+| Trigger | Speaker | Variants |
+| :-- | :-- | :-- |
+| Gabe passes the noodle cart | NOODLE SELLER | "Hot broth! Keeps the damp out!" # vo: NOO_WTC_001 / "You look like you need a bowl, friend. Or a week's sleep." # vo: NOO_WTC_002 |
+| Gabe passes the tonics booth | TONICS SELLER | "Nerves, sleep, bad knees, all one bottle!" # vo: TON_WTC_001 / "It's not medicine, love. It's better than medicine." # vo: TON_WTC_002 |
+| Gabe passes the fish stall | FISHMONGER | "Caught this morning! Don't ask me where!" # vo: FIS_WTC_001 / "Half price if it isn't glowing." # vo: FIS_WTC_002 |
+| Gabe listens to the crowd | PASSER-BY | "My cousin's boat went right over it. He won't talk about it." # vo: PAS_WTC_001 / "It's a mineral. They said it's a mineral." # vo: PAS_WTC_002 |
+
+**The busker** is on the market row, about 40 m from the pub door: a keyboard on a stand, an amp, an open case, a clip lamp and a tarp. The kit is signed off. The player is still a plain mannequin (`HB_WF_FA_Busker`), and there is no music yet, because the music is Jordan's call. In the walk's script the busker finishes a song and nobody claps.
+
+## The townspeople
+
+![The saved pier in Play](/images/pier-walk-build/review-fixes-saved-dec-30.jpg)
+
+In the level since Dec 30, standing still, with no lines. They were made for looks at 3 m or more. Actors are `HB_PierPeople_*`. How they were made: [[Guards, dock workers and townsfolk (Dec 29)]] and [[AI 3D models: Meshy and Tripo]].
+
+| Who | Where they stand | Name in Unreal |
+| :-- | :-- | :-- |
+| Orc office man | Coffee cart queue | `PromOffice` |
+| Dwarf businessman | Coffee cart queue | `TownDwarfMan` |
+| Elf ferry steward | Café tables | `PromSteward` |
+| Elf man, made as the tape seller | Café tables | `TownElfMan` |
+| Elf woman in a pale raincoat | The fountain | `TownElfWoman` |
+| Dwarf deckhand in a yellow jacket | The trees on the promenade | `PromDeckhand` |
+| Orc fishmonger | The market, by the REPAIRS booth | `TownOrcFishmonger` |
+| Dwarf woman, made as the charm seller | The market, south end | `TownDwarfWoman` |
+
+**The spots.** The coffee cart is on the promenade's south edge, with a Black Seam sign on its back door and five folding café tables. The fountain is the eight-sided one in the middle of the plaza.
+
+Another 17 black test figures still stand further off.
+
+## The news crew
+
+A HARBOUR 11 reporter and camera operator film a live report beside their van in the pier car park. The player normally passes 5 to 15 m away and sees them over a low hedge. Their poses are temporary. Everything else is on [[HARBOUR 11 news crew build]].
+
+## Made, but not placed
+
+- **New versions of four people:** the deckhand, charm seller, steward and an Otter singer. Jordan liked all four on Dec 31. Swapping them in on the pier waits for Jordan's yes.
+- **A dwarf shopkeeper** (`PromShopkeeper`), for the promenade.
+- **Otter regulars:** a dwarf shipwright, a human pilot and an orc cannery worker, kept for the pub. The 16 patrons in there now are mannequins.
+
+All are on [[Guards, dock workers and townsfolk (Dec 29)]].
+
+## Background people elsewhere
+
+These have a part in a scene or in the fighting, so they stay where they are:
+
+- **The checkpoint's goblins and orc guard:** [[The seaplane checkpoint]].
+- **Carrick, behind the bar:** [[The Flying Otter: Declan's pitch]].
+- **The docks' orc workers and guards:** [[The docks run: barks]], [[Gate 1: the orcs and the container]] and [[The truck lot]].
+
+## Production
+
+Status: Written. The newsstand man's two lines are Jordan's words, and Jordan is recording them. Next: his reaction in the level, his recordings in Wwise, then the new cat.

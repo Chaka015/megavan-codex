@@ -20,7 +20,7 @@ Signed off on Dec 10. All saved in Unreal. Don't polish unless Jordan asks.
 - **Hero fountain** SM_FA_Fountain (24.6k tris) with water sheets and uplights.
 - **Edge kit:** 22 kerb, coping and hedge runs; pier drop with timber fascia, galvanised rail, bulkhead lamps, ramp cheek walls and deck nosing.
 - **Lighting:** 15 globe lamps (SM_FA_GlobeLamp), festoon poles and spans with a feeder pillar, two sodium lot lamps (2000 K spots under the lens).
-- **Kiosk corner:** SM_FA_Kiosk with a backlit NEWS lightbox (generic copy until the Lead Writer clears HALLORAN NEWS), a mannequin vendor reading a magazine, a metaball cat, payphone, two news boxes.
+- **Kiosk corner:** SM_FA_Kiosk with a backlit NEWS lightbox (generic copy until the Lead Writer clears HALLORAN NEWS), a vendor reading a magazine (since Dec 31 the man in the patched jacket, see [[People you pass on the pier]]), a metaball cat, payphone, two news boxes.
 - **Busker:** keyboard busker (MC Sample pack, am_SitPiano_Play_01) with keyboard, X-stand, amp, case, crate, music stand with clip lamp, tarp, and a fluorescent batten key light.
 - **Street furniture:** fingerpost, pay machine, lot sign (Canadian green circled P), five bins, five gullies, ten litter pieces.
 
