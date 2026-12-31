@@ -38,7 +38,7 @@ State on Dec 31, 2026:
 | Who | Where | What they do | In the game? |
 | :-- | :-- | :-- | :-- |
 | Newsstand man | The newsstand | Reads, looks up, looks at the cat. Speaks to Gabe | Yes. His words show on screen, without "Weirdo..." so far. Both lines are recorded; the voice isn't in yet |
-| Freya, the cat | The newsstand | Sits by the counter | Not yet. A stand-in cat is; Freya's model is approved, and the purring isn't in |
+| Freya, the cat | The newsstand | Sits on the papers, breathes, looks round, blinks slowly, purrs | Yes, since Dec 31, with her purr |
 | Noodle seller | Noodle cart, promenade | Calls out as Gabe passes | Voice only |
 | Tonics seller | TONICS booth, market | Calls out as Gabe passes | Voice only |
 | Fishmonger | Fresh fish stall, market | Calls out as Gabe passes | Voice at the stall. The orc fishmonger figure stands elsewhere in the market |
@@ -70,7 +70,11 @@ State on Dec 31, 2026:
 
 "Weirdo..." is quiet, said to himself and not to Gabe. It is part of the same recording, so it keeps the same voice ID.
 
-**Freya, the cat.** The present one is `HB_WF_FA_Kiosk_Cat_Hero`, on the paper stack. Freya, a tortoiseshell modelled on Jordan's own cat, will take the same place, with a lot of purring. Jordan approved her model on Dec 31. She isn't in the pier yet.
+**Freya, the cat.** A tortoiseshell modelled on Jordan's own cat, approved by Jordan on Dec 31 and in the pier level since that afternoon, saved, not in Diversion. She sits on the paper stack as `HB_WF_FA_Kiosk_Freya`, 45 cm tall. Her idle is 20 seconds long: she breathes, turns her head and blinks slowly. The purr (`HB_WF_FA_Kiosk_Freya_Purr`) keeps time with her breathing and fades out by about 9 m from the camera. The newsstand man's look toward the cat lands on her. The old stand-in cat is deleted, with a backup copy.
+
+![Freya on the papers beside the newsstand man](/images/patched-jacket-man/freya-at-the-newsstand.jpg)
+
+Known: the newsstand's lamp washes out her forehead, and a ledge above her eyes shows under it. A fix for her materials and brow is ready but not run; the lamp stays as it is. Her skeleton and idle are temporary, like his; the final ones are Tony's. The purr is made in code and plays through Unreal, not Wwise. Files are in `/mnt/project-files/newsstand-cat/`.
 
 **To watch:** his model was passed for about 3 m away, not for dialogue close-ups, and Gabe will stand nearer than that when he talks.
 
@@ -132,4 +136,4 @@ These have a part in a scene or in the fighting, so they stay where they are:
 
 ## Production
 
-Status: Written. The newsstand man's two lines are Jordan's words, and Jordan has recorded both. His reaction is in the level. Next: his recordings in the game with "Weirdo..." in the on-screen words, then Freya.
+Status: Written. The newsstand man's two lines are Jordan's words, and Jordan has recorded both. His reaction is in the level. Next: his recordings in the game with "Weirdo..." in the on-screen words. Freya is in.
