@@ -56,7 +56,7 @@ All in `/mnt/project-files/`, tested outside Unreal only.
 | 3 | `docks-goals/front/DocksFront.zip`, then `docks-warps/DocksKeys.zip` | `LVL_MV_GB_DocksGoals_Orcs`, shared with the test copy, so don't delete it with the copy |
 | 4 | `docks-size/docks-real/DocksWren.zip` | None |
 | 5 | `footsteps/FootstepsDocks.zip`, at any point | `LVL_MV_Prologue_Docks_Footsteps` |
-| 6 | `mission-charts/docks-story/scenes/DocksStoryScenes.zip`, `boat-getaway/LastRunReal.zip`, then `mission-charts/docks-story/DocksBackHalf/` | A story sublevel and `LVL_MV_Prologue_Docks_LastRun` |
+| 6 | `mission-charts/docks-story/scenes/DocksStoryScenes.zip`, `boat-getaway/LastRunReal.zip`, then `mission-charts/docks-story/DocksBackHalf.zip` with `prologue-chain/DocksToBoat.zip` | A story sublevel and `LVL_MV_Prologue_Docks_LastRun` |
 
 ## Known before it goes in
 - If all three go down, the docks start again from the landing, and the Gate 1 cutscene plays again (X skips it). Restarting partway waits for Tony's answer.
