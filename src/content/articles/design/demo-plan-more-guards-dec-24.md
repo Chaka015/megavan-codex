@@ -8,10 +8,26 @@ tags: ["design", "gameplay", "prologue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 345, "updated": "2026-12-25"}
 related: ["Demo plan: Docks stealth and hacking (Dec 23)", "Gameplay design: In-game screens (Dec 24)", "Docks stealth test build", "Docks frame time"]
 source: "Proposal by Claude, Dec 24, 2026, from Jordan's Dec 1 decisions on missions, enemies and combat"
-decisions: [{"date": "2026-12-25", "text": "The alarm clock and the two extra guards go into the docks: 45 seconds in sight brings two guards through the gate behind you, and going through Lu's gate with the alarm still on brings them ahead of you before Gate 2 after 10 seconds.", "quote": "Yes, put them in"}]
+decisions: [{"date": "2026-12-25", "text": "The alarm clock and the two extra guards go into the docks: 45 seconds in sight brings two guards through the gate behind you, and going through Lu's gate with the alarm still on brings them ahead of you before Gate 2 after 10 seconds.", "quote": "Yes, put them in"}, {"date": "2026-12-31", "text": "In the security test level the alarm clock counts down to calm: 45 seconds from the first sighting, about 15 of high alert, then 30 of low alert, then normal. Being seen again starts it over.", "quote": "when after they see you, you have 45 seconds until it returns to complete normalcy... maybe 15 seconds of heightened security, and then 30 seconds of low tier alert, and then back to normal / Yeah, from first sighting, that's correct. Or if you're then seen again."}]
 gallery: [{"src": "/images/demo-plan-more-guards-dec-24/more-guards.jpg", "caption": "What the alarm counts down to, in the grey test yard.", "kind": "map", "status": "Exploration", "date": "2026-12-24", "source": "/mnt/project-files/docks-more-guards/"}, {"src": "/images/demo-plan-more-guards-dec-24/ahead-plan.jpg", "caption": "The cut-off before Gate 2: where the two guards step out, and how to avoid them.", "kind": "map", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/morning/"}, {"src": "/images/demo-plan-more-guards-dec-24/lane-both-men.jpg", "caption": "Both guards in the lane before Gate 2, from the player's camera in the docks.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/morning/"}, {"src": "/images/demo-plan-more-guards-dec-24/alarm-in-the-docks.jpg", "caption": "The clock on screen in the docks, just after Gabe is reported.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-more-guards/in-the-docks/"}]
 ---
 The alarm strip Jordan approved on Dec 24 counts down to more guards, and this is what sends them. **It is in the docks and saved since Dec 25,** on Jordan's yes to a card that gave the 45 seconds, the cut-off before Gate 2 and the hiding times. The finer numbers are Claude's and nobody has played them by hand, so expect to tune them.
+
+## A clock that counts down to calm (Jordan, Dec 31)
+Playing bay 5 of the [[Docks security test area]], Jordan found the countdown wasn't tied to anything that made sense. It should say how long until things are normal again:
+
+| From the first sighting | |
+|---|---|
+| 0 to 15 s | High alert |
+| 15 to 45 s | Low alert |
+| 45 s | Normal |
+
+Being seen again starts it over. It goes into the security test level first, behind a switch (`CalmDown` on `BP_MV_GB_MoreGuards`). **The docks keep the clock described below** until Jordan has played the new one and says yes. Not in Unreal yet; played outside it, 17 of 17.
+
+Proposed with it, not Jordan's:
+- The two extra guards no longer come at zero. They come when you're seen again while the alert is on, or when a guard still has you as the high alert ends. They leave once it's normal.
+- Take the guard down before his call is through and the clock clears.
+- A dead man found counts as a sighting. A worker's intercom call on its own starts the low alert.
 
 ## Already decided
 From Jordan's answers of Dec 1 ([[Gameplay design: Changes]], section 15), unless dated otherwise:
