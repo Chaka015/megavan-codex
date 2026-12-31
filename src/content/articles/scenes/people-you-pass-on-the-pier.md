@@ -37,7 +37,7 @@ State on Dec 31, 2026:
 
 | Who | Where | What they do | In the game? |
 | :-- | :-- | :-- | :-- |
-| Newsstand man | The newsstand | Reads, looks up, looks at the cat. Speaks to Gabe | Yes. His words show on screen, without "Weirdo..." so far. Both lines are recorded; the voice isn't in yet |
+| Newsstand man | The newsstand | Reads, looks up, looks at the cat. Speaks to Gabe | Yes, with Jordan's recordings of both lines and their words on screen, "Weirdo..." included |
 | Freya, the cat | The newsstand | Sits on the papers, breathes, looks round, blinks slowly, purrs | Yes, since Dec 31, with her purr |
 | Noodle seller | Noodle cart, promenade | Calls out as Gabe passes | Voice only |
 | Tonics seller | TONICS booth, market | Calls out as Gabe passes | Voice only |
@@ -74,7 +74,7 @@ State on Dec 31, 2026:
 
 ![Freya on the papers beside the newsstand man](/images/patched-jacket-man/freya-at-the-newsstand.jpg)
 
-Known: the newsstand's lamp washes out her forehead, and a ledge above her eyes shows under it. A fix for her materials and brow is ready but not run; the lamp stays as it is. Her skeleton and idle are temporary, like his; the final ones are Tony's. The purr is made in code and plays through Unreal, not Wwise. Files are in `/mnt/project-files/newsstand-cat/`.
+Known: the newsstand's lamp washed out her forehead, so her fur materials are darkened (`LampTint` 0.45) and her brow is smoother; the lamp is unchanged. The line down her face still reads cream rather than orange there, her whisker tips break into dots when the camera moves, and her slow blink only half closes. Her skeleton and idle are temporary, like his; the final ones are Tony's. The purr is made in code and plays through Unreal, not Wwise. Files are in `/mnt/project-files/newsstand-cat/`.
 
 **To watch:** his model was passed for about 3 m away, not for dialogue close-ups, and Gabe will stand nearer than that when he talks.
 
@@ -136,4 +136,4 @@ These have a part in a scene or in the fighting, so they stay where they are:
 
 ## Production
 
-Status: Written. The newsstand man's two lines are Jordan's words, and Jordan has recorded both. His reaction is in the level. Next: his recordings in the game with "Weirdo..." in the on-screen words. Freya is in.
+Status: Written. The newsstand man's two lines are Jordan's words, and Jordan has recorded both. His reaction is in the level. His recordings and Freya are in the level too. Next: Jordan's notes from playing it.
