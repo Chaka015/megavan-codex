@@ -5,9 +5,9 @@ canon: "Proposed"
 summary: "A grey level with ten bays, one per security device: what it does, why, a key to set it off, a key to start over, and its numbers to tune while playing."
 aliases: ["Security test area", "Security tour", "LVL_MV_GB_Security", "Security test level"]
 tags: ["production", "gameplay", "docks", "debug"]
-fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved, tests pass. Jordan played it on Dec 29, and the update from those notes is saved since that day; Jordan hasn't played the update yet", "lead": "Gameplay Lead", "updated": "2026-12-29"}
+fields: {"area": "Grey test level only", "level": "LVL_MV_GB_Security", "status": "Saved, tests pass. Jordan played it on Dec 29 and again on Dec 30 and 31. Bay 4's intercom is saved. Bay 5's new clock is made but hasn't run in Unreal yet", "lead": "Gameplay Lead", "updated": "2026-12-31"}
 related: ["Text above enemies in the docks", "Docks stealth test build", "Docks guards fire test build", "Docks boss light build"]
-decisions: [{"date": "2026-12-28", "text": "Build all ten bays of the security test area.", "by": "Jordan"}, {"date": "2026-12-29", "text": "When a guard sees you he first shouts at you, investigates for a moment, then radios it in. If other guards are near he quickly shouts to them instead.", "by": "Jordan"}, {"date": "2026-12-29", "text": "The boss light needs to be a lot bigger and move a lot slower.", "by": "Jordan"}, {"date": "2026-12-29", "text": "A guard or camera that sees you leaves a shadow at your last known location. Being seen by a searchlight alone doesn't.", "by": "Jordan"}]
+decisions: [{"date": "2026-12-28", "text": "Build all ten bays of the security test area.", "by": "Jordan"}, {"date": "2026-12-29", "text": "When a guard sees you he first shouts at you, investigates for a moment, then radios it in. If other guards are near he quickly shouts to them instead.", "by": "Jordan"}, {"date": "2026-12-29", "text": "The boss light needs to be a lot bigger and move a lot slower.", "by": "Jordan"}, {"date": "2026-12-29", "text": "A guard or camera that sees you leaves a shadow at your last known location. Being seen by a searchlight alone doesn't.", "by": "Jordan"}, {"date": "2026-12-30", "text": "The worker in bay 4 calls security on an intercom, not a phone: buzz, half a second of ringing, security answers, he tells them, quick, and we hear both sides.", "by": "Jordan"}, {"date": "2026-12-31", "text": "Bay 5's clock counts down to calm: 45 seconds from the first sighting until everything is normal again, 15 of heightened security, then 30 of low alert. If you're seen again it starts over.", "by": "Jordan"}]
 gallery: [{"src": "/images/docks-security-test-area/bay-3-dark-and-bodies.jpg", "caption": "Bay 3: the finder sees Gabe, the other man is knocked out. The lines on the floor show how far and how wide each guard sees.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}, {"src": "/images/docks-security-test-area/bay-10-boss-light.jpg", "caption": "Bay 10: the boss light has Gabe, and both guards run in.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-security/tour/results/"}, {"src": "/images/docks-security-test-area/bay-4-worker-list.jpg", "caption": "Bay 4: the worker is on the phone, and the list on the left shows which step is on.", "kind": "capture", "status": "Working", "date": "2026-12-29", "source": "/mnt/project-files/docks-security/tour/results/security_play_results.zip"}, {"src": "/images/docks-security-test-area/bay-5-alarm-clock.jpg", "caption": "Bay 5: the alarm clock runs in red while the guard sees Gabe.", "kind": "capture", "status": "Working", "date": "2026-12-29", "source": "/mnt/project-files/docks-security/tour/results/security_play_results.zip"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Stealth/Security"]}
 ---
@@ -28,6 +28,16 @@ Also in since then: in bays 1 to 8 a guard who sees you shouts, comes closer, th
 
 The worker in bay 4 can be stopped with a shot, or with F from behind, before or during his call. F on a worker is Claude's proposal: the switch `CanTakeDown` on `BP_MV_GB_Worker` is on in bay 4 only, and stays off in the docks until Jordan has tried it. Nobody finds a worker who is down, because guards only look for other guards.
 
+## Jordan's replay notes, Dec 30 and 31
+
+| Bay | Note | State |
+|---|---|---|
+| 4, worker | A real intercom call instead of a phone | Saved Dec 30, 88 of 88 checks pass. The list and the labels follow the call, and security's words show at the intercom |
+| 5, alarm | "I don't understand exactly what the countdown is for" | New clock made, tested outside Unreal only: red high alert, yellow low alert, white normal |
+| 10, boss light | "I really like the design of it"; wants to review it by itself | A page in the browser, see [[Docks boss light build]] |
+
+In bay 5, Claude's proposals: if a guard still sees you when the 15 seconds end, that counts as being seen again; being seen again also brings the two extra guards, who used to come when the clock ran out; they leave when the alert is over; and if you stop the guard before his call is through, there is no alert. The switch `CalmDown` on `BP_MV_GB_MoreGuards` is on in this level only, so the docks keep the old clock.
+
 ## The bays
 
 | Bay | Device | Enter does this |
@@ -35,8 +45,8 @@ The worker in bay 4 can be stopped with a shot, or with F from behind, before or
 | 1 | Guard on a round | A loud shot where you stand |
 | 2 | Guard at a post | A loud shot where you stand |
 | 3 | Dark places and bodies | Knocks a man out, first in the light, then in the dark |
-| 4 | Worker with a phone | He acts as if you had aimed at him |
-| 5 | Alarm and extra guards | The alarm is on, with 5 seconds on its clock |
+| 4 | Worker with an intercom | He acts as if you had aimed at him |
+| 5 | Alarm and extra guards | Starts the alert; a second press brings the two extra guards (until the new clock is in: the alarm is on, with 5 seconds on its clock) |
 | 6 | Camera | The camera has you |
 | 7 | Searchlight | The light has you, alarm on |
 | 8 | Lu's box and gate | A guard is sent to the box |
@@ -53,7 +63,7 @@ The worker in bay 4 can be stopped with a shot, or with F from behind, before or
 ## How it's built
 - `LVL_MV_GB_Security` holds the walls, boards, crew and navigation. Each bay is its own level, `LVL_MV_GB_Security_01` to `_10`, which `BP_MV_GB_SecurityTour` loads when you walk in and throws away when you leave. That is what makes every start fresh.
 - It uses the same device Blueprints as the docks and changes none of them. Nothing of Tony's is changed.
-- **Gotchas:** `LoadLevelInstance` gives success first, then the level. People, guns and controllers made in Play don't leave with a level: destroy them by hand, and keep the guard in a variable before his driver goes. The navigation came out empty on the first build and right on the second.
+- **Gotchas:** `LoadLevelInstance` gives success first, then the level. People, guns and controllers made in Play don't leave with a level: destroy them by hand, and keep the guard in a variable before his driver goes. The navigation came out empty on the first build and right on the second. A number added to or taken from the list moves the ones after it, so every Apply function in the Blueprint has to be replaced, not only the bay's own.
 
 ## Known limits
 - A shot that hits nobody makes no noise in the game today, so Enter plays one.
@@ -62,6 +72,6 @@ The worker in bay 4 can be stopped with a shot, or with F from behind, before or
 - At the start Lu says a line about a light that isn't there.
 
 ## State
-Saved on Dec 28, made brighter the same day, and updated on Dec 29 from Jordan's notes. Waiting for Jordan to play it again. Its test passes 86 of 86 over all ten bays. The hack in bay 8 was played to the end and stopped in the middle in four ways with simulated keys, and nothing stayed behind. In bays 5, 8 and 10 a frame took about 17 ms. Not in Diversion.
+Saved on Dec 28, made brighter the same day, updated on Dec 29 from Jordan's notes, and on Dec 30 with the intercom. On Dec 29 its test passed 86 of 86 over all ten bays. The hack in bay 8 was played to the end and stopped in the middle in four ways with simulated keys, and nothing stayed behind. In bays 5, 8 and 10 a frame took about 17 ms. Not in Diversion.
 
 `BP_MV_GB_Voices` is in the level, so guards speak and their words show above their heads. It makes one subtitle actor that stays when a bay is cleared; the test allows one and fails on a second.
