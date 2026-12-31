@@ -8,6 +8,22 @@ tags: ["tech", "hacking"]
 fields: {"kind": "Cyber skill and trade"}
 related: ["Decking", "Hyperjacking", "Bent decks", "Cyber", "Coven", "Pacific Crown", "Open Source"]
 source: "Jordan, Dec 13 2026 (hacking thread). Canon lines quoted from the World Bible, Art Bible and Gameplay Design. The proposals are the Lead Writer's, Gameplay Lead's and Art Director's, not canon."
+decisions: [{"date": "2026-12-31", "text": "All security in the game sits in closed systems. From an access box Lu sees the whole system, but can only reach the part for the area he is in; the rest shows as out of reach.", "quote": "all of the security in the game, all of the places we hack into, they're always in like closed systems, right? ... you can even see that those exist, but they're out of reach right now because you're not in that area. You can only access what's available."}, {"date": "2026-12-31", "text": "Lu plugs into an access box, not the gate panel itself. The box shows an interface first, and from there he jumps to cameras, gate panels or anything else on that system.", "quote": "So what you hack into should be like an access node, an access box that is also hooked up to the gate panel. So from that access node, access box, you then jump from there to gate panels or cameras."}]
+gallery:
+  - src: /images/hacking/access-box-board.jpg
+    caption: "What Lu sees first at an access box: the yard's closed system as a map, with the next yard shown but out of reach. From the playable page."
+    kind: concept
+    status: Exploration
+    date: 2026-12-31
+    source: "/mnt/project-files/docks-stealth/access-box/"
+    source_url: https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T
+  - src: /images/hacking/access-box-camera.jpg
+    caption: "After jumping along the wire into a camera. From the playable page."
+    kind: concept
+    status: Exploration
+    date: 2026-12-31
+    source: "/mnt/project-files/docks-stealth/access-box/"
+    source_url: https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 ---
 ## What Jordan said (Dec 13)
@@ -15,7 +31,24 @@ His words, spelling tidied:
 
 > "We need to expand on this and talk about wtf it is in this game, but I want to take heavy inspo from circuit bent technology aesthetics for hacking equipment. I'd like to design what hyperjacking is: when you use LED/VR-like glasses."
 
-That is the only new canon so far. Hacking gear looks circuit-bent (see [[Bent decks]]), and [[Hyperjacking]] is the kind of hacking done through glasses. Everything under "Proposed" below is a set of options for Jordan to pick from.
+That was the only new canon on Dec 13. Hacking gear looks circuit-bent (see [[Bent decks]]), and [[Hyperjacking]] is the kind of hacking done through glasses. Everything under "Proposed" below is a set of options for Jordan to pick from.
+
+## Closed systems and access boxes (Jordan, Dec 31)
+Every place we hack belongs to a **closed system**: its own cameras, gates and other security, wired together and cut off from the rest of the world.
+
+- **The way in is an access box.** It is a separate box in the world, wired to the gate panel and to everything else on that system. Lu never plugs into the thing he wants to open.
+- **First he sees the system.** Plugging in shows an interface, closer to the hack screen than to a camera view, where the player works out where to go. From there he jumps to a camera, a gate panel or anything else.
+- **What's out of reach still shows.** The next area's gate and cameras can be on the board, but he can only use what belongs to the area he is in.
+- **Not everything has to show.** Jordan's "maybe": secret security that isn't on the board, as extra difficulty.
+
+**To play:** [Lu's access box](https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T), two yards in the browser (Jordan's own link). Nothing of this is in Unreal; that waits for Jordan's yes to the page.
+
+Proposed in that page, not Jordan's:
+- The board shows what's wired; a camera shows what's really there. That is how hidden security is found.
+- Back always leads to the board, and from the board it unplugs.
+- Each area has its own access box, which brings that area within reach.
+- Yard 1 hides a silent alarm that rings when the gate opens, unless Lu finds and cuts it. Yard 2's gate panel isn't on the wire and has to be found through a camera.
+- The last camera he rode stays in the corner while he hacks. Go straight to the gate and nobody watches his back.
 
 ## What canon already says
 - [[Cyber]] is a separate power from [[Magic]]. It reaches far and wide immediately, while magic has a radius. The two interfere messily, and handling both is a rare, trainable skill ([[Odda Gravik]]). World Bible, section 5.
