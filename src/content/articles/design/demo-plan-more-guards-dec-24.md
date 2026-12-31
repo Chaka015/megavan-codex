@@ -22,7 +22,7 @@ Playing bay 5 of the [[Docks security test area]], Jordan found the countdown wa
 | 15 to 45 s | Low alert |
 | 45 s | Normal |
 
-Being seen again starts it over. **It is in bay 5 of the security test level and saved there since Dec 31** (its own test 2 of 2, bay 5 14 of 14), behind a switch, `CalmDown` on `BP_MV_GB_MoreGuards`. The docks package, `docks-stealth/DocksCalmClock.zip`, is sent but has not run (Jordan opened the docks to our work the same day), so **until it has, the docks keep the clock described below**.
+Being seen again starts it over. **It is in bay 5 of the security test level and saved there since Dec 31** (its own test 2 of 2, bay 5 14 of 14), behind a switch, `CalmDown` on `BP_MV_GB_MoreGuards`. **It is on in the real docks too, saved Dec 31** (`docks-stealth/DocksCalmClock_v2.zip`), so the clock described below is the older one. In one short Play there, HIGH ALERT started at 45 s, turned to LOW ALERT at 30 s left and went back to normal 45 s after the sighting. The two extra guards coming after a second sighting hasn't been seen in the real docks yet: Jordan checks by playing.
 
 Proposed with it, not Jordan's:
 - The two extra guards no longer come at zero. They come when you're seen again while the alert is on, or when a guard still has you as the high alert ends. They leave once it's normal.
