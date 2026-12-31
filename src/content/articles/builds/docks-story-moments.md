@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "How Ray's scene at Gate 2 and opening the truck in bay 4 could play, and the grey test level for them. A proposal; both the first grey test and the mission chart version pass in Unreal."
 aliases: ["Docks moments test", "Ray's scene in play", "Opening bay 4"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Chart version passed in Unreal, Dec 24; temporary stand-in acting in, Dec 25; goals and hold prompts in, Dec 27", "lead": "Gameplay Lead", "updated": "2026-12-27"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Chart version passed in Unreal, Dec 24; temporary stand-in acting in, Dec 25; goals and hold prompts in, Dec 27; package for the real docks written, not run, Dec 31", "lead": "Gameplay Lead", "updated": "2026-12-31"}
 related: ["The secondary gate", "The container", "Docks last run: truck to boat", "Docks greybox build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_RayScene", "/Game/Megavan/Greybox/Moments"]}
 gallery: [{"src": "/images/docks-story-moments/plan.jpg", "caption": "Plan of the two moments: yellow is where you play, grey-blue is where you watch.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/story-moments-plan.jpg"}, {"src": "/images/docks-story-moments/play-gate.jpg", "caption": "The grey test in play: trying Gate 2.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/play-choice.jpg", "caption": "The grey test in play: the player's answer over the open case.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/stand-in-acting.jpg", "caption": "Temporary stand-in acting in the test level: Ray on the phone, Ray and Lu, over the case, Lu with the case.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/mission-charts/ray-acting/results/"}, {"src": "/images/docks-story-moments/goal-truck.jpg", "caption": "The goal stays up and the marker shows which container has the cut tape. Gabe faces the camera because the test put him there.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/mission-charts/ray-scene/results/ray_goals_results.zip"}, {"src": "/images/docks-story-moments/prompt-case.jpg", "caption": "The hold prompt at the cases, on keyboard.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/mission-charts/ray-scene/results/ray_goals_results.zip"}]
@@ -91,11 +91,16 @@ These are the moves the real animation needs:
 | Ray | Sits on a crate on the phone, hangs up, stares at it; gets up; one punch; shakes out his hand; kicks the gate down | Leans on the bars and swings the doors open; quiet words over the case; swings them shut |
 | Duff | Runs in out of breath; starts to explain; takes the punch and falls | Not there |
 
-## Before it goes in the real docks
-- Jordan's yes to the plan.
-- The docks gates run on a mission chart since Dec 24, so the old Gate 2 trigger is already quiet. That chart still drops the gate as the player walks up: when Ray's chart joins it, Ray's chart sets `Docks.Gate2.Open` at the kick and the docks chart waits for it. The stealth Play tests walk Gabe up to that gate, so tell that work first.
-- Bay 4 swaps by actor tag: `DocksPort_Bay4Open` and `DocksPort_Bay4Shut`. One tag covers both the doors and the case, so split them by mesh: the case, injectors, middle strap and case glow come second.
-- The upturned crate by the phone isn't solid during Ray's scene, because his stand-in can't sit.
+## Going into the real docks
+Jordan, Dec 31: "i'd like all the docks work to be in the docks." This is part of step 6 in [[Moving the docks test work into the docks]]. The package is written and rehearsed outside Unreal only; it runs after steps 1 to 5.
+- **Sublevel** `LVL_MV_GB_DocksStory`: Ray, Duff, the three spots with goal markers 11 to 13, and what opens and shuts bay 4. People may not rename it: the docks chart looks for these names.
+- **Sequences** are made again for the docks' own people, with the storyboards' camera and light changes. They can't be tried in a copied level, because a sequence names the actors of the level it was made in. So the trial runs on the real docks without saving.
+- **Bay 4** now opens in two goes, doors first and then the case, by six added tags (`DocksStory_...`). The old `DocksPort_Bay4...` tags stay.
+- **`BP_MV_GB_SceneSafe`**: during the scenes nobody in the crew can be hurt, and guards who were after them go back to their rounds. It holds until the last run starts (`LastRun.Cue`).
+- **Alarm clock**: it has to end at `Docks.Gate2.Scene`, when Ray's scene starts, not when the gate opens. That change goes in with the chart.
+- **Stand-in acting** is laid over the docks' shots as separate tracks and comes out with one undo.
+- The upturned crate by the phone isn't solid during Ray's scene.
+- The draft lines Jordan hasn't read stay out.
 
 ## Files
-`/mnt/project-files/docks-moments/`: the plan, `DocksMoments_v2.zip` with its README, `results/`, and `source/`. The chart version is in `/mnt/project-files/mission-charts/ray-scene/`, the stand-in acting in `mission-charts/ray-acting/`. Nothing goes in the docks level.
+`/mnt/project-files/docks-moments/`: the plan, `DocksMoments_v2.zip` with its README, `results/`, and `source/`. The chart version is in `/mnt/project-files/mission-charts/ray-scene/`, the stand-in acting in `mission-charts/ray-acting/`. The package for the real docks is in `mission-charts/docks-story/scenes/`.
