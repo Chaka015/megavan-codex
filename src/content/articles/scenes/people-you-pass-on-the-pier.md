@@ -15,6 +15,9 @@ fields:
 related: ["The walk to the checkpoint", "Patched jacket man (Shark Cop cap)", "Guards, dock workers and townsfolk (Dec 29)", "HARBOUR 11 news crew build", "Otter forecourt build"]
 decisions:
   - date: 2026-12-31
+    text: "The newsstand man's second line ends with a quiet \"Weirdo...\" It is part of the line."
+    quote: "that's part of the line - it's good. it's a quiet 'weirdo...'"
+  - date: 2026-12-31
     text: "Background characters the player mildly interacts with share one organized page, instead of a page each: what they do, their area and how it's built."
     quote: "just grouping all of the characters that make up the sort of environmental characters that you mildly interact with should all kind of belong on one page in an organized manner"
   - date: 2026-12-31
@@ -34,8 +37,8 @@ State on Dec 31, 2026:
 
 | Who | Where | What they do | In the game? |
 | :-- | :-- | :-- | :-- |
-| Newsstand man | The newsstand | Reads, looks up, looks at the cat. Speaks to Gabe | Yes. His words show on screen; the voice waits for the recordings |
-| The cat | The newsstand | Sits by the counter | A stand-in cat is. The new cat and its purring aren't |
+| Newsstand man | The newsstand | Reads, looks up, looks at the cat. Speaks to Gabe | Yes. His words show on screen, without "Weirdo..." so far. Both lines are recorded; the voice isn't in yet |
+| Freya, the cat | The newsstand | Sits by the counter | Not yet. A stand-in cat is; Freya's model is approved, and the purring isn't in |
 | Noodle seller | Noodle cart, promenade | Calls out as Gabe passes | Voice only |
 | Tonics seller | TONICS booth, market | Calls out as Gabe passes | Voice only |
 | Fishmonger | Fresh fish stall, market | Calls out as Gabe passes | Voice at the stall. The orc fishmonger figure stands elsewhere in the market |
@@ -57,15 +60,17 @@ State on Dec 31, 2026:
 **What he does when Gabe comes over** (in the level since Dec 31; how it works is on [[Patched jacket man (Shark Cop cap)]]):
 
 1. Gabe comes close. He looks up, says his first line and goes back to reading.
-2. Gabe is still standing in front of him about 15 seconds later. He says his second line, once.
+2. Gabe is still standing in front of him about 15 seconds later. He says his second line, once, and after a pause of about 1.4 seconds mutters "Weirdo..." to himself.
 3. After that he just reads.
 
 | Trigger | Speaker | Variants |
 | :-- | :-- | :-- |
 | Gabe comes close | NEWSSTAND MAN | "Hey, how's it going? Let me know if I can help you." # vo: NEW_PPL_001 |
-| Gabe stays in front of him much longer | NEWSSTAND MAN | "Well, let me know if you need anything." # vo: NEW_PPL_002 |
+| Gabe stays in front of him much longer | NEWSSTAND MAN | "Well, let me know if you need anything... Weirdo..." # vo: NEW_PPL_002 |
 
-**The cat.** The present one is `HB_WF_FA_Kiosk_Cat_Hero`, on the paper stack. A tortoiseshell based on Jordan's own cat is being made to take the same place, with a lot of purring.
+"Weirdo..." is quiet, said to himself and not to Gabe. It is part of the same recording, so it keeps the same voice ID.
+
+**Freya, the cat.** The present one is `HB_WF_FA_Kiosk_Cat_Hero`, on the paper stack. Freya, a tortoiseshell modelled on Jordan's own cat, will take the same place, with a lot of purring. Jordan approved her model on Dec 31. She isn't in the pier yet.
 
 **To watch:** his model was passed for about 3 m away, not for dialogue close-ups, and Gabe will stand nearer than that when he talks.
 
@@ -127,4 +132,4 @@ These have a part in a scene or in the fighting, so they stay where they are:
 
 ## Production
 
-Status: Written. The newsstand man's two lines are Jordan's words, and Jordan is recording them. His reaction is in the level. Next: his recordings in Wwise, then the new cat.
+Status: Written. The newsstand man's two lines are Jordan's words, and Jordan has recorded both. His reaction is in the level. Next: his recordings in the game with "Weirdo..." in the on-screen words, then Freya.
