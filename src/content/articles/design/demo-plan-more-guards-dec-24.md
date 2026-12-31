@@ -22,12 +22,25 @@ Playing bay 5 of the [[Docks security test area]], Jordan found the countdown wa
 | 15 to 45 s | Low alert |
 | 45 s | Normal |
 
-Being seen again starts it over. It goes into the security test level first, behind a switch (`CalmDown` on `BP_MV_GB_MoreGuards`). **The docks keep the clock described below** until Jordan has played the new one and says yes. Not in Unreal yet; played outside it, 17 of 17.
+Being seen again starts it over. **It is in bay 5 of the security test level and saved there since Dec 31** (its own test 2 of 2, bay 5 14 of 14), behind a switch, `CalmDown` on `BP_MV_GB_MoreGuards`. The docks package, `docks-stealth/DocksCalmClock.zip`, is sent but has not run (Jordan opened the docks to our work the same day), so **until it has, the docks keep the clock described below**.
 
 Proposed with it, not Jordan's:
 - The two extra guards no longer come at zero. They come when you're seen again while the alert is on, or when a guard still has you as the high alert ends. They leave once it's normal.
 - Take the guard down before his call is through and the clock clears.
+- Run on through Lu's gate with more than 20 seconds left and the two still cut you off by the quay after 10 seconds, as below. Nobody saw you, so the clock isn't restarted.
+- On screen in the docks: HIGH ALERT or LOW ALERT, with "Normal in 0:38" under it, instead of "More guards in".
+- For the mission chart nothing changes: once the alarm is reported, the docks stay loud for the story, also after the clock says normal.
 - A dead man found counts as a sighting. A worker's intercom call on its own starts the low alert.
+
+**It makes careless play cost more.** Simulated from Gate 1 to Gate 2 with 20 seconds at Lu's box, 8 starts each, nobody firing. How often the two came:
+
+| Way of playing | Old clock | New clock |
+|---|---|---|
+| Jog, never hide | 1 of 8 | 8 of 8 |
+| Sprint, never hide | 2 of 8 | 7 of 8 |
+| Walk, hide when seen | 0 of 8 | 0 of 8 |
+
+The simulated hiding player never got past the yard in the time allowed, with either clock, so that row says only that hiding keeps them away. It fits "mistakes hurt, rarely kill", but nobody has played it by hand.
 
 ## Already decided
 From Jordan's answers of Dec 1 ([[Gameplay design: Changes]], section 15), unless dated otherwise:
