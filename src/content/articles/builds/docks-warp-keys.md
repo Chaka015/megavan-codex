@@ -64,4 +64,6 @@ Only in the real docks, alone or in the linked prologue.
 
 **Warps:** saved in the docks on Dec 26. It works there and in the linked prologue. Drawing the list every frame cost about 0.8 ms, so since Dec 27 it draws only when something changes. Its Play test passes, 45 of 45. In that run some simulated key taps didn't register; the key code hadn't changed, and the cause isn't proven.
 
+**Waiting to run (Dec 31), rehearsed outside Unreal only:** `docks-warps/DocksKeys.zip` fits the keys to the docks' new front, right after that goes in. `prologue-chain/DocksToBoat.zip` follows when the docks' chart runs on to the boat ([[Moving the docks test work into the docks]], step 6). Then X goes on through Ray's scene, the truck and the last run, about 21 presses from the landing. 0 in the last run starts the last run again.
+
 Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the newest skip Blueprint), pictures and logs in `results/`.
