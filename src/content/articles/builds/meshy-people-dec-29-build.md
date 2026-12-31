@@ -30,21 +30,21 @@ All 25 people made with Meshy so far (these fifteen, four orcs from Dec 24 and s
 
 | Person | Jordan's note | State |
 | --- | --- | --- |
-| Orc checkpoint guard | Scary, not sad | Fixed in Blender, liked by Jordan on Dec 31; not in Unreal yet |
-| Shopkeeper | Upper lip and nose are rough | Fixed in Blender; not in Unreal yet |
-| Elf woman, pale coat | Skin colour on the hair, scarf has issues | Fixed in Blender, liked by Jordan on Dec 31; not in Unreal yet |
-| Four human guards (liked) | Fix the arms if needed | Standing clip fixed; walks unchanged; not in Unreal yet |
-| Deckhand | Jacket and arms not separate; face needs a clearer dwarf look | Made again in the new dwarf look and clothes; liked by Jordan on Dec 31, not in Unreal yet |
-| Charm seller | Doesn't look like a dwarf | Made again with blueish skin and a heavier face; liked by Jordan on Dec 31, not in Unreal yet |
-| Steward | Shading built into the jacket, neck too wide, ear | Made again: slimmer neck, new coat; liked by Jordan on Dec 31, not in Unreal yet |
-| Singer | Back and body shape too angular | Made again with a smooth back and new clothes; liked by Jordan on Dec 31, not in Unreal yet |
+| Orc checkpoint guard | Scary, not sad | Fixed in Blender, liked by Jordan on Dec 31; in Unreal since Dec 31. The eyes looked blank there, so darker ones are on the way |
+| Shopkeeper | Upper lip and nose are rough | Fixed in Blender; in Unreal since Dec 31 |
+| Elf woman, pale coat | Skin colour on the hair, scarf has issues | Fixed in Blender, liked by Jordan on Dec 31; in Unreal since Dec 31 |
+| Four human guards (liked) | Fix the arms if needed | Standing clip fixed; walks unchanged; in Unreal since Dec 31 |
+| Deckhand | Jacket and arms not separate; face needs a clearer dwarf look | Made again in the new dwarf look and clothes; liked by Jordan on Dec 31, in Unreal since Dec 31 |
+| Charm seller | Doesn't look like a dwarf | Made again with blueish skin and a heavier face; liked by Jordan on Dec 31. In Unreal since Dec 31, where her skin looked cream under orange light, so a slightly bluer colour is on the way |
+| Steward | Shading built into the jacket, neck too wide, ear | Made again: slimmer neck, new coat; liked by Jordan on Dec 31, in Unreal since Dec 31 |
+| Singer | Back and body shape too angular | Made again with a smooth back and new clothes; liked by Jordan on Dec 31, in Unreal since Dec 31 |
 
 Everyone else was liked as they are. Five of the ten orcs also lost their tusks (see [[Orcs]]): the docks woman, the young docker, the orc in the boiler suit, the fishmonger and the cannery worker.
 
 ### The four made again
 ![The new deckhand, charm seller, steward and singer](/images/meshy-people-dec-29-build/new-four-dec-30.jpg)
 
-They wear the clothing directions Jordan picked on Dec 30 (see [[Dwarves]] and [[Elves]]). A separate Art Director passed all four as standing background people. Jordan liked all four on Dec 31. They are not in Unreal yet. Swapping them for the old four on the pier still needs Jordan's yes and Tony's go-ahead.
+They wear the clothing directions Jordan picked on Dec 30 (see [[Dwarves]] and [[Elves]]). A separate Art Director passed all four as standing background people. Jordan liked all four on Dec 31. They are in Unreal since Dec 31, placed nowhere. Swapping them for the old four on the pier still needs Jordan's yes and Tony's go-ahead.
 
 - **Names:** `PromDeckhand2` (138 cm), `TownDwarfWoman2` (136 cm), `PromSteward2` (187 cm), `PubSinger2` (174 cm). 75k triangles, with three lighter versions each; no gaps big enough to see in the walk.
 - **Different from the paintings:** the charm seller has a lens on a headband instead of the brass eyepiece, and no gold collar; the steward has no radio and his coat is closed; the singer's skirt has no slit.
