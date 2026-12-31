@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "How the last playable stretch of the docks could play, from Gabe pinned at the truck to the SEA SEC boat, and the grey test level for it. A proposal, playable in grey."
 aliases: ["Boat getaway test", "The last run"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_LastRun", "status": "Playable in grey, waiting on Jordan's notes", "lead": "Gameplay Lead", "updated": "2026-12-30"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_LastRun", "status": "Playable in grey. Packed for the real docks, not run there yet", "lead": "Gameplay Lead", "updated": "2026-12-31"}
 related: ["The getaway", "Prologue story", "Docks stealth test build", "SEA SEC boat build", "Docks boss light build"]
 decisions: [{"date": "2026-12-24", "text": "Leave the last 60 m of quay to the boat open. No container stacks as cover from the boss light.", "quote": "Keep the quay open"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Getaway", "/Game/Megavan/Greybox/Mission"]}
@@ -154,12 +154,26 @@ Against the docks actor list of Dec 24, in yard centimetres (along the quay, inl
 - Wren at (-6190, 7850), gunner at (-2350, 8520). 39 m, clear line past the cab.
 - Both ways are about 155 m from the cab: 28 seconds flat out, 45 at a jog. How long the fight takes is unknown until it is played.
 
-## Before it goes in the real docks
-- It needs Jordan's own yes. Then the working light replaces the still one, `WaitForDocks` goes on, and one close picture checks the light's fork for dark speckle.
-- The dock edge at bay 3 (1.46 m) needs climb markup and a link so the crew can follow.
-- Look at the new power cable at the far crane. It may lie across the way from the dark rows to the ladder.
-- The Shot08 cutscene figures stand near (-13130, 4500 to 4800), by the dark rows. Check that they are hidden in Play.
-- Nothing is decided about guards or lights west of the freight shed after the alarm.
+## Into the real docks
+Jordan, Dec 31: "you can work on the docks level. zero reason why not." The package is `LastRunReal.zip`, step 6 of [[Moving the docks test work into the docks]]. It has been played outside Unreal only, not in the editor yet.
+
+- **Where:** everything sits in our own sublevel, `LVL_MV_Prologue_Docks_LastRun`. It is hidden, not solid and asleep until the chart sets `LastRun.Cue`.
+- **At the cue:** the front's guards, cameras and searchlights stop, the story's own Ray and Duff go away, and the crew stand at the truck with the player as Gabe.
+- **The boss light:** the working one takes the still one's place. The still one's power cable stays, because the working model has none.
+- **Restarts:** everybody down while pinned starts at the truck again. Past the back steps it starts at the last checkpoint.
+- **Turned axes:** the docks' quay lies 25 degrees off the grey level's. World place = (31744, 18231) + the grey level's place turned by 25 degrees. Outside Unreal, 18 pairs of runs gave the same times both ways.
+
+**Three open questions are on switches,** so each can change without a new build:
+
+| Switch | Set to | What it does |
+|---|---|---|
+| `CutsOff` | On | One goblin runs ahead and cuts you off |
+| `LockCallsBoth` | On | The light's lock calls both goblins, not only that one |
+| `Big` | Off | The bigger, slower light from bay 10: 24 degrees wide, a 24 s sweep, follows at 3 m/s, opens in 3 s |
+
+With `Big` on, a sprinting player was held about 3 s instead of 9.5 s in runs outside Unreal. So those numbers would make the quay easier, not harder.
+
+Still to look at in the docks: the beam in the air, the light's strength, and one close picture of its fork for dark speckle.
 
 ## Files
-`/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip`, `BossLight.zip`, `LastRunChart.zip`, `GoblinCutoff.zip` and the later changes with their READMEs, `results/`, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in. Nothing goes in the docks level.
+`/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip`, `BossLight.zip`, `LastRunChart.zip`, `GoblinCutoff.zip` and the later changes with their READMEs, `results/`, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in.
