@@ -18,7 +18,7 @@ On Dec 24 Jordan chose riding the cameras as the heart of Lu's hacking, and one 
 
 ## Lu's gate
 
-**The way in changes (Jordan, Dec 31).** Lu plugs into an access box, not the gate, and first sees the yard's whole system on a board. From there he jumps to a camera or the gate panel; the next yard shows but is out of reach. The rule and the playable page are on [[Hacking]]. Until Jordan says yes to that page, the docks keep what is described below, where plugging in lands him in the first camera. The hack itself stays "grab the code".
+**The way in changes (Jordan, Dec 31).** Lu plugs into an access box, not the gate, and first sees the yard's whole system on a board. From there he jumps to a camera or the gate panel; the next yard shows but is out of reach. The rule and the playable page are on [[Hacking]]. Jordan played it the same day and it works ("working really, really well"). Until it is built, the docks keep what is described below, where plugging in lands him in the first camera. The hack itself stays "grab the code".
 
 A gate with no handle and no lock, too high to climb, with its motor on the far side.
 
