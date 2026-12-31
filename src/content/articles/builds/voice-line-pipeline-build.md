@@ -2,14 +2,14 @@
 title: "Voice line pipeline build"
 type: "build"
 canon: "Canon"
-summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 737 temp lines, for the pier and the docks, are in Wwise since Dec 28; the pipeline was tested in Unreal on Dec 25, including swapping a recording."
+summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 748 lines, for the pier and the docks, are in Wwise since Dec 31; the pipeline was tested in Unreal on Dec 25, including swapping a recording."
 aliases: ["VO pipeline", "Voice pipeline", "Qwen3-TTS", "Temp pier voices"]
 tags: ["production", "audio", "wwise", "voice", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Pier lines are in Diversion (commit 113). Docks lines are in Wwise on Jordan's PC, not committed yet", "lead": "Audio Lead", "updated": "2026-12-28"}
+fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Pier lines are in Diversion (commit 113). Docks lines are in Wwise on Jordan's PC, not committed yet", "lead": "Audio Lead", "updated": "2026-12-31"}
 related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
 source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
 unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "The events are in Diversion since commit 113. The test folder stays out."}
-decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}, {"date": "2026-12-26", "text": "Gabe, Carrick and the goblins have approved temp voices. Their lines are remade and go into Wwise.", "quote": "Gabe - 5B. Goblins - B"}, {"date": "2026-12-26", "text": "Carrick's temp voice is approved.", "quote": "Carrick - B is approved."}, {"date": "2026-12-26", "text": "Declan's temp voice is approved: old, mid to low, with no accent.", "quote": "forget the accent - this is a mid to low register voice"}, {"date": "2026-12-28", "text": "Temp voices may be recorded for the docks lines Jordan hasn't reviewed yet. Any line that changes later is redone.", "quote": "yes you can"}]
+decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}, {"date": "2026-12-26", "text": "Gabe, Carrick and the goblins have approved temp voices. Their lines are remade and go into Wwise.", "quote": "Gabe - 5B. Goblins - B"}, {"date": "2026-12-26", "text": "Carrick's temp voice is approved.", "quote": "Carrick - B is approved."}, {"date": "2026-12-26", "text": "Declan's temp voice is approved: old, mid to low, with no accent.", "quote": "forget the accent - this is a mid to low register voice"}, {"date": "2026-12-28", "text": "Temp voices may be recorded for the docks lines Jordan hasn't reviewed yet. Any line that changes later is redone.", "quote": "yes you can"}, {"date": "2026-12-31", "text": "Wwise groups voices by the level they are heard in, keeps the playable and main cast apart from extras, and names people in full instead of with three letters.", "quote": "I'd like the dialogue to be contained within the level from which it sits. It's much better readability for me."}]
 ---
 ## Now
 All 148 lines of the pier scenes have a temp recording and a Wwise event. In Unreal, an 18-line scene run by a mission chart plays them in order with subtitles. Skipping a line cuts its voice, and a replaced recording plays with nothing rewired. The voices are AI placeholders and the scripts are still unreviewed drafts.
@@ -20,17 +20,35 @@ All 148 lines of the pier scenes have a temp recording and a Wwise event. In Unr
 - `DEC_OTR_071` has a new take with its new words. It stays out of Wwise until the pitch scene is ready for it, because the scene is timed to the old one.
 - Checked by script: length, level, silence, pitch against the character's voice, and speed. Nobody has listened to them, and no script checks the words.
 
+**Dec 30 and 31.** Nine temp lines for the workers' intercom call went in, with a new stand-in voice for the security desk. So did the newsstand man's two lines, the first voice recordings by Jordan. That makes 748 lines in Wwise and in the SoundBanks on Jordan's PC. The voices were also moved into new folders: see [below](#folders-in-wwise).
+
 ## How a line is named
 The permanent voice ID ties everything together. For `WRN_WTC_009`:
 
 | Where | Name |
 |---|---|
 | Recording | `VO_WRN_WTC_009.wav` in `Originals/Voices/English(US)/VO/WTC/` |
-| Wwise sound | `WRN_WTC_009`, under Containers > VO, then Dialogue or Barks, then the character |
+| Wwise sound | `WRN_WTC_009`, under Containers > VO, in the [folders below](#folders-in-wwise) |
 | Wwise event | `Play_VO_WRN_WTC_009`, under Events > VO > WTC |
 | Unreal event | `/Game/WwiseAudio/Events/VO/WTC/Play_VO_WRN_WTC_009` |
 
 Dialogue goes to the bus `VO_Dialogue` and barks to `VO_Barks`, both under `VO`. Jordan added two more buses beside `VO` on Dec 26, `SFX` and `Music`, both empty so far. They are only on Jordan's PC until the first sound effects are pushed. Dialogue uses the attenuation `ATT_Dialogue` and barks use `ATT_Barks`. Both are at full level to 3 m and silent at 30 m, a starting guess for Jordan to tune. They differ only in [what happens when something is in the way](#keeping-dialogue-clear).
+
+## Folders in Wwise
+Set by Jordan on Dec 31. Under Containers > VO, the order is level, then Dialogue or Barks, then Main_Cast or Extras, then the person's full name. The IDs and the Wwise events keep their codes, because the game finds voices by them.
+
+| Level | Kind | Main_Cast | Extras |
+|---|---|---|---|
+| Victoria - Pier | Dialogue | Gabe, Wren, Lu, Wren_and_Lu, Declan, Carrick | News_Anchor, TV_Reporter, TV_Skipper, Checkpoint_Goblin, Xray_Operator |
+| Victoria - Pier | Barks | Wren, Lu, Declan | Newstand_Man, Noodle_Seller, Tonics_Seller, Fishmonger, Passer_By |
+| Terminal City - Docks | Dialogue | Gabe, Wren, Lu, Ray | Duff, Shift_Lead, Pilot |
+| Terminal City - Docks | Barks | none yet | Goblin_Guard, Human_Guard, Dwarf_Guard, Older_Orc_Worker, Young_Orc_Worker, Security_Desk |
+
+- The seaplane flight is under Docks. [[Declan's phone]] is under Pier, because it is set in the Otter.
+- The crew's short lines in the docks yard are under Dialogue, so they keep the dialogue sound settings.
+- Each Dialogue and Barks folder sets the bus, distance and compression for everything in it. A new level needs both set up the same way.
+- The newsstand man's sounds are `newstand_01` and `newstand_02`. Their events are `Play_VO_NEW_PPL_001` and `Play_VO_NEW_PPL_002`.
+- Don't move or rename the events or their folders. That would silence lines in the game.
 
 ## How a chart plays it
 The mission chart's Play Lines box hands our presenter the voice ID. The presenter (`BP_VO_Presenter`, a copy of `BP_PW_Subtitles`) shows the subtitle, finds the event by its name and posts it on the speaker. Tony's plug-in doesn't change. The chart times each line from a normal Unreal sound, so the recording is also imported there for its length.
@@ -40,8 +58,8 @@ The mission chart's Play Lines box hands our presenter the voice ID. The present
 - Each character's voice was designed from a written description. No real person's voice was copied.
 - The species guides the voice: see the rules in [[ElevenLabs voice setup]].
 - To make a voice by hand: open `E:\QWEN\start_voice_designer.bat`, make a clip on its page, download it, and drag the file onto `E:\QWEN\pier\use_this_voice.bat`. The recorded lines keep the old voice until they are made again.
-- The lines and scripts are in `E:\QWEN\pier`: `4_wwise_import.py` brings lines in, `5_wwise_check.py` checks them, and `7_wwise_swap.py` replaces one recording and keeps its IDs. They talk to the open Wwise app, on port 8090.
-- The docks lines are in `E:\QWEN\docks`: `to_record.json` is the list, `make.py` records what is missing, `retake.py` makes several takes and keeps the best, `finish.py` treats, trims, levels and checks, and `import.py` puts them in Wwise. `raw/` holds the untreated takes.
+- The lines and scripts are in `E:\QWEN\pier`: `4_wwise_import.py` brought the first lines in but uses the old folders, so it no longer imports. `5_wwise_check.py` checks them, and `7_wwise_swap.py` replaces one recording and keeps its IDs. They talk to the open Wwise app, on port 8090.
+- The docks lines are in `E:\QWEN\docks`: `to_record.json` is the list, `make.py` records what is missing, `retake.py` makes several takes and keeps the best, `finish.py` treats, trims, levels and checks, and `import.py` puts them in Wwise. `vo_folders.py` decides the folder, so a new scene code has to be added there first. `raw/` holds the untreated takes.
 - A second copy of the voice work, without the voice engine, is in `C:\Users\jorda\MegavanVoiceSafety`, because the USB drive E: has dropped out under load. It stays on that PC: the Wwise backup in it holds the licence key.
 - To swap a take by hand, import the new file over the same sound in Wwise, then generate the SoundBanks again.
 
@@ -56,7 +74,7 @@ The temp voices Jordan has picked so far. The others are still placeholders.
 | Goblin guard | Goblin | Dec 26 | Adult man, 40, harsh, scratchy, pinched nasal voice, rough East London accent. A small, mean, snarling thug with a petty bit of power. Gravelly, sneering, spitting his consonants, fast and aggressive. Then raised 8 semitones, so the body sounds small. |
 | X-ray operator | Goblin | Dec 26 | The guard's description from a different take, raised 7 semitones. |
 
-**Stand-ins, not approved.** Nine docks characters had no picked voice, so Claude chose one for each from the character's people. Ages only steer the voice.
+**Stand-ins, not approved.** Ten docks characters had no picked voice, so Claude chose one for each from the character's people. Ages only steer the voice.
 
 | Character | People | Stand-in |
 |---|---|---|
@@ -69,6 +87,7 @@ The temp voices Jordan has picked so far. The others are still placeholders.
 | Pilot | Elf | A cool, low, dry woman's voice |
 | Reporter | Human | A clear, practised woman's voice, a little too smooth |
 | Skipper | Human | Weathered, dry and flat |
+| Security desk | Human | A bored woman of about 50, low to mid, heard through a small, boxy speaker |
 
 Jordan's notes behind them: Gabe is a Han Solo type and not aggressive. Declan must sound old, in a mid to low register, with no accent. Carrick is natural, deep and hoarse. Goblins must not sound like children or like men. The ages in these descriptions only steer the voice and are not lore.
 
