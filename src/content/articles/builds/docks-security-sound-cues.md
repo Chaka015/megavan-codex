@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "One Blueprint that gives every security device in the docks its placeholder sound cues, made for the security test level: guards, radio, bodies, worker, alarm clock, camera, lights, Lu's hack. Lists what is still silent."
 aliases: ["BP_MV_GB_SoundCues", "GBSoundCues", "Security sound cues", "Bay 5 alarm sound"]
 tags: ["production", "prologue", "docks", "audio", "unreal"]
-fields: {"area": "Security test level; the real docks next", "level": "LVL_MV_GB_Security", "status": "Saved in the security test level on Dec 29, waiting for Jordan's notes on the sound. The package for the real docks is being tested (Dec 31); the one for the 45-second clock hasn't run", "lead": "Audio Lead", "updated": "2026-12-31"}
+fields: {"area": "Security test level; the real docks next", "level": "LVL_MV_GB_Security", "status": "Saved in the security test level on Dec 29, waiting for Jordan's notes on the sound. Saved in the real docks on Dec 31, for Jordan to review by ear. The package for the 45-second clock hasn't run", "lead": "Audio Lead", "updated": "2026-12-31"}
 related: ["Docks placeholder sound build", "Docks security test area", "Demo voices build", "Footsteps and cloth build"]
 source: "Jordan's play notes of Dec 29, 2026; thread \"Give the docks their first sound\""
 ---
@@ -66,7 +66,9 @@ Outside Unreal, before that: every device by stand-ins, a bay thrown away in the
 ## The intercom
 Jordan replayed bay 4 on Dec 30 and wants the worker to call security on an intercom: he buzzes, it rings for half a second, security answers, he tells them. Five sounds follow the worker's `CallStep`. Nothing plays when the call gets through, because security is talking. Saved in Unreal on Dec 30: buzz, ring, pick-up, line and hang-up came in step, with none of the old phone sounds.
 
-## In the real docks: being tested
+## In the real docks: saved Dec 31
+Saved and checked after a reload. Its tests passed; the frame reading and the linked prologue were skipped, because Jordan said that day: "don't worry about sound testing right now. it's broadly working - but that's something i want to review." So no more sound test packages. A listening list for that review is ready (`review/docks-listening-list.md`) and waits until the 45-second clock is in too.
+
 Jordan, Dec 31: "i'd like all the docks work to be in the docks." The order is on [[Moving the docks test work into the docks]]: after the truck entrance, before the other security pieces. `docks/GBSoundCuesDocks.zip` puts one actor, `GB_SoundCues`, in `LVL_MV_Prologue_Docks_Sound` and takes every `BP_MV_GB_Sounds` listener out of `LVL_MV_Prologue_Docks_Stealth`. The looping first set stays.
 
 What is different there:
@@ -76,7 +78,7 @@ What is different there:
 - **Gates 1 and 2** have a sound each, by the facts `Docks.Gate1.Open` and `Docks.Gate2.Open`. No all clear plays after Gate 2. A gate that was open before the level loaded is silent.
 - **Seen by a camera or light while the two guards walk out:** the siren sounds again. This changes the test level too, where it was silent.
 
-`SirenLow` stays 0.3 until Jordan answers. It is a number on the actor. Checked outside Unreal only: 104 checks on the logic, plus placing, saving and undoing against stand-ins. A separate audio review found no blocker.
+`SirenLow` stays 0.3 until Jordan answers. It is a number on the actor. Before that, outside Unreal: 104 checks on the logic, plus placing, saving and undoing against stand-ins. A separate audio review found no blocker.
 
 ## The 45-second clock: packed, not run yet
 Jordan's clock of Dec 31 (see [[Demo plan: More guards on the alarm (Dec 24)]]) counts down to calm, not to more guards, so the alarm sounds change with it. `calm/GBCalmSounds.zip` changes only `BP_MV_GB_SoundCues` and goes in after `GBSoundCuesDocks`. The new sounds follow the switch `CalmDown`; with it off, the table above still holds. All of this is a proposal:
