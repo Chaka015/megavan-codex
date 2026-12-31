@@ -30,7 +30,14 @@ The crane is what they are mending, so its lights hang on the generator too. Whe
 | Access box | (2920, 4400) |
 | Where the crew stops, surprised | about (2450, 4510) |
 
-What it needs in the docks: the yard tractor at about (4020, 3200) moved away, because it stands on Jordan's spot; work lights, the repair, one more worker and two guards; two of the workers stand there already. Exact spots belong to the docks layout, crane lights to the cranes thread. The dwarf guard's post is about 7 m behind where the crew stops, so he has to be dealt with first, or they whisper.
+What it needs in the docks, agreed with the docks layout thread (measured on the Dec 24 actor list, so check in the editor):
+
+- **The yard tractor moves.** `MV_YardTractor_02` stands on Jordan's spot. New place: the inland lane between the stacks, yard (4700, 7080), yaw 25, with its grey stand-in parts.
+- **The generator that is there already is the one to move** (`DP_Cover_Generator_002`, now at the near end of the repair), so there is only ever one to break. The place it leaves may need another cover piece.
+- **The pit starts at about s 2700** in the docks, not 2300 as on the map, so the planned main route at s 2590 stays free and no goal marker or walk has to move.
+- **The navigation is stored**, so it has to be rebuilt after the tractor moves and the pit goes in.
+- Work lights, one more worker and two guards are new; two of the workers stand there already. Crane lights belong to the cranes thread.
+- The dwarf guard's post is about 7 m behind where the crew stops, so he has to be dealt with first, or they whisper.
 
 ## How it plays
 1. The crew rounds the corner and stops: the whole lane is lit, right up the crane. Lu sees that it all hangs on one generator and steps up. The player takes over as Lu. The three lines on the page are placeholders.
