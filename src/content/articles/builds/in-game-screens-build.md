@@ -5,10 +5,16 @@ canon: "Draft"
 summary: "The on-screen display in Unreal: health, guard awareness, alarm, goals, prompts, orders and restarting at the last gate. In the docks and saved since Dec 25, after Jordan's yes, and in two grey test levels."
 aliases: ["HUD build", "On-screen display build"]
 tags: ["production", "gameplay", "ui", "prologue"]
-fields: {"area": "Docks, and grey test levels", "level": "LVL_MV_Prologue_Docks_Stealth, LVL_MV_GB_Screens, LVL_MV_GB_ScreensMission", "status": "In the docks, saved", "lead": "Gameplay Lead", "updated": "2026-12-27"}
+fields: {"area": "Docks, and grey test levels", "level": "LVL_MV_Prologue_Docks_Stealth, LVL_MV_GB_Screens, LVL_MV_GB_ScreensMission", "status": "In the docks, saved", "lead": "Gameplay Lead", "updated": "2026-12-31"}
 related: ["Gameplay design: In-game screens (Dec 24)", "Docks stealth test build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Screens"]}
 gallery:
+  - src: /images/in-game-screens-build/alert-strip.jpg
+    caption: "The real docks: the strip during high alert, then low alert, counting down to normal."
+    kind: "capture"
+    status: "Working"
+    date: 2026-12-31
+    source: "project-files/docks-stealth/results/"
   - src: /images/in-game-screens-build/small-aim-ring.jpg
     caption: "The docks goals test copy: Gabe aiming at the goal, whose marker hides while he does. Right, the ring close up on a guard about 20 m away. The red meter stays above the subtitle."
     kind: "capture"
@@ -46,7 +52,7 @@ The approved look from [[Gameplay design: In-game screens (Dec 24)]], working in
 - **In the docks and saved (Dec 25):** its own docks checks 8 of 8, docks 7 of 7, crew hide 7 of 7, first guard 9 of 9, and the prologue link 63 of 63. It adds about 0.25 ms a frame.
 - **Films:** it shows nothing over the flight or the black cards. The first goal waits, then shows until it is done (6 seconds before Dec 28).
 - **All three down:** YOU DIED, then back on the landing with the goal up again.
-- **Alarm countdown:** joined to the extra guards in the docks on Dec 25, so "More guards in 0:43" is their real clock.
+- **Alert strip (in the real docks since Dec 31):** HIGH ALERT in red, then LOW ALERT in amber, with "Normal in 0:38" under it. It follows the guards' own clock, which Jordan changed on Dec 31: see [[Demo plan: More guards on the alarm (Dec 24)]]. Where `CalmDown` is off on `BP_MV_GB_MoreGuards`, it still says ALARM with "More guards in", then SEARCHING.
 - **No comment from Jordan yet** on how the display itself feels.
 - **Clear of the subtitles (Dec 27; in the real docks since Dec 28):** the meter for a guard behind you used to cover the subtitles. With the switch `RoomForWords` on, the bottom of its ring sits higher, above a two-line subtitle. The switch is on in the docks and in `LVL_MV_GB_DocksGoals`, and off everywhere else. The red meter has since been seen clear of a one-line subtitle.
 - **Smaller aim ring (Dec 27), test copy only:** Jordan found the ring too wide at full focus. It was never drawn under 26 pixels, about three times the pistol's real spread. `RingLeast` on the display sets that smallest size: 26 everywhere, 6 in `LVL_MV_GB_DocksGoals`, set during Play. While the ring is small, the goal's marker hides when Gabe aims right at it.
@@ -79,7 +85,7 @@ Open `LVL_MV_GB_Screens` and press Play. Walk until a guard notices you, go to L
 - The old display stays, because reviving runs through it. The display holds it at opacity 0.001. At 0.01 it still showed as faint words on dark ground. 0 is kept for the prologue link, which uses it to say "no display now".
 
 ## Gotchas
-- **Goals in the docks stay up until they are done** (`GoalSeconds` 100000 on `GB_Display`, Dec 28). `test_screens_docks` fails its case "then nothing is on screen" because of that; use `test_screens_stay`. Levels that still use 6 seconds need the goal read within that time.
+- **Goals in the docks stay up until they are done** (`GoalSeconds` 100000 on `GB_Display`, Dec 28). Levels that still use 6 seconds need the goal read within that time.
 - **From Python during Play,** set the display's own variables with `SetDoublePropertyByName`. `set_editor_property` is refused.
 - **Frame cost:** don't search the level every frame. Looking for the pinned area did, for 0.34 ms, and now stops when no lane guard is set. Play in its own window reads about 3 ms slower than in the level view, so compare like with like.
 - **Line thickness doesn't shrink with the Play view.** Positions and sizes do. In a small view the small ring filled in until its lines were thinned to match.
