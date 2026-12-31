@@ -12,6 +12,8 @@ source: "Jordan's play notes of Dec 29, 2026; thread \"Give the docks their firs
 
 Jordan, Dec 29, after playing the security test level: "We're missing a lot of sound effects cues. I think sound is actually more and more becoming needed in these builds." For bay 5: "we need an alarm sound to go off, even just a temp one."
 
+Jordan, Dec 31, after the review: "i think we're broadly there. i'm currently in a repear session with our sfx shot list and i'm making a ton of assets for implementation so we can swap out those sounds and get real stuff in there." Which real sound goes where is on the "Docks swaps" tab of the [[Sound shot list]].
+
 It is saved in `LVL_MV_GB_Security` since Dec 29. Every sound and level below is a proposal for Jordan to judge.
 
 ## What each moment gets
