@@ -57,6 +57,9 @@ Swap to a crew member who is sprinting to catch up and they keep sprinting on W 
 - **Testing it:** letting go of a simulated Tab makes a held simulated Shift read as up for a frame or two. Calling `SwapCrew` directly avoids that. A real keyboard hasn't been tried.
 - **Maybe the same bug:** WantsToStrafe is left behind the same way. Not tested; it's in the note.
 
+## When the last run moves into the docks
+The stand-in picks walk or jog by the level's name, so in one docks level W would also walk in the last run. The next version changes to the jog once, at the fact `LastRun.Cue`; Left Alt still changes it back. It is in `prologue-chain/DocksToBoat.zip`, rehearsed outside Unreal, not run yet (Dec 31).
+
 ## Good to know
 - A guard hears a walk from 320 cm and a jog from about 640.
 - GASP sets the speed from the pace every frame, so changing `MaxWalkSpeed` does nothing. Change `WalkToggle`.

@@ -115,8 +115,16 @@ After Play, don't save Tony's mission charts if Unreal says they changed.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
+## Next: one docks level to the boat
+Ready on Dec 31, played outside Unreal only. It goes in together with step 6 of [[Moving the docks test work into the docks]], when the docks' own mission chart runs on past Gate 2.
+
+- The link then stays in the docks from the plane until `GB.Getaway.AtLadder`. It no longer opens the separate Ray and last run levels or plays its own headlights film. The old route stays as a fallback.
+- On the start card, 5 opens the docks before Gate 2 (`?Warp=3`) and 6 opens them behind the cab (`?run=1`).
+- Going down in the last run starts again there. The level opens again with the step number of the flight film, so the link moves on to the play step whenever the address holds `run` or `cp`.
+- If the last run doesn't restart itself within 1.5 seconds, the link does, with `?run=1`.
+
 ## Questions for Tony
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `PrologueLink_v6.zip` (with its README; the Dec 27 walk spawn is only in `source/` and in Unreal, so don't run this ZIP again), `results/`, and `source/` with the step list, the logic and the rehearsal.
+`/mnt/project-files/prologue-chain/`: `DocksToBoat.zip` with `source-whole/` for the change above, not run yet; `PrologueLink_v6.zip` (with its README; the Dec 27 walk spawn is only in `source/` and in Unreal, so don't run this ZIP again), `results/`, and `source/` with the step list, the logic and the rehearsal.
