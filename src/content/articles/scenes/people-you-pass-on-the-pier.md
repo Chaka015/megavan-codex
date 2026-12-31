@@ -34,7 +34,7 @@ State on Dec 31, 2026:
 
 | Who | Where | What they do | In the game? |
 | :-- | :-- | :-- | :-- |
-| Newsstand man | The newsstand | Reads, looks up, looks at the cat. Will speak to Gabe | He is. His reaction and lines are being built |
+| Newsstand man | The newsstand | Reads, looks up, looks at the cat. Speaks to Gabe | Yes. His words show on screen; the voice waits for the recordings |
 | The cat | The newsstand | Sits by the counter | A stand-in cat is. The new cat and its purring aren't |
 | Noodle seller | Noodle cart, promenade | Calls out as Gabe passes | Voice only |
 | Tonics seller | TONICS booth, market | Calls out as Gabe passes | Voice only |
@@ -54,10 +54,10 @@ State on Dec 31, 2026:
 
 **The man.** Human, long grey hair, full grey beard, a black denim jacket covered in band patches, and a Shark Cop cap. He has no name yet. He leans on the counter over an open magazine in a 12 second loop: he reads, looks up, then looks toward the cat. His look, files and known faults are on [[Patched jacket man (Shark Cop cap)]]. He is in the pier level as `HB_WF_FA_Kiosk_SharkCop`, saved, not in Diversion.
 
-**What he does when Gabe comes over** (being built, not in the game yet):
+**What he does when Gabe comes over** (in the level since Dec 31; how it works is on [[Patched jacket man (Shark Cop cap)]]):
 
 1. Gabe comes close. He looks up, says his first line and goes back to reading.
-2. Gabe is still standing in front of him a good while later. He says his second line, once.
+2. Gabe is still standing in front of him about 15 seconds later. He says his second line, once.
 3. After that he just reads.
 
 | Trigger | Speaker | Variants |
@@ -127,4 +127,4 @@ These have a part in a scene or in the fighting, so they stay where they are:
 
 ## Production
 
-Status: Written. The newsstand man's two lines are Jordan's words, and Jordan is recording them. Next: his reaction in the level, his recordings in Wwise, then the new cat.
+Status: Written. The newsstand man's two lines are Jordan's words, and Jordan is recording them. His reaction is in the level. Next: his recordings in Wwise, then the new cat.
