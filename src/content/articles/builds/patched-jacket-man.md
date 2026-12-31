@@ -26,7 +26,7 @@ His look, the cap wording and the yes to build him are Jordan's. The names on th
 ## At the newsstand
 ![In Play in the pier level](/images/patched-jacket-man/at-the-newsstand.jpg)
 
-He leans on the counter over an open magazine in a 12 second loop: he reads, looks up, then looks toward the cat. He takes the place of the grey stand-in, `HB_WF_FA_Kiosk_Vendor`. The stand-in and its small magazine are deleted (Jordan, Dec 31). The cat, the newsstand and its lights stay as they are.
+He leans on the counter over an open magazine in a 12 second loop: he reads, looks up, then looks toward the cat. He takes the place of the grey stand-in, `HB_WF_FA_Kiosk_Vendor`. The stand-in and its small magazine are deleted (Jordan, Dec 31). The newsstand and its lights stay as they are. The cat beside him is now Freya: see [[People you pass on the pier]].
 
 ### How he reacts to Gabe
 In the level and saved since Dec 31, checked in one short Play.
