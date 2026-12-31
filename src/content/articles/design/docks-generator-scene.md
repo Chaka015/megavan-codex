@@ -40,7 +40,10 @@ What it needs in the docks, agreed with the docks layout thread (measured on the
 - **The pit starts at about s 2700** in the docks, not 2300 as on the map, so the planned main route at s 2590 stays free and no goal marker or walk has to move.
 - **The navigation is stored**, so it has to be rebuilt after the tractor moves and the pit goes in.
 - Work lights, one more worker and two guards are new; two of the workers stand there already. Crane lights belong to the cranes thread.
-- **The dwarf guard moves** about 7 m, from his post at about (2500, 5200) to the alley. Today he holds still, so looking left and right is new for him. His new post hasn't been checked with the docks layout thread yet.
+- **The dwarf guard moves** about 7 m, from his post at about (2500, 5200) to the alley. Today he holds still, so looking left and right is new for him. The docks layout thread finds the new post clear and names three things to handle in the build:
+  - Once he's down, his body must stop blocking, or Wren and Lu can get stuck on it. The route runs half a metre past him.
+  - Guard Two's loop comes within about 9.6 m at (2200, 5440), and he may see the takedown. If so, turn or shorten his loop at that corner; the dwarf stays.
+  - The flank route comes up about 6 m from him, so it no longer avoids him. Everybody has to deal with him, unless he happens to look away.
 
 ## How it plays
 1. The dwarf stands in the alley with a torch and looks left and right, and now and then back down the lane the crew comes from. The player goes while his torch points away and takes him out from behind.
