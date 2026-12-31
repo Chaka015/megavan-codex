@@ -28,7 +28,7 @@ Read from the Codex pages and the working notes, not from a fresh look in the ed
 Steps 1 and 2 don't touch the mission chart, so they go first. Step 1 comes before step 3 because the walk's goals and markers have to line up with the new road. Step 6 is the biggest.
 
 ## Stays out for now
-- **The camera freeze and the generator:** Jordan plays them on the browser page first. Lu's access box is planned for the docks separately.
+- **The camera freeze and the generator:** Jordan plays them on the browser page first ([[Demo plan: The generator before Gate 2]]). Lu's access box is planned for the docks separately.
 - **Room for subtitles in the hack, with the higher tuning bar:** waits for Jordan's answer on bay 8.
 - **Test tools and replaced versions:** the boards and keys of the security test area, the older single-device levels, the first camera freeze in `LVL_MV_GB_LuBox`, and `BP_MV_GB_MoreSounds`, which the new sound cues replace.
 
