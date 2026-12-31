@@ -61,7 +61,7 @@ If something big isn't covered by those rules and isn't a game asset (source vid
 
 ## 5\. Daily workflow
 1. Sync before you start. Close the editor, pull the latest in the Diversion app, then open Unreal.  
-2. Say which area you're working in. No level belongs to anyone, but Unreal files can't be merged, so two people editing the same map or Blueprint will clobber each other. Our levels use World Partition, so each actor is its own file and two people can sometimes work in the same level without conflict. Still agree on which area you're in before you do it.  
+2. Say which area you're working in. No level belongs to anyone, but Unreal files can't be merged, so two people editing the same map or Blueprint will clobber each other. In the Pier each actor is its own file, so two people can work there on different actors. The Docks are one file, so only one person at a time can change the main level or any one of its sublevels. Either way, agree on which area you're in first: see [[TDD: Two people in one level]].  
 3. Respect the lock warnings. On the Indie plan, locks are soft: Diversion warns you that someone else has a file open but doesn't stop you. Message the other person before overriding it.  
 4. Commit small and often, with a message that says what changed ("Pier: moved cantina bar interior").  
 5. Close the editor before big file operations (renaming or moving large folders, bulk deletes) and let the sync settle before you reopen it.
