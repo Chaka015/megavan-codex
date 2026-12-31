@@ -1,18 +1,7 @@
 ---
 title: The walk to the checkpoint
 type: scene
-voice:
-  code: WTC
-  used:
-    CRW: 1
-    DEC: 2
-    FIS: 2
-    GAB: 9
-    LU: 16
-    NOO: 2
-    PAS: 2
-    TON: 2
-    WRN: 14
+voice: {code: WTC, used: {CRW: 1, DEC: 2, FIS: 2, GAB: 9, LU: 16, NOO: 2, PAS: 2, TON: 2, WRN: 14}}
 canon: Proposed
 summary: "Writer pass 3 (Dec 24): the crew's first conversation is now this walk. Gabe and Lu snipe, it goes quiet, the film argument starts again, and at the security entrance Declan gives Wren the look and says goodbye. Then the player is free to explore."
 tags:
@@ -125,14 +114,9 @@ Short lines for the player who wanders. None of them is needed to follow the sto
 | Gabe is a long way off | WREN | "Take your time. It's only a robbery." # vo: WRN_WTC_013 / "He's shopping. He's actually shopping." # vo: WRN_WTC_014 |
 | Gabe is a long way off, later | LU | "He'll come. He has nowhere else to be." # vo: LU_WTC_015 / "I once waited eleven years for a man. This feels longer." # vo: LU_WTC_016 |
 
-### The market row
+### The market row and the newsstand
 
-| Trigger | Speaker | Variants |
-| :-- | :-- | :-- |
-| Gabe passes the noodle cart | NOODLE SELLER | "Hot broth! Keeps the damp out!" # vo: NOO_WTC_001 / "You look like you need a bowl, friend. Or a week's sleep." # vo: NOO_WTC_002 |
-| Gabe passes the tonics booth | TONICS SELLER | "Nerves, sleep, bad knees, all one bottle!" # vo: TON_WTC_001 / "It's not medicine, love. It's better than medicine." # vo: TON_WTC_002 |
-| Gabe passes the fish stall | FISHMONGER | "Caught this morning! Don't ask me where!" # vo: FIS_WTC_001 / "Half price if it isn't glowing." # vo: FIS_WTC_002 |
-| Gabe listens to the crowd | PASSER-BY | "My cousin's boat went right over it. He won't talk about it." # vo: PAS_WTC_001 / "It's a mineral. They said it's a mineral." # vo: PAS_WTC_002 |
+The sellers, the passer-by and the newsstand man have their lines on [[People you pass on the pier]] (moved there Dec 31, same words and voice IDs).
 
 ## Writer notes
 
