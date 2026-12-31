@@ -89,7 +89,7 @@ How it works:
 - The alarm bell has to be the loudest warning, apart from a dead guard's horn. In the first run the guard's "sure of you" was about 11 dB louder than the bell, so a small package (`GBSoundBalance.zip`) turned the bells up and that sound down. Measured again in Unreal and saved on Dec 25, the bell leads by 2.4 dB.
 - No gun sound and no footsteps were added. Tony's guards bring both.
 
-Before any of it goes in the docks (needs Jordan's yes):
+For the docks, both points are in the package on [[Docks security sound cues build]] (Dec 31, not run yet):
 
 - Gates 1 and 2 are given to it as `FactNames` (`Docks.Gate1.Open`, `Docks.Gate2.Open`), `FactSounds` and `FactSpots`. Set `QuietFact` to `Docks.Gate2.Open`, so no all clear plays over the last scene.
 - Use the docks version of `BP_MV_GB_MoreGuards`: play the gate buzzer at `Doors[0]`, not `DoorSpots[0]`, and no buzzer while `Ahead` is true. There, `Dead` is also true when the alarm is carried through Lu's gate, with no horn.
