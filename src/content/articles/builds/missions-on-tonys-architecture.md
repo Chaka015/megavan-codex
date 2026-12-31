@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "All three docks gates, the checkpoint number and the goals run on one chart since Dec 25", "lead": "Gameplay Lead", "updated": "2026-12-25"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "All three docks gates, the checkpoint number and the goals run on one chart since Dec 25. The whole way to the boat is packed, not run", "lead": "Gameplay Lead", "updated": "2026-12-31"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
 decisions: [{"date": "2026-12-24", "text": "Switch Gate 1 and Gate 2 in the real docks over to Tony's mission chart. Lu's gate, the water respawn, the guards and cameras and the full restart stay on our own logic for now. Picked on a decision card."}, {"date": "2026-12-25", "text": "Let bullets pass through the invisible boxes in the docks (checkpoints, talk spots, gates, the water, our mission zones). Picked on a decision card."}, {"date": "2026-12-25", "text": "Move Lu's gate and the docks goals onto Tony's mission chart. Holding L stays as the stand-in for Lu's hack; guards, cameras and the full restart stay on our own logic. Picked on a decision card."}]
@@ -23,7 +23,7 @@ Read from the saved files on Jordan's PC and Tony's handoff notes on Dec 24, wit
 | Declan's pitch (Tony) | Charts, one sequence per beat, the choice wheel, 35 voiced lines | Yes, in Tony's test level. Not yet joined to our pier walk |
 | Pier walk | Seven charts, facts and roles. Our subtitles plug into Tony's line system with their own look | Yes. Nothing follows `PW.Boarded` |
 | Takeoff and flight | Two sequences, started by hand | No |
-| Docks gates and checkpoints | `MC_GB_Docks`, a mission chart, since Dec 25. The water respawn and the full restart are still ours | Yes, for all three gates, the checkpoint number and the goals |
+| Docks gates and checkpoints | `MC_GB_Docks`, a mission chart, since Dec 25. The water respawn is still ours, and the crew manager restarts the level when all three are down | Yes, for all three gates, the checkpoint number and the goals |
 | Docks stealth | Our camera, guard, light and caller Blueprints | They report alarms as facts. The docks chart listens, and sets went loud |
 | Ray's scene and the truck (test) | `MC_GB_RayGate2` and `MC_GB_Truck` in a test level, since Dec 24 | Yes, in the test level |
 | Last run (test) | `MC_GB_LastRun` in a test level, since Dec 25 | Yes, in the test level |
@@ -42,6 +42,17 @@ Read from the saved files on Jordan's PC and Tony's handoff notes on Dec 24, wit
 | 7 | The pier walk's charts move to its mission folder, use the project's subtitles, and take their lines from a Dialogue Lines asset | It already works, so it can wait |
 
 The queued tests of the older pieces still run. They check staging, distances and level loading, which the move keeps.
+
+## The real docks, landing to boat (packed Dec 31, not run)
+Jordan asked on Dec 31 for all the docks work to be in the docks. The order of the packages is on [[Moving the docks test work into the docks]].
+
+- `MC_GB_Docks` stays the only chart that runs the docks. The front (goals, Gate 1 scene, quiet or loud) goes in first. Then it goes on to Ray's scene at Gate 2, the trucks, the rough headlights film and the last run: 228 boxes.
+- **Played outside Unreal only:** 207 ways through the chart, its installer and its Play test.
+- **New for us:** the chart casts people who stand in two other sublevels. The package saves, opens the docks again and checks that they are still cast.
+- Checkpoint 3 now comes when Ray's scene opens Gate 2, not when the player arrives. Arriving sets `DocksGoals.AtGate2`, which ends the goals before it.
+- The alarm clock stops as Ray's scene starts (`Docks.Gate2.Scene`), not when the gate opens.
+- From the end of the truck scene until `LastRun.Cue` the player is held still for the film. If the film never reports its end, the chart goes on after 90 seconds.
+- The package is `mission-charts/docks-story/DocksBackHalf.zip`. Straight after it, `prologue-chain/DocksToBoat.zip` changes X, the warp keys and the linked prologue.
 
 ## What stays ours
 Guards, cameras, searchlights, callers and workers; the gate doors and the paths through them; the boss light and the chasers; the on-screen display; the trucks and the boat. Each keeps its own behaviour and gets at most a fact or a use to report.
@@ -121,7 +132,7 @@ Not decided: whether our guards should become charts like Tony's stealth example
 - Walking back to Gate 1 or Gate 2 can no longer lower the checkpoint or start Ray's scene again.
 - **Second version, passed on Dec 25** (20 of 20 and 5 of 5): a late start no longer flashes the docks' earlier goals, and the chart sets `LastRun.Cue` after checkpoint 4. `BP_MV_GB_LastRun` waits for that when its `WaitForDocks` is on. The last run's goal cards are now 21 and 22.
 - With the stand-in acting in, two checks of the older scene test fail and should: "every body faces the way the board has it" and "nobody crouches or floats". Ray turns about 62 degrees to hang up the phone in GT2_060, Ray sits and Wren kneels. That is the acting, not the chart.
-- **Before the real docks:** `BP_MV_GB_LastRun` and `BP_MV_GB_Logic` both restart the level when everybody is down. During the last run only the first may.
+- **Who restarts the level:** the crew manager does when everybody is down, not `BP_MV_GB_Logic` (corrected Dec 31). In the last run `BP_MV_GB_LastRun` hears it and reopens the level first, so the player starts at the cab or the last checkpoint. Its test in the real docks checks that it is first.
 
 ## What the owning builds flagged (Dec 24)
 Read from our Blueprints and the plugin's manual, not tried in Unreal.
