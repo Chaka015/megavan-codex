@@ -30,7 +30,7 @@ Updated Dec 23 ([[Prologue story]]). The walk in, both gates, the yard barks and
 8. **Landing** (cutscene). Script: [[Takeoff and landing]].
 9. **The walk in** (playable walk-and-talk, as Gabe). Script: [[The walk in]]. One easy guard on the way: [[The truck lot]].
 10. **The first gate** (interactive). The scope, the dosed orcs, then loud or quiet. If loud, Lu jams the radios so the fight stays there. Script: [[The first gate]].
-11. **The yard: the crew splits up** (gameplay). Wren on the containers, Gabe and Lu on the ground, and play jumps between them. Lu's gate: [[Riding the cameras]]. Barks and the comms lines: [[The docks run: barks]].
+11. **The yard: the crew splits up** (gameplay). Wren on the containers, Gabe and Lu on the ground, and play jumps between them. Lu's gate: [[Riding the cameras]]. The distraction before the second gate: [[The generator]]. Barks and the comms lines: [[The docks run: barks]].
 12. **The second gate** (cutscene). They mistake Ray for their contact. He knocks out [[Duff]] and kicks the gate in. No alarm. Script: [[The secondary gate]].
 13. **The quiet walk to the truck** (gameplay). They are turned away from the lane in front of the truck, go round, and come up on the back of it at an open-air loading dock. Script: [[The quiet walk]].
 14. **The truck and the container.** The sliced tape, the unhurried reveal, the argument, and Lu's "it fell off the truck". Script: [[The container]].
