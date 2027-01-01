@@ -5,7 +5,7 @@ canon: "Canon"
 summary: "The approved docks gameplay route (Dec 18) and its greybox sublevel: gates, checkpoints, guard pockets, the getaway boat, timings and what's still open."
 aliases: ["Docks route", "Docks blockout", "Docks route survey"]
 tags: ["production", "docks", "prologue", "gameplay"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks (+ LVL_MV_Prologue_Docks_Gameplay)", "status": "Blockout", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-27"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks (+ LVL_MV_Prologue_Docks_Gameplay)", "status": "Blockout", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2027-01-01"}
 related: ["Prologue demo blockout", "Container liveries build", "Container paint build", "Docks kit build", "SEA SEC boat build"]
 source: "Route written into TDD: Environment and GDD: Gameplay Design section 16 (Dec 18)"
 source_url: "https://docs.google.com/document/d/1CKhwt20tsQaDL0g99PBu49N7Sho7AffYSxnxfpbo3a0/edit"
@@ -78,6 +78,19 @@ A fresh review of the docks at noon on Dec 24, from 32 pictures in Play along th
 5. The freight shed was dark when you arrive. **Partly fixed Dec 24 with Jordan's yes:** the roof tubes light the dock now, on the side the player arrives from. The truck side stays dark, which suits the soldiers' reveal. The lit signs come next; judge the way in with them in.
 
 Measured: 18 to 24 ms a frame standing and 20 to 21 moving, in the editor; graphics card under 5 ms; textures 527 of 600 MB at most. 116 lights stand within 25 m of the review spots and 51 cast shadows. The first review's light counts missed plain point lights, so they are too low. What takes the time: [[Docks frame time]].
+
+## Third level review, Jan 1
+
+The first review of the whole docks as one level, from the landing to the boat, from 24 pictures in Play. The findings are Claude's proposals, in order of what a player would notice. Pictures and actor names: `level-review/round3/` in the project files. Board: "Level review 5" on Miro.
+
+1. The container the orcs carry has the asset pack's orange "H" logo, in the Gate 1 film and in the yard. The approved board says Kelvane. A fix is packed, not run: Kelvane's older grey paint on `OL_Can_1` to `4` and the five copies inside `LS_GB_Gate1_Look`.
+2. The painted footpath across the truck lot is almost black: 55% of the picture from it is near black. Proposed: one or two low lamps on the path only, because the gaps between the trucks are hiding places. Needs Jordan's yes, with pictures.
+3. The cooler in the [[Demo plan: The generator before Gate 2]] is a plain box. It needs a real refrigerated container of the same size, from Fab first.
+4. Pinned down behind the truck, the player sees mostly black, and the gunner is tiny beside a container burnt white by the headlights. Seen from one spot only, so check it in play before changing any light.
+5. The short light posts (`Practical_Bollard_*`) are plain cylinders, in view at 17 of the 24 stops. Proposed: one worn metal light post for all of them, in the same places.
+6. The level runs slower: 24 to 29 ms a frame at seven places that took 18 to 21 ms on Dec 24. The walk in and the truck lot take 32 to 36. What the new pieces cost hasn't been measured yet. Background: [[Docks frame time]].
+
+Not judged, because the pictures missed them: the headlights film, the dwarf bronze, the lit lane and the spider tank up close. For Tony: Lu's pale hair burns out to white under the work lights.
 
 ## Floodlights, Dec 24
 
