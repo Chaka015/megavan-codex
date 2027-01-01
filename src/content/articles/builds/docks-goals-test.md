@@ -2,15 +2,15 @@
 title: "Docks goals test: the walk and Gate 1"
 type: "build"
 canon: "Proposed"
-summary: "A test copy of the docks where the walk from the plane and both ways through Gate 1, quiet and loud, up to Lu's own gate, have goals, markers and draft talk, with a cutscene over the yard at Gate 1. Jordan played it on Dec 28, before the cutscene was in."
+summary: "A test copy of the docks where the walk from the plane and both ways through Gate 1, quiet and loud, up to Lu's own gate, have goals, markers and draft talk, with a cutscene over the yard at Gate 1. Saved in the real docks since Dec 31. Jordan played the test copy on Dec 28, before the cutscene was in."
 aliases: ["Docks goals test level", "LVL_MV_GB_DocksGoals"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, test copy", "level": "LVL_MV_GB_DocksGoals", "status": "Played by Jordan, Dec 28. Since then the new entrance and the Gate 1 cutscene are in. The package for the real docks is made, not run yet", "lead": "Gameplay Lead", "updated": "2026-12-31"}
+fields: {"area": "The docks and their test copy", "level": "LVL_MV_GB_DocksGoals", "status": "Played by Jordan, Dec 28. Since then the new entrance and the Gate 1 cutscene are in. All of it is saved in the real docks since Dec 31, where Jordan hasn't played it yet", "lead": "Gameplay Lead", "updated": "2026-12-31"}
 related: ["Moving the docks test work into the docks", "Demo plan: Docks goals (Dec 26)", "The walk in", "The first gate", "Docks greybox build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_DocksGoals", "/Game/Megavan/Greybox/Mission/LVL_MV_GB_DocksGoals_Stealth", "/Game/Megavan/Greybox/Mission/MC_GB_DocksGoals", "/Game/Megavan/Greybox/Stealth/BP_MV_GB_GateGuards", "/Game/Megavan/Greybox/Stealth/BP_MV_GB_GateScene"]}
 gallery: [{"src": "/images/docks-goals-test/landing.jpg", "caption": "The landing: the goal, its marker and the first talk.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/plan.jpg", "caption": "Gabe's plan with Gate 1 in view, before the fix: the amber arc covers the subtitle.", "kind": "capture", "status": "Superseded", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/plan-fixed.jpg", "caption": "Gabe's plan after the fix: the arc for a guard behind the player sits above the subtitle.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-fix1/plan_after.jpg"}, {"src": "/images/docks-goals-test/green-light.jpg", "caption": "Lu at the green light, with the prompt.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/gate-open.jpg", "caption": "Through the gate: get past the two guards.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results/pictures/"}, {"src": "/images/docks-goals-test/aim.jpg", "caption": "The loud way: Wren at the top of the stairs, with the two guards behind Gate 1.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-loud/docksgoals_loud3_results.zip"}, {"src": "/images/docks-goals-test/loud-out.jpg", "caption": "The loud way: the other guard has opened the gate and comes out shooting.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-loud/docksgoals_loud3_results.zip"}, {"src": "/images/docks-goals-test/yard-goal.jpg", "caption": "The first yard, with the goal and marker for Lu's box. A test run: the player was put here, so Gabe is still telling the plan.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-lugate/docksgoals_lugate_results.zip"}, {"src": "/images/docks-goals-test/lus-box.jpg", "caption": "Lu at the box of the second gate, with the prompt for the camera hack.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/docks-goals/results-lugate/docksgoals_lugate_results.zip"}, {"src": "/images/docks-goals-test/cutscene-end.jpg", "caption": "The end of the Gate 1 cutscene: Wren on the roof, Lu and Gabe at the green light. Stand-ins.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-goals/results-gate-scene/gate_scene_results.zip"}, {"src": "/images/docks-goals-test/after-cutscene.jpg", "caption": "Back in play as Gabe, with the goal to open Gate 1. The labels over the guards are the debug text.", "kind": "capture", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-goals/results-gate-scene/gate_scene_results.zip"}]
 ---
-A test copy of the docks for the first half of [[Demo plan: Docks goals (Dec 26)]]. Since Dec 31 all of it may go into the real docks ([[Moving the docks test work into the docks]], step 3). The lines are the unreviewed drafts on [[The walk in]] and [[The first gate]], as subtitles. Temp voices for them are being added (Jordan, Dec 28).
+A test copy of the docks for the first half of [[Demo plan: Docks goals (Dec 26)]]. Since Dec 31 all of it is in the real docks too ([[Moving the docks test work into the docks]], step 3). The lines are the unreviewed drafts on [[The walk in]] and [[The first gate]], as subtitles. Temp voices for them are being added (Jordan, Dec 28).
 
 ## Jordan played it (Dec 28)
 What they said about this part of the docks:
@@ -27,8 +27,12 @@ What follows from it:
 - Jordan said yes to four fixes in the real docks that don't depend on the new front (card, Dec 28). **All four are saved in the real docks since Dec 28** and still there after reopening from disk: ground on the Gate 1 stairs, goals that stay up until done, one swap per press near Lu's box, and the guard meter off the subtitles.
 - Wren's rifle has a silencer, so goal 7 is now "Open Gate 1: Lu's hack or Wren's rifle" and four draft lines have new words (Proposed, not yet approved by Jordan).
 
-## Into the real docks (Dec 31, package made, not run in Unreal yet)
-`DocksFront.zip` puts the goals and talk, the Gate 1 cutscene, both ways through Gate 1 and the working orcs into the real docks. It runs after the truck entrance and the security pieces. `DocksKeys.zip`, the warp and skip keys, follows straight after. Checked outside Unreal only.
+## In the real docks (saved Dec 31)
+`DocksFront.zip` put the goals and talk, the Gate 1 cutscene, both ways through Gate 1 and the working orcs into the real docks. `DocksKeys.zip`, the warp and skip keys, went in straight after. Both are still there after reopening from disk. To play it, open `LVL_MV_Prologue_Docks`; the controls are the same as below.
+
+- **Seen working:** the first goal and its marker, walking, and the crew's talk. X goes through every goal as far as "Get to Gate 2" without errors, and opened Gate 1 the quiet way.
+- **Not played there yet:** the cutscene to its end, Lu's real hack, Wren's rifle at Gate 1, and the linked prologue.
+- **Frame time:** the top of Gate 1's stairs costs roughly 2 ms more than before, from noisy readings. The cause isn't measured yet. The two new guards behind the gate are the first suspect.
 
 - **One chart:** `MC_GB_Docks` is refilled in place with this copy's goals and the docks' own two gates. `MC_GB_DocksGoals` stays in the test copy.
 - **Gate 1** no longer opens when somebody walks up to it. Lu's lock opens it, or the guard who comes out.
@@ -71,7 +75,7 @@ Simulated keys only: 15 of 15, 11 of 11, 22 of 22 and 20 of 20, and seven runs u
 - The gate opens 5.5 to 7 s after the first shot. The guard stops 12 m from Wren and shoots. Standing still for 26 s cost Wren 10 to 60 of 100 health.
 - If the guards see Lu on the quiet way, both notice but nobody shoots.
 - No guard in the yard reacts to the shots.
-- `GB_Gate1_Block`, the invisible wall over Gate 1, stops bullets. This copy lets them through in Play only. The docks still stop them until `DocksFront.zip` has run.
+- `GB_Gate1_Block`, the invisible wall over Gate 1, stops bullets. This copy lets them through in Play only. The real docks do the same since Dec 31, with the same piece; nobody has fired a shot there yet.
 - Near the stairs the crew can walk through each other, because they blocked Wren there in the second try.
 
 ## On to Lu's own gate (saved Dec 27)
