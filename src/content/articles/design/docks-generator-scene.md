@@ -19,7 +19,7 @@ gallery: [{"src": "/images/docks-generator-scene/unreal-lane-on.jpg", "caption":
 
 **Jordan played version 3 (Dec 31, 5:39 PM): "it's great"**, but the dwarf shouldn't stand so clearly in the open. He goes in the dark, behind something, in a noisy area so nobody hears the takedown.
 
-**The layout and numbers below are our proposal.** It is saved in the real docks since Dec 31; Jordan has not played it there yet. Version 4 is playable: [Lu's access box](https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T), the part that opens first (Jordan's own link). Map: `docks-stealth/access-box/generator/before-gate-2-layout-4.jpg`.
+**The layout and numbers below are our proposal.** The scene is saved in the real docks since Dec 31; Jordan has not played it there yet. Version 4 is playable: [Lu's access box](https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T), the part that opens first (Jordan's own link). Map: `docks-stealth/access-box/generator/before-gate-2-layout-4.jpg`.
 
 ## Where it goes
 The stretch from the end of the lane to Gate 2, and the whole aisle between the containers and the parked truck, up to the foot of rail crane A. Nothing happens there today ([[Demo plan: Docks size and pacing (Dec 26)]]). It ends before Ray's scene at Gate 2.
