@@ -11,7 +11,7 @@ decisions: [{"date": "2026-12-31", "text": "All the docks work goes into the rea
 ---
 Jordan, Dec 31: "i'd like all the docks work to be in the docks", "you can work on the docks level. zero reason why not", and "if and when it makes sense". A piece no longer needs its own yes before it goes in the real docks. Diversion commits still need a yes each time.
 
-**To play it, use the [[Docks play guide]].** The docks now run from the landing to the boat in one level, also inside the linked prologue. Jordan wants to check by playing instead of our automatic tests, so most pieces had safety checks and one short Play. Nobody has played the whole way.
+**To play it, use the [[Docks play guide]].** The docks now run from the landing to the boat in one level, also inside the linked prologue. Jordan wants to check by playing instead of our automatic tests, so most pieces had safety checks and one short Play. Since then the Gate 1 cutscene, both ways through Gate 1, going down behind the cab, and the walk from Gate 2 to the cases have been played in Unreal and work. What is left is at the top of the guide. Nobody has played the whole way in one go.
 
 From the packages' results and the Codex pages, not from a fresh look in the editor.
 
