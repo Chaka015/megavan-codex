@@ -41,7 +41,7 @@ Every place we hack belongs to a **closed system**: its own cameras, gates and o
 - **What's out of reach still shows.** The next area's gate and cameras can be on the board, but he can only use what belongs to the area he is in.
 - **Not everything has to show.** Jordan's "maybe": secret security that isn't on the board, as extra difficulty.
 
-**To play:** [Lu's access box](https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T), in the browser (Jordan's own link; the two yards are under the second button). Jordan played it on Dec 31: "working really, really well". The Unreal version is built for the security test level but has not run there yet; the docks come after that. The same page now opens on a new idea, [[Demo plan: The generator before Gate 2]], which Jordan hasn't answered.
+**To play:** [Lu's access box](https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T), in the browser (Jordan's own link; the two yards are under the second button). Jordan played it on Dec 31: "working really, really well". It is saved in the security test level (bay 8) for Jordan to play; Lu's gate in the docks comes after that. The same page opens on [[Demo plan: The generator before Gate 2]], which Jordan said yes to and which brings the docks their first access box.
 
 Proposed in that page, not Jordan's:
 - The board shows what's wired; a camera shows what's really there. That is how hidden security is found.
