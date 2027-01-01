@@ -20,7 +20,7 @@ Jordan asked for warps on Dec 26, while testing Lu's hack, and on Dec 27 for a b
 
 Press 4 or 5 again to turn it off. Both are off when a level opens. Options on a real pad hasn't been tried yet.
 
-- From the landing to the end of the docks takes five presses of X, the test copy about nine, the whole linked prologue 31.
+- From the landing to the boat takes 21 presses of X, the test copy about nine.
 - In Safe a camera still turns amber and a searchlight still follows you, but the alarm never comes.
 - At the truck, X picks the first answer, "For the money".
 - A line cut off by a skip loses its words and its voice straight away. A voice with about a second left finishes its last word.
@@ -64,6 +64,8 @@ Only in the real docks, alone or in the linked prologue.
 
 **Warps:** saved in the docks on Dec 26. It works there and in the linked prologue. Drawing the list every frame cost about 0.8 ms, so since Dec 27 it draws only when something changes. Its Play test passes, 45 of 45. In that run some simulated key taps didn't register; the key code hadn't changed, and the cause isn't proven.
 
-**Waiting to run (Dec 31), rehearsed outside Unreal only:** `docks-warps/DocksKeys.zip` fits the keys to the docks' new front, right after that goes in. `prologue-chain/DocksToBoat.zip` follows when the docks' chart runs on to the boat ([[Moving the docks test work into the docks]], step 6). Then X goes on through Ray's scene, the truck and the last run, about 21 presses from the landing. 0 in the last run starts the last run again. `docks-warps/DocksGenKeys.zip` runs right after the generator scene's goals ([[Demo plan: The generator before Gate 2]]): one press of X ends the whole scene, puts the crew just before Gate 2 and unplugs Lu if needed. 9 skips the scene too.
+**The whole docks:** saved in the real docks on the night of Dec 31. X now goes from the landing to the boat in 21 presses: the new front, Ray's scene, the truck and the last run, checked in Unreal. One press ends the generator scene ([[Demo plan: The generator before Gate 2]]), puts the crew just before Gate 2 and unplugs Lu if needed. 9 skips that scene too. 0 in the last run starts the last run again. Not played yet: 0 after everybody goes down behind the cab.
 
-Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the skip Blueprint as saved Dec 28), `source-gen/` (newest for both, not in Unreal yet), pictures and logs in `results/`.
+**Waiting to run (Jan 1), rehearsed outside Unreal only:** `docks-warps/DocksHeldKey.zip`. A 6 held on the start card until the docks were open was read there as the docks' own 6, and the last run turned into the landing. Seen once with a simulated key; a real one hasn't been tried. With the fix, the test keys count only once they have all been up for a moment after a level opens.
+
+Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the skip Blueprint as saved Dec 28), `source-gen/` (both as in Unreal since Dec 31), `source-held/` (newest, with the fix that is waiting), pictures and logs in `results/`.

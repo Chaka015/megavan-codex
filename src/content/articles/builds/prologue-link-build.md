@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Every piece of the prologue in play order, whether it plays today, what is missing at each handover, and a first rough way to join them so one Play goes from the pier to the boat."
 aliases: ["Prologue chain", "One Play prologue", "Play-through test"]
 tags: ["production", "gameplay", "cinematics", "prologue"]
-fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2026-12-29"}
+fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2027-01-01"}
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
@@ -13,10 +13,12 @@ unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 >
 > **Voices since Dec 28.** The link now opens our copy of Tony's scene with the recorded voices, `/Game/Megavan/Audio/PitchVoices/Scene/LVL_DeclanPitch_Voices`, and makes the voices actor in levels that have none. 63 of 63 pass. What you hear where: [[Demo voices build]].
 
-Today the pier walk, the flight, the docks and the getaway are separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
+> **One docks level since the night of Dec 31.** From the landing to the boat you stay in the real docks. Ray's scene, the truck, the headlights and the last run no longer open levels of their own.
+
+Before the link, the pier walk, the flight, the docks and the getaway were separate levels and tests. This page lists what exists and proposes the simplest way to join them. The link is Claude's proposal; Jordan hasn't seen it play.
 
 ## The pieces, in play order
-As of Dec 24, from the build pages and the Unreal reports. "Plays today" means without the link.
+As of Dec 24, before the docks became one level, from the build pages and the Unreal reports. "Plays today" means without the link. Since Dec 31 pieces 6 to 9 are one piece in `LVL_MV_Prologue_Docks`, on one mission chart.
 
 | # | Piece | Level or sequence | Plays today? | Starts | Ends |
 |---|---|---|---|---|---|
@@ -65,7 +67,7 @@ Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click i
 | Start, or skip a card or film | Space | Cross (A) |
 | Pick a piece | 1 to 6, or left and right arrows | D-pad left and right, then Cross |
 
-1 opening, 2 pier walk, 3 flight, 4 docks, 5 Gate 2 and the truck, 6 last run.
+1 opening, 2 pier walk, 3 flight, 4 docks, 5 just before Gate 2, 6 last run. Let go of the key before the docks open: a 6 that is still held can send you to the landing. A fix is waiting.
 
 **What happens, and what you do**
 
@@ -76,7 +78,7 @@ Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click i
 | The crew meets outside | 30 s | Watch |
 | Pier walk to the plane | 2 to 3 min | Walk with Wren and Lu to security, go through the arch, down to the plane |
 | Takeoff and flight | 65 s | Watch |
-| Docks to Gate 2 | not timed | Follow the road and hide from guards, cameras and lights. Tab to Lu and hold L at the blue box to open his gate |
+| Docks to Gate 2 | not timed | Follow the goals on screen and hide from guards, cameras and lights. Tab changes who you play. Lu opens his gate at the blue box: hold L |
 | Ray and the truck | 5 to 6 min | Hold E at the tape and at the cases, then pick one answer the same way |
 | The headlights | 55 s | Watch |
 | The last run | 1 to 2 min | Stay behind the cab, Tab to Wren, shoot the gunner, then run to the green light |
@@ -88,17 +90,19 @@ Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click i
 
 **Two traps in the last run:** Left Ctrl rolls Gabe out from behind the cab, and O starts it again as the loud version.
 
-If all three go down, the docks start again on the landing. The last run starts again at the cab, or at the last checkpoint you reached.
+If all three go down, the docks start again on the landing. In the last run you start again there.
 
 **What is temporary**
 - The films: held poses. The pier films are silent; the docks films have placeholder sounds and words on screen.
 - Every line: no script has been reviewed. The recorded voices are temporary ones from ElevenLabs.
-- Tony's bar is still a grey test room, and Ray's scene and the last run are grey levels.
+- Tony's bar is still a grey test room.
 - Black for 3 to 10 seconds while a level loads, longer the first time.
 
 After Play, don't save Tony's mission charts if Unreal says they changed.
 
 ## Checked, and not checked
+**One docks level, Dec 31:** saved, with the same route as the docks' own chart. X was pressed from the landing to the boat, and keys 5 and 6 on the start card open the right places. Not played yet: walking into Ray's scene after 5, and everybody going down behind the cab. The notes below are from version 6, when Ray's scene and the last run were levels of their own.
+
 **Version 6 ran in Unreal on Dec 25 and is saved.** The automatic run passes 63 of 63 on the full route, then 55 of 55 with the last run played to its end. That second run uses the last run's own test script, which takes the gunner away, so the fight wasn't tested there. Tony's pitch, the meeting, Ray's scene, the truck and the docks films were played whole with simulated keys in version 4. A scripted walk from the pub door to the plane boards and takes off. The long walk through the docks was skipped by moving Gabe. Nobody has played it by hand yet.
 
 - **Loading:** start to pier 3 seconds, pier to docks 10, docks to last run 2. The screen is black meanwhile. All of them had been open earlier in that session, so a first load may take longer.
@@ -115,10 +119,10 @@ After Play, don't save Tony's mission charts if Unreal says they changed.
 - **In Tony's talk,** "Take the job" only appears after several questions have been asked.
 - **For anyone testing the crew:** the docks hold seven hidden cutscene doubles of the same class as Gabe, named `Shot05_` and `Shot08_`. Leave them out when counting the crew.
 
-## Next: one docks level to the boat
-Ready on Dec 31, played outside Unreal only. It goes in together with step 6 of [[Moving the docks test work into the docks]], when the docks' own mission chart runs on past Gate 2.
+## One docks level to the boat
+In and saved on the night of Dec 31, together with step 6 of [[Moving the docks test work into the docks]].
 
-- The link then stays in the docks from the plane until `GB.Getaway.AtLadder`. It no longer opens the separate Ray and last run levels or plays its own headlights film. The old route stays as a fallback.
+- The link stays in the docks from the plane until `GB.Getaway.AtLadder`. It no longer opens the separate Ray and last run levels or plays its own headlights film. The old route stays as a fallback.
 - On the start card, 5 opens the docks before Gate 2 (`?Warp=3`) and 6 opens them behind the cab (`?run=1`).
 - Going down in the last run starts again there. The level opens again with the step number of the flight film, so the link moves on to the play step whenever the address holds `run` or `cp`.
 - If the last run doesn't restart itself within 1.5 seconds, the link does, with `?run=1`.
@@ -127,4 +131,4 @@ Ready on Dec 31, played outside Unreal only. It goes in together with step 6 of 
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
 
 ## Files
-`/mnt/project-files/prologue-chain/`: `DocksToBoat.zip` with `source-whole/` for the change above, not run yet; `PrologueLink_v6.zip` (with its README; the Dec 27 walk spawn is only in `source/` and in Unreal, so don't run this ZIP again), `results/`, and `source/` with the step list, the logic and the rehearsal.
+`/mnt/project-files/prologue-chain/`: `DocksToBoat.zip` with `source-whole/` for the change above, which is what Unreal holds now; `PrologueLink_v6.zip` (with its README; the Dec 27 walk spawn is only in `source/` and in Unreal, so don't run this ZIP again), `results/`, and `source/` with the older step list, the logic and the rehearsal.
