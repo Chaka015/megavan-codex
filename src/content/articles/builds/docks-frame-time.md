@@ -2,24 +2,36 @@
 title: "Docks frame time"
 type: "build"
 canon: "Draft"
-summary: "How fast the docks run. Started as a game, without the editor, the landing takes 13.5 ms a frame, about 74 frames a second; in the editor the same spot takes 22.3. People cost the most, lights hardly matter. Five fixes saved, Dec 24 to Jan 1. Heavier spots and fights aren't measured as a game yet."
+summary: "How fast the docks run. Started as a game, without the editor, standing still takes 13 to 16 ms a frame, so 60 frames a second or better at Medium on Jordan's PC. With guards after you it is 17 to 18, partly our own test labels. The editor shows about 9 ms more. Five fixes saved, Dec 24 to Jan 1."
 aliases: ["Docks performance", "Docks frame rate"]
 tags: ["production", "docks", "performance"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Five fixes saved. As a game 13.5 ms at the landing, one spot only; 60 frames a second needs 16.7", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2027-01-01"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Five fixes saved. As a game 13 to 16 ms standing still, 17 to 18 with guards alerted; 60 frames a second needs 16.7", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2027-01-01"}
 related: ["Docks greybox build", "Docks stealth test build"]
 decisions: [{"date": "2026-12-26", "text": "Save the resting guards in the docks: people nobody can see, or who are far off, stop animating.", "quote": "Yes, save it"}]
 ---
 ## Now
-**Without the editor the docks are much faster.** On Jan 1 the same level was started as a game (`-game`, not packaged) and measured standing still at the landing, at Medium on Jordan's PC:
+**Standing still, the docks reach 60 frames a second as a game. With guards after you they fall just short.** 60 needs 16.7 ms. Measured Jan 1 with the level started as a game (`-game`, not packaged), Medium, on Jordan's PC, one run, with the screen locked and our test tools still on:
 
-| How it ran | Middle frame | Slowest 1 in 20 |
+| Place | Middle frame | Slowest 1 in 20 |
 |---|---|---|
-| As a game | 13.5 ms, about 74 a second | 15.7 ms |
-| In the editor, Play inside the level view | 22.3 ms, about 45 a second | 26.2 ms |
+| The landing | 13.3 ms | 15.6 ms |
+| The top of Gate 1's stairs | 15.6 ms | 18.3 ms |
+| The truck lot | 15.2 ms | 18.6 ms |
+| The yard from Gate 1 | 15.9 ms | 20.4 ms |
+| The long leg past Gate 2 | 13.1 ms | 15.6 ms |
+| A guard raises the alarm, first 10 seconds | 16.8 ms | 20.1 ms |
+| The next 15 seconds, six guards busy | 18.3 ms | 21.3 ms |
 
-60 frames a second needs 16.7 ms. So about 9 ms of what the editor shows is the editor itself. This is one quiet spot, with the PC's screen locked. Gate 1's stairs, the truck lot and a fight are still to be measured this way (job 12). In the editor those places take 2 to 5 ms more than the landing.
+In the editor the landing took 22.3 ms in the same hour, so about 9 ms of what the editor shows is the editor itself.
 
-**The coats.** The game's log says 38 times that a setup node is missing (`Missing registered node type`), for the coats' cloth and the hair. The recording shows both coats' cloth being worked out every frame in the game, two a frame as in the editor, at 2.0 ms against 2.7. So the cloth does run. Epic's pages don't explain the message. They say a Dataflow graph produces an asset once it is evaluated, which fits these nodes being needed to build the coat and not to play it. That last part is our reading. Pictures of Gabe walking will settle it.
+**What grows when guards come.** Against the truck lot the game's part of the frame is 2.1 ms longer. Most of it is on the screen: drawing words and markers 1.25 ms, the display working them out 0.6, and the test labels over the guards 0.6. The labels are editor-only and also take part of the drawing. All test tools together cost 0.8 ms at the stairs with nobody alerted, so a fight without them is probably near 16.7. That isn't measured.
+
+**The long single frames.**
+- **About once a minute, one frame of 42 to 49 ms.** Unreal clears unused memory every 61 seconds. In the one we recorded (48 ms) that took 34 ms: 18 checking what is still in use, 10.5 the editor's Python, which players don't have, and the rest smaller steps. The long frames at the stairs, in the yard and at the alarm fall on the same 61 second beat. They weren't recorded themselves.
+- **The 64 ms frame at the alarm was almost certainly our own test.** It took a screenshot at that moment, and a recorded screenshot in the truck lot cost 109 ms. Eight seconds of recording with guards still alerted had nothing over 32 ms.
+- **No safe fix for the first one now.** Unreal can spread the work over many frames, but [Epic calls that experimental](https://dev.epicgames.com/documentation/en-us/unreal-engine/incremental-garbage-collection-in-unreal-engine) and not fully thread-safe, and advises against it outside single-threaded builds. Measure it in a packaged build first: that has no Python and fewer objects to check.
+
+**The coats move.** Gabe's coat swings and trails as he runs, in the game's pictures, and the recording shows both coats' cloth worked out every frame. The game's log still says 38 times that setup nodes are missing for the coats and the hair (`Missing registered node type`). Epic's pages don't explain the message; our reading is that those nodes only build the coat. Check a packaged build too.
 
 ### In the editor
 **About 24 to 27 ms a frame, with Play inside the level view.** It was about 18.5 on Dec 27; the rest came with the docks work moved in on Dec 31. Measured Jan 1, standing still at Medium, middle frame, before the fourth fix:
@@ -162,11 +174,14 @@ Tried and dropped: moving the own bodies of resting guards ten times a second sa
 Left alone: the docks mission chart, `MC_GB_Docks`, costs about 1.1 ms in the editor. Updating it ten times a second would bring goals up to 0.4 s late and could hold the last picture where two films join. The lasting fix is in Tony's plugin.
 
 ## Still open
-- The heavier spots and a fight, measured as a game.
+- A packaged build: the once-a-minute long frame, the coats, and a fight without the test tools.
+- Slower PCs, and a real fight played by a person.
 - What else made the yard and the long leg about 2 ms slower since early Dec 26.
 - The slow patch seen once on the long leg after the first fix, one frame in twenty at 85 ms, didn't come back in a three-minute recording on Dec 26. The only two frames over 40 ms were single ones of about 74 ms; the recording has the memory clearing for one of them. The cause of the first patch was never found.
 
 ## Gotchas
+- Judge the docks' speed as a game, not in the editor: start `UnrealEditor.exe` with the project, the map and `-game`. Python works there with `-ExecCmds="py C:/path/script.py"` (no spaces in the path), but the editor's subsystems don't.
+- A screenshot costs a frame of 60 to 110 ms. Never take one inside a measurement.
 - Take every frame reading with Play inside the level view (Selected Viewport) and the same editor windows open. Python's `editor_request_begin_play()` plays there; the editor's MCP tool can be told either. Python can't read which one the Play menu has.
 - A guard knocked out near the dwarf gets woken by him within two seconds, as he should in the game. A test that knocks someone out has to keep the others busy first.
 - Hidden in game doesn't mean free. A hidden character still animates, moves and thinks.
@@ -179,4 +194,4 @@ Left alone: the docks mission chart, `MC_GB_Docks`, costs about 1.1 ms in the ed
 - When actors move between maps, a camera's editor helper parts (`BillboardComponent`, `CameraProxyMeshComponent`, `DrawFrustumComponent`) get new numbers. That is harmless.
 
 ## Files
-Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saved the second), `DocksPerf_job6.zip` (measured the new slowdown), `DocksPerf_job7.zip` (the Play window, and the third fix), `DocksPerf_job8.zip` (the fourth fix), `DocksPerf_job9.zip` (measures the walk in and the lot), `DocksPerf_job10.zip` (the fifth fix), `DocksPerf_job11.zip` (the docks as a game), `DocksPerf_job12.zip` (heavier spots as a game), and `results1/`, `results2/`, `results4/`, `results5/`, `results6/`, `results7/`, `results8/`, `results9/`, `results10/`, `results11/`. The two Blueprints from before the third fix are in `Saved/Backups/DocksPerf7`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`, and from before the second in `Saved/Backups/DocksRest_20261226_231120`.
+Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saved the second), `DocksPerf_job6.zip` (measured the new slowdown), `DocksPerf_job7.zip` (the Play window, and the third fix), `DocksPerf_job8.zip` (the fourth fix), `DocksPerf_job9.zip` (measures the walk in and the lot), `DocksPerf_job10.zip` (the fifth fix), `DocksPerf_job11.zip` (the docks as a game), `DocksPerf_job12.zip` (heavier spots and the alarm as a game), and `results1/`, `results2/`, `results4/`, `results5/`, `results6/`, `results7/`, `results8/`, `results9/`, `results10/`, `results11/`, `results12/`. The two Blueprints from before the third fix are in `Saved/Backups/DocksPerf7`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`, and from before the second in `Saved/Backups/DocksRest_20261226_231120`.
