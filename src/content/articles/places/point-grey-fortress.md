@@ -105,12 +105,18 @@ The cliffs are about 325 m high, far higher than the real ones. The keep tops ou
 >
 > One coast watches Burrard Inlet and the other watches the mouth of the Fraser, the old [[Orcs|orc]] river. The real headland also held a [coastal fort in the Second World War](https://vancouvergunners.ca/point-grey-fort.html).
 
-## The trailer shot (Proposed, waiting on Jordan)
-Ten seconds at dusk. We follow the seaplane down from the south as the wedge opens up, and end low on the water as it flies in between the harbour towers. The clip is in the project files at human-fortress/r7/.
+## The trailer clip (Proposed, waiting on Jordan)
+About 24 seconds at dusk, silent, in three shots, made from the current model on Jan 1. It replaces the ten-second clip of Dec 27, which shows the old model.
+
+1. **From the sea (5 seconds):** a large transport flies over our heads toward the two lit hangar gates.
+2. **In the airport (4 seconds):** it comes over our shoulder and lands on the arrivals runway, past the control tower.
+3. **Through the sea gate (15 seconds, one unbroken move):** low on the water past a warship, under the arch, down the shipyard, then a turn into building bay 04, ending on the ship being built there.
+
+The clip is in the project files at human-fortress/r18/, with its scene script in r18/blender/clip.py. Every gun in it is a placeholder, and the aircraft is unarmed.
 
 ## Open
 - Jordan called this the human capital on Dec 31. [[Victoria]] is the Dominion's capital on the Codex, so whether the fortress is a second capital, a military one or a replacement is open.
 - Its name, and who holds it in 1989: [[The Dominion]], [[Pacific Crown]] or somebody else.
 - When it was built, and who humans were defending it against.
 - Whether it appears anywhere besides the trailer.
-- It has never been placed in Unreal. The model is a Blender script, human-fortress/r17/blender/fort3d.py, with the airport in airport.py beside it.
+- It has never been placed in Unreal. The model is a Blender script, human-fortress/r18/blender/fort3d.py, with the airport in airport.py beside it.
