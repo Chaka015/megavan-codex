@@ -3,8 +3,12 @@ title: "The generator"
 type: scene
 voice: {code: GNR, used: {DWA: 3, DWK: 6, GAB: 7, GRD: 5, LU: 8, WRN: 4}}
 canon: Proposed
-summary: "Second draft (Jan 1): a dwarf guard behind a roaring cooler, then a short film as the crew walks out into a whole lane lit from one generator. Lu freezes the camera, the lights die, and the crew runs past behind everybody's backs."
+summary: "Third draft (Jan 1): a dwarf guard behind a roaring cooler, then a cutscene from his knockout to Lu's hack, as the crew walks out into a whole lane lit from one generator. Lu freezes the camera, the lights die, and the crew runs past behind everybody's backs."
 tags: ["prologue"]
+decisions:
+  - date: 2027-01-01
+    text: "The generator scene is a cutscene from the knockout of the dwarf guard to the start of Lu's hack. From the hack on it is playable."
+    quote: "Cutscene from knockout to hack - from the hack and on   Should be playable"
 fields:
   mission: "[[Prologue: the docks]]"
   kind: gameplay
@@ -14,7 +18,7 @@ fields:
 ---
 ## Overview
 
-**Second draft (Jan 1).** Every line is proposed. This pass adds the reveal as a short film, and lines for the guard, the workers and the far side. No line from the first draft has changed, so the three Jordan heard on the playable page are still word for word. The boards are on [[Generator reveal storyboards]].
+**Third draft (Jan 1).** Every line is proposed. Jordan decided that it is a cutscene from the knockout to the hack, and played from the hack on. No words have changed since the second draft: Lu's "Nobody heard that" moved from play into the cutscene. The boards are on [[Generator reveal storyboards]].
 
 The scene is Jordan's: [[Demo plan: The generator before Gate 2]]. The dwarf guard comes first. Then the crew looks right and stops, because nobody expected this, and Lu knows what to do. It comes after [[Riding the cameras]] and ends before [[The secondary gate]]. Nobody is hurt and no alarm goes off if it's done well.
 
@@ -27,16 +31,18 @@ The lines carry the rules, so the player never needs a manual: the cooler hides 
 | The crew comes within about 19 m of him | Wren | "One guard. Dwarf. Behind the cooler." # vo: WRN_GNR_001 |
 | Straight after | Gabe | "He won't hear us over that. Wait for his torch to turn." # vo: GAB_GNR_001 |
 | The dwarf, alone with the noise, before anybody reaches him | Dwarf | "Can't hear a damn thing back here." # vo: DWA_GNR_001 / "Always me by the fan." # vo: DWA_GNR_002 / "Loud." # vo: DWA_GNR_003 |
-| He goes down and nobody heard | Lu | "Nobody heard that. I barely heard that." # vo: LU_GNR_005 |
 
 ## Script
 
-The reveal, about 35 seconds. It starts when the dwarf is down and the player steps past the cooler, and it can be skipped.
+The cutscene, about 43 seconds. It starts as the dwarf goes down, whoever took him out, and ends as Lu plugs in. It can be skipped. If anybody is searching or an alarm is on, it doesn't play and everything stays playable.
 
 ```script
 EXT. THE PAC DOCKS, BEHIND THE COOLER - NIGHT
 
-The cooler roars. The three of them slip along its dark side, one behind the other. Ahead, a hard white light lies across the wet concrete.
+A torch hits the wet concrete and rolls. Behind it the dwarf lies still. The cooler roars on.
+Gabe kneels to check him. Wren and Lu come up out of the dark and look back the way they came. Nobody is coming.
+LU: Nobody heard that. I barely heard that. # vo: LU_GNR_005
+They leave him there and slip along the dark side of the cooler, one behind the other. Ahead, a hard white light lies across the wet concrete.
 Gabe steps out past the corner first. The light hits him full in the face. He stops dead and his arm goes out. Wren walks into it.
 WREN: Whoa. What is all this? # vo: WRN_GNR_002
 The whole lane, lit like a stage. A dug-up rail, orange barriers, three orcs digging, two guards walking up and down. Above it all, the crane, lit to the top. And three people standing in the open at the edge of it.
@@ -51,7 +57,7 @@ Back in the dark, heads together. For once Lu is the one in a hurry.
 LU: I freeze the camera first. Then I put their lights out. # vo: LU_GNR_002
 WREN: Or I put them out. But they'll find a bullet hole quicker. # vo: WRN_GNR_003
 GABE: Either way, when it goes dark, we run. # vo: GAB_GNR_005
-Lu is already walking to the access box. The camera settles in behind him, and the player has control.
+Lu is already at the access box. He plugs in, and the screen lights his face. The camera settles in behind him, the board opens, and the player has control.
 ```
 
 ## Running past
@@ -92,7 +98,7 @@ Once everybody is past the camera, unseen. One pair plays, depending on how the 
 | Goal | Until |
 |---|---|
 | Take out the guard by the cooler | he is down |
-| Get Lu to the box and freeze the camera | the still is up |
+| Get Lu to the box and freeze the camera (once the cutscene is in, Lu is already there, so this needs shorter words) | the still is up |
 | Kill the generator: Lu or Wren | the lights are out |
 | Run to Gate 2 while they look away | the crew is past the camera |
 | Get to Gate 2 | they are there |
@@ -105,7 +111,8 @@ After a still is found out, security watches that camera for 25 seconds and no n
 
 - **Gabe's "backs to us" line** repeats Jordan's own picture of the scene: "you're running by the backs of everybody".
 - **Lu calls it a photograph,** not a still or a loop. It is the plainest word, and it suits his age.
-- **The look round the corner is a short film** in this draft. Claude's pick, not Jordan's: Jordan said the crew should be surprised and that Lu "jumps up", and both are easier to see when the camera shows faces. If it stays playable, the same lines work over play, except Gabe's and Lu's two lines about the cable, which need the picture.
+- **Where the cutscene starts and ends is Jordan's call** (Jan 1): "Cutscene from knockout to hack - from the hack and on Should be playable".
+- **The torch comes first** because it fits every way the dwarf can go down, by any of the three.
 - **The surprise is that they're already in it.** They don't peek. Gabe walks out into the light and has to get everybody back.
 - **Lu jumping up:** at the second gate he asks "Why me?". Here nobody has to ask him. The others look at the guards, and he looks at the wiring.
 - **"One plug"** is Lu being pleased with himself, and it comes back on the far side. A generator has no single plug; note it for translators.
@@ -115,4 +122,4 @@ After a still is found out, security watches that camera for 25 seconds and no n
 
 ## Production
 
-Status: Written, second draft. No voices recorded.
+Status: Written, third draft. No voices recorded.
