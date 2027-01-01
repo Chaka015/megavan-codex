@@ -173,9 +173,9 @@ Jordan, Dec 31: "you can work on the docks level. zero reason why not." The pack
 
 With `Big` on, a sprinting player was held about 3 s instead of 9.5 s in runs outside Unreal. So those numbers would make the quay easier, not harder.
 
-**The gap by the water (Jan 1).** Somebody who came round behind the last containers and kept to the water's edge was never seen by the boss light. It waited 3.5 m too far inland and left too early. The fix, `LightGap.zip`, has not run in Unreal yet. It changes three numbers on `GB_Boss_light` in the docks: `SweepA` (3000, 180, -1339), `GreetPastY` 600 and `GreetSeconds` 9. In runs outside Unreal, 32 of 32 careless ways through the gap are caught, against 10 before. Waiting for the light to leave and then keeping to the edge still works, and the dark rows stay safe. The grey level keeps the old numbers.
+**The gap by the water (Jan 1).** Somebody who came round behind the last containers and kept to the water's edge was never seen by the boss light. It waited 3.5 m too far inland and left too early. The fix is saved in the real docks (Jan 1). In Play, Gabe standing on the quay was noticed after 4 s and locked on after 5; a whole run along the edge has not been played. It changes three numbers on `GB_Boss_light` in the docks: `SweepA` (3000, 180, -1339), `GreetPastY` 600 and `GreetSeconds` 9. In runs outside Unreal, 32 of 32 careless ways through the gap are caught, against 10 before. Waiting for the light to leave and then keeping to the edge still works, and the dark rows stay safe. The grey level keeps the old numbers.
 
-Still to look at in the docks: the beam in the air, the light's strength, and one close picture of its fork for dark speckle.
+In the docks' first pictures the light reads well: shut and dark before, a clear red disc when locked on, with a red edge on Gabe. Still to do: one close picture of its fork for dark speckle, and a look at the beam from the side.
 
 ## Files
 `/mnt/project-files/boat-getaway/`: the plan, `BoatGetaway.zip`, `BossLight.zip`, `LastRunChart.zip`, `GoblinCutoff.zip` and the later changes with their READMEs, `results/`, and `source/`. Our own Blueprint drives unchanged copies of Tony's guard and Ray stand-in.
