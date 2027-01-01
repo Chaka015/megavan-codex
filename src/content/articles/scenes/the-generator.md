@@ -45,7 +45,7 @@ Once he is down and the player steps past the cooler. One after the other.
 |---|---|---|
 | The still is up | Lu | "Security's watching a photograph. We have about a minute." # vo: LU_GNR_003 |
 | The lights are out and everybody is walking over to look | Gabe | "They've all got their backs to us. Go." # vo: GAB_GNR_003 |
-| Security notices the still, and they aren't past yet | Lu | "They've stopped believing my photograph. I'll take another." # vo: LU_GNR_004 |
+| Security notices the still, and they aren't past yet | Lu | "They've stopped believing my photograph. Let them get bored, then I'll take another." # vo: LU_GNR_004 |
 | The generator runs again, and they aren't past yet | Wren | "Lights are back. Get down." # vo: WRN_GNR_004 |
 
 ## Goals on screen
@@ -58,7 +58,9 @@ Once he is down and the player steps past the cooler. One after the other.
 | Run to Gate 2 while they look away | the crew is past the camera |
 | Get to Gate 2 | they are there |
 
-If the still or the generator runs out first, the goal goes back to the one that is needed. Running straight for Gate 2 ends them all.
+If the still or the generator runs out first, the goal goes back to the one that is needed. Running straight for Gate 2 ends them all. If somebody shoots the camera out, there is nothing to freeze and the goal goes straight to the generator.
+
+After a still is found out, security watches that camera for 25 seconds and no new one is possible. That is why Lu says to let them get bored.
 
 ## Writer notes
 
