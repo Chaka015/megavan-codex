@@ -41,6 +41,12 @@ decisions:
   - date: 2026-12-31
     text: "The four dark figures at the noodle cart make way for the elf ferry steward, the older orc docker and the dwarf charm seller, who serves. Chosen on a card: Yes, swap them."
 gallery:
+  - src: /images/people-you-pass-on-the-pier/noodle-cart.jpg
+    caption: "In the pier level: the noodle cart with a server and two customers, behind the deckhand and dog."
+    kind: capture
+    status: Working
+    date: 2026-12-31
+    source: /mnt/project-files/pier-pets/unreal/results-noodle/noodle_people_results.zip
   - src: /images/people-you-pass-on-the-pier/orange-cat.jpg
     caption: "In the pier level: the orange cat asleep in a box at Tapes & Paperbacks."
     kind: capture
@@ -68,7 +74,7 @@ State on Dec 31, 2026:
 | Freya, the cat | The newsstand | Sits on the papers, breathes, looks round, blinks slowly, purrs | Yes, since Dec 31, with her purr |
 | The orange cat | Tapes & Paperbacks, market | Sleeps in a cardboard box; an ear flicks | Yes, since Dec 31, no sound |
 | The deckhand and his one-eyed dog | The promenade, by the noodle cart | The dog looks round; the deckhand holds the leash and glances down at him | Yes, since Dec 31, no lines or sound |
-| Noodle seller | Noodle cart, promenade | Calls out as Gabe passes | Voice only |
+| Noodle seller | Noodle cart, promenade | Serves behind the cart; calls out as Gabe passes | Yes, since Dec 31: the dwarf charm seller, with two customers queueing |
 | Tonics seller | TONICS booth, market | Calls out as Gabe passes | Voice only |
 | Fishmonger | Fresh fish stall, market | Calls out as Gabe passes | Voice at the stall. The orc fishmonger figure stands elsewhere in the market |
 | Passer-by | In the crowd | Talks about the glow | Voice only |
@@ -134,7 +140,21 @@ Jordan's own dog, on a leash held by the new dwarf deckhand (`PromDeckhand2`), w
 
 **How they're built.** Actors `HB_PierPets_Deckhand`, `HB_PierPets_Dog` and a blocker that stops Gabe walking through them. The leash is part of the dog's mesh, so the deckhand's left hand has to stay still in any new animation. The dog doesn't blink, because every try showed a seam up close.
 
-**Both pets.** Shapes from Meshy, markings matched by hand to Jordan's photos, skeletons and idles made in Blender. Assets are in `/Game/Megavan/Characters/Animals/PierCat` and `PierDog`. The idles are temporary; the final ones are Tony's. Saved, not in Diversion. In the first run's log the cat's chest didn't move, so its breathing may barely show; `PierPets_idles_update.zip` fixes that and hasn't run yet. Files are in `/mnt/project-files/pier-pets/`.
+**Both pets.** Shapes from Meshy, markings matched by hand to Jordan's photos, skeletons and idles made in Blender. Assets are in `/Game/Megavan/Characters/Animals/PierCat` and `PierDog`. The idles are temporary; the final ones are Tony's. Saved, not in Diversion. The cat's back rises and falls about 0.35 cm in the game. Files are in `/mnt/project-files/pier-pets/`.
+
+## The noodle cart
+
+![The noodle cart behind the deckhand and his dog](/images/people-you-pass-on-the-pier/noodle-cart.jpg)
+
+In the level since Dec 31, standing still. Chosen by Jordan on a card. Actors are `HB_NoodlePeople_*`, each with a blocker that stops Gabe.
+
+| Who | What they do | Name in Unreal |
+| :-- | :-- | :-- |
+| Dwarf charm seller, new version | Serves, standing on four crates so the pots don't hide her | `TownDwarfWoman2` |
+| Elf ferry steward, new version | First in the queue | `PromSteward2` |
+| Older orc docker in a purple vest | Second in the queue | `OrcWorker_D` |
+
+The older versions of the charm seller and the steward still stand in the market and at the café tables. Small things for the next time the pier is opened: move the server about 20 cm so a ladle doesn't cross her face from straight ahead, and bring back the blueish tone of her skin, which looks white under the cart's lamp.
 
 ## The townspeople
 
@@ -154,7 +174,7 @@ In the level since Dec 30, standing still, with no lines. The eighth, the first 
 
 **The spots.** The coffee cart is on the promenade's south edge, with a Black Seam sign on its back door and five folding café tables. The fountain is the eight-sided one in the middle of the plaza.
 
-Another 16 or so black test figures still stand further off. Four of them are at the noodle cart, right behind the dog. Jordan approved replacing those on Dec 31: the new elf steward and the older orc docker queueing, the new charm seller serving. Not in yet.
+Another 12 or so black test figures still stand further off. The four at the noodle cart were replaced and deleted on Dec 31.
 
 ## The news crew
 
@@ -162,7 +182,7 @@ A HARBOUR 11 reporter and camera operator film a live report beside their van in
 
 ## Made, but not placed
 
-- **New versions of three people:** the charm seller, steward and an Otter singer. Jordan liked them on Dec 31, along with the new deckhand, who is in. Swapping in the others on the pier waits for Jordan's yes.
+- **A new version of the Otter singer** (`PubSinger2`). Jordan liked her on Dec 31.
 - **A dwarf shopkeeper** (`PromShopkeeper`), for the promenade.
 - **Otter regulars:** a dwarf shipwright, a human pilot and an orc cannery worker, kept for the pub. The 16 patrons in there now are mannequins.
 
