@@ -66,6 +66,8 @@ decisions:
 ## Overview
 Elves come from Vancouver Island, whose mountain spine and old-growth rainforest are a natural border and which sits near the glow pockets. Elves kept the peace inside strong borders. They are put off by orc brutishness but empathize with orcs, despise [[Humans]] as crude, crass conquerors, and came to see [[Dwarves]] as better because they didn't enslave other races to the same degree.
 
+Elves excelled at the bow and at flight-based weapons (Jordan, Dec 31). See [[Weapons direction]].
+
 ## In 1989
 Elves were long kept out of power, but they live longer and are smarter, so they pulled far ahead in business. The corporate elf is like a modern AI company, wildly overvalued, with an economy too reliant on them. Elven tech is so powerful that the media lying about it would expose sides, and that tension is where 1989 sits: the elves hold the tech and the economy, so the real fight is over the narrative.
 
