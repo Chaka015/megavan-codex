@@ -37,7 +37,7 @@ Version 9 with Jordan's two pins on the bays:
 - **Docks:** clusters beside each berth, with the roads kept clear: hull sections in scaffolding, steel plate under gantry cranes, a works train, crawler cranes, fuel, stores and spare propellers.
 
 ## Fly around it
-[Point Grey fortress](https://claude.ai/artifact/YEZFEHA7Ngf9GveGEu24Kn) is a private page with a lighter copy of version 11. Jordan can fly or walk through it outside, in the shipyard and in the airport, with a 1.8 m person for scale and nineteen set views. The stone, water and people are plainer than in the pictures, and the guns are placeholders. The source is in the project files at human-fortress/fly/, and the steps to rebuild it are in human-fortress/pass-sheet.md.
+[Point Grey fortress](https://claude.ai/artifact/YEZFEHA7Ngf9GveGEu24Kn) is a private page with a lighter copy of version 11. Jordan can fly or walk through it outside, in the shipyard and in the airport, with a 1.8 m person for scale and nineteen set views. A Lighter button draws less detail for laptops, and it turns on by itself when the page runs slowly. The stone, water and people are plainer than in the pictures, and the guns are placeholders. The source is in the project files at human-fortress/fly/, and the steps to rebuild it are in human-fortress/pass-sheet.md.
 
 ## Version 9 (the base for version 10)
 Version 8 at the same size, with Jordan's two evening notes built in:
@@ -113,4 +113,4 @@ Ten seconds at dusk. We follow the seaplane down from the south as the wedge ope
 - Its name, and who holds it in 1989: [[The Dominion]], [[Pacific Crown]] or somebody else.
 - When it was built, and who humans were defending it against.
 - Whether it appears anywhere besides the trailer.
-- It has never been placed in Unreal. The model is a Blender script, human-fortress/r16/blender/fort3d.py, with the airport in airport.py beside it.
+- It has never been placed in Unreal. The model is a Blender script, human-fortress/r17/blender/fort3d.py, with the airport in airport.py beside it.
