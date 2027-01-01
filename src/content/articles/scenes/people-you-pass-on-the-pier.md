@@ -26,6 +26,33 @@ decisions:
   - date: 2026-12-31
     text: "Once the new cat model is ready, it goes where the present cat is, with a lot of purring."
     quote: "Then once we have the cat model, we'll put the cat where it is now, and a lot of purring sound."
+  - date: 2026-12-31
+    text: "Jordan's orange and white cat is asleep at another market stand."
+    quote: "Yeah. Somewhere in there. at another stand."
+  - date: 2026-12-31
+    text: "Jordan's dog is missing his right eye, and the model has to show it."
+    quote: "he's missing his right eye, so make sure you note that and it's captured - he's a one eyed dog."
+  - date: 2026-12-31
+    text: "One of the extras holds the dog on a leash."
+    quote: "I think someone should have him on a leash. one of our extras."
+  - date: 2026-12-31
+    text: "The orange cat and the dog, with the dwarf deckhand holding the leash, are approved."
+    quote: "these are approved."
+  - date: 2026-12-31
+    text: "The four dark figures at the noodle cart make way for the elf ferry steward, the older orc docker and the dwarf charm seller, who serves. Chosen on a card: Yes, swap them."
+gallery:
+  - src: /images/people-you-pass-on-the-pier/orange-cat.jpg
+    caption: "In the pier level: the orange cat asleep in a box at Tapes & Paperbacks."
+    kind: capture
+    status: Working
+    date: 2026-12-31
+    source: /mnt/project-files/pier-pets/unreal/results/pier_pets_results.zip
+  - src: /images/people-you-pass-on-the-pier/deckhand-and-dog.jpg
+    caption: "In the pier level: the dwarf deckhand with the one-eyed dog on the promenade."
+    kind: capture
+    status: Working
+    date: 2026-12-31
+    source: /mnt/project-files/pier-pets/unreal/results/pier_pets_results.zip
 ---
 ## Overview
 
@@ -39,11 +66,13 @@ State on Dec 31, 2026:
 | :-- | :-- | :-- | :-- |
 | Newsstand man | The newsstand | Reads, looks up, looks at the cat. Speaks to Gabe | Yes, with Jordan's recordings of both lines and their words on screen, "Weirdo..." included |
 | Freya, the cat | The newsstand | Sits on the papers, breathes, looks round, blinks slowly, purrs | Yes, since Dec 31, with her purr |
+| The orange cat | Tapes & Paperbacks, market | Sleeps in a cardboard box; an ear flicks | Yes, since Dec 31, no sound |
+| The deckhand and his one-eyed dog | The promenade, by the noodle cart | The dog looks round; the deckhand holds the leash and glances down at him | Yes, since Dec 31, no lines or sound |
 | Noodle seller | Noodle cart, promenade | Calls out as Gabe passes | Voice only |
 | Tonics seller | TONICS booth, market | Calls out as Gabe passes | Voice only |
 | Fishmonger | Fresh fish stall, market | Calls out as Gabe passes | Voice at the stall. The orc fishmonger figure stands elsewhere in the market |
 | Passer-by | In the crowd | Talks about the glow | Voice only |
-| Eight townspeople | Coffee cart, fountain, trees, market | Stand still | Yes, no lines |
+| Seven more townspeople | Coffee cart, café tables, fountain, market | Stand still | Yes, no lines |
 | Busker | Market row | Plays a keyboard | A plain mannequin, no sound |
 | Reporter and camera operator | Car park | Film a live report | Yes, no lines here |
 
@@ -93,11 +122,25 @@ Known: the newsstand's lamp washed out her forehead, so her fur materials are da
 
 **The busker** is on the market row, about 40 m from the pub door: a keyboard on a stand, an amp, an open case, a clip lamp and a tarp. The kit is signed off. The player is still a plain mannequin (`HB_WF_FA_Busker`), and there is no music yet, because the music is Jordan's call. In the walk's script the busker finishes a song and nobody claps.
 
+**The orange cat.** Modelled on Jordan's own orange and white cat. Asleep on a folded blanket in a cardboard box, among the tapes at Tapes & Paperbacks. Actors `HB_PierPets_CatBed` and `HB_PierPets_Cat`. A separate Art Director passed it in the real level.
+
+![The orange cat at Tapes & Paperbacks](/images/people-you-pass-on-the-pier/orange-cat.jpg)
+
+## The deckhand and his dog
+
+Jordan's own dog, on a leash held by the new dwarf deckhand (`PromDeckhand2`), who took the place of the first deckhand. They stand on the promenade by the noodle cart, where Gabe walks past. **His own right eye is missing**: the lids are closed and slightly sunken. His left eye is open. Never mirror his face or his texture.
+
+![The deckhand and the one-eyed dog](/images/people-you-pass-on-the-pier/deckhand-and-dog.jpg)
+
+**How they're built.** Actors `HB_PierPets_Deckhand`, `HB_PierPets_Dog` and a blocker that stops Gabe walking through them. The leash is part of the dog's mesh, so the deckhand's left hand has to stay still in any new animation. The dog doesn't blink, because every try showed a seam up close.
+
+**Both pets.** Shapes from Meshy, markings matched by hand to Jordan's photos, skeletons and idles made in Blender. Assets are in `/Game/Megavan/Characters/Animals/PierCat` and `PierDog`. The idles are temporary; the final ones are Tony's. Saved, not in Diversion. In the first run's log the cat's chest didn't move, so its breathing may barely show; `PierPets_idles_update.zip` fixes that and hasn't run yet. Files are in `/mnt/project-files/pier-pets/`.
+
 ## The townspeople
 
 ![The saved pier in Play](/images/pier-walk-build/review-fixes-saved-dec-30.jpg)
 
-In the level since Dec 30, standing still, with no lines. They were made for looks at 3 m or more. Actors are `HB_PierPeople_*`. How they were made: [[Guards, dock workers and townsfolk (Dec 29)]] and [[AI 3D models: Meshy and Tripo]].
+In the level since Dec 30, standing still, with no lines. The eighth, the first deckhand, was replaced on Dec 31 by [the deckhand with the dog](#the-deckhand-and-his-dog). They were made for looks at 3 m or more. Actors are `HB_PierPeople_*`. How they were made: [[Guards, dock workers and townsfolk (Dec 29)]] and [[AI 3D models: Meshy and Tripo]].
 
 | Who | Where they stand | Name in Unreal |
 | :-- | :-- | :-- |
@@ -106,13 +149,12 @@ In the level since Dec 30, standing still, with no lines. They were made for loo
 | Elf ferry steward | Café tables | `PromSteward` |
 | Elf man, made as the tape seller | Café tables | `TownElfMan` |
 | Elf woman in a pale raincoat | The fountain | `TownElfWoman` |
-| Dwarf deckhand in a yellow jacket | The trees on the promenade | `PromDeckhand` |
 | Orc fishmonger | The market, by the REPAIRS booth | `TownOrcFishmonger` |
 | Dwarf woman, made as the charm seller | The market, south end | `TownDwarfWoman` |
 
 **The spots.** The coffee cart is on the promenade's south edge, with a Black Seam sign on its back door and five folding café tables. The fountain is the eight-sided one in the middle of the plaza.
 
-Another 17 black test figures still stand further off.
+Another 16 or so black test figures still stand further off. Four of them are at the noodle cart, right behind the dog. Jordan approved replacing those on Dec 31: the new elf steward and the older orc docker queueing, the new charm seller serving. Not in yet.
 
 ## The news crew
 
@@ -120,7 +162,7 @@ A HARBOUR 11 reporter and camera operator film a live report beside their van in
 
 ## Made, but not placed
 
-- **New versions of four people:** the deckhand, charm seller, steward and an Otter singer. Jordan liked all four on Dec 31. Swapping them in on the pier waits for Jordan's yes.
+- **New versions of three people:** the charm seller, steward and an Otter singer. Jordan liked them on Dec 31, along with the new deckhand, who is in. Swapping in the others on the pier waits for Jordan's yes.
 - **A dwarf shopkeeper** (`PromShopkeeper`), for the promenade.
 - **Otter regulars:** a dwarf shipwright, a human pilot and an orc cannery worker, kept for the pub. The 16 patrons in there now are mannequins.
 
@@ -136,4 +178,4 @@ These have a part in a scene or in the fighting, so they stay where they are:
 
 ## Production
 
-Status: Written. The newsstand man's two lines are Jordan's words, and Jordan has recorded both. His reaction is in the level. His recordings and Freya are in the level too. Next: Jordan's notes from playing it.
+Status: Written. The newsstand man's two lines are Jordan's words, and Jordan has recorded both. His reaction is in the level. His recordings, Freya, the orange cat and the dog are in the level too. Next: Jordan's notes from playing it.
