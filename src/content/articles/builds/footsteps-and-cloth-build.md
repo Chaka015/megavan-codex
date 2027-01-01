@@ -2,10 +2,10 @@
 title: "Footsteps and cloth build"
 type: "build"
 canon: "Proposed"
-summary: "How footsteps and cloth work in Wwise: three thin layers per step (ground, shoes, water), one cloth swish per step, driven by the footfall marks already in the animations. 50 placeholder sounds are in the Wwise project and the grey test level works. The package for the real docks is ready and has not run yet."
+summary: "How footsteps and cloth work in Wwise: three thin layers per step (ground, shoes, water), one cloth swish per step, driven by the footfall marks already in the animations. 50 placeholder sounds are in the Wwise project and the grey test level works. Saved in the real docks on Dec 31, not heard by Jordan yet."
 aliases: ["Footsteps", "Foley", "Cloth movement", "Footstep sounds"]
 tags: ["production", "prologue", "audio", "wwise"]
-fields: {"area": "Everybody who walks", "level": "LVL_MV_GB_Footsteps (test level)", "status": "Saved in Wwise and Unreal on Dec 28, not in Diversion. All results pass, guards behind cover included. Jumps and landings sound once. Package for the real docks ready since Dec 31, not run yet. Jordan has not heard any of it", "lead": "Audio Lead", "updated": "2026-12-31"}
+fields: {"area": "Everybody who walks", "level": "LVL_MV_Prologue_Docks, LVL_MV_GB_Footsteps (test level)", "status": "Saved in Wwise and Unreal on Dec 28, not in Diversion. All results pass, guards behind cover included. Jumps and landings sound once. In the real docks since Dec 31, switched on. Jordan has not heard any of it", "lead": "Audio Lead", "updated": "2026-12-31"}
 files: "/mnt/project-files/footsteps/: FootstepsDocks.zip, GBFootstepsWwise.zip, GBFootsteps.zip, source/, footsteps-sketch.mp3, note-for-tony.md"
 related: ["Wwise integration build", "Sound shot list", "Docks placeholder sound build", "Walk first: why Gabe jogs, and the stand-in", "Moving the docks test work into the docks"]
 decisions: [{"date": "2026-12-28", "text": "Guards' footsteps stay audible behind cover: 6 dB louder, and at most 8 dB quieter behind a wall. An exception to the full muffling of world sounds, for guards' steps and cloth only.", "quote": "Keep guards audible"}]
@@ -84,15 +84,16 @@ It's a workaround. The clean version is one event dispatcher in `AC_FoleyEvents`
 - **First recordings,** about 160 short files: 8 walk and 8 run per ground, 8 per shoe, 8 per outfit, about 14 for water. Drop them into the matching random container and delete the placeholders. The [[Sound shot list]] has the wider list.
 
 ## Into the real docks
-Jordan opened the real docks for this on Dec 31 ([[Moving the docks test work into the docks]], step 5). `FootstepsDocks.zip` is ready and has been checked outside Unreal only. Hearing it in the docks will be Jordan's first listen.
+Jordan opened the real docks for this on Dec 31 ([[Moving the docks test work into the docks]], step 5). It is saved there since Dec 31, switched on. In a short Play it found 18 people, gave the three crew their own shoes, and read damp wood at the landing and damp concrete and puddle near Gate 1. Nobody has listened yet.
 
 - One `BP_MV_GB_Footsteps` in a sublevel of its own, `LVL_MV_Prologue_Docks_Footsteps`. No other actor changes, so nothing gets a tag.
 - **Off switch:** `On` on that actor, or `docks_footsteps.switch(False)`. Off, everybody has the old sneaker steps again.
 - **Ground:** planks on the landing float and its steps, metal on Gate 1's stairs and the roof, on containers and trailers. The rest is concrete. The stairs and the float are grey boxes with no telling name, so they are zones on our actor (`ZoneSpots`, `ZoneSizes`, `ZoneYaws`, `ZoneKinds`). If those stairs move, move the zone.
 - **Puddles:** the floor has about 150 patches of water. The 95 circles that cover the larger ones are worked out from the map its material reads (`source/puddle_circles.py`). If the floor's map changes, run that again. Height counts now, so a roof over a puddle doesn't splash.
-- **Checks to come in the docks:** steps on each ground, the crew's three pairs of shoes, a goblin guard behind real cover against the docks' own rain (at least 3 dB over it, A-weighted; the older recordings suggest about 5), nothing playing twice, one frame reading.
+- **Goblin shoes:** the guards wear the human guard's body as a stand-in, so they got human shoes. They are goblins in the story and in their voices, so `GoblinShoes.zip` gives them the goblin shoe. Not run yet. When real human guards come in, they need a tag or a body name of their own.
+- **Not confirmed in the docks yet:** metal on Gate 1's stairs, a guard behind real cover against the docks' own rain (at least 3 dB over it, A-weighted; the older recordings suggest about 5), nothing playing twice, one frame reading.
 
 ## Next
-1. The package runs in the docks, with the usual docks tests.
-2. Jordan listens there: the crew walking together, a guard behind cover, and whether anything clicks.
+1. `GoblinShoes.zip` runs.
+2. Jordan listens in the docks: the crew walking together, a guard behind cover, and whether anything clicks.
 3. Jordan's own recordings replace the placeholders.
