@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "How the last playable stretch of the docks could play, from Gabe pinned at the truck to the SEA SEC boat, and the grey test level for it. A proposal, playable in grey."
 aliases: ["Boat getaway test", "The last run"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_LastRun", "status": "Playable in grey. Packed for the real docks, not run there yet", "lead": "Gameplay Lead", "updated": "2026-12-31"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_LastRun", "status": "Playable in grey. Saved in the real docks, not played there by Jordan yet", "lead": "Gameplay Lead", "updated": "2027-01-01"}
 related: ["The getaway", "Prologue story", "Docks stealth test build", "SEA SEC boat build", "Docks boss light build"]
 decisions: [{"date": "2026-12-24", "text": "Leave the last 60 m of quay to the boat open. No container stacks as cover from the boss light.", "quote": "Keep the quay open"}]
 unreal: {"assets": ["/Game/Megavan/Greybox/Getaway", "/Game/Megavan/Greybox/Mission"]}
@@ -155,7 +155,7 @@ Against the docks actor list of Dec 24, in yard centimetres (along the quay, inl
 - Both ways are about 155 m from the cab: 28 seconds flat out, 45 at a jog. How long the fight takes is unknown until it is played.
 
 ## Into the real docks
-Jordan, Dec 31: "you can work on the docks level. zero reason why not." The package is `LastRunReal.zip`, step 6 of [[Moving the docks test work into the docks]]. It has been played outside Unreal only, not in the editor yet.
+Jordan, Dec 31: "you can work on the docks level. zero reason why not." The package is `LastRunReal.zip`, step 6 of [[Moving the docks test work into the docks]]. It is saved in the real docks (reported by the Unreal thread, Jan 1): all 23 ways are complete, and the Gate 1 stairs test passed 7 of 7 after the navigation build. Its own test gave 20 of 22. Both misses were put down to the test: it stood Gabe outside the light's sweep, and it measured Wren and Lu too early.
 
 - **Where:** everything sits in our own sublevel, `LVL_MV_Prologue_Docks_LastRun`. It is hidden, not solid and asleep until the chart sets `LastRun.Cue`.
 - **At the cue:** the front's guards, cameras and searchlights stop, the story's own Ray and Duff go away, and the crew stand at the truck with the player as Gabe.
@@ -172,6 +172,8 @@ Jordan, Dec 31: "you can work on the docks level. zero reason why not." The pack
 | `Big` | Off | The bigger, slower light from bay 10: 24 degrees wide, a 24 s sweep, follows at 3 m/s, opens in 3 s |
 
 With `Big` on, a sprinting player was held about 3 s instead of 9.5 s in runs outside Unreal. So those numbers would make the quay easier, not harder.
+
+**The gap by the water (Jan 1).** Somebody who came round behind the last containers and kept to the water's edge was never seen by the boss light. It waited 3.5 m too far inland and left too early. The fix, `LightGap.zip`, has not run in Unreal yet. It changes three numbers on `GB_Boss_light` in the docks: `SweepA` (3000, 180, -1339), `GreetPastY` 600 and `GreetSeconds` 9. In runs outside Unreal, 32 of 32 careless ways through the gap are caught, against 10 before. Waiting for the light to leave and then keeping to the edge still works, and the dark rows stay safe. The grey level keeps the old numbers.
 
 Still to look at in the docks: the beam in the air, the light's strength, and one close picture of its fork for dark speckle.
 
