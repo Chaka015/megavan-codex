@@ -2,15 +2,42 @@
 title: "Docks frame time"
 type: "build"
 canon: "Draft"
-summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. Three fixes saved, Dec 24 to 27. About 18.5 ms now with Play inside the level view; Play in its own window costs about 3 ms more."
+summary: "Why the docks level runs slowly: people cost the most, about a third of the time is the editor itself, and lights hardly matter. Four fixes saved, Dec 24 to Jan 1. With everything moved into the docks it is about 24 to 27 ms inside the level view, up from 18.5 on Dec 27; Play in its own window costs about 3 ms more."
 aliases: ["Docks performance", "Docks frame rate"]
 tags: ["production", "docks", "performance"]
-fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Three fixes saved; about 18.5 ms in the level view, 60 frames a second needs 16.7", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2026-12-27"}
+fields: {"area": "The docks", "level": "LVL_MV_Prologue_Docks", "status": "Four fixes saved; 24 to 27 ms in the level view before the fourth, 60 frames a second needs 16.7", "lead": "Gameplay Lead, Environment Art Lead", "updated": "2027-01-01"}
 related: ["Docks greybox build", "Docks stealth test build"]
 decisions: [{"date": "2026-12-26", "text": "Save the resting guards in the docks: people nobody can see, or who are far off, stop animating.", "quote": "Yes, save it"}]
 ---
 ## Now
-**About 18.5 ms a frame, with Play inside the level view.** 60 frames a second needs 16.7. The graphics card needs only 4.4 to 4.7 ms, so the limit is the processor. Measured Dec 27, standing still in the editor at Medium, middle frame:
+**About 24 to 27 ms a frame, with Play inside the level view.** 60 frames a second needs 16.7. It was about 18.5 on Dec 27; the rest came with the docks work moved in on Dec 31. Measured Jan 1, standing still at Medium, middle frame, before the fourth fix:
+
+| Place | Frame | The fourth fix saves |
+|---|---|---|
+| The top of Gate 1's stairs | about 25 ms | 0.6 ms |
+| The truck lot, looking to Gate 1 | 26.4 ms | 0.7 ms |
+| The yard from Gate 1 | 26.9 ms | 1.2 ms |
+| The long leg past Gate 2 | 24.1 ms | 0.4 ms |
+
+The readings jump by up to 1 ms, so the savings are rough. The third level review read 32 to 36 ms on the walk in and in the truck lot, standing in other spots. Why is being measured.
+
+**What it goes on, at the top of the stairs** (each piece frozen for a moment, Jan 1):
+
+| Frozen | Saves |
+|---|---|
+| The stealth level: guards, workers, cameras | 5.0 ms |
+| Everybody but the crew | 4.7 ms |
+| The crew | 2.8 ms |
+| The docks mission level: charts, display, labels | 1.3 ms |
+| The docks map itself | 1.0 ms |
+| The story level | 0.8 ms |
+| Drawing the on-screen display | 0.4 ms |
+| The orcs at the container, and the sound level | 0.3 and 0.2 ms |
+
+These overlap, so they don't add up. A detailed recording of the same spot also shows one mission chart at about 1.2 ms a frame, and each search of the whole level for a tag at about 0.5 ms. The test labels over the guards cost about 0.5 ms while they are on. They are editor-only, and the = key turns them off.
+
+## Dec 27, before everything moved in
+About 18.5 ms a frame, with Play inside the level view. The graphics card needs only 4.4 to 4.7 ms, so the limit is the processor. Measured Dec 27, standing still in the editor at Medium, middle frame:
 
 | Place | Own window (two runs) | Inside the level view (two runs) | Level view, third fix in (one run) |
 |---|---|---|---|
@@ -21,8 +48,6 @@ decisions: [{"date": "2026-12-26", "text": "Save the resting guards in the docks
 **The kind of Play changes the reading by about 3 ms.** Jordan's Play menu is set to New Editor Window, so the docks run about that much slower in the editor for Jordan than in our level view readings. The level view was also smaller, 1058 x 654 against 1920 x 1082. Half resolution saved nothing in an earlier test, so size is unlikely to be the reason, but the two weren't compared at the same size.
 
 **The game is still a little slower than early on Dec 26.** With the resting on, the same level view gave 18.8, 16.5 and 15.7 ms then. So the yard and the long leg are about 2 to 2.5 ms slower now. HeadLook, the display and the dwarf explain part of it, and readings drift by up to 1 ms. The rest isn't known.
-
-**Slower again on Jan 1**, with the docks complete: 24 to 29 ms at most places in the level view, and 32 to 36 on the walk in and in the truck lot. One run, standing still, Medium. The cause isn't measured yet. See the third level review on [[Docks greybox build]].
 
 ## The slowdown measured late on Dec 26
 The last column was taken with Play in its own window, the others probably inside the level view, so it looked worse than it was:
@@ -109,7 +134,17 @@ A guard's own mesh, brain, senses, walking and sounds never rest. One who notice
 ## Third fix: no work for nothing (saved Dec 27)
 The warp keys redraw their list only when it changes. The on-screen display no longer searches the level every frame for a pinned spot when there is no lane guard. Together 0.8 to 1.1 ms less than the average of the two runs before, from one run after. Warp keys 45 of 45, display in the docks 8 of 8, display test level 5 of 5, and being pinned still works there. Only `BP_MV_GB_Warps` and `BP_MV_GB_Display` were saved. The warp keys are a test tool, so their share doesn't reach players.
 
+## Fourth fix: slower where nobody can tell (saved Jan 1)
+Three small ones, each with its own switch. No test suites were run; Jordan plays it.
+- **`PaceFar`** (`BP_MV_GB_Rest`): a calm guard in view but over 20 m away has the MetaHuman he wears moved 15 times a second while he stands, and 20 while he walks beyond 40 m. Full speed when he notices something, when you aim, and in films and through cameras. Saves 0.5 ms at the stairs, 0.3 in the lot, 0.6 in the yard. On the long leg nothing measurable: the first four rounds said 0.3 ms worse, twelve more said 0.1 better.
+- **`WithExtras`** (`BP_MV_GB_Rest`): the story's people with no patrol, Ray and Duff, rest like the guards, out of view and over 20 m away, never during a film. Saves 0.1 to 0.35 ms.
+- **`Keep`** (`WBP_MV_GB_Screen`): the display works out each text's width once. A call takes 0.02 ms instead of 0.05, with the same widths.
+
+The two gate guards have the same slower pace from `BP_MV_GB_GateGuards`, about 0.5 ms at the stairs.
+
 ## Still open
+- Why the walk in and the truck lot read 32 to 36 ms in the third level review (job 9, measuring).
+- Two more savings are ready, not run (job 10): guards out of view move their own body ten times a second, and the guards' Blueprint remembers the noisy and dark places instead of searching for them.
 - What else made the yard and the long leg about 2 ms slower since early Dec 26.
 - The slow patch seen once on the long leg after the first fix, one frame in twenty at 85 ms, didn't come back in a three-minute recording on Dec 26. The only two frames over 40 ms were single ones of about 74 ms; the recording has the memory clearing for one of them. The cause of the first patch was never found.
 - How fast the game runs without the editor around it.
@@ -119,10 +154,12 @@ The warp keys redraw their list only when it changes. The on-screen display no l
 - A guard knocked out near the dwarf gets woken by him within two seconds, as he should in the game. A test that knocks someone out has to keep the others busy first.
 - Hidden in game doesn't mean free. A hidden character still animates, moves and thinks.
 - Don't set "only animate when seen" on Tony's characters. The visible MetaHuman copies its pose from a hidden mesh, `RetargetProxy`, which is never seen, so it would stop for good.
+- A Blueprint function's local value can't share its name with one of the Blueprint's variables.
+- Never search the level by tag or class every frame. One search of the docks takes about 0.5 ms.
 - In Python, `set_editor_property` on a person in Play rebuilds them, and guards lose their brain. Pass `PropertyAccessChangeNotifyMode.NEVER`.
 - A trace that starts before Play also shows frames of 80 to 260 ms. That is the editor opening the Play window, not the game.
 - Old searchlights that are hidden keep turning, but resting them saved nothing we could measure.
 - When actors move between maps, a camera's editor helper parts (`BillboardComponent`, `CameraProxyMeshComponent`, `DrawFrustumComponent`) get new numbers. That is harmless.
 
 ## Files
-Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saved the second), `DocksPerf_job6.zip` (measured the new slowdown), `DocksPerf_job7.zip` (the Play window, and the third fix), and `results1/`, `results2/`, `results4/`, `results5/`, `results6/`, `results7/`. The two Blueprints from before the third fix are in `Saved/Backups/DocksPerf7`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`, and from before the second in `Saved/Backups/DocksRest_20261226_231120`.
+Project files `docks-perf/`: `DocksPerf_job1.zip` (measuring), `DocksPerf_job2b.zip` (the first fix), `DocksPerf_job4.zip` (the trial of the second), `DocksPerf_job5.zip` (saved the second), `DocksPerf_job6.zip` (measured the new slowdown), `DocksPerf_job7.zip` (the Play window, and the third fix), `DocksPerf_job8.zip` (the fourth fix), `DocksPerf_job9.zip` (measures the walk in and the lot), `DocksPerf_job10.zip` (two more savings), and `results1/`, `results2/`, `results4/`, `results5/`, `results6/`, `results7/`, `results8/`. The two Blueprints from before the third fix are in `Saved/Backups/DocksPerf7`. The docks map from before the first fix is on Jordan's PC in `Saved/Backups/DocksDoubles_20261224_181914`, and from before the second in `Saved/Backups/DocksRest_20261226_231120`.
