@@ -83,7 +83,8 @@ Saved in the real docks on Dec 31 (`docks-stealth/DocksGenerator_v4.zip`, not in
 - On the page Lu overloads the generator on a screen of its own. In Unreal he holds the button on it through the camera.
 - The workers don't react to seeing the crew, as on the page; only the guards and the camera do.
 - The reveal as a short film and the story lines are drafted but not in the level: [[Generator reveal storyboards]] and [[The generator]].
-- Left out for now: a goal on the mission chart. The cooler is a plain box until a model is picked.
+- The scene's four goals are on the mission chart `MC_GB_Docks` since the night of Dec 31 and come up and change as meant, ending at "Get to Gate 2". Their words are on [[The generator]]. While Lu looks through the camera no goal shows; a small fix that writes it under the camera's name is made, not run yet.
+- Left out for now: the cooler is a plain box until a model is picked.
 
 ## Open
 Whether 40 and 20 seconds feel right, and whether the dwarf is dark enough: for Jordan to judge by playing.
