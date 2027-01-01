@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "On the keyboard Gabe jogs unless you tap Left Alt, and the jog is the sprint's run clip played slower. What sets each pace, and our temporary piece that makes W a walk."
 aliases: ["Walk speed", "Walk and jog", "Movement pace"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Walk", "status": "Cause measured in Play; stand-in saved and working in the prologue link; lasting fix is Tony's", "lead": "Gameplay Lead", "updated": "2026-12-27"}
+fields: {"area": "Whole prologue", "level": "LVL_MV_GB_Walk", "status": "Cause measured in Play; stand-in saved and working in the prologue link; lasting fix is Tony's", "lead": "Gameplay Lead", "updated": "2027-01-01"}
 related: ["Gameplay systems: GASP integration and the Nov 28 movement decisions", "Gameplay systems: Controller schematic", "Prologue link: pier to boat in one Play"]
 decisions: [{"date": "2026-12-26", "text": "On the keyboard Gabe walks by default everywhere but the last run, where W still jogs.", "quote": "Everywhere but the last run"}]
 ---
@@ -57,8 +57,8 @@ Swap to a crew member who is sprinting to catch up and they keep sprinting on W 
 - **Testing it:** letting go of a simulated Tab makes a held simulated Shift read as up for a frame or two. Calling `SwapCrew` directly avoids that. A real keyboard hasn't been tried.
 - **Maybe the same bug:** WantsToStrafe is left behind the same way. Not tested; it's in the note.
 
-## When the last run moves into the docks
-The stand-in picks walk or jog by the level's name, so in one docks level W would also walk in the last run. The next version changes to the jog once, at the fact `LastRun.Cue`; Left Alt still changes it back. It is in `prologue-chain/DocksToBoat.zip`, rehearsed outside Unreal, not run yet (Dec 31).
+## The last run inside the docks
+The stand-in picks walk or jog by the level's name, so in one docks level W would also walk in the last run. Since the night of Dec 31 it changes to the jog once, at the fact `LastRun.Cue`; Left Alt still changes it back. Saved in Unreal from `prologue-chain/DocksToBoat.zip`; its source is in `source-whole/walk/`. How it feels in the last run hasn't been judged by hand.
 
 ## Good to know
 - A guard hears a walk from 320 cm and a jog from about 640.
