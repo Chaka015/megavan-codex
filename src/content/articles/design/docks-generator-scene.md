@@ -82,7 +82,8 @@ Saved in the real docks on Dec 31 (`docks-stealth/DocksGenerator_v4.zip`, not in
 - `BP_MV_GB_Generator` runs the scene: the still, the overload, the shot, the lights, who goes to look, and where the dwarf looks. The access box is a second copy of Lu's hack, with its own board.
 - On the page Lu overloads the generator on a screen of its own. In Unreal he holds the button on it through the camera.
 - The workers don't react to seeing the crew, as on the page; only the guards and the camera do.
-- Left out for now: the reveal as a short film, story lines, a goal on the mission chart. The cooler is a plain box until a model is picked.
+- The reveal as a short film and the story lines are drafted but not in the level: [[Generator reveal storyboards]] and [[The generator]].
+- Left out for now: a goal on the mission chart. The cooler is a plain box until a model is picked.
 
 ## Open
 Whether 40 and 20 seconds feel right, and whether the dwarf is dark enough: for Jordan to judge by playing.
