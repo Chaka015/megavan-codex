@@ -22,6 +22,8 @@ decisions: [{"date": "2026-12-26", "text": "Save the resting guards in the docks
 
 **The game is still a little slower than early on Dec 26.** With the resting on, the same level view gave 18.8, 16.5 and 15.7 ms then. So the yard and the long leg are about 2 to 2.5 ms slower now. HeadLook, the display and the dwarf explain part of it, and readings drift by up to 1 ms. The rest isn't known.
 
+**Slower again on Jan 1**, with the docks complete: 24 to 29 ms at most places in the level view, and 32 to 36 on the walk in and in the truck lot. One run, standing still, Medium. The cause isn't measured yet. See the third level review on [[Docks greybox build]].
+
 ## The slowdown measured late on Dec 26
 The last column was taken with Play in its own window, the others probably inside the level view, so it looked worse than it was:
 
