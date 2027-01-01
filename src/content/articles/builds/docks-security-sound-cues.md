@@ -57,6 +57,7 @@ It is saved in `LVL_MV_GB_Security` since Dec 29. Every sound and level below is
 - `Heard` on the actor lists what has been asked to play.
 - `BP_MV_GB_MoreSounds` was made for the old hack. After "Grab the code" it reads things that no longer mean anything, so don't use it.
 - Dead man's horn and siren never sound together. The horn wins.
+- The docks hold two sets of Lu's hack since the generator scene. `PickHack` follows the one Lu is plugged into, through that `BP_MV_GB_Catch`'s own `Ride` and `Tape`, so a new hack set needs those two filled in. Saved Dec 31 with a compile check only; nobody has heard it in Unreal.
 
 ## Checked so far
 **In Unreal, Dec 29:** all ten bays 23 of 23, the whole hack 13 of 13, loudness 3 of 3, nothing clips. Bay 5 plays 4 sounds at once. Bays 2, 3, 7, 8 and 10 have no loudness reading. Nobody has judged it by ear yet.
