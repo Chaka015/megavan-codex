@@ -32,5 +32,5 @@ Since then the same page has gained [[The dwarf shipyard]], [[New Town]] (versio
 
 ## Open
 - The name. "Crown" so far belongs only to [[Pacific Crown]], and real place names have been turned down elsewhere. Jordan likes this one.
-- Who lives here, how it is defended, and who is allowed in.
+- Who lives here, how it is defended (proposed on [[Dwarf weapons and defences]]), and who is allowed in.
 - Whether the glass roof shows from outside (also open on [[The open mountain]]).
