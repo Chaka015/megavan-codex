@@ -14,7 +14,9 @@ gallery: [{"src": "/images/crown-mountain/film-up-the-inlet.jpg", "caption": "Fr
 Crown Mountain is the core home of the [[Dwarves]] (Jordan, Dec 31). Humans say Crown Mountain; dwarves call the town inside it **Korund** (Jordan, Jan 1). It is the older of two dwarf towns on two mountains; the newer is [[Prospect]], closer to the city. Korund was there long before humans found the dwarves, so it never expected visitors.
 
 ## Who lives here, and who gets in
-The old families live here; new money lives in [[Prospect]]. Anyone can walk around Prospect, but a human only enters Korund if a dwarf swears for them (Jordan, Jan 1). Nothing is decided about what happens to that dwarf if the human lets them down. Our suggestion that the dwarf would lose their magic was turned down.
+The old families live here; new money lives in [[Prospect]]. Anyone can walk around Prospect, but a human only enters Korund if a dwarf swears for them (Jordan, Jan 1). The dwarf does not lose their magic if it goes wrong: Jordan cut that.
+
+Proposed (Claude's suggestion, waiting on Jordan): a dwarf loses their magic only for breaking their own word. If the human misbehaves, the dwarf loses face with the old families, and nothing more. That keeps the older rule that breaking an oath costs the magic ([[Dwarves]]).
 
 Oaths are sworn under the giant hanging weight in the oath hall: see [[The halls of Crown Mountain]].
 
@@ -46,6 +48,6 @@ Version 6 shows the defences on [[Dwarf weapons and defences]], which Jordan has
 A 26 second film of the same model flies up the inlet, through the shipyard, in at the gate and into the great forge. It is in the project files: `crown-mountain/film/crown-mountain-film.mp4`.
 
 ## Open
-- What a dwarf risks by swearing for a human. Breaking an oath costs a dwarf their magic ([[Dwarves]]), so it needs saying whether this promise counts as one.
+- Whether losing face is all a dwarf risks by swearing for a human, as proposed above.
 - Whether [[Pacific Crown]]'s name has anything to do with the mountain.
 - Whether the glass roof shows from outside (also open on [[The open mountain]]).
