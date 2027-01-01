@@ -154,7 +154,7 @@ In the level since Dec 31, standing still. Chosen by Jordan on a card. Actors ar
 | Elf ferry steward, new version | First in the queue | `PromSteward2` |
 | Older orc docker in a purple vest | Second in the queue | `OrcWorker_D` |
 
-The older versions of the charm seller and the steward still stand in the market and at the café tables. Small things for the next time the pier is opened: move the server about 20 cm so a ladle doesn't cross her face from straight ahead, and bring back the blueish tone of her skin, which looks white under the cart's lamp.
+The older versions of the charm seller and the steward still stand in the market and at the café tables. The server was moved 22 cm on Dec 31, so a ladle no longer crosses her face. Still open: the blueish tone of her skin looks white under the cart's lamp.
 
 ## The townspeople
 
