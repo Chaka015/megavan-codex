@@ -2,65 +2,92 @@
 title: "Moving the docks test work into the docks"
 type: "build"
 canon: "Proposed"
-summary: "What still exists only in docks test levels, what is ready for the real docks, and the order it goes in. Jordan opened the real docks for this on Dec 31."
+summary: "All the planned docks work is in the real docks since Jan 1: what went in, which test levels are now only copies, what is still out, and the rules for changing the docks."
 aliases: ["Docks merge", "Docks move-in order", "Docks side levels"]
 tags: ["production", "gameplay", "docks", "prologue"]
-fields: {"area": "Docks", "level": "LVL_MV_Prologue_Docks", "status": "Everything up to step 6 is packed. Nothing has run in the real docks yet", "lead": "Gameplay Lead", "updated": "2026-12-31"}
-related: ["Docks goals test: the walk and Gate 1", "Docks security test area", "Docks story moments: Ray's gate and the truck", "Docks last run: truck to boat", "TDD: Two people in one level"]
+fields: {"area": "Docks", "level": "LVL_MV_Prologue_Docks", "status": "Everything planned is in and saved on Jordan's PC, except guards that shoot. Jordan hasn't played it yet. Most of it is not in Diversion", "lead": "Gameplay Lead", "updated": "2027-01-01"}
+related: ["Docks play guide", "Docks goals test: the walk and Gate 1", "Docks security test area", "Docks story moments: Ray's gate and the truck", "Docks last run: truck to boat", "TDD: Two people in one level"]
 decisions: [{"date": "2026-12-31", "text": "All the docks work goes into the real docks level, if and when it makes sense for each piece. Claude can work in the docks level.", "quote": "i'd like all the docks work to be in the docks.", "by": "Jordan"}]
 ---
-Jordan, Dec 31: "i'd like all the docks work to be in the docks", "you can work on the docks level. zero reason why not", and "if and when it makes sense". This replaces the older notes on other pages that a piece needs its own yes before it goes in the real docks. The order below is Claude's. Diversion commits still need a yes each time.
+Jordan, Dec 31: "i'd like all the docks work to be in the docks", "you can work on the docks level. zero reason why not", and "if and when it makes sense". A piece no longer needs its own yes before it goes in the real docks. Diversion commits still need a yes each time.
 
-Read from the Codex pages and the working notes, not from a fresh look in the editor.
+**To play it, use the [[Docks play guide]].** The docks now run from the landing to the boat in one level, also inside the linked prologue. Jordan wants to check by playing instead of our automatic tests, so most pieces had safety checks and one short Play. Nobody has played the whole way.
 
-## The order
+From the packages' results and the Codex pages, not from a fresh look in the editor.
 
-| Step | What goes in | Where it is now | State |
+## What went in
+
+| What | From | Saved | In Diversion |
 |---|---|---|---|
-| 1 | Truck entrance: road, truck places, paving, parked cars, lit sign | `LVL_MV_GB_DocksGoals` | Tests passed there; being packed. Jordan hasn't walked it |
-| 2 | Security: guards who shout first, last-seen shadow, takedown on the worker, intercom, the new sound cues | `LVL_MV_GB_Security` | Tests passed, Jordan has played the level. The 45-second calm clock follows once it has passed there |
-| 3 | The front: goals from the landing to Lu's gate, the Gate 1 cutscene, the working orcs, the loud way through Gate 1 | `LVL_MV_GB_DocksGoals` | Tests passed. Jordan played it before the cutscene was in |
-| 4 | Wren's rooftop shot and full focus when aiming | `LVL_MV_GB_DocksGoals` | Tests passed. Jordan hasn't said how it plays |
-| 5 | Footsteps and cloth | `LVL_MV_GB_Footsteps` | Tests passed with placeholder sounds nobody has judged by ear |
-| 6 | The back half: Ray at Gate 2, the truck, the boss light at work, the last run to the boat | `LVL_MV_GB_RayScene`, `LVL_MV_GB_LastRun` | Plays in its own levels. The scenes must be rebuilt for the docks' people and places first |
-| 7 | Guards that shoot | `LVL_MV_GB_GuardFire`, bay 9 | Works. Waits for a limit on sprint, which is Jordan's to choose |
+| Truck entrance and lit sign | `LVL_MV_GB_DocksGoals` | Dec 31 | Commit 130 |
+| Sound cues; guards who shout first, last-seen shadow, takedown on the worker, intercom; the 45-second clock | `LVL_MV_GB_Security` | Dec 31 | Commit 130 |
+| The generator scene | New, from the browser page | Dec 31 | Commit 130, without its two later fixes |
+| Three cargo props: stone head, spider tank, dwarf bronze | New | Dec 31 | No |
+| The front: goals, Gate 1 cutscene, working orcs, both ways through Gate 1; the warp and skip keys | `LVL_MV_GB_DocksGoals` | Dec 31 | No |
+| Wren's rooftop shot and full focus | `LVL_MV_GB_DocksGoals` | Dec 31 | No |
+| Footsteps and cloth | `LVL_MV_GB_Footsteps` | Dec 31 | No |
+| Ray at Gate 2 and the truck | `LVL_MV_GB_RayScene` | Dec 31 | No |
+| The last run, with the working boss light | `LVL_MV_GB_LastRun` | Jan 1 | No |
+| One chart to the boat, the linked prologue on one docks level, the generator's goals | New | Jan 1 | No |
+| Small fixes: boss light covers the water's edge, goblin shoes, cheaper gate guards, the goal on the camera picture, held number keys, fourth frame time fix | New | Jan 1 | No |
 
-Steps 1 and 2 don't touch the mission chart, so they go first. Step 1 comes before step 3 because the walk's goals and markers have to line up with the new road. Step 6 is the biggest.
+"In Diversion" means the docks' own part. Test levels and sound files went up earlier.
 
-## Stays out for now
-- **The camera freeze and the generator:** Jordan plays them on the browser page first ([[Demo plan: The generator before Gate 2]]). Lu's access box is planned for the docks separately.
-- **Room for subtitles in the hack, with the higher tuning bar:** waits for Jordan's answer on bay 8.
-- **Test tools and replaced versions:** the boards and keys of the security test area, the older single-device levels, the first camera freeze in `LVL_MV_GB_LuBox`, and `BP_MV_GB_MoreSounds`, which the new sound cues replace.
+## Test levels that are now only copies
+Nothing has been deleted. Change these things in the real docks from now on, not here.
 
-## Rules for every step
+| Level | Now |
+|---|---|
+| `LVL_MV_GB_DocksGoals`, with its `_Stealth` and `_Entrance` sublevels | Copy. Its stealth sublevel is older than the docks' |
+| `LVL_MV_GB_RayScene` | Copy. Keep it: the linked prologue's older route can still open it |
+| `LVL_MV_GB_LastRun` | Copy, with the boss light's old numbers. Keep it for the same reason |
+| `LVL_MV_GB_Footsteps` | Copy. Still handy for hearing one kind of ground at a time |
+
+Some were replaced before the move: `LVL_MV_GB_Moments` by `LVL_MV_GB_RayScene`, `LVL_MV_GB_Getaway` by `LVL_MV_GB_LastRun`, and the hack in `LVL_MV_GB_Catch` by the one in the docks.
+
+**These look like test levels but are part of the real docks. Never delete them:**
+- `LVL_MV_GB_DocksMission`: the docks' chart and test keys
+- `LVL_MV_GB_DocksStory`: Ray's scene and the truck
+- `LVL_MV_GB_DocksGoals_Orcs`: the working orcs, shared with the test copy
+
+**Still worth their own level:**
+- `LVL_MV_GB_Security`: where each device is explained and tuned. Only here: guards that shoot (bay 9) and the bigger, slower boss light as its own bay (bay 10)
+- `LVL_MV_GB_GuardFire`: guards that shoot
+
+## Still out
+- **Guards that shoot:** wait for a limit on sprint, which is Jordan's to choose.
+- **The bigger, slower boss light:** in the docks, switched off. Outside Unreal it held a sprinting player about a third as long, which makes the quay easier.
+- **Lu's board at the gate box:** the generator's access box has it. The box at Lu's own gate still goes straight to the first camera.
+- **The generator's short film and lines:** drafts ([[Generator reveal storyboards]], [[The generator]]).
+- **One file per actor** ([[TDD: Two people in one level]]): the test on a copy is on hold. The real docks need Jordan's yes.
+
+## Proposals that are in, for Jordan to judge
+- In the last run one goblin runs ahead to cut you off, and the boss light's lock calls both goblins. Each has a switch.
+- Nobody finds the guard Wren shoots from the roof.
+- The two extra guards come only when you are seen again during the alert, or still seen as the high alert ends.
+- If all three go down in the front, the docks start again at the landing and the Gate 1 cutscene plays again. X skips it. Restarting partway waits for Tony's answer.
+
+## Rules for changing the docks
 1. Look for newer work from Tony first, and stop if Tony has a docks file. Never overwrite Tony's work.
-2. Keep a copy of every level and Blueprint the step changes, and have an undo.
-3. Change the real sublevels piece by piece. Never copy a test level's sublevel over a real one: the test copy's stealth sublevel is older than the docks'.
-4. New things go in a sublevel for their job, so the main level changes as little as possible.
+2. Keep a copy of every level and Blueprint you change, and have an undo. Undo the newest change first: several undos put whole files back.
+3. Never copy a test level's sublevel over a real one.
+4. New things go in a sublevel for their job.
 5. New trigger and chart zones must ignore the Weapon channel, or bullets stop in them.
-6. The Gate 1 stairs fix lives in the navigation of `LVL_MV_Prologue_Docks_Gameplay`. Any step that rebuilds navigation runs the stairs test before it saves, and saves that level too. Steps 1 to 5 plan no rebuild; the last run in step 6 needs one.
-7. One chart runs the docks. The front goes into `MC_GB_Docks` at step 3, and the back half joins it at step 6.
-8. The warp and skip keys change in the same Unreal turn as steps 3 and 6. At step 6 the linked prologue also stops playing its own headlights film and opening the two separate levels, or those parts play twice.
-9. Run the docks tests and take one frame reading after each step, before the next starts. The last reading was about 18.5 ms; 60 frames a second needs 16.7.
-10. Reload and check that the change is still there.
-11. Undo the newest step first. Step 3's undo puts whole files back, so it would also remove what later steps saved in them.
-12. From step 3 on, use the docks tests that come with it. The older ones expect Gate 1 to open when you walk up to it.
+6. The Gate 1 stairs fix lives in the navigation of `LVL_MV_Prologue_Docks_Gameplay`. After any navigation rebuild, run the stairs test before saving, and save that level too.
+7. One chart, `MC_GB_Docks`, runs the docks. When its boxes, goals or facts change, the skip and warp keys change in the same Unreal turn.
+8. Reload and check that the change is still there.
+9. Tell the thread that owns a piece before you move what it stands on: the roof guard, Guard One's round, the mast `Floodlight_03_Gate2_Guard` and the containers by Lu's box (Wren's roof), or Gate 1's stairs (footsteps and navigation).
 
 ## The packages
-All in `/mnt/project-files/`, tested outside Unreal only.
+All in `/mnt/project-files/`, each with a README and an undo.
 
-| Step | Package | Its own sublevel |
+| Piece | Package | Its own sublevel |
 |---|---|---|
-| 1 | `docks-kit/entrance-layout/DocksEntranceReal_for_Unreal.zip` | `LVL_MV_Prologue_Docks_Entrance` |
-| 2 | `docks-sound/security/docks/GBSoundCuesDocks.zip`, then `docks-stealth/DocksSecurity.zip` | None |
-| 3 | `docks-goals/front/DocksFront.zip`, then `docks-warps/DocksKeys.zip` | `LVL_MV_GB_DocksGoals_Orcs`, shared with the test copy, so don't delete it with the copy |
-| 4 | `docks-size/docks-real/DocksWren.zip` | None |
-| 5 | `footsteps/FootstepsDocks.zip`, at any point | `LVL_MV_Prologue_Docks_Footsteps` |
-| 6 | `mission-charts/docks-story/scenes/DocksStoryScenes.zip`, `boat-getaway/LastRunReal.zip`, then `mission-charts/docks-story/DocksBackHalf.zip` with `prologue-chain/DocksToBoat.zip` | A story sublevel and `LVL_MV_Prologue_Docks_LastRun` |
-
-## Known before it goes in
-- If all three go down, the docks start again from the landing, and the Gate 1 cutscene plays again (X skips it). Restarting partway waits for Tony's answer.
-- In the last run, the goblin who cuts you off and the boss light calling both goblins are on, each with a switch. Both are Claude's proposals.
-- The bigger, slower boss light Jordan asked for is in the package but off: outside Unreal it held a sprinting player about a third as long as today's, which makes the quay easier.
-
-One file per actor ([[TDD: Two people in one level]]) is being tried on a copy. If it works and Jordan says yes, the switch happens between two steps, never during one.
+| Entrance | `docks-kit/entrance-layout/DocksEntranceReal_for_Unreal.zip` | `LVL_MV_Prologue_Docks_Entrance` |
+| Security | `docks-sound/security/docks/GBSoundCuesDocks.zip`, `docks-stealth/DocksSecurity.zip`, `docks-sound/security/calm/GBCalmSounds.zip`, `docks-stealth/DocksCalmClock_v2.zip` | None |
+| Generator | `docks-stealth/DocksGenerator_v4.zip`, `GeneratorFix.zip`, `GeneratorFix2.zip`, `docks-goals/generator/DocksGenGoals.zip`, `docks-warps/DocksGenKeys.zip` | None |
+| Cargo props | `docks-kit/docks-cargo/DocksCargo_v2_for_Unreal.zip`, `DocksCargoFix1_for_Unreal.zip` | `LVL_MV_Prologue_Docks_Cargo` |
+| Front | `docks-goals/front/DocksFront.zip`, `docks-warps/DocksKeys.zip` | `LVL_MV_GB_DocksGoals_Orcs` |
+| Wren's roof | `docks-size/docks-real/DocksWren.zip` | None |
+| Footsteps | `footsteps/FootstepsDocks.zip` | `LVL_MV_Prologue_Docks_Footsteps` |
+| Back half | `mission-charts/docks-story/scenes/DocksStoryScenes.zip`, `boat-getaway/LastRunReal.zip`, `mission-charts/docks-story/DocksBackHalf.zip`, `prologue-chain/DocksToBoat.zip` | `LVL_MV_GB_DocksStory`, `LVL_MV_Prologue_Docks_LastRun` |
