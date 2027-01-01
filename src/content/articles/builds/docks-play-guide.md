@@ -60,7 +60,6 @@ Wren's way, after the still: stand where the dwarf stood, go a little further, a
 ## Known, no need to report
 - **Ray's scene and the truck:** the acting is a stand-in. The punch stops short and Ray holds no phone.
 - **Lines** are unreviewed drafts. The generator scene has goals, but its lines and its short film are only drafted.
-- **The generator's cooler** is a plain box.
 - **If all three go down around Gate 1,** the docks start again at the landing, cutscene included. X skips it.
 - **The guard Wren shoots from the roof** is never found by the others. That is Claude's rule, for you to keep or drop.
 - **Sounds** are placeholders.
