@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "Test keys for getting through the docks fast: X skips to the next part, 4 is safe, 5 is fast, 6 to 0 warp the crew."
 aliases: ["Docks warp keys", "Warp keys", "Skip key", "Debug keys", "God mode", "Debug teleport", "Test keys"]
 tags: ["production", "gameplay", "docks", "debug"]
-fields: {"area": "Docks, alone and in the linked prologue", "level": "LVL_MV_Prologue_Docks", "status": "Saved and working in the docks, the test copy and the linked prologue", "lead": "Gameplay Lead", "updated": "2026-12-28"}
+fields: {"area": "Docks, alone and in the linked prologue", "level": "LVL_MV_Prologue_Docks", "status": "Saved and working in the docks, the test copy and the linked prologue", "lead": "Gameplay Lead", "updated": "2027-01-01"}
 related: ["Prologue link: pier to boat in one Play", "Text above enemies in the docks"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Tools"]}
 ---
@@ -64,6 +64,6 @@ Only in the real docks, alone or in the linked prologue.
 
 **Warps:** saved in the docks on Dec 26. It works there and in the linked prologue. Drawing the list every frame cost about 0.8 ms, so since Dec 27 it draws only when something changes. Its Play test passes, 45 of 45. In that run some simulated key taps didn't register; the key code hadn't changed, and the cause isn't proven.
 
-**Waiting to run (Dec 31), rehearsed outside Unreal only:** `docks-warps/DocksKeys.zip` fits the keys to the docks' new front, right after that goes in. `prologue-chain/DocksToBoat.zip` follows when the docks' chart runs on to the boat ([[Moving the docks test work into the docks]], step 6). Then X goes on through Ray's scene, the truck and the last run, about 21 presses from the landing. 0 in the last run starts the last run again.
+**Waiting to run (Dec 31), rehearsed outside Unreal only:** `docks-warps/DocksKeys.zip` fits the keys to the docks' new front, right after that goes in. `prologue-chain/DocksToBoat.zip` follows when the docks' chart runs on to the boat ([[Moving the docks test work into the docks]], step 6). Then X goes on through Ray's scene, the truck and the last run, about 21 presses from the landing. 0 in the last run starts the last run again. `docks-warps/DocksGenKeys.zip` runs right after the generator scene's goals ([[Demo plan: The generator before Gate 2]]): one press of X ends the whole scene, puts the crew just before Gate 2 and unplugs Lu if needed. 9 skips the scene too.
 
-Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the newest skip Blueprint), pictures and logs in `results/`.
+Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the skip Blueprint as saved Dec 28), `source-gen/` (newest for both, not in Unreal yet), pictures and logs in `results/`.
