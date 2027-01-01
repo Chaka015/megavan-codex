@@ -5,10 +5,10 @@ canon: "Canon"
 summary: "How a voice line gets from a recording through Wwise to a mission chart in Unreal, by its permanent voice ID. 748 lines, for the pier and the docks, are in Wwise since Dec 31; the pipeline was tested in Unreal on Dec 25, including swapping a recording."
 aliases: ["VO pipeline", "Voice pipeline", "Qwen3-TTS", "Temp pier voices"]
 tags: ["production", "audio", "wwise", "voice", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "Pier lines are in Diversion (commit 113). Docks lines are in Wwise on Jordan's PC, not committed yet", "lead": "Audio Lead", "updated": "2026-12-31"}
+fields: {"area": "Audio (voice)", "level": "LVL_VO_Pipeline (test level, Jordan's PC only)", "status": "All 748 lines are in Wwise and in Diversion (commits 113 and 129)", "lead": "Audio Lead", "updated": "2026-12-31"}
 related: ["Wwise integration build", "ElevenLabs voice setup", "Conversation player build"]
 source: "Test results and Wwise plug-in source on Jordan's PC, Dec 25, 2026"
-unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "The events are in Diversion since commit 113. The test folder stays out."}
+unreal: {"assets": ["/Game/Megavan/Audio/Wwise_Test/VOPipeline", "/Game/WwiseAudio/Events/VO"], "notes": "The pier events are in Diversion since commit 113, the docks events since commit 129. The test folder stays out."}
 decisions: [{"date": "2026-12-24", "text": "Put the temp pier voices into Wwise and use them to test the voice pipeline, all five steps: set up, one line, one scene, a swap, then the rest (9:43 and 10:49 PM PT).", "quote": "i'm fine with all of these voices for now, just so they're in game"}, {"date": "2026-12-26", "text": "Gabe, Carrick and the goblins have approved temp voices. Their lines are remade and go into Wwise.", "quote": "Gabe - 5B. Goblins - B"}, {"date": "2026-12-26", "text": "Carrick's temp voice is approved.", "quote": "Carrick - B is approved."}, {"date": "2026-12-26", "text": "Declan's temp voice is approved: old, mid to low, with no accent.", "quote": "forget the accent - this is a mid to low register voice"}, {"date": "2026-12-28", "text": "Temp voices may be recorded for the docks lines Jordan hasn't reviewed yet. Any line that changes later is redone.", "quote": "yes you can"}, {"date": "2026-12-31", "text": "Wwise groups voices by the level they are heard in, keeps the playable and main cast apart from extras, and names people in full instead of with three letters.", "quote": "I'd like the dialogue to be contained within the level from which it sits. It's much better readability for me."}]
 ---
 ## Now
@@ -20,7 +20,7 @@ All 148 lines of the pier scenes have a temp recording and a Wwise event. In Unr
 - `DEC_OTR_071` has a new take with its new words. It stays out of Wwise until the pitch scene is ready for it, because the scene is timed to the old one.
 - Checked by script: length, level, silence, pitch against the character's voice, and speed. Nobody has listened to them, and no script checks the words.
 
-**Dec 30 and 31.** Nine temp lines for the workers' intercom call went in, with a new stand-in voice for the security desk. So did the newsstand man's two lines, the first voice recordings by Jordan. That makes 748 lines in Wwise and in the SoundBanks on Jordan's PC. The voices were also moved into new folders: see [below](#folders-in-wwise).
+**Dec 30 and 31.** Nine temp lines for the workers' intercom call went in, with a new stand-in voice for the security desk. So did the newsstand man's two lines, the first voice recordings by Jordan. That makes 748 lines in Wwise and in the SoundBanks. The voices were also moved into new folders: see [below](#folders-in-wwise). All of it went to Diversion on Dec 31 (`dv.commit.129`), without the Wwise project file, which holds the licence key. Nobody has synced it on a second PC yet.
 
 ## How a line is named
 The permanent voice ID ties everything together. For `WRN_WTC_009`:
@@ -32,7 +32,7 @@ The permanent voice ID ties everything together. For `WRN_WTC_009`:
 | Wwise event | `Play_VO_WRN_WTC_009`, under Events > VO > WTC |
 | Unreal event | `/Game/WwiseAudio/Events/VO/WTC/Play_VO_WRN_WTC_009` |
 
-Dialogue goes to the bus `VO_Dialogue` and barks to `VO_Barks`, both under `VO`. Jordan added two more buses beside `VO` on Dec 26, `SFX` and `Music`, both empty so far. They are only on Jordan's PC until the first sound effects are pushed. Dialogue uses the attenuation `ATT_Dialogue` and barks use `ATT_Barks`. Both are at full level to 3 m and silent at 30 m, a starting guess for Jordan to tune. They differ only in [what happens when something is in the way](#keeping-dialogue-clear).
+Dialogue goes to the bus `VO_Dialogue` and barks to `VO_Barks`, both under `VO`. Jordan added two more buses beside `VO` on Dec 26, `SFX` and `Music`, which are in Diversion since commit 129. Dialogue uses the attenuation `ATT_Dialogue` and barks use `ATT_Barks`. Both are at full level to 3 m and silent at 30 m, a starting guess for Jordan to tune. They differ only in [what happens when something is in the way](#keeping-dialogue-clear).
 
 ## Folders in Wwise
 Set by Jordan on Dec 31. Under Containers > VO, the order is level, then Dialogue or Barks, then Main_Cast or Extras, then the person's full name. The IDs and the Wwise events keep their codes, because the game finds voices by them.
@@ -141,5 +141,5 @@ The docks lines have not been played in Unreal yet.
 
 ## Open
 - Jordan's verdict on the nine stand-in voices.
-- Tony has everything needed for the pier lines since `dv.commit.113` (Dec 26), without installing Wwise. It hasn't been tried on Tony's PC yet: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
+- Tony has everything needed for the pier lines since `dv.commit.113` (Dec 26) and for the docks lines since `dv.commit.129` (Dec 31), without installing Wwise. It hasn't been tried on Tony's PC yet: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
 - Declan's pitch as staged in Unreal has older wording in 11 lines. Its new voices are planned on [[Declan's pitch voices build]].
