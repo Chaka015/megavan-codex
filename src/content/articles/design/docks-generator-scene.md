@@ -19,7 +19,7 @@ gallery: [{"src": "/images/docks-generator-scene/layout-4.jpg", "caption": "Vers
 
 **Jordan played version 3 (Dec 31, 5:39 PM): "it's great"**, but the dwarf shouldn't stand so clearly in the open. He goes in the dark, behind something, in a noisy area so nobody hears the takedown.
 
-**The layout and numbers below are our proposal.** The package for the real docks is written (`docks-stealth/DocksGenerator.zip`) and has not run in Unreal. Version 4 is playable: [Lu's access box](https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T), the part that opens first (Jordan's own link). Map: `docks-stealth/access-box/generator/before-gate-2-layout-4.jpg`.
+**The layout and numbers below are our proposal.** The package for the real docks is written (`docks-stealth/DocksGenerator_v2.zip`) and has not run in Unreal. Version 4 is playable: [Lu's access box](https://claude.ai/artifact/TXfPnVVARpJuZhoBjicu9T), the part that opens first (Jordan's own link). Map: `docks-stealth/access-box/generator/before-gate-2-layout-4.jpg`.
 
 ## Where it goes
 The stretch from the end of the lane to Gate 2, and the whole aisle between the containers and the parked truck, up to the foot of rail crane A. Nothing happens there today ([[Demo plan: Docks size and pacing (Dec 26)]]). It ends before Ray's scene at Gate 2.
@@ -42,10 +42,10 @@ What it needs in the docks, agreed with the docks layout thread (measured on the
 - **The generator that is there already is the one to move** (`DP_Cover_Generator_002`, now at the near end of the repair), so there is only ever one to break. The place it leaves may need another cover piece.
 - **The pit starts at about s 2700** in the docks, not 2300 as on the map, so the planned main route at s 2590 stays free and no goal marker or walk has to move.
 - **The navigation is stored**, so it has to be rebuilt after the tractor moves and the pit goes in.
-- Work lights, one more worker and two guards are new; two of the workers stand there already. Crane lights belong to the cranes thread.
+- Work lights, one more worker and two guards are new; two of the workers stand there already. Crane A's work lights and lamp glass go dark with the generator; its red aircraft lights stay on.
 - **The dwarf guard moves** from about (2500, 5200) to behind the cooler. Once he's down his body stops blocking, so Wren and Lu can get past.
 - **The cooler closes the old way along s 2362**, so everybody goes through the gap of about 2.9 m beside its fan end. Goal markers and walk tests on the old line have to move.
-- **Guard Two's loop moves east**, to s 3500 to 4500, so he doesn't come close to the takedown.
+- **Guard Two walks up and down** at s 3630, d 5190 to 6250, between the crane truck and the container, so he comes close to neither the takedown nor Guard Shot.
 - **Camera Four turns and widens** to cover the whole lane (yaw 64, 33 degrees to each side). Before, there were ways round it.
 
 ## The noise is a rule
