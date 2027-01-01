@@ -19,5 +19,5 @@ source_url: "https://docs.google.com/document/d/1K_vdlvyYjiPiJhFll9LABFKM6zsyuYW
 * Who tips Odda off that Brannock may be alive, and Odda's look, voice and standing in Clan Gravik.  
 * Whether Lu keeps his ancestor string, the elven name that carries the line.  
 * Declan's personality, and the family under threat (a wife, kids, a daughter).  
-* Funding route: Kickstarter, early access (the prologue as the slice, Larian style) or both. Jordan has not chosen (Dec 3); the roadmap assumes Kickstarter in May 2027\. Also open: a realistic first goal and the audience-building plan.  
+* Funding route: Kickstarter, early access (the prologue as the slice, Larian style) or both. Jordan has not chosen (Dec 3); the roadmap assumes Kickstarter in May 2027\. Also open: a realistic first goal and the audience-building plan. Reward option added by Jordan on Dec 31: [[Backers' pets in the game]].  
 * World questions are in the world bible; art questions in the art bible; technical questions in the TDD.

@@ -8,9 +8,10 @@ tags: ["design", "prologue", "pier", "studio"]
 fields: {"doc": "GDD", "area": "Funding and community", "part_of": "[[Game design (GDD)]]", "order": 720, "updated": "2026-12-31"}
 related: ["People you pass on the pier", "GDD: Open design questions", "AI 3D models: Meshy and Tripo"]
 source: "Jordan's idea, Dec 31, 2026; the system is Claude's proposal"
+decisions: [{"date": "2026-12-31", "text": "Backers' pets are added to the Kickstarter and funding options. An option, not a promise: prices and numbers are still open.", "quote": "this is great - add this to a kickstarter/funding option - codex and miros"}]
 gallery: [{"src": "/images/backer-pets/two-ways-in.jpg", "caption": "Rough sketch: everyone's photo on a pet board, and a few pets modelled on the pier.", "kind": "concept", "status": "Exploration", "date": "2026-12-31", "source": "/mnt/project-files/backer-pets/two-ways-in.jpg"}]
 ---
-**The idea is Jordan's** (Dec 31, 2026): early supporters send a picture of their cat or dog, and it appears in a particular spot at the beginning of the game. Everything below is a proposal. Nothing is built, promised or announced.
+**A Kickstarter and funding option, and the idea is Jordan's** (Dec 31, 2026): early supporters send a picture of their cat or dog, and it appears in a particular spot at the beginning of the game. Jordan likes this plan and added it to the funding options the same day. The numbers below are still proposals. Nothing is built, promised or announced.
 
 ## Two ways in
 1. **Everyone: the pet board.** A board of instant photos on the pier with each pet's name. The backer's real photo is used, so it needs no 3D work and no AI. It is one flat object, so hundreds of photos fit at very little cost to the game.
@@ -54,5 +55,9 @@ These cover the whole game, not only pets. A [preprint on 35,832 Kickstarter pro
 [Buck](https://operationrainfall.com/2014/05/08/buck-kickstarter/) (Kickstarter, 2014) sold this in steps: A$45 for a photo and sketch in the credits, A$200 for the pet in the background, A$350 for a pet you can talk to.
 
 ## Open
-- Whether both ways go ahead, and the prices.
+- Prices, and the final number of modelled pets.
 - Where the board hangs, and who in the world keeps it.
+
+## On Miro
+- A reward card beside the Kickstarter campaign on the [Terminal City Roadmap to Launch](https://miro.com/app/board/uXjVEG3wwJI=/).
+- A page beside "12 The ask" on the [Megavan board](https://miro.com/app/board/uXjVEIc4HjA=/).
