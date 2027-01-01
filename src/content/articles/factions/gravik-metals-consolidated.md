@@ -6,7 +6,7 @@ summary: "The Gravik family's mining company and the biggest name in dwarf minin
 aliases: ["Gravik Metals"]
 tags: ["dwarves", "companies", "materials", "docks"]
 fields: {"kind": "Mining and metals company", "leader": "The [[Gravik]] family", "base": "In the mountains (the mill's site is open)", "founded": "", "allies": "Gets on with [[Pacific Crown]] by keeping things flowing", "rivals": ""}
-related: ["Gravik", "Dwarves", "Pacific Crown", "Kelvane", "Lumarite", "Salish Star"]
+related: ["Gravik", "Dwarves", "Pacific Crown", "Kelvane", "Lumarite", "Salish Star", "The dwarf mines"]
 source: "Jordan, Dec 21 2026 (project chat). The gravity-mining pitch was the coordinator's; Jordan approved it (\"That works well\")."
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "Pacific Crown", "kind": "ally", "note": "keeps things flowing; content while the rich get richer"}]
@@ -46,5 +46,5 @@ The starting points were the stepped mill, the falling weight and the ingot stam
 Vector logos (SVG masters): [black](/images/gravik-metals-consolidated/logo.svg), [colour](/images/gravik-metals-consolidated/logo-colour.svg) and [stencil](/images/gravik-metals-consolidated/logo-stencil.svg). The brand sheet in the gallery shows how to use them.
 ## Open
 - How the street feels about Gravik, and where the company stands politically. Jordan hasn't decided either yet (Dec 21).
-- Where the mine and the stepped mill are, and how the rail line reaches the docks.
+- Where the mine and the stepped mill are, and how the rail line reaches the docks. Proposed: the great mine is under [[Crown Mountain]] (see [[The dwarf mines]]).
 - When it was founded, and what it consolidated.

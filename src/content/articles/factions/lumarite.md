@@ -6,7 +6,7 @@ summary: "The crystal that stores and focuses energy for power cells and optics 
 aliases: ["Lumarite crystal"]
 tags: ["dwarves", "materials", "companies"]
 fields: {"kind": "Crystal company owned by five dwarf clans", "leader": "Five clans together (whether one quietly leads is open)", "base": "", "founded": "", "allies": "", "rivals": ""}
-related: ["Dwarves", "Gravik", "Gravik Metals Consolidated", "Kelvane", "Salish Star", "The open mountain", "Hyperjacking", "Dwarven names"]
+related: ["Dwarves", "Gravik", "Gravik Metals Consolidated", "Kelvane", "Salish Star", "The open mountain", "Hyperjacking", "Dwarven names", "The dwarf mines"]
 source: "Jordan, Dec 21 2026 (project chat: five clans; who leads is to be decided); World Bible, section 9; Brand Bible, sections 1 and 4. The Ideas section is the coordinator's pitch, not canon."
 source_url: "https://docs.google.com/document/d/1Rf-6QGtxRtVm6PaXCkfDtDm3M_leNOtHh4_y4mSIQNA"
 relations: [{"to": "Dwarves", "kind": "member", "note": "owned by five dwarf clans"}]
@@ -44,4 +44,4 @@ Vector logos (SVG masters): [black](/images/lumarite/logo.svg), [colour](/images
 ## Open
 - The five clans' names, and whether one of them quietly leads.
 - Which of the ideas above become canon.
-- Where the crystal comes from, and whether it is mined or grown.
+- Where the crystal comes from, and whether it is mined or grown. Proposed: miners first broke into a crystal cavern under Crown Mountain (see [[The dwarf mines]]).
