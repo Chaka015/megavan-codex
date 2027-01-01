@@ -20,6 +20,9 @@ Version 9 with Jordan's two pins on the bays:
 - **Ships:** warships in the bays are about 230 m long and 50 m across. Every other warship is about 75% wider than before: 190 m long and 36 m across, down to 125 m and 22 m.
 - **Docks:** clusters beside each berth, with the roads kept clear: hull sections in scaffolding, steel plate under gantry cranes, a works train, crawler cranes, fuel, stores and spare propellers.
 
+## Fly around it
+[Point Grey fortress](https://claude.ai/artifact/YEZFEHA7Ngf9GveGEu24Kn) is a private page with a lighter copy of version 10. Jordan can fly or walk through it, outside and in the cavern, with a 1.8 m person for scale and twelve set views. The stone, water and people are plainer than in the pictures, and the guns are placeholders. The source is in the project files at human-fortress/fly/, and the steps to rebuild it are in human-fortress/pass-sheet.md.
+
 ## Version 9 (the base for version 10)
 Version 8 at the same size, with Jordan's two evening notes built in:
 - **Twelve building bays:** six on each side, cut 270 m into the rock behind a blunt stone arch with a raised iron gate. Each has a slipway and a short canal to the main channel. Hulls stand at three stages: bare ribs, half plated and nearly finished. Finished ships moor along the channel.
