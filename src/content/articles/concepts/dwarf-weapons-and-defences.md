@@ -1,0 +1,36 @@
+---
+title: "Dwarf weapons and defences"
+type: "concept"
+canon: "Proposed"
+summary: "What dwarves carry, and how Crown Mountain defends itself: weight and gunpowder, used the way miners use them."
+aliases: ["Dwarf weapons", "Crown Mountain defences", "Clan hammer", "Tunnel gun"]
+tags: ["dwarves", "weapons", "fortress"]
+related: ["Dwarves", "Crown Mountain", "Weapons direction", "The history of weapons", "Gravik", "Elven flight", "The dwarf mines"]
+source: "Claude's proposal, Jan 1, 2027"
+gallery: [{"src": "/images/dwarf-weapons-and-defences/dwarves.jpg", "caption": "Proposed: what dwarves carry. Clan hammer, tunnel gun, powder can, drum gun", "kind": "sheet", "status": "Exploration", "date": "2027-01-01", "source": "Drawn by Claude in Blender. Project files: faction-weapons/"}, {"src": "/images/dwarf-weapons-and-defences/crown-mountain-defence.jpg", "caption": "Proposed: how Crown Mountain defends itself. Falling gate, hanging stones, sky chains, powder in the tunnels", "kind": "sheet", "status": "Exploration", "date": "2027-01-01", "source": "Drawn by Claude in Blender. Project files: faction-weapons/"}]
+---
+Jordan settled that the [[Dwarves]] discovered gunpowder and that [[Humans]] learned it from them (Dec 31). Everything else on this page is Claude's proposal and waits on Jordan. A separate Art Director passed both sheets as concepts on Jan 1, 2027. Nothing is approved for building.
+
+## The idea
+Dwarves own weight. They found gunpowder while breaking rock, so their weapons are mining tools first: short, heavy and built for tunnels.
+
+## What they carry
+- **Clan hammer (81 cm).** A tool first. The heavy metal does the work.
+- **Tunnel gun (67 cm).** The old one: one huge shot down a dark passage.
+- **Powder can (33 cm).** What gunpowder was for. It goes off by timer or by wire.
+- **Drum gun (80 cm).** The modern one, with a miner's lamp bolted on.
+
+## How Crown Mountain defends itself
+The mountain does the fighting. There are a few huge things and no rows of cannons, so it never looks like the [[Point Grey fortress]].
+
+1. **The falling gate.** Three leaves of [[Gravik]] metal hang one behind another in the lintel. Power holds them up; cut it and they drop.
+2. **The hanging stones.** Three cut blocks, 56 to 64 m across, hang off the cliffs beside the valley. One dwarf with one lever drops a stone.
+3. **The sky chains.** They lie slack until they are needed, then are raised over the forecourt to break up a fast dive from the air, such as an elven one.
+4. **Powder in the tunnels.** Big cans sit in the walls before a bend, wired to someone round the corner.
+
+The drawing uses a copy of the [[Crown Mountain]] model. The cable cars from [[New Town]] could also be stopped halfway. The black lake in [[The dwarf mines]] stays the unguarded way in, as a story hook.
+
+## Open
+- All of the above.
+- Whether the mountain has any mounted guns. That waits for [[The history of weapons]].
+- Whether elves ever came at the dwarves from the air, which is what the chains are for.

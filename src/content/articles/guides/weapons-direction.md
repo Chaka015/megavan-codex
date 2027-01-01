@@ -67,6 +67,8 @@ Sheets are in the gallery, with a person for scale. A separate Art Director pass
 > - Patched company rifle (73 cm): stolen from Pacific Crown and rebuilt.
 > - Camp iron (130 cm): one big shell at a time, built from ship and forge parts. Only orcs can lift it. A later drawing should show it open for loading.
 
+> **[[Dwarves]].** Clan hammer, tunnel gun, powder can and drum gun, plus how Crown Mountain defends itself: see [[Dwarf weapons and defences]].
+
 ## Proposed: how weapons developed
 The story from thrown spears to 1989 has its own page: [[The history of weapons]]. In short: humans beat the orcs without guns, the camps gave them forges, dwarves gave them gunpowder, and elves made them look up. Only the facts under Settled are Jordan's; the rest waits on Jordan.
 
