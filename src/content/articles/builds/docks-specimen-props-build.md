@@ -2,13 +2,13 @@
 title: "Docks cargo: spider tank, stone head and dwarf bronze"
 type: "build"
 canon: "Proposed"
-summary: "Three large pieces of cargo for the docks, approved by Jordan on Dec 31: a live deep-sea spider in an armoured tank, a toppled orc stone head, and a dwarf bronze. Built in Blender, not in Unreal yet."
+summary: "Three large pieces of cargo for the docks, approved by Jordan on Dec 31: a live deep-sea spider in an armoured tank, a toppled orc stone head, and a dwarf bronze. Saved in Unreal, not placed in the docks yet."
 aliases: ["Spider tank", "Specimen tank", "Orc stone head", "Dwarf bronze"]
 tags: ["production", "props", "docks", "prologue"]
-fields: {"area": "Prologue: docks", "level": "None yet", "status": "Built in Blender; Unreal test waiting", "lead": "Props and Vehicles Lead", "updated": "2026-12-31"}
+fields: {"area": "Prologue: docks", "level": "None yet", "status": "Saved in Unreal, not placed; small fixes waiting", "lead": "Props and Vehicles Lead", "updated": "2026-12-31"}
 related: ["Deep sea spiders", "AI 3D models: Meshy and Tripo"]
 decisions: [{"date": "2026-12-31", "text": "The stone head, the dwarf bronze and the spider tank are approved for the docks. The dwarf bronze needs feet.", "quote": "those three are great - but the dwarf needs feet."}, {"date": "2026-12-31", "text": "The spider is in an armoured, lit tank with a small window, leaning towards sci-fi alien horror.", "quote": "the tank should have more coverage than that - a smaller viewing window - thick security metal around it and some ominus lights."}, {"date": "2026-12-31", "text": "The tank sits on a platform it can be shipped on, because this is a working dock.", "quote": "this is approved. - tho needs to be on a platform - this is in a moving docks area"}, {"date": "2026-12-31", "text": "The finished models of the spider tank, the stone head and the dwarf bronze are approved.", "quote": "i approve those models for meshy"}]
-gallery: [{"src": "/images/docks-specimen-props-build/spider-tank.jpg", "caption": "The finished tank on its shipping platform, and the view through the window.", "kind": "model", "status": "Working", "date": "2026-12-31", "source": "/mnt/project-files/meshy-final-credits/r8/"}, {"src": "/images/docks-specimen-props-build/stone-head-and-bronze.jpg", "caption": "The finished stone head on its timbers, and the dwarf bronze on its plinth.", "kind": "model", "status": "Working", "date": "2026-12-31", "source": "/mnt/project-files/meshy-final-credits/r8/"}, {"src": "/images/docks-specimen-props-build/tank-painting.jpg", "caption": "The painting of the tank that Jordan approved.", "kind": "concept", "status": "Approved", "date": "2026-12-31", "source": "/mnt/project-files/meshy-final-credits/r8/"}]
+gallery: [{"src": "/images/docks-specimen-props-build/in-unreal.jpg", "caption": "The three pieces in an Unreal test level at night, before the last small fixes.", "kind": "capture", "status": "Working", "date": "2026-12-31", "source": "/mnt/project-files/meshy-final-credits/r8/results/specimen_props_results.zip"}, {"src": "/images/docks-specimen-props-build/spider-tank.jpg", "caption": "The finished tank on its shipping platform, and the view through the window.", "kind": "model", "status": "Working", "date": "2026-12-31", "source": "/mnt/project-files/meshy-final-credits/r8/"}, {"src": "/images/docks-specimen-props-build/stone-head-and-bronze.jpg", "caption": "The finished stone head on its timbers, and the dwarf bronze on its plinth.", "kind": "model", "status": "Working", "date": "2026-12-31", "source": "/mnt/project-files/meshy-final-credits/r8/"}, {"src": "/images/docks-specimen-props-build/tank-painting.jpg", "caption": "The painting of the tank that Jordan approved.", "kind": "concept", "status": "Approved", "date": "2026-12-31", "source": "/mnt/project-files/meshy-final-credits/r8/"}]
 ---
 The look is Jordan's decision. The rest is Claude's working state.
 
@@ -37,6 +37,11 @@ It is chained to a flat rack, so a crane or container lifter takes the whole thi
 The Art Director's advice, not decided: keep the tank off the main route, and away from the container reveal, so it doesn't upstage it. In the rain the window stays the brightest part, the white strips stay well below it, and the red lamp only lights what's near it.
 
 ## State
-- The Art Director passed the head and the bronze. The tank's window was made brighter after that check and hasn't been checked again.
-- Package: `/mnt/project-files/meshy-final-credits/r8/SpecimenProps_for_Unreal.zip`, for an import and test in an empty level. Assets go to `/Game/Megavan/Props/SpecimenProps`.
+![In Unreal at night](/images/docks-specimen-props-build/in-unreal.jpg)
+
+- **In Unreal since Dec 31**, saved in `/Game/Megavan/Props/SpecimenProps` and placed nowhere. Results: `/mnt/project-files/meshy-final-credits/r8/results/`.
+- **Art Director, in Unreal:** the stone head passed. The tank and the bronze get small fixes before they're placed: the spider nearer the window so its face isn't cut off, the lamp deep red instead of orange, and the bronze darker, rougher and greener in the folds.
+- **Those fixes haven't run yet:** `/mnt/project-files/meshy-final-credits/r8/SpecimenFixes_for_Unreal.zip`.
+- **The tank needs two small lights** wherever it is placed, one inside and one at the red lamp. They aren't part of the mesh; the fixes package adds them with `lamps(tank)`.
+- **Saved Glow values:** TankWater 8, TankMurk 5, TankStrip_On 0.3. The haze in front hides the water, so the two go up together.
 - Blender sources: `/mnt/project-files/meshy-final-credits/r8/built/source/`.
