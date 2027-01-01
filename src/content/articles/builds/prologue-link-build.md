@@ -67,7 +67,7 @@ Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click i
 | Start, or skip a card or film | Space | Cross (A) |
 | Pick a piece | 1 to 6, or left and right arrows | D-pad left and right, then Cross |
 
-1 opening, 2 pier walk, 3 flight, 4 docks, 5 just before Gate 2, 6 last run. Let go of the key before the docks open: a 6 that is still held can send you to the landing. A fix is waiting.
+1 opening, 2 pier walk, 3 flight, 4 docks, 5 just before Gate 2, 6 last run. Tap the key. Until Jan 1 a 6 that was still held when the docks opened could send you to the landing; the fix is saved.
 
 **What happens, and what you do**
 
