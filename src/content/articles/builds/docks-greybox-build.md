@@ -83,14 +83,14 @@ Measured: 18 to 24 ms a frame standing and 20 to 21 moving, in the editor; graph
 
 The first review of the whole docks as one level, from the landing to the boat, from 24 pictures in Play. The findings are Claude's proposals, in order of what a player would notice. Pictures and actor names: `level-review/round3/` in the project files. Board: "Level review 5" on Miro.
 
-1. The container the orcs carry has the asset pack's orange "H" logo, in the Gate 1 film and in the yard. The approved board says Kelvane. A fix is packed, not run: Kelvane's older grey paint on `OL_Can_1` to `4` and the five copies inside `LS_GB_Gate1_Look`.
-2. The painted footpath across the truck lot is almost black: 55% of the picture from it is near black. Proposed: one or two low lamps on the path only, because the gaps between the trucks are hiding places. Needs Jordan's yes, with pictures.
-3. The cooler in the [[Demo plan: The generator before Gate 2]] is a plain box. It needs a real refrigerated container of the same size, from Fab first.
-4. Pinned down behind the truck, the player sees mostly black, and the gunner is tiny beside a container burnt white by the headlights. Seen from one spot only, so check it in play before changing any light.
-5. The short light posts (`Practical_Bollard_*`) are plain cylinders, in view at 17 of the 24 stops. Proposed: one worn metal light post for all of them, in the same places.
+1. The container the orcs carry has the asset pack's orange "H" logo, in the Gate 1 film and in the yard. The approved board says Kelvane. **Fixed and saved Jan 1:** Kelvane's older grey paint on `OL_Can_1` to `4` and the five copies inside `LS_GB_Gate1_Look`.
+2. The painted footpath across the truck lot is almost black: 55% of the picture from it is near black. Proposed: two low caged lamps beside the path, 32 candela each. In an unsaved trial the path reads and the gap between the trucks stays dark. Waits for Jordan.
+3. The cooler in the [[Demo plan: The generator before Gate 2]] is a plain box. No owned or free refrigerated container was found. Proposed: our own container with a cooling unit in the fan end, in older Salish Star paint. Keep it dark, or the dwarf guard becomes a silhouette. The mockup waits for Jordan.
+4. Pinned down behind the truck, the player sees mostly black, and the gunner is tiny beside a container burnt white by the headlights. Proposed: the two headlights at 4500 candela instead of 9000, narrower, aimed at the gunner. In the trial the empty containers no longer outshine the soldiers, but from Gabe the gunner still looks small. Waits for Jordan.
+5. The short light posts (`Practical_Bollard_*`) are plain cylinders, in view at 17 of the 24 stops. Proposed: galvanised steel, a foot plate and our own caged lamp (`SM_MV_SignKit_CageLamp`) in place of the white cap. Waits for Jordan.
 6. The level runs slower: 24 to 29 ms a frame at seven places that took 18 to 21 ms on Dec 24. The walk in and the truck lot take 32 to 36. What the new pieces cost hasn't been measured yet. Background: [[Docks frame time]].
 
-Not judged, because the pictures missed them: the headlights film, the dwarf bronze, the lit lane and the spider tank up close. For Tony: Lu's pale hair burns out to white under the work lights.
+Not judged: the headlights film. Trial pictures and the save package, on hold: `level-review/round3/look-save/` and `card/`. For Tony: Lu's pale hair burns out to white under the work lights.
 
 ## Floodlights, Dec 24
 
