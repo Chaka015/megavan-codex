@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "What runs each piece of the prologue today, Tony's mission charts or our own Blueprints, how each piece moves onto the charts, in what order, and what stays ours."
 aliases: ["MissionCharts move-over", "Missions on MissionCharts", "Tony's architecture"]
 tags: ["production", "gameplay", "missioncharts", "prologue", "unreal"]
-fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "All three docks gates, the checkpoint number and the goals run on one chart since Dec 25. The whole way to the boat is packed, not run", "lead": "Gameplay Lead", "updated": "2026-12-31"}
+fields: {"area": "Whole prologue", "level": "First test: LVL_MV_GB_YardMission", "status": "The real docks run on one chart from the landing to the boat since Jan 1. Jordan hasn't played it there yet", "lead": "Gameplay Lead", "updated": "2027-01-01"}
 related: ["Gameplay systems: MissionCharts first", "Prologue link: pier to boat in one Play", "Conversation player build", "TDD: Where things live in the Unreal project"]
 unreal: {"level": "LVL_MV_GB_YardMission", "assets": ["/Game/Megavan/Greybox/Mission"]}
 decisions: [{"date": "2026-12-24", "text": "Switch Gate 1 and Gate 2 in the real docks over to Tony's mission chart. Lu's gate, the water respawn, the guards and cameras and the full restart stay on our own logic for now. Picked on a decision card."}, {"date": "2026-12-25", "text": "Let bullets pass through the invisible boxes in the docks (checkpoints, talk spots, gates, the water, our mission zones). Picked on a decision card."}, {"date": "2026-12-25", "text": "Move Lu's gate and the docks goals onto Tony's mission chart. Holding L stays as the stand-in for Lu's hack; guards, cameras and the full restart stay on our own logic. Picked on a decision card."}]
@@ -25,10 +25,10 @@ Read from the saved files on Jordan's PC and Tony's handoff notes on Dec 24, wit
 | Takeoff and flight | Two sequences, started by hand | No |
 | Docks gates and checkpoints | `MC_GB_Docks`, a mission chart, since Dec 25. The water respawn is still ours, and the crew manager restarts the level when all three are down | Yes, for all three gates, the checkpoint number and the goals |
 | Docks stealth | Our camera, guard, light and caller Blueprints | They report alarms as facts. The docks chart listens, and sets went loud |
-| Ray's scene and the truck (test) | `MC_GB_RayGate2` and `MC_GB_Truck` in a test level, since Dec 24 | Yes, in the test level |
-| Last run (test) | `MC_GB_LastRun` in a test level, since Dec 25 | Yes, in the test level |
+| Ray's scene and the truck | `MC_GB_DocksRayGate2` and `MC_GB_DocksTruck`, run by the docks chart since Jan 1 | Yes |
+| Last run | `MC_GB_LastRun`, run by the docks chart since Jan 1 | Yes |
 | Linked playthrough (test) | `BP_MV_PT_GameMode`, a step list of ours | No. It does a level chart's job |
-| Goals on screen | Nothing | Tony's Show Instructions box looks like the fit |
+| Goals on screen | Tony's Show Instructions boxes, drawn by our `BP_MV_GB_Display` | Yes |
 
 ## The order
 | # | Move | Why here |
@@ -43,16 +43,19 @@ Read from the saved files on Jordan's PC and Tony's handoff notes on Dec 24, wit
 
 The queued tests of the older pieces still run. They check staging, distances and level loading, which the move keeps.
 
-## The real docks, landing to boat (packed Dec 31, not run)
-Jordan asked on Dec 31 for all the docks work to be in the docks. The order of the packages is on [[Moving the docks test work into the docks]].
+## The real docks, landing to boat (saved Jan 1)
+Jordan asked on Dec 31 for all the docks work to be in the docks. What went in, in which order, is on [[Moving the docks test work into the docks]]. Nothing of it is in Diversion yet.
 
-- `MC_GB_Docks` stays the only chart that runs the docks. The front (goals, Gate 1 scene, quiet or loud) goes in first. Then it goes on to Ray's scene at Gate 2, the trucks, the rough headlights film and the last run: 228 boxes.
-- **Played outside Unreal only:** 207 ways through the chart, its installer and its Play test.
-- **New for us:** the chart casts people who stand in two other sublevels. The package saves, opens the docks again and checks that they are still cast.
-- Checkpoint 3 now comes when Ray's scene opens Gate 2, not when the player arrives. Arriving sets `DocksGoals.AtGate2`, which ends the goals before it.
+- `MC_GB_Docks` is the only chart that runs the docks: the front (goals, Gate 1 scene, quiet or loud), the generator, Ray's scene at Gate 2, the trucks, the rough headlights film and the last run.
+- **Checked in Unreal:** a scripted Play that jumped to Gate 2 and skipped the films passed 13 of 13, and everybody is still cast after opening the docks again. With simulated keys, the way from Gate 2 without skipping works: Ray's scene, 133 m to the trucks, the tape and the cases, as far as the answer wheel.
+- **Not checked:** a person playing it, and one unbroken run from the landing to the boat.
+- Checkpoint 3 comes when Ray's scene opens Gate 2, not when the player arrives. Arriving sets `DocksGoals.AtGate2`, which ends the goals before it.
 - The alarm clock stops as Ray's scene starts (`Docks.Gate2.Scene`), not when the gate opens.
 - From the end of the truck scene until `LastRun.Cue` the player is held still for the film. If the film never reports its end, the chart goes on after 90 seconds.
-- The package is `mission-charts/docks-story/DocksBackHalf.zip`. Straight after it, `prologue-chain/DocksToBoat.zip` changes X, the warp keys and the linked prologue.
+- **Everybody down in the last run:** the level opens again with all three at the cab, checkpoint 4, in about 4 seconds. `BP_MV_GB_LastRun` keeps the picture black until they stand there. For up to half a second the old goal can still show on the black; the fix is written for the next edit of that Blueprint (`docks-story/restart-cover/NEXT.md`).
+- **After that restart** the chart's box "The torch" waits again. It is harmless: its guard no longer walks, and its lines are skipped once the plan spot counts as reached.
+- **What it costs:** about 1.1 ms a frame in the editor, measured with the front only, because every waiting branch is ticked each frame. A request for Tony is drafted, not sent: `mission-charts/request-for-tony-idle-branches.md`.
+- **The newest chart source** is `docks-goals/generator/DocksGenGoals/full_chart.py`. Never refill the chart from an older folder.
 
 ## What stays ours
 Guards, cameras, searchlights, callers and workers; the gate doors and the paths through them; the boss light and the chasers; the on-screen display; the trucks and the boat. Each keeps its own behaviour and gets at most a fact or a use to report.
