@@ -2,11 +2,14 @@
 title: "Generator reveal storyboards"
 type: "build"
 canon: "Proposed"
-summary: "Fifteen boards for the generator scene before Gate 2: a 43 second cutscene from the dwarf guard's knockout to Lu's hack, which is where Jordan wants play to start again. The lines are not reviewed. Nothing is in Unreal."
+summary: "Fifteen boards for the generator scene before Gate 2: a 44 second cutscene from the dwarf guard's knockout to Lu's hack, which is where Jordan wants play to start again. The lines are not reviewed. Nothing is in Unreal."
 decisions:
   - date: 2027-01-01
     text: "The cutscene runs from the knockout to the hack. From the hack on it is playable. This settles the choice between a film and a playable version."
     quote: "Cutscene from knockout to hack - from the hack and on   Should be playable"
+  - date: 2027-01-01
+    text: "On board 078 Lu says a line as he plugs in, answering Wren. The exact wording is still a draft."
+    quote: "a dialogue line from him saying something like 'we don't have to solve every problem with a bullet.'"
 aliases: ["Generator boards", "Generator reveal film"]
 tags: ["production", "cinematics", "storyboards", "prologue", "docks"]
 fields: {"area": "Prologue: the docks", "level": "LVL_MV_Prologue_Docks", "status": "Start and end decided by Jordan, Jan 1. Boards and timed cut fitted to that. The lines are not reviewed", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2027-01-01"}
@@ -20,7 +23,7 @@ Before that, the scene was Jordan's larger set piece, where the crew is surprise
 
 The lines are in [[The generator]], a draft nobody has reviewed. On Miro: [Docks 8](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694573985917).
 
-**Timed cut:** `docks-storyboards/generator/generator-cutscene-timed-cut-v2.mp4`, 52 seconds: 3 of play, the 43 second cutscene, 6 of play. Subtitles and temporary sounds, no voices.
+**Timed cut:** `docks-storyboards/generator/generator-cutscene-timed-cut-v3.mp4`, 53 seconds: 3 of play, the 44 second cutscene, 6 of play. Subtitles and temporary sounds, no voices.
 
 ## Shots
 Unreal cm in the docks, where the camera starts. Lens as full-frame mm; multiply by 0.66 for the project's Cine Camera back.
@@ -38,7 +41,7 @@ Unreal cm in the docks, where the camera starts. Lens as full-frame mm; multiply
 | 060 | Film | Lu's look: work lights, cable, generator, crane | Forward along the cable, about 1.5 m | 4 | (33021, 22330, 48) | (34126, 22635, 330) | 21 |
 | 070 | Film | Heads together in the dark: Lu's plan | Still | 3.5 | (32100, 23781, 166) | (32240, 23471, 170) | 52 |
 | 075 | Film | The other way: Wren's quicker plan, and Gabe's answer | In, a little | 6.5 | (32270, 23417, 166) | (32192, 23590, 158) | 29 |
-| 078 | Film | Lu is at the access box. He plugs in, the screen lights his face | In, a little | 3 | (32650, 23619, 152) | (32498, 23523, 141) | 33 |
+| 078 | Film | Lu is at the access box. He answers Wren, "We don't have to solve every problem with a bullet.", and plugs in. The screen lights his face | In, a little | 4 | (32650, 23619, 152) | (32498, 23523, 141) | 33 |
 | 080 | Film | Behind Lu. The board opens and the player has control | Settles into the play camera | 2 | (32666, 23803, 178) | (32447, 23491, 122) | 29 |
 | 090 | Play | The same frame as 030 with the lights out | As in play |  | (32138, 23159, 345) | (33550, 22450, 165) | 20 |
 | 100 | Play | Past all their backs in the dark | As in play |  | (32152, 21875, 105) | (33185, 22240, 112) | 25 |
@@ -67,7 +70,7 @@ Agreed on Jan 1 with the thread that built the playable scene. Its part is draft
 - Body acting for the stop, the pull back and the walk to the box is Tony's. Temporary stand-ins are fine if Tony knows.
 
 ## Gaps
-- The lines fit the 43 seconds at a normal speaking pace, but nothing has been timed with voices.
+- The lines fit the 44 seconds at a normal speaking pace, but nothing has been timed with voices.
 - Positions come from the docks as saved on Dec 24 plus the Dec 31 scene's own numbers. Check them in the editor.
 - Faces, hair and clothes are stand-ins. So are the cooler, Camera Four, the access box and the truck's cab. The dwarf has no beard here.
 - Frame Gabe better in 070; only his cheek shows.

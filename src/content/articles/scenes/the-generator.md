@@ -1,7 +1,7 @@
 ---
 title: "The generator"
 type: scene
-voice: {code: GNR, used: {DWA: 3, DWK: 6, GAB: 7, GRD: 5, LU: 8, WRN: 4}}
+voice: {code: GNR, used: {DWA: 3, DWK: 6, GAB: 7, GRD: 5, LU: 9, WRN: 4}}
 canon: Proposed
 summary: "Third draft (Jan 1): a dwarf guard behind a roaring cooler, then a cutscene from his knockout to Lu's hack, as the crew walks out into a whole lane lit from one generator. Lu freezes the camera, the lights die, and the crew runs past behind everybody's backs."
 tags: ["prologue"]
@@ -9,6 +9,9 @@ decisions:
   - date: 2027-01-01
     text: "The generator scene is a cutscene from the knockout of the dwarf guard to the start of Lu's hack. From the hack on it is playable."
     quote: "Cutscene from knockout to hack - from the hack and on   Should be playable"
+  - date: 2027-01-01
+    text: "Lu gets a line as he plugs in at the access box, answering Wren: not every problem needs a bullet. The exact wording is still a draft."
+    quote: "a dialogue line from him saying something like 'we don't have to solve every problem with a bullet.'"
 fields:
   mission: "[[Prologue: the docks]]"
   kind: gameplay
@@ -18,7 +21,7 @@ fields:
 ---
 ## Overview
 
-**Third draft (Jan 1).** Every line is proposed. Jordan decided that it is a cutscene from the knockout to the hack, and played from the hack on. No words have changed since the second draft: Lu's "Nobody heard that" moved from play into the cutscene. The boards are on [[Generator reveal storyboards]].
+**Third draft (Jan 1).** Every line is proposed. Jordan decided that it is a cutscene from the knockout to the hack, and played from the hack on. Lu's "Nobody heard that" moved from play into the cutscene, and Jordan asked for Lu's line about bullets at the access box. No other words have changed since the second draft. The boards are on [[Generator reveal storyboards]].
 
 The scene is Jordan's: [[Demo plan: The generator before Gate 2]]. The dwarf guard comes first. Then the crew looks right and stops, because nobody expected this, and Lu knows what to do. It comes after [[Riding the cameras]] and ends before [[The secondary gate]]. Nobody is hurt and no alarm goes off if it's done well.
 
@@ -34,7 +37,7 @@ The lines carry the rules, so the player never needs a manual: the cooler hides 
 
 ## Script
 
-The cutscene, about 43 seconds. It starts as the dwarf goes down, whoever took him out, and ends as Lu plugs in. It can be skipped. If anybody is searching or an alarm is on, it doesn't play and everything stays playable.
+The cutscene, about 44 seconds. It starts as the dwarf goes down, whoever took him out, and ends as Lu plugs in. It can be skipped. If anybody is searching or an alarm is on, it doesn't play and everything stays playable.
 
 ```script
 EXT. THE PAC DOCKS, BEHIND THE COOLER - NIGHT
@@ -57,7 +60,9 @@ Back in the dark, heads together. For once Lu is the one in a hurry.
 LU: I freeze the camera first. Then I put their lights out. # vo: LU_GNR_002
 WREN: Or I put them out. But they'll find a bullet hole quicker. # vo: WRN_GNR_003
 GABE: Either way, when it goes dark, we run. # vo: GAB_GNR_005
-Lu is already at the access box. He plugs in, and the screen lights his face. The camera settles in behind him, the board opens, and the player has control.
+Lu is already at the access box, and he doesn't look round.
+LU: We don't have to solve every problem with a bullet. # vo: LU_GNR_009
+He plugs in, and the screen lights his face. The camera settles in behind him, the board opens, and the player has control.
 ```
 
 ## Running past
