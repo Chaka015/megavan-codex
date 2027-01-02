@@ -5,11 +5,11 @@ canon: "Proposed"
 summary: "Every piece of the prologue in play order, whether it plays today, what is missing at each handover, and a first rough way to join them so one Play goes from the pier to the boat."
 aliases: ["Prologue chain", "One Play prologue", "Play-through test"]
 tags: ["production", "gameplay", "cinematics", "prologue"]
-fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2027-01-01"}
+fields: {"area": "Whole prologue, from a small start level", "level": "LVL_MV_PT_Start", "status": "Plays start to end in Unreal, rough, with Tony's pitch and Ray's scene in it", "lead": "Gameplay Lead", "updated": "2027-01-02"}
 related: ["Prologue story", "Docks last run: truck to boat"]
 unreal: {"assets": ["/Game/Megavan/Greybox/PlayThrough"]}
 ---
-> [!note] **In Unreal since Dec 25: version 6, ready to play.** It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk has the current talk since Dec 29 ([[Pier walk build]]). 
+> [!note] **Version 11 is saved in Unreal (Jan 2) and in Diversion as commit 134,** together with the docks. Since Tony's commit 133 you can also just play the pier itself: boarding flies on into the docks. This link has been in Unreal since Dec 25. It follows Jordan's Dec 24 change: no booth, and the crew meets outside ([[Outside the Otter]]). Every scene now has at least a rough film, apart from the seafloor shot. The pier walk has the current talk since Dec 29 ([[Pier walk build]]). 
 >
 > **Voices since Dec 28.** The link now opens our copy of Tony's scene with the recorded voices, `/Game/Megavan/Audio/PitchVoices/Scene/LVL_DeclanPitch_Voices`, and makes the voices actor in levels that have none. 63 of 63 pass. What you hear where: [[Demo voices build]].
 
@@ -66,12 +66,14 @@ Version 7 of the link was built for it and played in Unreal on January 1. Starti
 
 **Version 9 puts both right and is saved (Jan 1).** In Unreal, X in the meeting, X while Declan walks ahead, X after 20 seconds and key 2 each put Gabe and the crew at the pub door in about 2 seconds, and the walk starts. Key 3 runs both flight films and reaches the docks.
 
-**Tony's commit 133 (Jan 2, not synced yet)** carries the pier on into the docks without our start map. Two new pieces, `MC_PW_ToDocks` and `BP_PW_ToDocks`, play our takeoff film and then open the docks with our game mode at step 18, the landing film. They do nothing in the linked prologue. Step 18 is right for the older, longer list; since version 9 the landing film is step 12, and with a step that isn't in the list the docks would stay black. Version 11 takes any such number in the docks as the landing film, so Tony's piece can stay as it is. **It has to go in together with commit 133** (`prologue-chain/PrologueLink_v11.zip`, rehearsed outside Unreal only). On Tony's route the pilot's line in the takeoff is heard but not shown, because the link shows the words.
+**Tony's commit 133 (Jan 2)** carries the pier on into the docks without our start map. Two new pieces, `MC_PW_ToDocks` and `BP_PW_ToDocks`, play our takeoff film and then open the docks with our game mode at step 18, the landing film. They do nothing in the linked prologue. Step 18 is right for the older, longer list; since version 9 the landing film is step 12, and with a step that isn't in the list the docks would most likely stay black. Version 11 takes any such number in the docks as the landing film, so Tony's piece can stay as it is. Our own list must not grow past 18 steps (16 now), or 18 becomes another step; the build script stops if it does.
 
-Two leftovers of version 9 are answered by version 11 too:
+**Played in Unreal on Jan 2, from the pier through boarding:** the takeoff once, the landing film once, control back on the float, and the docks' talk about a second after the landing. Not tried yet with commit 133: the start map with key 2, and skipping the new goodbye film with X. On Tony's route the pilot's line in the takeoff is heard but not shown, because the link shows the words.
+
+Version 11 also takes care of two leftovers of version 9. The first hasn't been looked at in Unreal yet; the second works:
 
 - After a skip, the film figures of Declan, Wren and Lu stayed at the meeting spot. They are actors in the pier, parked under the bar, and a film that is cut short doesn't put them back. The link now does. The pub's street door can stay open after such a skip; that is left alone.
-- The docks' own talk began while the flight film was still running, over Wren's and Lu's lines. Now the link sets the fact `Prologue.InFlight` when the docks open on the flight, and clears it when the film is over or skipped. The docks' chart waits for that (a package from the docks goals work). Opened any other way, the docks start talking at once.
+- The docks' own talk began while the flight film was still running, over Wren's and Lu's lines. Now the link sets the fact `Prologue.InFlight` when the docks open on the flight, and clears it when the film is over or skipped. The docks' chart waits for that (`DocksFlight.zip`, saved with version 11). Opened any other way, the docks start talking at once.
 
 How the link treats Tony's scene:
 

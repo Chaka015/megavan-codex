@@ -50,7 +50,7 @@ Landing to boat. "The shape of it continues to improve", but the way through isn
 
 **Seen in the pictures:** from the top of Gate 1's stairs, and from behind the truck looking along the route, all the orcs are on the water side. None is near the green lamps.
 
-**Not in yet:** in the linked prologue the first talk in the docks still plays over the end of the flight film. The fix (`DocksFlight.zip`, with `PrologueLink_v10.zip`) is ready and has only been tried outside Unreal. Starting in the docks level isn't affected.
+**In since Jan 2:** the first talk in the docks waits until the flight film is over (`DocksFlight.zip`, with version 11 of the [[Prologue link: pier to boat in one Play|prologue link]]). Started in the docks level itself, it begins at once as before.
 
 For whoever builds on it: `BP_MV_GB_Guide` only carries out what the chart decides. The chart sets `DocksGoals.RayLeads` to start Ray's walk. The goals' own actors and tags stay as they are, so the skip key still finds them. Its list of goal tags is called `WayTags`: a Blueprint variable called `Tags` clashes with every actor's own tags and wipes them. The trailer's frame, legs and wheels (16 of the truck's 63 pieces) are in `LVL_MV_Prologue_Docks_Gameplay`, the rest in `LVL_MV_Prologue_Docks`, so moving the truck means saving both. Package and newest chart source: `/mnt/project-files/docks-goals/guidance/build/`.
 

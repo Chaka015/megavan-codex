@@ -79,7 +79,7 @@ Jan 1, real docks, after Jordan's new lines went in: played in parts from the la
 
 ## Open
 - **Declan's pitch keeps its old takes.** Seven lines reworded on Dec 28 (`GAB_OTR_004`, `DEC_OTR_005`, `GAB_OTR_011`, `DEC_OTR_011`, `DEC_OTR_020`, `GAB_OTR_030`, `DEC_OTR_074`) and three of the meeting (`WRN_FOB_002`, `WRN_FOB_003`, `DEC_OUT_005`) are timed and lip-synced to the old recordings in Tony's scenes. See [[Declan's pitch voices build]].
-- **The flight:** the pilot, Wren and Lu (`PIL_FLY_001`, `GAB_FLY_001`, `LU_FLY_001`) are ready in `FlightVoices.zip` but not in. In a first Play the docks' chart already talked over the flight film, so its talk has to start after the landing first.
+- **The flight:** the pilot, Wren and Lu (`PIL_FLY_001`, `GAB_FLY_001`, `LU_FLY_001`) are in since Jan 2. In a Play from the pier each started once, and the docks' own talk waited for the landing. Played straight from the pier, the pilot's line in the takeoff has no words on screen.
 - **One clash seen:** jumping ahead to Gate 2, Gabe's "Next one's ours. Our guy should be there." started while Wren was still saying "One guard. Dwarf. Behind the cooler." Without the jump, Gabe's line came 7 s before Wren's.
 - **Subtitles during Lu's hack:** in the camera view they lie on top of the tuning bar, and in the gate panel they can't be seen. The hack's screen has to make room for them.
 - Files: `/mnt/project-files/demo-voices/` (packages, `source/`, `record/` with the recording list, `results/`).
