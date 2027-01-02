@@ -36,13 +36,17 @@ Landing to boat. "The shape of it continues to improve", but the way through isn
 
 **Causes found:** the marker for "Get into the yard" stands 2.5 m from the line where the orcs carry. After Gate 2 there is one goal for 150 m, with a far marker, no talk and nobody leading.
 
-**Proposed, waiting on Jordan, nothing built:** [the route on the Miro board](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694593021514).
+**Jordan chose "Build all of it" (card, Jan 1).** Built and rehearsed outside Unreal; it waits for its Unreal turn and **isn't in the docks yet**. Picture: [the route on the Miro board](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694593021514). Where the picture and this list differ, this list is newer.
 
-- The orcs' truck moves so that it stands between them and the crew, who pass behind it.
-- A small green work lamp marks every turn. Other ways stay open but have none.
-- The goal's marker moves from turn to turn instead of sitting at the far end.
-- Ray walks ahead to the trucks and waits for the player.
-- Short draft lines say where and why. Jordan reads them first, with [[Docks dialogue review (Jan 1)]].
+- **The orcs' truck** moves 20 m nearer the water (yard d 3800, nose to Gate 1), so it stands between them and the crew. The crew passes behind it at d 4150, then along the fence to Lu's box. Panels under the trailer hide the orcs' legs.
+- **The orcs** work in three pairs, all on the water side, and four shots of the Gate 1 cutscene are re-aimed. It stays 50 seconds.
+- **18 small green lamps** on knee-high posts, one at each turn. Other ways stay open but have none.
+- **The goal's marker** stands at the next turn, and at the goal itself on the last stretch.
+- **Ray** walks ahead to the trucks, waits when the player stops, and runs when they run.
+- **The painted walkway** follows the new route. The old one led into the orcs.
+- **Four short lines** say where and why, on [[The docks run: barks]]. They are drafts and go in only once Jordan has settled the words.
+
+For whoever builds on it: `BP_MV_GB_Guide` only carries out what the chart decides. The chart sets `DocksGoals.RayLeads` to start Ray's walk. The goals' own actors and tags stay as they are, so the skip key still finds them. Package and newest chart source: `/mnt/project-files/docks-goals/guidance/build/`.
 
 ## In the real docks (saved Dec 31)
 `DocksFront.zip` put the goals and talk, the Gate 1 cutscene, both ways through Gate 1 and the working orcs into the real docks. `DocksKeys.zip`, the warp and skip keys, went in straight after. Both are still there after reopening from disk. To play it, open `LVL_MV_Prologue_Docks`; the controls are the same as below. The [[Docks play guide]] has the whole route.
