@@ -1,12 +1,7 @@
 ---
 title: "The Flying Otter: Declan's pitch"
 type: scene
-voice:
-  code: OTR
-  used:
-    CAR: 121
-    DEC: 76
-    GAB: 132
+voice: {code: OTR, used: {CAR: 121, DEC: 76, GAB: 132}}
 canon: Proposed
 summary: "Writer pass 2 (Dec 23): Declan's voice pulls Gabe away from the window, and he pitches the job: drive a loaded truck out of the Pac docks tonight. Ends with \"let's go and meet the team\"."
 tags:
@@ -17,6 +12,10 @@ fields:
   location: "[[The Flying Otter]]"
   cast: "[[Gabe]], [[Declan]], Carrick"
   status: Written
+decisions:
+  - date: 2027-01-01
+    text: Gabe smokes and drinks beer in the pitch. When Declan says he needs him sober tonight, Gabe, irritated, butts his cigarette out in the ashtray.
+    quote: when Declan says, I need him sober tonight, for Gabriel to, irritated, butt out his cigarette in the ashtray
 review:
   state: Reviewed
   by: jordan
@@ -46,7 +45,7 @@ VAR took_declans_job = false
 
 == otter ==
 {took_declans_job: -> otter_again}
-Gabe stares out the back window into the dark. The late news murmurs above him. # shot: OTR_010
+Gabe stares out the back window into the dark, a cigarette burning in his hand and a beer in front of him. The late news murmurs above him. # shot: OTR_010
 We stay on Gabe. We hear Declan before we see him.
 DECLAN: How many are you into, kid? # vo: DEC_OTR_001
 It takes Gabe a second to come back. A hand has landed on his shoulder, the way a father's would.
@@ -56,6 +55,7 @@ Declan lets that go by. He pats the shoulder and takes the next stool as if he'd
 Gabe drains the glass and sets it down.
 GABE: Another Brunhold, Carrick. # vo: GAB_OTR_002
 DECLAN: Nope. I need him sober tonight. # vo: DEC_OTR_002
+Gabe, irritated, butts his cigarette out in the ashtray.
 Carrick, the orc behind the bar, takes the empty glass and leaves the tap alone.
 DECLAN: Buddy, I need your help. # vo: DEC_OTR_003
 GABE: You haven't needed my help in a while. # vo: GAB_OTR_003
