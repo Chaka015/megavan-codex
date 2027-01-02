@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "How Ray's scene at Gate 2 and opening the truck in bay 4 could play, and the grey test level for them. A proposal; both the first grey test and the mission chart version pass in Unreal."
 aliases: ["Docks moments test", "Ray's scene in play", "Opening bay 4"]
 tags: ["production", "gameplay", "prologue"]
-fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Chart version passed in Unreal, Dec 24; temporary stand-in acting in, Dec 25; goals and hold prompts in, Dec 27; in the real docks since Dec 31, started by the docks chart since Jan 1", "lead": "Gameplay Lead", "updated": "2027-01-01"}
+fields: {"area": "Docks, and a grey test level", "level": "LVL_MV_GB_RayScene (charts), LVL_MV_GB_Moments (first test)", "status": "Chart version passed in Unreal, Dec 24; temporary stand-in acting in, Dec 25; goals and hold prompts in, Dec 27; in the real docks since Dec 31, started by the docks chart since Jan 1; new lines, timing and voices in since Jan 1, evening", "lead": "Gameplay Lead", "updated": "2027-01-02"}
 related: ["The secondary gate", "The container", "Docks last run: truck to boat", "Docks greybox build"]
 unreal: {"assets": ["/Game/Megavan/Greybox/Mission/LVL_MV_GB_RayScene", "/Game/Megavan/Greybox/Moments"]}
 gallery: [{"src": "/images/docks-story-moments/plan.jpg", "caption": "Plan of the two moments: yellow is where you play, grey-blue is where you watch.", "kind": "map", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/story-moments-plan.jpg"}, {"src": "/images/docks-story-moments/play-gate.jpg", "caption": "The grey test in play: trying Gate 2.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/play-choice.jpg", "caption": "The grey test in play: the player's answer over the open case.", "kind": "capture", "status": "Working", "date": "2026-12-24", "source": "/mnt/project-files/docks-moments/results/pictures/"}, {"src": "/images/docks-story-moments/stand-in-acting.jpg", "caption": "Temporary stand-in acting in the test level: Ray on the phone, Ray and Lu, over the case, Lu with the case.", "kind": "capture", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/mission-charts/ray-acting/results/"}, {"src": "/images/docks-story-moments/goal-truck.jpg", "caption": "The goal stays up and the marker shows which container has the cut tape. Gabe faces the camera because the test put him there.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/mission-charts/ray-scene/results/ray_goals_results.zip"}, {"src": "/images/docks-story-moments/prompt-case.jpg", "caption": "The hold prompt at the cases, on keyboard.", "kind": "capture", "status": "Working", "date": "2026-12-27", "source": "/mnt/project-files/mission-charts/ray-scene/results/ray_goals_results.zip"}]
@@ -18,7 +18,7 @@ The docks play from the landing to Gate 2, but these two moments were missing. W
 | Trying Gate 2, as Gabe | Playable: hold E |
 | Lu and Ray, Duff, the punch, the kick | Scene, about two and a half minutes |
 | Through the gate and round to the back of the freight shed, with Ray | Playable, about 140 m |
-| "Which one's your what?" on the platform | Scene |
+| "What truck?" on the platform | Scene |
 | Finding the cut tape on bay 4 | Playable. The other trucks' tape is whole |
 | Ray opens the doors | Scene |
 | Walking in and opening a case | Playable |
@@ -104,7 +104,17 @@ Jordan, Dec 31: "i'd like all the docks work to be in the docks." This is part o
 - **Known and harmless in the trial:** two checks fail because of the stand-in acting. Ray was 145 cm past his spot after the scene, most likely because he sets off for the trucks at once (about 170 cm a second).
 - **Seen in the pictures of all 51 shots (Jan 1), for later:** patrolling guards stroll in the background while Ray and Lu talk. Lu's white hair is very bright under the shack lamp and fills the corner of Ray's close-up in the truck. Ray holds no phone in the close-up, and the punch stops short of Duff: both are the stand-in acting.
 - The upturned crate by the phone isn't solid during Ray's scene.
-- The draft lines Jordan hasn't read stay out.
+- The short playable lines from the scene pages' tables aren't part of these two scenes.
+
+## New lines and timing (in the docks since Jan 1, evening)
+Jordan, Jan 1: "please update unreal with the lines and vo". Both scenes in the real docks were cut again for the words on [[The secondary gate]] and [[The container]], and for the length of each new recording. The shot order and lengths are on [[Docks cutscene storyboards]].
+
+- The 13 sequences keep their names, so the charts didn't change. What they play now is in `DocksScenes/Take_Jan1`. The shots from Dec 31 stay in the project until Jordan is happy with the new ones.
+- "You'd better be good for that money, though." moved from the punch to the walk to the trucks.
+- **After a change of words or recordings**, two scripts make a new package: `build.sh` and `pack.sh` in `mission-charts/docks-story/new-lines/source/`. A new, cut or moved line also needs its place in the shot list there. The voices start at set times inside these scenes, so the voices package always goes in right after.
+- **Undo:** `import new_lines as n; n.undo()` (script in `SourceArt/DocksNewLines`). Undo the voices in the same turn.
+- `LVL_MV_GB_RayScene`, the old test level, keeps the old words and timing. The voices there are out of step, because its sequences have the same names.
+- The stand-in acting was moved along with the lines, in clips of its own (`TEMP_StandInActing/Docks_Jan1`). `n.wipe_acting()` takes it out of these shots.
 
 ## Files
 `/mnt/project-files/docks-moments/`: the plan, `DocksMoments_v2.zip` with its README, `results/`, and `source/`. The chart version is in `/mnt/project-files/mission-charts/ray-scene/`, the stand-in acting in `mission-charts/ray-acting/`. The package for the real docks is in `mission-charts/docks-story/scenes/`.
