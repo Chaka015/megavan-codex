@@ -47,6 +47,28 @@ The lengths below are the total time each shot is on screen in that cut. Several
 ## Temporary films
 The headlights and the boat boards were cut into rough moving films on Dec 25, with extra shots where the script has more than the boards. See [[Docks rough films]].
 
+## Ray and the truck as the game plays them (Jan 1, 2027)
+The docks were cut again for the new lines and their recordings. Cameras are the ones below. Seconds are in brackets; the lengths in the tables further down are still the rough film's.
+
+| Part | Shots, in order | Length |
+|---|---|---|
+| Gate 2: trying the door | 010 (4.5), 020 (7.5), 030 (3.9) | 16 s |
+| The phone call | 040 (10.4), 050 (2.8), 060 (16.2) | 29 s |
+| The offer | 070 (10.2), 080 (4.3), 090 (4.8), 110 (2.7), 100 (3.2), 110 (2.3), 100 (1.5), 110 (3.6), 100 (4.8), 110 (4.0), 100 (5.8) | 47 s |
+| Duff | 120 (3.6), 100 (2.9), 130 (1.6), 140 (2.8), 150 (1.7), 160 (2.0), 170 (5.6) | 20 s |
+| The punch | 180 (1.0), 190 (2.4), 200 (8.9) | 12 s |
+| The kick | 210 (1.5), 220 (8.3) | 10 s |
+| On the platform | 010 (5.1), 013 (9.5), 016 (4.5), 013 (6.3) | 25 s |
+| The cut tape | 020 (2.4), 025 (10.2), 030 (3.2) | 16 s |
+| The case | 035 (3.0), 040 (6.7), 050 (3.6), 052 (3.5), 054 (11.4), 056 (11.4), 057 (10.3), 054 (6.0) | 56 s |
+| Answer: for the money | 059 (4.7), 054 (2.2), 059 (1.6) | 9 s |
+| Answer: away from people | 059 (4.8), 054 (2.4) | 7 s |
+| Leaving | 057 (3.3), 060 (3.8), 065 (3.6), 070 (4.5), 075 (3.0) | 18 s |
+
+- New since the boards: GT2 100 comes back before Wren jumps down ("That's Duff. That's my boss."), CTN 013 comes back after CTN 016 ("I'm Ray."), and CTN 054 on Ray closes the "away from people" answer ("Thank you."). In the "for the money" answer, the last shot of Gabe is silent.
+- The offer follows the script's new order. Every line plays on its speaker: Ray on GT2 100, Lu on GT2 110.
+- CTN 058 isn't used. The wheel sits on CTN 059, where both answers begin.
+
 ## Rough cameras in Unreal
 52 of these shots are built and rendered in Unreal (Dec 25), with no errors: the first gate, Ray at Gate 2 and the container. They are saved in our own new sequences only. The headlights and the boat wait for the last-run plan and the story calls about their scripts.
 
@@ -95,14 +117,14 @@ Scene: [[The secondary gate]]. The camera stays on the shack side of the gate. T
 | GT2 070 | Two-shot, Ray small behind them | Still | 29 mm | "That's our guy." They have the wrong orc, and the frame lets us see him not notice them. | 9 s | (33549, 19602, 160) to (33380, 19893, 146) |
 | GT2 080 | Medium wide, behind Lu | Follows him in | 35 mm | Lu walks over with his hands where Ray can see them. | 4 s | (33755, 20283, 140) to (33312, 20595, 120) |
 | GT2 090 | Low and wide | Tilts up as Ray stands | 28 mm | Ray gets up, and keeps getting up. | 5 s | (33599, 20641, 42) to (33300, 20656, 150) |
-| GT2 100 | Over Lu's shoulder, on Ray | Still | 48 mm | "I was expecting a sandwich." Two men having two different conversations. | 16 s | (33476, 20539, 176) to (33279, 20712, 184) |
+| GT2 100 | Over Lu's shoulder, on Ray | Still | 48 mm | "I don't open gates. I lift." Two men having two different conversations. | 16 s | (33476, 20539, 176) to (33279, 20712, 184) |
 | GT2 110 | Over Ray's shoulder, on Lu | Still | 48 mm | Lu makes the offer. Ray's shoulder fills the left of the frame. | 15 s | (33313, 20896, 206) to (33315, 20635, 172) |
-| GT2 120 | Low, looking up at the containers | Still | 34 mm | Wren, on the radio: somebody is coming, behind the stack, coming fast. | 3 s | (33216, 21085, 150) to (33532, 21139, 300) |
+| GT2 120 | Low, looking up at the containers | Still | 34 mm | Wren, on the radio: somebody is coming. One man, not a guard. | 3 s | (33216, 21085, 150) to (33532, 21139, 300) |
 | GT2 130 | Wide and low | Drops with her | 26 mm | She lands beside Gabe with the rifle on her back. | 2 s | (33699, 20428, 50) to (33384, 20629, 108) |
 | GT2 140 | Medium wide, from behind Ray's crate | Whip to the right | 30 mm | Duff rounds the stack out of breath. He looks at the gate first. | 3 s | (33199, 20884, 172) to (33647, 20420, 128) |
 | GT2 150 | Wide, from where Duff stands | Still | 22 mm | All of it at once: Ray, three strangers, and his gate. | 2 s | (33734, 20381, 166) to (33251, 20418, 138) |
 | GT2 160 | Close on Duff | Still | 52 mm | "What have you done, Ray?" He opens his mouth to explain something. | 4 s | (33569, 20375, 162) to (33702, 20392, 156) |
-| GT2 170 | Close on Ray | Still | 55 mm | Ray looks at Duff, at the crew, at the phone. He is in trouble whatever he does. | 3 s | (33501, 20639, 185) to (33309, 20715, 193) |
+| GT2 170 | Close on Ray | Still | 55 mm | "Nothing. I didn't do anything." Ray looks at Duff, at the crew, at the phone. He is in trouble whatever he does. | 3 s | (33501, 20639, 185) to (33309, 20715, 193) |
 | GT2 180 | Medium wide, side on | Still. One frame of shake | 32 mm | One punch. The hard hat leaves with it. | 1 s | (33498, 20621, 150) to (33634, 20359, 150) |
 | GT2 190 | On the ground | Still | 24 mm | Duff is out cold. The hard hat rolls to a stop near the lens. | 2 s | (33552, 20210, 30) to (33649, 20393, 48) |
 | GT2 200 | Medium, Ray with the crew facing him | Still | 28 mm | "God, that felt good." He shakes out his hand and makes his mind up. | 14 s | (33516, 20795, 172) to (33466, 20524, 158) |
@@ -115,8 +137,8 @@ Scene: [[The container]]. Nothing rushes them. We see the glow on their faces be
 | Shot | Framing | Camera | Lens | What happens | Length | Camera at, looking at |
 |---|---|---|---|---|---|---|
 | CTN 010 | Wide, down the platform | Backs away ahead of them | 30 mm | They come up on the trucks from behind. Nobody is there. | 5 s | (21950, 23286, 285) to (22554, 22795, 245) |
-| CTN 013 | Medium, Gabe and Ray | Still | 29 mm | "Which one's your what?" Gabe hears it before he understands it. | 10 s | (22384, 22638, 318) to (22517, 22888, 308) |
-| CTN 016 | Close two-shot, Lu and Wren | Still | 50 mm | "He isn't our man." "Then who is?" Nobody has an answer. | 5 s | (22572, 22792, 318) to (22744, 22767, 314) |
+| CTN 013 | Medium, Gabe and Ray | Still | 29 mm | "What truck?" Gabe hears it before he understands it. | 10 s | (22384, 22638, 318) to (22517, 22888, 308) |
+| CTN 016 | Close two-shot, Lu and Wren | Still | 50 mm | "He isn't our man." "So he's just some guy." | 5 s | (22572, 22792, 318) to (22744, 22767, 314) |
 | CTN 020 | Insert, the door seam | Slides along the cut | 42 mm | The security tape is sliced clean through. | 2 s | (22613, 23217, 292) to (22682, 23276, 284) |
 | CTN 025 | Medium wide at the doors | Still | 30 mm | Declan said to stay out of the back. Gabe wants to know it is the right truck. | 11 s | (22120, 23276, 300) to (22585, 23118, 262) |
 | CTN 030 | From inside the dark trailer | Still | 20 mm | Ray leans on the bars and the doors swing open on the crew. | 3 s | (22944, 23473, 343) to (22578, 23216, 268) |
@@ -131,7 +153,7 @@ Scene: [[The container]]. Nothing rushes them. We see the glow on their faces be
 | CTN 059 | Close on Gabe | Still | 52 mm | His answer, either way: they are taking the truck. | 16 s | (22944, 23390, 356) to (22830, 23374, 330) |
 | CTN 060 | Wide, from behind the cases | Still | 21 mm | The others file out. Lu is the last one near the open case. | 4 s | (23010, 23338, 352) to (22759, 23337, 306) |
 | CTN 065 | Medium wide, on the platform | Leads him out | 30 mm | He walks out with it held against his side. | 5 s | (22260, 23000, 290) to (22584, 23228, 262) |
-| CTN 070 | Medium, Wren between the two men | Still | 31 mm | "Put it back. I mean it." Gabe looks at her a moment longer than he needs to. | 8 s | (22675, 22973, 316) to (22470, 23142, 284) |
+| CTN 070 | Medium, Wren between the two men | Still | 31 mm | "It fell off the truck." Gabe looks at her a moment longer than he needs to. | 8 s | (22675, 22973, 316) to (22470, 23142, 284) |
 | CTN 075 | From inside, facing the doors | Still | 21 mm | Ray swings the doors shut and the light narrows to nothing. | 3 s | (22963, 23432, 372) to (22669, 23259, 278) |
 
 ### The headlights
