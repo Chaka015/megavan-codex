@@ -66,7 +66,9 @@ Version 7 of the link was built for it and played in Unreal on January 1. Starti
 
 **Version 9 puts both right and is saved (Jan 1).** In Unreal, X in the meeting, X while Declan walks ahead, X after 20 seconds and key 2 each put Gabe and the crew at the pub door in about 2 seconds, and the walk starts. Key 3 runs both flight films and reaches the docks.
 
-Two leftovers, both answered by version 10, which waits for its Unreal turn (`prologue-chain/PrologueLink_v10.zip`):
+**Tony's commit 133 (Jan 2, not synced yet)** carries the pier on into the docks without our start map. Two new pieces, `MC_PW_ToDocks` and `BP_PW_ToDocks`, play our takeoff film and then open the docks with our game mode at step 18, the landing film. They do nothing in the linked prologue. Step 18 is right for the older, longer list; since version 9 the landing film is step 12, and with a step that isn't in the list the docks would stay black. Version 11 takes any such number in the docks as the landing film, so Tony's piece can stay as it is. **It has to go in together with commit 133** (`prologue-chain/PrologueLink_v11.zip`, rehearsed outside Unreal only). On Tony's route the pilot's line in the takeoff is heard but not shown, because the link shows the words.
+
+Two leftovers of version 9 are answered by version 11 too:
 
 - After a skip, the film figures of Declan, Wren and Lu stayed at the meeting spot. They are actors in the pier, parked under the bar, and a film that is cut short doesn't put them back. The link now does. The pub's street door can stay open after such a skip; that is left alone.
 - The docks' own talk began while the flight film was still running, over Wren's and Lu's lines. Now the link sets the fact `Prologue.InFlight` when the docks open on the flight, and clears it when the film is over or skipped. The docks' chart waits for that (a package from the docks goals work). Opened any other way, the docks start talking at once.
