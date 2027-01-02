@@ -17,15 +17,14 @@ A rough version for judging pace and layout. The beats are Jordan's (see Prologu
 > [!note] **One line behind the script since Jan 1.** Jordan cut Gabe's "Still alive, then." (`GAB_OUT_001`) from the start of the walk. The level still plays it until `MC_PW_Walk` is updated.
 
 ## Version 9, prepared on Jan 1, not in the level
-Tony's commit 131 puts the pitch, a walk outside and a blocked-out meeting with Lu and Wren into the pier. Version 9 fits the walk to that. Everything except the cut line is Claude's proposal, tested outside Unreal only.
+Tony's commit 131 puts the pitch, a walk outside and a blocked-out meeting with Lu and Wren into the pier, with the walk's own Declan, Wren and Lu. Version 8 already follows on from it: in a full Play on Jan 1 the walk started the moment the meeting's last film ended, and nobody got two orders. So version 9 is small. It is tested outside Unreal only.
 
-- **The start.** The walk begins when Tony's meeting is over, wherever Gabe stands. Tony's chart has no fact for that, so a small Blueprint of ours, `BP_PW_MeetingWatch`, sets `PW.MeetingOver` once the last film (`LS_PRO_OUT030_Exit`) has played or been skipped and Gabe can move. A fact of Tony's can replace it in one place. Until then nobody of ours moves or speaks. The prologue link's jump to the walk sets the fact `PW.SkipMeeting` instead, and then the old rule counts: within 3 m of the pub door.
-- **The cut.** "Still alive, then." is out of the chart, so Lu opens. The walk has 17 lines instead of 18.
-- **Gabe's lines and the hints.** They were spoken from fixed points by the pub door, 57 m from security. Tony's new subtitles show only speakers within 30 m in play, so those points now stay with Gabe (`BP_PW_Near`).
-- **The same people in both.** Tony's meeting uses the walk's own Declan, Wren and Lu (`PW_Declan`, `PW_Wren`, `PW_Lu`). The walk gives them no order before the meeting is over, then ends whatever walk Tony's chart left them on.
-- **Jordan's rewording of Jan 1.** `LU_OUT_002`, `GAB_OUT_002` and `GAB_FOB_005` have the new words. They show without a voice until they are recorded again.
+- **The words.** "Still alive, then." is out, and `LU_OUT_002`, `GAB_OUT_002` and `GAB_FOB_005` have Jordan's new words of Jan 1. Those three show without a voice until they are recorded again.
+- **Missing subtitles.** Tony's new subtitles hide a line in a film if its speaker isn't near the camera, and in play if the speaker is more than 30 m away. By those rules Gabe's three lines in the goodbye film would be missing, and so would the hints at security, including what the orc and the goblins do. The points they are spoken from move closer.
 
-Still to check in the level: what Tony's chart orders after the last film, and where everybody stands then. It has to go in together with the prologue link's update, or key 2 never starts the walk. Package: `/mnt/project-files/pier-walk/build/PierWalk_v9_HOLD_jan1.zip`.
+**Why it starts at the right moment.** Gabe passes the pub door on the way out, which arms the walk. It then starts within 3 m of Wren. The meeting begins 7 m from Wren or Lu, and its last film leaves Gabe beside them. If Tony moves that end place, check the start again. One case is untested: a player who leaves Declan on the walk outside and runs to security first would make the three run there before the meeting.
+
+Package: `/mnt/project-files/pier-walk/build/PierWalk_v9_jan1.zip`.
 
 ## Version 6, the current script, in the level since Dec 29
 Jordan opened the pier on Dec 29: "i believe pier is totally available so make all the updates needed there tonight". Everything here is Proposed. The words are the script's, as Jordan edited it on Dec 28 ([[The walk to the checkpoint]]).
