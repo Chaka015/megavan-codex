@@ -44,7 +44,7 @@ Landing to boat. "The shape of it continues to improve", but the way through isn
 - **The goal's marker** stands at the next turn, and at the goal itself on the last stretch.
 - **Ray** walks ahead to the trucks, waits when the player stops, and runs when they run.
 - **The painted walkway** follows the new route. The old one led into the orcs.
-- **Four short lines** say where and why, on [[The docks run: barks]]. They are drafts and go in only once Jordan has settled the words.
+- **Four short lines** say where and why, on [[The docks run: barks]]. They go in with the same package, as do the other new words for the walk and Gate 1 (Jordan, Jan 1: "please update unreal with the lines and vo"). They stay drafts, and are silent until they are recorded.
 
 For whoever builds on it: `BP_MV_GB_Guide` only carries out what the chart decides. The chart sets `DocksGoals.RayLeads` to start Ray's walk. The goals' own actors and tags stay as they are, so the skip key still finds them. Package and newest chart source: `/mnt/project-files/docks-goals/guidance/build/`.
 
