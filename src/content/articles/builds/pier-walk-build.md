@@ -5,16 +5,23 @@ canon: "Draft"
 summary: "The grey playable walk from the Flying Otter's door to boarding Slack Tide: the walk with Declan, Wren and Lu, Declan's goodbye, the security checkpoint, the orc on the float and the plane. In the pier level on its own layer. It plays from start to finish in 3 to 4 minutes."
 aliases: ["Pier walk", "Playable pier walk", "Grey pier walk"]
 tags: ["production", "prologue", "pier", "gameplay"]
-fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Version 9 in the level, not in Diversion. Version 8 is in Diversion since commit 127 (Dec 30). Waiting for Jordan to play it", "lead": "Gameplay Lead", "updated": "2027-01-01"}
+fields: {"area": "The pier, from the Flying Otter to the seaplane float", "level": "LVL_MV_Prologue_Pier", "status": "Tony's version of the walk chart (commit 133, Jan 2) is the one to use, on Jordan's decision. It is not synced to Jordan's PC yet. Our version 9 is set aside", "lead": "Gameplay Lead", "updated": "2027-01-02"}
 related: ["Pier stalls, ramp and steps build", "Prologue story", "Pac checkpoint build", "Prologue vehicles build", "The Flying Otter build", "Conversation player build"]
 gallery: [{"src": "/images/pier-walk-build/second-review-dec-30.jpg", "caption": "The six findings of the second pier review, from Play: test figures, Gabe's hair, the coffee cart's back, the Otter's benches, the cafe tables and a lamp in the grass.", "kind": "capture", "status": "Working", "date": "2026-12-30", "source": "/mnt/project-files/level-review/round2/board/"}, {"src": "/images/pier-walk-build/review-fixes-saved-dec-30.jpg", "caption": "The saved pier in Play: people by the coffee tables and in the market, the coffee cart's sign, and the new terrace tables.", "kind": "capture", "status": "Working", "date": "2026-12-30", "source": "/mnt/project-files/level-review/round2/"}]
-decisions: [{"date": "2026-12-30", "text": "Eight finished townspeople go on the pier in place of the nearest black test figures, and Tony is told (\"Put them in, tell Tony\")."}, {"date": "2026-12-30", "text": "The second review's four small fixes stay: the Black Seam sign on the coffee cart, clean bench seats, new terrace tables and the sunk lamp (\"Keep all four\")."}]
+decisions: [{"date": "2027-01-02", "text": "Tony's `MC_PW_Walk` from commit 133 is kept, not our version 9 (\"We want to take his work on that one\")."}, {"date": "2026-12-30", "text": "Eight finished townspeople go on the pier in place of the nearest black test figures, and Tony is told (\"Put them in, tell Tony\")."}, {"date": "2026-12-30", "text": "The second review's four small fixes stay: the Black Seam sign on the coffee cart, clean bench seats, new terrace tables and the sunk lamp (\"Keep all four\")."}]
 source: "Thread \"Make the pier walk playable\" (Dec 23)"
 ---
 
 A rough version for judging pace and layout. The beats are Jordan's (see Prologue story). The route, triggers and grey pieces are Claude's working choices, and every spoken line is an unreviewed draft shown as text.
 
-## Version 9, in the level since Jan 1
+## Tony's version, from commit 133 (Jan 2)
+Jordan decided to keep Tony's `MC_PW_Walk`. It is our version 8 with two edits of Tony's, as the handoff describes them: the chart waits 29.27 seconds and then skips its own nine goodbye lines, because the goodbye film now plays them itself with voice, lip sync and subtitles. Boarding goes on into the takeoff film and the docks. No pier walk package of ours may run over this chart.
+
+- **Probably not in it, to be compared after the sync:** the cut of "Still alive, then.", Jordan's three new lines of Jan 1 and the lengths of the new recordings. Jordan decides whether they go back in. They are ready as single settings in `/mnt/project-files/pier-walk/held-on-133/`, tested outside Unreal only.
+- **The cast has to match the chart.** The volume `PW_Chart_Walk` finds its roles by an id, and version 9 gave every role a new one. After the sync, take the committed `PW_Chart_Walk` or run `refill_cast.py` from the same folder. Otherwise the walk most likely won't start.
+- **The barricade** (commit 132) closes the boardwalk between the Otter and security. The normal walk goes through the market anyway. Two walks aim along the deck and may double back: the crew's hurry when Gabe runs ahead, and Declan's way home. Not seen in Play yet.
+
+## Version 9, set aside on Jan 2
 Tony's commit 131 puts the pitch, a walk outside and a blocked-out meeting with Lu and Wren into the pier, with the walk's own Declan, Wren and Lu. Version 8 already follows on from it: in a full Play on Jan 1 the walk started the moment the meeting's last film ended, and nobody got two orders. So version 9 is small. It is saved in the level and nothing was missing after reopening. It is not in Diversion.
 
 - **The words.** "Still alive, then." is out, and `LU_OUT_002`, `GAB_OUT_002` and `GAB_FOB_005` have Jordan's new words of Jan 1. Those three show without a voice until they are recorded again.
@@ -24,7 +31,7 @@ Tony's commit 131 puts the pitch, a walk outside and a blocked-out meeting with 
 
 > [!warning] **Don't rename, replace or delete `PW_Door`, `PW_Declan`, `PW_Lu` or `PW_Wren`.** Tony's films hold on to these four actors. Without `PW_Door` the walk could start during the meeting. `undo()` in `pw_build.py` deletes all four, so it can't be used any more. Switch the walk's layer off instead, and check Tony's scene after that.
 
-A second copy with the real lengths of the six new recordings goes in together with those recordings: `/mnt/project-files/pier-walk/build/PierWalk_v9_jan1.zip`. Until then the three new lines stay up longer than they will take to say.
+Don't run `PierWalk_v9_jan1.zip`: it would replace Tony's chart. The three speaker points it moved stay.
 
 ## Version 6, the current script, in the level since Dec 29
 Jordan opened the pier on Dec 29: "i believe pier is totally available so make all the updates needed there tonight". Everything here is Proposed. The words are the script's, as Jordan edited it on Dec 28 ([[The walk to the checkpoint]]).
@@ -76,7 +83,7 @@ Jordan, Dec 29, after playing the linked prologue: "hwo do i get wrens scene at 
 - If Gabe drops 8 m behind, they stop and turn to him, and the next line waits. They go on when he is within 4.5 m.
 - If Gabe reaches security first, they cut the talk short and run.
 
-## How it plays today (version 9)
+## How it plays
 
 1. Open `LVL_MV_PT_Start`, press Play, then press 2 to start at the pier walk. To play the pier alone, open `LVL_MV_Prologue_Pier`, press Play and leave the bar by the front door.
 2. Walk over to Declan, Wren and Lu. They set off through the market, talking.
