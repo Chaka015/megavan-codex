@@ -15,6 +15,17 @@ Declan is Japanese and speaks English (Jordan, Dec 26). Declan retired to the Vi
 
 Whether he grew up speaking English or learned it later is open. The look below was written before his background was set and has not been checked against it.
 
+## Voice
+**From Jordan (Dec 5, 2026), about the pitch in the Flying Otter:** Declan is warm, the man who calls you "kid" and buys the round, not dry and businesslike. When Gabe says it's been a long time and this is strange, he owns it straight away and doesn't joke it off. He has a clean answer for everything, and the answers are slightly too clean: Gabe misses it, but a player could catch it on a second watch. He is exactly as he always is, and nothing in his manner gives him away.
+
+The rest is Claude's working draft, for Jordan to correct.
+
+- **Easy and unhurried.** Short, settled sentences. He makes you feel looked after.
+- **He admits small faults quickly.** "Fair enough. I should have checked in. I didn't." It's sincere, and it also ends the question.
+- **He doesn't push.** He says what he needs once and lets you come to it.
+- **The warmth is true even when the story isn't.** He likes these people. Never write him as sly.
+- **Words:** plain and old-fashioned. He never explains more than he was asked, except when he's covering, and then only by a little.
+
 ## Look
 From the Art Bible, section 4 (production reference):
 
