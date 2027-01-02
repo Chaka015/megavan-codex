@@ -29,6 +29,12 @@ related:
   - HARBOUR 11 news crew build
   - Otter forecourt build
 decisions:
+  - date: 2027-01-01
+    text: "Four goth punks join the pier with a dog and an 80s stereo: two humans, an orc and a dwarf. They take over the one-eyed dog from the deckhand, by the noodle cart. They get built one at a time, each shown to Jordan."
+    quote: sounds good
+  - date: 2027-01-01
+    text: The dwarf goth dresses goth, not in dwarf tradition, and has the mohawk. The orc and the human girl are approved as painted.
+    quote: orc and girl are great.
   - date: 2026-12-31
     text: The newsstand man's second line ends with a quiet "Weirdo..." It is part of the line.
     quote: that's part of the line - it's good. it's a quiet 'weirdo...'
@@ -99,6 +105,7 @@ State on Dec 31, 2026:
 | Fishmonger | Fresh fish stall, market | Calls out as Gabe passes | Voice at the stall. The orc fishmonger figure stands elsewhere in the market |
 | Passer-by | In the crowd | Talks about the glow | Voice only |
 | Seven more townspeople | Coffee cart, café tables, fountain, market | Stand still | Yes, no lines |
+| Four goth punks | By the noodle cart, where the dog stands | Listen to industrial music on a stereo | Not yet. Look and spot agreed, stereo model approved |
 | Busker | Market row | Plays a keyboard | A plain mannequin, no sound |
 | Reporter and camera operator | Car park | Film a live report | Yes, no lines here |
 
@@ -161,6 +168,23 @@ Jordan's own dog, on a leash held by the new dwarf deckhand (`PromDeckhand2`), w
 **How they're built.** Actors `HB_PierPets_Deckhand`, `HB_PierPets_Dog` and a blocker that stops Gabe walking through them. The leash is part of the dog's mesh, so the deckhand's left hand has to stay still in any new animation. The dog doesn't blink, because every try showed a seam up close.
 
 **Both pets.** Shapes from Meshy, markings matched by hand to Jordan's photos, skeletons and idles made in Blender. Assets are in `/Game/Megavan/Characters/Animals/PierCat` and `PierDog`. The idles are temporary; the final ones are Tony's. Saved, not in Diversion. The cat's back rises and falls about 0.35 cm in the game. Files are in `/mnt/project-files/pier-pets/`.
+
+## The goth punks
+
+Four friends, all nineteen, who love industrial music. Asked for by Jordan on Jan 1, 2027. Nothing is in the level yet, and they have no lines.
+
+| Who | Look |
+| :-- | :-- |
+| Human man | Big build, long dark hair under a worn brown cap, black wraparound sunglasses, black hooded sweatshirt with a cracked cog on it, tattooed forearms |
+| Human girl | Huge backcombed black hair, white face powder, sharp black eye make-up, short brown fur-hooded jacket, ripped jeans. Holds the dog |
+| Orc man | Long black hair over one eye, no tusks showing, long quilted black coat with purple straps, green jumper full of holes |
+| Dwarf woman | Tall black mohawk, spiked leather jacket, purple and black striped jumper, tartan skirt, headphones |
+
+- **The spot:** the low stone edge by the noodle cart. The stereo stands on the edge. Jordan's one-eyed dog moves from the deckhand to them.
+- **The stereo:** a battered [[Tonebox]] XXL-2. The cracked cog on the sweatshirt is also a sticker on it. The band has no name yet.
+- **The music:** Skinny Puppy's "Far Too Frail", Jordan's pick, as a placeholder in our own builds only. It is a commercial recording and needs a licence before any public demo, trailer or release.
+
+The leash is part of the dog's mesh, so the new holder's hand has to match it.
 
 ## The noodle cart
 
