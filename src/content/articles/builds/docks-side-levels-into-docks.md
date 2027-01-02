@@ -5,7 +5,7 @@ canon: "Proposed"
 summary: "All the planned docks work is in the real docks since Jan 1: what went in, which test levels are now only copies, what is still out, and the rules for changing the docks."
 aliases: ["Docks merge", "Docks move-in order", "Docks side levels"]
 tags: ["production", "gameplay", "docks", "prologue"]
-fields: {"area": "Docks", "level": "LVL_MV_Prologue_Docks", "status": "Everything planned is in and saved on Jordan's PC, except guards that shoot. Jordan hasn't played it yet. Most of it is not in Diversion", "lead": "Gameplay Lead", "updated": "2027-01-01"}
+fields: {"area": "Docks", "level": "LVL_MV_Prologue_Docks", "status": "Everything planned is in and saved on Jordan's PC, except guards that shoot. In Diversion since commit 134 (Jan 2)", "lead": "Gameplay Lead", "updated": "2027-01-01"}
 related: ["Docks play guide", "Docks goals test: the walk and Gate 1", "Docks security test area", "Docks story moments: Ray's gate and the truck", "Docks last run: truck to boat", "TDD: Two people in one level"]
 decisions: [{"date": "2026-12-31", "text": "All the docks work goes into the real docks level, if and when it makes sense for each piece. Claude can work in the docks level.", "quote": "i'd like all the docks work to be in the docks.", "by": "Jordan"}]
 ---
@@ -21,15 +21,15 @@ From the packages' results and the Codex pages, not from a fresh look in the edi
 |---|---|---|---|
 | Truck entrance and lit sign | `LVL_MV_GB_DocksGoals` | Dec 31 | Commit 130 |
 | Sound cues; guards who shout first, last-seen shadow, takedown on the worker, intercom; the 45-second clock | `LVL_MV_GB_Security` | Dec 31 | Commit 130 |
-| The generator scene | New, from the browser page | Dec 31 | Commit 130, without its two later fixes |
-| Three cargo props: stone head, spider tank, dwarf bronze | New | Dec 31 | No |
-| The front: goals, Gate 1 cutscene, working orcs, both ways through Gate 1; the warp and skip keys | `LVL_MV_GB_DocksGoals` | Dec 31 | No |
-| Wren's rooftop shot and full focus | `LVL_MV_GB_DocksGoals` | Dec 31 | No |
-| Footsteps and cloth | `LVL_MV_GB_Footsteps` | Dec 31 | No |
-| Ray at Gate 2 and the truck | `LVL_MV_GB_RayScene` | Dec 31 | No |
-| The last run, with the working boss light | `LVL_MV_GB_LastRun` | Jan 1 | No |
-| One chart to the boat, the linked prologue on one docks level, the generator's goals | New | Jan 1 | No |
-| Small fixes: boss light covers the water's edge, goblin shoes, cheaper gate guards, the goal on the camera picture, held number keys, fourth frame time fix | New | Jan 1 | No |
+| The generator scene | New, from the browser page | Dec 31 | Commit 130, later fixes and its film in 134 |
+| Three cargo props: stone head, spider tank, dwarf bronze | New | Dec 31 | Commit 134 |
+| The front: goals, Gate 1 cutscene, working orcs, both ways through Gate 1; the warp and skip keys | `LVL_MV_GB_DocksGoals` | Dec 31 | Commit 134 |
+| Wren's rooftop shot and full focus | `LVL_MV_GB_DocksGoals` | Dec 31 | Commit 134 |
+| Footsteps and cloth | `LVL_MV_GB_Footsteps` | Dec 31 | Commit 134 |
+| Ray at Gate 2 and the truck | `LVL_MV_GB_RayScene` | Dec 31 | Commit 134 |
+| The last run, with the working boss light | `LVL_MV_GB_LastRun` | Jan 1 | Commit 134 |
+| One chart to the boat, the linked prologue on one docks level, the generator's goals | New | Jan 1 | Commit 134 |
+| Small fixes: boss light covers the water's edge, goblin shoes, cheaper gate guards, the goal on the camera picture, held number keys, fourth frame time fix | New | Jan 1 | Commit 134 |
 
 "In Diversion" means the docks' own part. Test levels and sound files went up earlier.
 

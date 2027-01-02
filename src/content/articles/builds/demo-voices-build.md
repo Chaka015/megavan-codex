@@ -5,10 +5,10 @@ canon: "Proposed"
 summary: "One actor of ours, BP_MV_GB_Voices, that plays the recorded voices in the demo: story lines, guard and worker barks, and the rough films. In the docks since Dec 28; since Jan 1 with Jordan's new lines, the generator's guards, Ray's walk and the run to the boat."
 aliases: ["BP_MV_GB_Voices", "DemoVoices", "Voices in the demo", "Guard barks build"]
 tags: ["production", "audio", "wwise", "voice", "docks", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_MV_GB_DocksGoals, LVL_MV_Prologue_Docks, and the linked prologue", "status": "Saved and playing in the demo. 809 recordings are in Unreal; three new lines for Tony's scenes wait for their takes", "lead": "Audio Lead", "updated": "2027-01-01"}
+fields: {"area": "Audio (voice)", "level": "LVL_MV_GB_DocksGoals, LVL_MV_Prologue_Docks, and the linked prologue", "status": "Saved, playing in the demo and in Diversion (commit 134). 809 recordings are in Unreal; three new lines for Tony's scenes wait for their takes", "lead": "Audio Lead", "updated": "2027-01-02"}
 related: ["Voice line pipeline build", "Declan's pitch voices build", "Prologue link: pier to boat in one Play"]
 source: "Claude's build of Dec 28, 2026, after Jordan's playthrough notes"
-unreal: {"assets": ["/Game/Megavan/Audio/DemoVoices/BP_MV_GB_Voices"], "notes": "Saved in Unreal since Dec 28. Not in Diversion."}
+unreal: {"assets": ["/Game/Megavan/Audio/DemoVoices/BP_MV_GB_Voices"], "notes": "In Diversion since commit 134 (Jan 2, 2027)."}
 ---
 ## Why
 Jordan, Dec 28, playing the demo: "why can't I hear any VO?" The pier recordings were in Wwise, but no demo level played them. Only the voiced copy of Declan's pitch did.
@@ -79,6 +79,7 @@ Jan 1, real docks, after Jordan's new lines went in: played in parts from the la
 
 ## Open
 - **Declan's pitch keeps its old takes.** Seven lines reworded on Dec 28 (`GAB_OTR_004`, `DEC_OTR_005`, `GAB_OTR_011`, `DEC_OTR_011`, `DEC_OTR_020`, `GAB_OTR_030`, `DEC_OTR_074`) and three of the meeting (`WRN_FOB_002`, `WRN_FOB_003`, `DEC_OUT_005`) are timed and lip-synced to the old recordings in Tony's scenes. See [[Declan's pitch voices build]].
+- **The Gate 1 words after Tony's commit 133:** Tony changed the subtitles Blueprint again there. Whether the 12 lines of the Gate 1 cutscene still show hasn't been checked.
 - **The flight:** the pilot, Wren and Lu (`PIL_FLY_001`, `GAB_FLY_001`, `LU_FLY_001`) are in since Jan 2. In a Play from the pier each started once, and the docks' own talk waited for the landing. Played straight from the pier, the pilot's line in the takeoff has no words on screen.
 - **One clash seen:** jumping ahead to Gate 2, Gabe's "Next one's ours. Our guy should be there." started while Wren was still saying "One guard. Dwarf. Behind the cooler." Without the jump, Gabe's line came 7 s before Wren's.
 - **Subtitles during Lu's hack:** in the camera view they lie on top of the tuning bar, and in the gate panel they can't be seen. The hack's screen has to make room for them.
