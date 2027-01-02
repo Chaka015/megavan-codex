@@ -44,7 +44,7 @@ The Weapons Director looks after what weapons are in this world: who carries wha
 ## Proposed (Claude, waiting on Jordan)
 > - Every mounted gun has a job: name what it covers, and check that it can swing far enough to reach it.
 > - Guns never cross each other, point at their own side or sit in front of a lit window.
-> - On hold until the history is settled: the last two points here.
+> - Ready to draw as concepts since Jan 1, now the history is clearer: the last two points here.
 > - Giant guns may be far bigger than real ones, but keep real proportions: long and slim, in plain steps.
 > - On the fortress, each harbour tower gets one large turning turret in place of its two rings of fixed guns.
 
