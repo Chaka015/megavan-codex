@@ -26,7 +26,7 @@ The rest of this section is Claude's working draft from that and the lines alrea
 
 - **He says less than he knows.** One sentence where someone else would use three, or nothing. His silence should read as a choice.
 - **He notices people.** He sees who is cold, scared or lying before anyone else does. Mostly he acts on it without mentioning it, and if he's thanked he moves on.
-- **The dry wit is armour.** It comes out in ones, not in runs, and mostly at Gabe, because Gabe is who he trusts. "You've got old, Gabriel." is affection.
+- **The dry wit is armour.** It comes out in ones, not in runs, and mostly at Gabe, because Gabe is who he trusts. "You look older, Gabriel." is affection.
 - **The guilt is quiet.** He sells secrets to all sides and knows what they've been used for, and [[Gabe]] once took a beating for his mistake. He doesn't confess or brood aloud. It shows in what he refuses to do, and in the odd plain sentence: "We don't have to solve every problem with a bullet."
 - **He is about 110.** He isn't in a hurry, he doesn't explain old things unless asked, and he talks about decades the way others talk about weeks.
 - **Words:** exact, a little formal, never showy. Full names: he says Gabriel. He rarely swears and rarely raises his voice.
