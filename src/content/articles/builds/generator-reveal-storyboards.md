@@ -81,7 +81,7 @@ Agreed on Jan 1 with the thread that built the playable scene. Its part ships in
 ## Still to watch
 - If a camera saw Gabe just before the takedown, the "last seen" shadow shows for the first second or two of the film.
 - In shot 060 a guard on his round can stand in front of the generator.
-- The guards and workers keep walking and digging, so play picks up where the film stops.
+- The workers keep digging. The two lane guards wait out of the picture, then walk their rounds again as play starts.
 - Body acting for the stop, the pull back and the walk to the box is Tony's. Temporary stand-ins are fine if Tony knows.
 
 ## Gaps

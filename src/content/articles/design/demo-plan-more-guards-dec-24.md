@@ -32,7 +32,7 @@ Proposed with it, not Jordan's:
 - For the mission chart nothing changes: once the alarm is reported, the docks stay loud for the story, also after the clock says normal.
 - A dead man found counts as a sighting. A worker's intercom call on its own starts the low alert.
 
-**Proposed on Jan 1, not in Unreal yet:** the first time you're seen again in the low alert only starts the clock over, and the two extra guards come the second time. A body no longer brings them by itself. See "Calmer guards" in [[Demo plan: Docks stealth and hacking (Dec 23)]].
+**Proposed on Jan 1, in the real docks since that night:** the first time you're seen again in the low alert only starts the clock over, and the two extra guards come the second time. A body no longer brings them by itself. See "Calmer guards" in [[Demo plan: Docks stealth and hacking (Dec 23)]].
 
 **It makes careless play cost more.** Simulated from Gate 1 to Gate 2 with 20 seconds at Lu's box, 8 starts each, nobody firing. How often the two came:
 
