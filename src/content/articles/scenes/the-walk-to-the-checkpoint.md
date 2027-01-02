@@ -12,6 +12,10 @@ fields:
   location: "[[Victoria harbourfront]]: the Otter forecourt, the market row, the Pac checkpoint approach"
   cast: "[[Gabe]], [[Declan]], [[Wren]], [[Lu]], vendors and passers-by"
   status: Written
+decisions:
+  - date: 2027-01-01
+    text: Gabe's first line on the walk, "Still alive, then." (GAB_OUT_001), is cut. Tony's meeting outside the Otter now leads straight into the walk, so it was a second hello. Lu opens with "You've got old, Gabriel."
+    quote: Cut only 'Still alive, then.'
 ---
 ## Overview
 
@@ -31,7 +35,6 @@ This is also where the lie is planted. Declan's look is the only tell, and it ha
 EXT. THE OTTER FORECOURT - NIGHT
 
 Wet stone, the fountain, a busker on a keyboard. Four people walking. Gabe keeps as far from Lu as the path allows. Which isn't far.
-GABE: Still alive, then. # vo: GAB_OUT_001
 LU: You've got old, Gabriel. # vo: LU_OUT_002
 GABE: And you haven't. It's creepy. # vo: GAB_OUT_002
 LU: I moisturise. # vo: LU_FOB_001
@@ -138,13 +141,13 @@ From the lengths of the rough voice tracks, with half a second between lines. Es
 | Part | Lines | Time |
 | :-- | :-- | :-- |
 | Hello at the pub door ([[Outside the Otter]]) | 10 | 20 to 25 s, watched |
-| Sniping, then the silence | 10 | about 27 s, walking |
+| Sniping, then the silence | 9 | about 25 s, walking |
 | The film | 8 | about 25 s, walking |
 | The security entrance: driver, look, goodbye | 9 | 20 to 25 s, watched |
 | Rest of the film argument | 9 | about 32 s, only if the player stays |
 | The gate talk | 10 | about 27 s |
 
-**The walk fits.** The walking talk is about 52 seconds. Wren and Lu's present route through the market is 91 m and took them 50 seconds in the level. The straight way along the deck is only 52 m, about 30 seconds, and would cut the talk off before the film. If the walk has to be shorter, cut the film first.
+**The walk fits.** The walking talk is about 50 seconds. Wren and Lu's present route through the market is 91 m and took them 50 seconds in the level. The straight way along the deck is only 52 m, about 30 seconds, and would cut the talk off before the film. If the walk has to be shorter, cut the film first.
 
 ## What could move here from the bar
 
