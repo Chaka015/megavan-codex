@@ -100,7 +100,7 @@ Approved by Jordan on Dec 24, from the sheet in the gallery.
 - A guard who has been told about you, or saw you a moment ago, skips the first shout.
 - The dwarf does all of it from his post. The first guard before Gate 1 still never raises an alarm.
 
-**Calmer guards** (Proposed, Jan 1; packed, not in Unreal yet). Playing the docks on Jan 1, Jordan was seen by one guard and "all of them came after me". The play log shows why: the loud shot that killed him, and his body, called everybody within about a second. Jordan asked for much smaller distances, a longer wait before the radio, and only some guards hearing it. The rules and numbers below are Claude's, for the real docks, and replace the ones above once saved:
+**Calmer guards** (Proposed, Jan 1; saved in the real docks that night for Jordan to play). Playing the docks on Jan 1, Jordan was seen by one guard and "all of them came after me". The play log shows why: the loud shot that killed him, and his body, called everybody within about a second. Jordan asked for much smaller distances, a longer wait before the radio, and only some guards hearing it. The rules and numbers below are Claude's, for the real docks, and replace the ones above there:
 
 | | Until now | Calmer |
 |---|---|---|
@@ -114,7 +114,7 @@ Approved by Jordan on Dec 24, from the sheet in the gallery.
 | Sent after you | no limit | two at once in each half of the yard. One who sees you himself still joins |
 | The two extra guards | the first time you're seen again, or a body | the second time you're seen again in the low alert |
 
-How far guards and cameras see, the 45 second clock and damage stay as they are. Package: `docks-stealth/CalmerGuards.zip`.
+How far guards and cameras see, the 45 second clock and damage stay as they are. Package: `docks-stealth/CalmerGuards.zip`, one switch (`Calmer`) on each guard and caller. The first easy guard and the two at Gate 1 are left as they were. In one short Play, Guard Shot was shot before his radio call was through: nobody heard of it in the 30 seconds after, and one guard came, called by another who saw Gabe himself. Not tried yet: slipping away from one guard, and stopping a guard on his way to a body.
 
 Being spotted is trouble you can get out of. It never restarts the mission. What the alarm brings is a separate proposal: [[Demo plan: More guards on the alarm (Dec 24)]].
 
