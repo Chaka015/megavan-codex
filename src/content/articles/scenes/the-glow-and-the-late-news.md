@@ -14,7 +14,7 @@ fields:
   status: Written
 decisions:
   - date: 2027-01-01
-    text: After seeing Tony's version, Jordan opens the bar from a distant building, over the shoulders of two people walking in. Carrick puts his arm out and welcomes them: "Welcome to the Flying Otter. Please take a seat anywhere." before we get to Gabe and before Declan arrives.
+    text: After seeing Tony's version, Jordan opens the bar from a distant building, over the shoulders of two people walking in. Carrick puts his arm out and welcomes them with "Welcome to the Flying Otter. Please take a seat anywhere." before we get to Gabe and before Declan arrives.
     quote: the camera starts looking at a distant building and then comes in over the shoulder of two people who walk into the restaurant, or into the bar, rather. And Carrick kind of welcomes them
 review:
   state: Reviewed
