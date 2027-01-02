@@ -2,10 +2,10 @@
 title: "Demo voices build"
 type: "build"
 canon: "Proposed"
-summary: "One actor of ours, BP_MV_GB_Voices, that plays the recorded voices in the demo: story lines, guard and worker barks, and the rough films. Works in the docks, the docks test copy and the linked prologue since Dec 28."
+summary: "One actor of ours, BP_MV_GB_Voices, that plays the recorded voices in the demo: story lines, guard and worker barks, and the rough films. In the docks since Dec 28; since Jan 1 with Jordan's new lines, the generator's guards, Ray's walk and the run to the boat."
 aliases: ["BP_MV_GB_Voices", "DemoVoices", "Voices in the demo", "Guard barks build"]
 tags: ["production", "audio", "wwise", "voice", "docks", "unreal"]
-fields: {"area": "Audio (voice)", "level": "LVL_MV_GB_DocksGoals, LVL_MV_Prologue_Docks, and the linked prologue", "status": "Saved and playing in the demo. All 746 lines on the recording list are in Unreal. Since Dec 29 Lu talks at the camera box in the docks", "lead": "Audio Lead", "updated": "2027-01-01"}
+fields: {"area": "Audio (voice)", "level": "LVL_MV_GB_DocksGoals, LVL_MV_Prologue_Docks, and the linked prologue", "status": "Saved and playing in the demo. 809 recordings are in Unreal; three new lines for Tony's scenes wait for their takes", "lead": "Audio Lead", "updated": "2027-01-01"}
 related: ["Voice line pipeline build", "Declan's pitch voices build", "Prologue link: pier to boat in one Play"]
 source: "Claude's build of Dec 28, 2026, after Jordan's playthrough notes"
 unreal: {"assets": ["/Game/Megavan/Audio/DemoVoices/BP_MV_GB_Voices"], "notes": "Saved in Unreal since Dec 28. Not in Diversion."}
@@ -14,13 +14,13 @@ unreal: {"assets": ["/Game/Megavan/Audio/DemoVoices/BP_MV_GB_Voices"], "notes": 
 Jordan, Dec 28, playing the demo: "why can't I hear any VO?" The pier recordings were in Wwise, but no demo level played them. Only the voiced copy of Declan's pitch did.
 
 ## What you hear today
-Checked on Dec 28, late evening, and Lu's box on Dec 29. All 737 recordings on the list are in Unreal, and none is missing.
+Checked on Dec 28, Lu's box on Dec 29, and the real docks again on Jan 1 with the new lines. 809 recordings are in Unreal. Three lines aren't: `CAR_NWS_001`, `DEC_OUT_006` and `LU_OUT_005`, new lines for Tony's scenes whose takes Jordan is choosing.
 
 | Where | Heard | Still silent |
 |---|---|---|
 | Linked prologue, key 1 | The late news, the opening of Declan's pitch, the questions you pick | Nothing known |
 | Linked prologue, key 2, the pier walk | Every line of the walk that has a recording | |
-| The docks, `LVL_MV_Prologue_Docks` | Guards, orc workers, the crew's short reactions, and since Dec 29 the crew's lines at Lu's camera box (warp key 8) | The crew's talk on the walk in and at Gate 1 isn't on a chart there yet |
+| The docks, `LVL_MV_Prologue_Docks` | The whole story from the walk in to the boat: Gate 1, the generator (crew, guards, workers), Ray's scene, his walk to the trucks, the truck, the headlights, the run and the getaway. Also guards, orc workers, the crew's short reactions and Lu's camera box (warp key 8) | Nothing known |
 | Docks test copy, `LVL_MV_GB_DocksGoals` | The walk in, the truck lot, the Gate 1 cutscene and both ways through the gate, plus guards, orc workers and the crew's short reactions | Nothing known |
 | Linked prologue, key 5 | Ray's scene, his quiet walk to the truck, the truck | |
 | Linked prologue, key 6, the last run | The crew and Ray on the way to the boat | |
@@ -30,7 +30,7 @@ Checked on Dec 28, late evening, and Lu's box on Dec 29. All 737 recordings on t
 ## How it works
 `BP_MV_GB_Voices` is the one place that starts a spoken line. There is one in each level; the prologue link makes one in levels without.
 
-- **Story lines.** The level's subtitles (`BP_PW_Subtitles`) stay in charge and untouched. Ten times a second the voices read the words they have up, and play the recording with the same words. The mission charts don't change. If a line is reworded, its old recording no longer matches and stays silent until it is redone.
+- **Story lines.** The level's subtitles (`BP_PW_Subtitles`) stay in charge and untouched. Ten times a second the voices read the words they have up, and play the recording with the same words. The mission charts don't change. When a line is reworded, its old and its new words both lead to the newest recording, so it is heard whichever version a scene still shows.
 - **Where the sound comes from.** Gabe, Wren and Lu speak from their own bodies. More than 8 m from the camera, they are heard in the ear, as on a radio.
 - **Guards and orc workers.** It watches `State` on `BP_MV_GB_Patrol` and `BP_MV_GB_Worker` and picks the least used bark for that moment. Goblins, dwarves and the first guard in the truck lot each have their own set. Chatter waits while the story talks.
 - **Crew reactions.** A takedown, a kill, somebody down or helped up, a gun pointed at a worker, a searchlight, an order from the wheel. Each has subtitles too. A level without `BP_PW_Subtitles` gets one set during Play, the first time it is needed, and never a second.
@@ -41,6 +41,9 @@ Checked on Dec 28, late evening, and Lu's box on Dec 29. All 737 recordings on t
 - **Films.** The late news, the meeting outside the pub and the rough docks films start each line at a set time. Ray's scene and the truck work the same way: their lines sit in Level Sequences (`GT2_*_Edit`, `CTN_*_Edit`) and never reach the subtitles.
 - **The run from the truck to the boat** (22 lines of [[The headlights]]). A chart of its own, `MC_GB_LastRunTalk`, in `LVL_MV_GB_LastRun`. It only listens to the facts `MC_GB_LastRun` sets, and one person talks at a time.
 - **Ray's quiet walk** (27 lines of [[The quiet walk]]). A chart of its own, `MC_GB_QuietWalkTalk`, in `LVL_MV_GB_RayScene`. Tony's `BP_ChartDialogue` shows chart lines in that level, so ours sit in nine Level Sequences that hold only subtitles, no camera (`QUI_*_Edit`). The voices start from the sequence's name but come from the people's own bodies. Jogging misses the part about colleagues, which the script marks as the one to trim; sprinting should leave only the first two parts (simulated only).
+- **The dead generator** (Jan 1). It reads `BP_MV_GB_Generator`: as the lights go out and afterwards, the guards and workers talk about it round the machine, and the dwarf mutters by the cooler before. They stop if one of them is on alert. On the far side Gabe and Lu say their two words.
+- **Ray's walk and the run in the real docks** (Jan 1). The two charts above also run in `LVL_MV_Prologue_Docks`, from `LVL_MV_GB_DocksMission`. Ray's walk starts a second after the gate scene, is over for good when the truck's scene starts, and says nothing when you start at the last run.
+- **Words during cutscenes** (Jan 1). Under Tony's subtitle rule of commit 131 a film shows only words spoken within 10 m of its camera. One fixed point in the docks, `DG_Voice`, speaks for the whole story chart, so the Gate 1 and generator cutscenes lost their words. The voices now tie every point with the tag `Voice.Near` to the player's camera. "Stay down." stays hidden in the film on purpose.
 - **Refused orders.** "Move there" with no ground under the aim is refused by the game, and Wren and Lu then say nothing, because no recorded line fits.
 
 ## Which lines have a moment
@@ -54,7 +57,6 @@ A line needs a recording and something that triggers it. Counted Dec 28 from the
 - **The same words twice.** Matching is by words, so when one person says the same thing in two scenes, only one take can be the match. "LU: Gabriel." belongs to the walk in; the one outside the pub is started by its film.
 - **A Blueprint can't call `ShowLine` or `HideLine`** on a line presenter: Mission Charts declares them without `BlueprintCallable`. Standing in front of the subtitles therefore doesn't work. Reading their lists `Ids`, `Lines` and `EndsAt` does.
 - `BP_PW_Subtitles` refuses to start if another presenter came first.
-- `LVL_MV_Prologue_Docks` has no `BP_PW_Subtitles`, because no chart there says a story line. The first test case fails there for that reason only.
 - On the pier walk, Wren, Lu and Declan are figures of their own (`BP_Megavan_NPC_*`), not crew. The first version didn't know that and played their lines at the camera. Fixed on Dec 28: they now speak from their own figures when they are within 8 m.
 - Never put a Wwise event track on Tony's Voice component. Post the event on the actor.
 - `ANC_NWS_004` was redone on Dec 28 with its new words. `DEC_OTR_071` still says "Next-generation" where the script says "Next-gen"; a new take is recorded and waits outside Wwise for the scene.
@@ -71,15 +73,13 @@ With the last run and the quiet walk in: voices 12 of 12, the last run's talk 8 
 
 Dec 29: guards who shout first, 16 of 16 lines match their step (yard level). Lu's box: all 35 lines play, and four goes in the real docks, one of them a whole hack to the walk through the gate, had them at the right moments. The lines after taking down the guard near Lu (`GAB_RID_005`, `WRN_RID_003`, `LU_RID_019`) haven't been reached in play yet.
 
+Jan 1, real docks, after Jordan's new lines went in: played in parts from the landing to the getaway. No line was missing or refused, and every scene's lines came one after the other at their times. The 12 Gate 1 lines and the generator cutscene's lines show their words again. Read from the log and pictures; nobody has judged the new takes by ear.
+
 **In 5.9, Python reads a Level Sequence Actor's player as `sequence_player`.** `get_sequence_player()` doesn't exist.
 
 ## Open
-- `LU_CTN_002` isn't recorded, because it says the island's name, which isn't settled.
-- **Sixteen recorded lines were reworded or cut in the scripts on Dec 28**, and the game still shows and says the old words. Seven are in Declan's pitch (`GAB_OTR_004`, `DEC_OTR_005`, `GAB_OTR_011`, `DEC_OTR_011`, `DEC_OTR_020`, `GAB_OTR_030`, `DEC_OTR_074`), which is timed to its recordings, so new takes go in together: see [[Declan's pitch voices build]]. The rest: `WRN_FOB_002`, `WRN_FOB_003`, `DEC_OUT_005`, `LU_FOB_002`, `GAB_FOB_006`, `WRN_WTC_005`, `PIL_FLY_001`, `GAB_FLY_001` (now Wren's line, so it needs Wren's voice) and `GAB_CHK_001` (cut).
+- **Declan's pitch keeps its old takes.** Seven lines reworded on Dec 28 (`GAB_OTR_004`, `DEC_OTR_005`, `GAB_OTR_011`, `DEC_OTR_011`, `DEC_OTR_020`, `GAB_OTR_030`, `DEC_OTR_074`) and three of the meeting (`WRN_FOB_002`, `WRN_FOB_003`, `DEC_OUT_005`) are timed and lip-synced to the old recordings in Tony's scenes. See [[Declan's pitch voices build]].
+- **The flight:** the pilot, Wren and Lu (`PIL_FLY_001`, `GAB_FLY_001`, `LU_FLY_001`) are ready in `FlightVoices.zip` but not in. In a first Play the docks' chart already talked over the flight film, so its talk has to start after the landing first.
+- **One clash seen:** jumping ahead to Gate 2, Gabe's "Next one's ours. Our guy should be there." started while Wren was still saying "One guard. Dwarf. Behind the cooler." Without the jump, Gabe's line came 7 s before Wren's.
 - **Subtitles during Lu's hack:** in the camera view they lie on top of the tuning bar, and in the gate panel they can't be seen. The hack's screen has to make room for them.
-- **Docks subtitles under Tony's rule** (commit 131, a trial of Tony's: in play only speakers within 30 m show, in a cinematic only that scene's words). Played in the docks on Jan 1:
-  - In normal play the story's words show. Lines that start with GABE, WREN or LU count as near.
-  - The Gate 1 and generator cutscenes play their voices without words. Their lines are on the chart `MC_GB_Docks`, spoken by one fixed point, `DG_Voice`, at the landing, and in a film the rule wants the speaker within 10 m of the camera.
-  - The fix ties that point to the player's camera. `/mnt/project-files/demo-voices/SubtitleRule.zip`, waiting to run.
-  - The voices aren't affected: hidden words stay in the subtitles' list, which is what the voices read.
 - Files: `/mnt/project-files/demo-voices/` (packages, `source/`, `record/` with the recording list, `results/`).
