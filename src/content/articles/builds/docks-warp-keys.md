@@ -70,4 +70,6 @@ Only in the real docks, alone or in the linked prologue.
 
 **Waiting to run (Jan 1), rehearsed outside Unreal only:** `docks-warps/DocksFilmKeys.zip`, right after the generator cutscene goes in ([[Demo plan: The generator before Gate 2]]). X in the cutscene ends it, with Lu at the access box. The next X goes on to just before Gate 2. X before the guard is down, and 9, still pass the whole scene, so the cutscene doesn't play.
 
+**Waiting to run too:** `prologue-chain/DocksBoatScene.zip` gives the three films after the ladder a press of X each, when they move into the docks' chart ([[Docks rough films]]). Its source, now the newest of both tools, is `prologue-chain/source-boat/`. It also holds the two rows of `DocksFilmKeys.zip`.
+
 Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the skip Blueprint as saved Dec 28), `source-gen/` (both as in Unreal since Dec 31), `source-held/` (with the held key fix, as in Unreal since Jan 1), `source-film/` (newest, with the cutscene's rows), pictures and logs in `results/`.
