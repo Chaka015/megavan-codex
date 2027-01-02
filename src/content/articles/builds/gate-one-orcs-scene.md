@@ -6,10 +6,13 @@ decisions:
   - date: 2026-12-28
     text: "The look over the yard at Gate 1 is a cutscene of about 47 seconds, with play before and after it. Block it out with stand-ins in the docks test copy only."
     quote: "Cutscene, then play (picked on a card)"
-summary: "The look over the yard at Gate 1: a cutscene of 50 seconds on the roof, with play before and after it, and four pairs of dosed orcs who never stop carrying containers. Jordan chose this version on Dec 28; the stand-in blocking is saved in the docks test copy."
+  - date: 2027-01-01
+    text: "The crew no longer runs right past the orcs: their truck moves between them and the crew's way, and the orcs work on its water side, in the real docks."
+    quote: "Build all of it (picked on a card about a clearer route through the docks)"
+summary: "The look over the yard at Gate 1: a cutscene of 50 seconds on the roof, with play before and after it, and dosed orcs who never stop carrying containers. Jordan chose this version on Dec 28. It is in the real docks with stand-ins; the orcs move to the far side of their truck next."
 aliases: ["Gate 1 orc scene", "The orcs and the container"]
 tags: ["production", "cinematics", "storyboards", "prologue", "docks"]
-fields: {"area": "Prologue: the docks", "level": "LVL_MV_GB_DocksGoals_Orcs, in the test copy LVL_MV_GB_DocksGoals", "status": "Approved for the test copy, Dec 28. Saved there the same day. A second pass for light and framing is saved too. Ready for Jordan to play", "lead": "Cinematics Lead", "updated": "2026-12-28"}
+fields: {"area": "Prologue: the docks", "level": "LVL_MV_GB_DocksGoals_Orcs, part of the real docks since Dec 31 and of the old test copy", "status": "In the real docks. Move to the water side of the truck: approved Jan 1, package ready, not run in Unreal yet", "lead": "Cinematics Lead", "updated": "2027-01-01"}
 related: ["The first gate", "Docks cutscene storyboards", "Docks goals test: the walk and Gate 1", "Demo plan: Docks goals (Dec 26)"]
 gallery: [{"src": "/images/gate-one-orcs-scene/boards.jpg", "caption": "Nine outline boards: what is a cutscene and what is played.", "kind": "concept", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-storyboards/gate1-orcs/"}, {"src": "/images/gate-one-orcs-scene/plan.jpg", "caption": "The same scene from above: who moves where.", "kind": "map", "status": "Working", "date": "2026-12-28", "source": "/mnt/project-files/docks-storyboards/gate1-orcs/"}]
 ---
@@ -17,6 +20,26 @@ gallery: [{"src": "/images/gate-one-orcs-scene/boards.jpg", "caption": "Nine out
 Jordan played the test copy on Dec 28: "we've got to plot out this whole scene these orcs moving around and more of the orcs moving around with the container", "we're lacking clarity in this moment", "part of that whole thing should have a cutscene". Jordan also climbed up as Wren, saw Gabe and Lu stay at the foot of the stairs, and asked if they should be up there too.
 
 Today three stand-in orcs stand still there, and the crew talk about a container that isn't on screen. On Dec 28 Jordan chose "Cutscene, then play" for the test copy. The details below are Claude's. On Miro: [the boards](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694424504432) and [the plan](https://miro.com/app/board/uXjVEIc4HjA=/?moveToWidget=3458764694424504433).
+
+## The move to the water side (approved Jan 1, not run in Unreal yet)
+Jordan played the real docks on Jan 1 and felt the crew shouldn't run right by all the orcs. On a card Jordan chose "Build all of it": the truck `Veh_Semi_03` moves between the two, and the crew walks behind it. The goals thread's package moves the truck; `gate1-orcs/unreal/Gate1Orcs_3.zip` runs straight after it and moves the orcs. **Until then the tables below show what is in Unreal now.** What changes, in yard cm:
+
+| What | New place |
+|---|---|
+| Truck | s 11180 to 13080, d 3620 to 3980, nose to Gate 1. The crew walks at d 4150 |
+| Lift | Beside the trailer, centred on (11510, 3440) |
+| Carry | Along s 11850, from d 2900 to 1680 |
+| Walk back | Along s 11300, then a wait at about (11300, 2700) until the next pair has swung its container clear |
+| Set down and hook | As before, d 1680 |
+
+Three pairs instead of four; a round takes 84 seconds and a container still crosses every 28. The cutscene stays 50.0 s, and every shot and line keeps its time. Cameras that change, in Unreal cm:
+
+| Board | Camera | Looks at | Lens |
+|---|---|---|---|
+| 4 | the same | follows the container | 80 |
+| 5 | (43122, 26604, 290) | (41125, 25562, 215) | 24 |
+| 6 | the same | (41446, 25526, 178) | 760 |
+| 8 | the same | (42795, 27422, 110) | 26 |
 
 ## Beats
 | # | | What happens | Seconds |
@@ -62,8 +85,8 @@ Unreal cm in the docks, lens as full-frame mm.
 | 7 | (44248, 27454, 672) | (44610, 27458, 702) | 34 |
 | 8 | (45133, 27520, 850) | (42744, 27531, 110) | 26 |
 
-## In Unreal (saved in the docks test copy, Dec 28)
-Built by `gate1-orcs/unreal/Gate1Orcs.zip`. The mission chart in `docks-goals/DocksGateScene.zip` plays the cutscene. The real docks have none of this.
+## In Unreal (test copy Dec 28, real docks Dec 31)
+Built by `gate1-orcs/unreal/Gate1Orcs.zip`. The mission chart in `docks-goals/DocksGateScene.zip` plays the cutscene. On Dec 31 both joined the real docks (`docks-goals/front/DocksFront.zip`), which share this sublevel with the test copy.
 
 | Piece | What it is |
 |---|---|
@@ -98,4 +121,4 @@ Things to know when working on it:
 - A lamp's light fades to nothing at its reach, so set the reach well past the face it lights.
 
 ## Files
-`/mnt/project-files/docks-storyboards/gate1-orcs/`: both sheets, single boards, the art review, the drawing scripts, and in `source/motion/` the scripts that make the orcs move (`move.py` is the path and timing, `bake.py` makes the clips).
+`/mnt/project-files/docks-storyboards/gate1-orcs/`: both sheets, single boards, the art review, the drawing scripts, and in `source/motion/` the scripts that make the orcs move (`move.py` is the path and timing, `bake.py` makes the clips). The newest versions, for the water side, are in `source/motion-3/`; `shotview.py` there previews every shot and the crew's walk in the docks model.
