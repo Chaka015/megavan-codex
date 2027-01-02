@@ -34,4 +34,4 @@ The drawing uses a copy of the [[Crown Mountain]] model. The cable cars from [[P
 ## Open
 - The four weapons, the sky chains, and how the tunnel is cut off.
 - Whether the mountain has any mounted guns. That waits for [[The history of weapons]].
-- Whether elves ever came at the dwarves from the air, which is what the chains are for.
+- Which skirmish the sky chains came from. Everyone has fought at some point (Jordan, Jan 1), so an elven dive on the mountain is possible, but it is not settled.
