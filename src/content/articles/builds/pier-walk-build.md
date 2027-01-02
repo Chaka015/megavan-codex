@@ -14,6 +14,8 @@ source: "Thread \"Make the pier walk playable\" (Dec 23)"
 
 A rough version for judging pace and layout. The beats are Jordan's (see Prologue story). The route, triggers and grey pieces are Claude's working choices, and every spoken line is an unreviewed draft shown as text.
 
+> [!note] **One line behind the script since Jan 1.** Jordan cut Gabe's "Still alive, then." (`GAB_OUT_001`) from the start of the walk. The level still plays it until `MC_PW_Walk` is updated.
+
 ## Version 6, the current script, in the level since Dec 29
 Jordan opened the pier on Dec 29: "i believe pier is totally available so make all the updates needed there tonight". Everything here is Proposed. The words are the script's, as Jordan edited it on Dec 28 ([[The walk to the checkpoint]]).
 
