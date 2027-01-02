@@ -24,7 +24,7 @@ Scripted and with simulated keys, so nobody has judged the feel yet.
 - **Too gentle.** A sprinting player reaches the boat unhurt on both ways, and the soldiers behind never came closer than about 20 m. That was before the boss light.
 - **Left Ctrl is a trap while pinned.** One tap carried Gabe 2.8 m, out from behind the cab, and cost 60 of 100 health.
 - After everybody goes down past the split, it starts again at the split.
-- Reaching the ladder sets the fact `GB.Getaway.AtLadder`, for the linked prologue.
+- Reaching the ladder sets the fact `GB.Getaway.AtLadder`. The boat's films follow it ([[Docks rough films]]).
 
 ## On Tony's mission chart
 **Ran in Unreal on Dec 25:** 29 of 29 checks, the older run test 8 of 8 on both ways, and it plays with simulated keys in 53 seconds. After a wipe past the split it starts again at the split with the light awake.

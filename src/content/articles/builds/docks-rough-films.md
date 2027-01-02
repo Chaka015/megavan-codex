@@ -55,3 +55,5 @@ Each film is one Level Sequence with the movie on a media track, the sound on an
 To record the game's sound from a script: Unreal only writes recordings under `Saved/BouncedWavFiles`, and the editor mutes itself in the background unless background audio is on.
 
 **Where they go afterwards.** In [[Prologue link: pier to boat in one Play]] each film takes the place of one card, with no new steps. When mission charts take over that list, the same sequences move into the charts.
+
+**At the end of the docks (Jan 1, rehearsed outside Unreal, not in yet).** Jordan played the docks on their own, reached the boat, and no scene came: the docks' mission chart only printed a line there, and the films belonged to the linked prologue. `DocksBoatScene.zip` in `/mnt/project-files/prologue-chain/` puts the getaway, the end scenes and the phone into the docks' own chart, one after the other, and takes them out of the link. So they play once, however you start. From the ladder on, nobody can hurt or move the crew and the display is off. The picture stays black after the last film. The chart then sets `Story.docks_boat_over`.

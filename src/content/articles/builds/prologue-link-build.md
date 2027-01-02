@@ -126,6 +126,7 @@ In and saved on the night of Dec 31, together with step 6 of [[Moving the docks 
 - On the start card, 5 opens the docks before Gate 2 (`?Warp=3`) and 6 opens them behind the cab (`?run=1`).
 - Going down in the last run starts again there. The level opens again with the step number of the flight film, so the link moves on to the play step whenever the address holds `run` or `cp`.
 - If the last run doesn't restart itself within 1.5 seconds, the link does, with `?run=1`.
+- **Waiting to run (Jan 1):** the last three films move into the docks' own chart, so they also play when the docks are started on their own. The link then waits for `Story.docks_boat_over` and shows only its end card. `DocksBoatScene.zip`, source in `source-boat/`.
 
 ## Questions for Tony
 The open ones (facts between levels, restarting at a named place, what starts the pitch) are in the list on [[Moving our missions onto Tony's architecture]].
