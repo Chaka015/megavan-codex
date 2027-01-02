@@ -30,7 +30,7 @@ The idea and its purpose are Jordan's (Jan 1, 2027). **The rules, formats and li
 ## A first list
 | # | Working title | Length | What happens | What it tells us |
 |---|---|---|---|---|
-| 1 | Pete | 90 s | An orc and an elf agree on a lie over two bodies ([[Two Signatures]]) | How the peace is kept |
+| 1 | Pete | 2 min | An orc and an elf agree on a lie over two bodies ([[Two Signatures]]) | How the peace is kept |
 | 2 | The First One | 4 min | The same two, nineteen years earlier, with her brother on the ground | What the peace cost |
 | 3 | Shift Change | 60 s | [[Duff]] counts a dosed crew out at the end of a night, and the count is one short | How a shift boss ends up with the dragons |
 | 4 | Swear for Me | 2 min | A dwarf stands under the hanging weight in Korund and swears for a human they aren't sure of | What an oath costs |
@@ -42,7 +42,7 @@ Number 5 leans toward a secret: it should show that the job is too perfect, and 
 
 ## Testing it cheaply
 1. Jordan picks the duo and marks up the script.
-2. Rough drawn panels for "Pete", timed, no voices. If it doesn't hold attention in grey, paint won't save it.
+2. Rough drawn panels for "Pete", timed, no voices (done Jan 1, on [[Two Signatures]], waiting on Jordan). If it doesn't hold attention in grey, paint won't save it.
 3. Paint the two faces and lock them.
 4. Voices only after Jordan has reviewed the script, then sound and the finished cut.
 

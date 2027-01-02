@@ -8,6 +8,7 @@ tags: ["orcs", "elves", "history", "shorts"]
 fields: {"kind": "Duo and story idea"}
 related: ["World shorts", "Orcs", "Elves", "Faiths", "The elven homeland", "The labour camps", "The doctrine of waiting"]
 source: "Jordan's idea, Jan 1, 2027; the characters and story are Claude's proposals"
+gallery: [{"src": "/images/two-signatures/pete-rough-panels-v1.jpg", "caption": "\"Pete\", rough panels v1: 18 shots with their lines, drawn for timing only. Faces, clothes and setting are stand-ins.", "kind": "concept", "status": "Exploration", "date": "2027-01-01", "source": "project files, world-shorts/pete/"}]
 decisions: [{"date": "2027-01-01", "text": "Explore an orc and elf friendship: a hardened, uncomfortable duo. Ray and Lu are not that pair, because both are softer.", "quote": "I'd like to explore the idea of an orc and elf friendship. that sounds interesting to me. the ray/lu dynamic is not the right one due to their characters - they're both a bit softer - i'm thinking more hardened, uncomfortable duo storyline."}, {"date": "2027-01-01", "text": "Of the three pairings, develop \"Two who sign the peace\" (Harrow and Ilveth) first. Picked on a decision card."}]
 ---
 Jordan asked for the duo (Jan 1, 2027). Jordan then picked this pairing to develop first. **The details on this page are still Claude's proposals**, waiting on Jordan. The names are placeholders.
@@ -48,60 +49,73 @@ So Harrow works beside the woman who killed her brother. Ilveth, whose people tr
 - **The watcher and the camp girl.** An elf who stood on a ridge and counted heads at a labour camp, and did nothing. The orc granddaughter of someone in that count needs the number. Saddest and smallest; one story, not a series. It needs the camps to have ended within an elf's lifetime.
 - **The collectors.** A [[The dragon syndicate|syndicate]] enforcer and a [[Coven]] elf who collect debts together. Each is paid to report on the other, and both know it. Closest to the game's plot and the most fun, but nearer to Lu's world and to crime stories people have seen.
 
-## First script: "Pete" (about 90 seconds, unreviewed draft)
+## First script: "Pete" (about two minutes, second draft, unreviewed)
 It is kept here and not with the game's scenes, so it doesn't enter the game's story or voice list.
 
 > **EXT. LOG BOOM, THE ELVEN BORDER. DAWN. RAIN.**
 >
-> *Two bodies under tarps, side by side. HARROW lifts the corner of each and looks. ILVETH stands over a folding table with a pen and one sheet of paper.*
+> *Two bodies under tarps, side by side. HARROW, kneeling, lifts a corner and looks. ILVETH stands at a folding table with one sheet of paper.*
 >
 > **HARROW:** How old's yours?
 >
 > **ILVETH:** Fifty-one.
 >
-> **HARROW:** So, a kid.
+> **HARROW:** Hell. That's a kid, for your people.
 >
-> **ILVETH:** Yes. Yours?
+> **ILVETH:** He had only just come home. And yours?
 >
-> **HARROW:** Nineteen. So, a man.
+> **HARROW:** Nineteen. Five years on the crews.
 >
 > *Rain on the tarps.*
 >
 > **ILVETH:** Mine shot first.
 >
-> **HARROW:** Didn't ask.
+> **HARROW:** I didn't ask you that.
 >
-> **ILVETH:** It is what happened.
+> **ILVETH:** I was sent to write down what happened.
 >
-> **HARROW:** There's forty men up that road waiting to hear what happened.
+> **HARROW:** There's forty men up that road waiting on what happened. So have a think.
 >
-> *Smoke from a camp above the trees. Ilveth looks at it. She writes one line and turns the page around.*
+> *Smoke from a camp above the trees. Ilveth writes, and turns the page around.*
 >
 > *ON THE PAGE: "The boom broke in the night. Both drowned."*
 >
 > **HARROW:** That's what we put last time.
 >
-> **ILVETH:** It was a different river.
+> **ILVETH:** No. Last time it was ice.
 >
-> *Harrow signs. Ilveth signs. Harrow gets the orc boy up over her shoulder, and stops. Ilveth is trying to lift the elf boy alone, and can't. Harrow puts out her free hand and takes his collar. They drag and carry, badly, toward the road.*
+> *They sign. Harrow gets the orc boy over her shoulder, and stops. Ilveth is trying to lift the elf boy alone, and can't. Harrow takes hold of him with her free hand. They carry him between them toward the road.*
 >
-> **ILVETH:** What was his name?
+> **ILVETH:** What was he called?
 >
 > **HARROW:** Pete.
 >
 > **ILVETH:** Pete what?
 >
-> **HARROW:** What's it to you?
+> **HARROW:** What do you want it for? It's not going on the paper.
 >
-> **ILVETH:** I'd like to get it right.
+> **ILVETH:** No.
 >
-> *Harrow looks at her for the first time. Keeps walking.*
+> *They walk. A long way, nothing said.*
 >
-> **HARROW:** Pete Mallory.
+> **HARROW:** Mallory.
 >
-> *Ilveth says it under her breath, twice, the way you'd put something away. Cut to black.*
+> *She looks at Ilveth.*
+>
+> **HARROW:** Two Ls.
+>
+> *Cut to black.*
 
-The ages do some of the worldbuilding: 51 is an elf just past [[The year out]]. Nobody explains why Ilveth wants the name.
+51 is an elf just back from [[The year out]]. Nobody explains that, or why Ilveth wants the name.
+
+### What changed in the second draft
+Claude's own check against the Lead Writer's craft notes and the Script Reader's list (Jan 1, 2027). It was a self-check, not a fresh reader.
+- **They sounded alike.** Both traded clipped comebacks. Harrow now talks more, and like somebody off a timber crew. Ilveth is exact.
+- **Two lines were too clever.** "So, a man." is gone. "It was a different river." became "No. Last time it was ice.", because Ilveth would correct her, and it says how often they do this.
+- **The ending explained itself.** Ilveth no longer says why she wants the name or repeats it under her breath. Harrow spells it for her instead.
+
+### Rough panels and silent cut
+Eighteen panels, timed to 2:00 with subtitles and no sound. They test the story and the timing only: the bodies are stand-ins and nobody's look is designed. Files: project files, `world-shorts/pete/` (the film is `pete-silent-cut-v1.mp4`).
 
 ## Open
 - Whether orcs log on or near the elven border. Timber is the homeland's big argument, so it fits, but nobody has settled it.
