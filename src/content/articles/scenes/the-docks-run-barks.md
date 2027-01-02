@@ -1,7 +1,7 @@
 ---
 title: "The docks run: barks"
 type: scene
-voice: {code: BRK, used: {ANY: 1, CRW: 5, DWA: 8, DWK: 25, GAB: 12, GOB: 7, GRD: 49, HUM: 9, LU: 28, SEC: 5, WRN: 25}}
+voice: {code: BRK, used: {ANY: 1, CRW: 5, DWA: 8, DWK: 25, GAB: 14, GOB: 7, GRD: 49, HUM: 9, LU: 29, SEC: 5, WRN: 26}}
 canon: Proposed
 summary: "Writer pass 2 (Dec 24): the short lines for the yard between the first and second gates: the split crew on comms, the guards, the orc dock workers, and the lines for being pinned at the truck."
 tags: ["prologue"]
@@ -142,6 +142,17 @@ New on Dec 30, for the security test area only. Jordan asked for the worker to c
 | Revived | Gabe / Wren / Lu | "I'm good. I'm good." # vo: GAB_BRK_009 (Gabe) · "Thanks." # vo: WRN_BRK_017 (Wren) · "That was unpleasant." # vo: LU_BRK_022 (Lu) |
 | Bled out, out for the mission | any of the three | "He's out. Keep moving." # vo: CRW_BRK_004 / "She's out. Go!" # vo: CRW_BRK_005 |
 
+## Finding the way
+
+New on Jan 1, 2027, for the clearer route Jordan chose ("Build all of it"). Each plays once, in this order.
+
+| Trigger | Speaker | Variants |
+|---|---|---|
+| Just inside Gate 1, with the orcs at work ahead | Gabe | "Don't cut across them. We go behind the truck." # vo: GAB_BRK_013 |
+| The first green lamps come into view | Wren | "See the green lamps? That's the way the workers walk." # vo: WRN_BRK_026 |
+| The corner, looking along the fence | Lu | "There's a box at the end of this fence. It opens the next gate." # vo: LU_BRK_029 |
+| Through Lu's gate | Gabe | "Next one's ours. Our guy should be there." # vo: GAB_BRK_014 |
+
 ## The split, on comms
 
 Wren is up on the containers and the others are on the ground. These follow the five beats in [[Prologue story]], section 6, in order. Each plays once.
@@ -164,6 +175,7 @@ Wren is up on the containers and the others are on the ground. These follow the 
 ## Writer notes
 
 - **Reworked Jan 1, 2027** after Jordan played the docks. Old and new lines side by side, with the reasons: [[Docks dialogue review (Jan 1)]]. Jordan is editing from here.
+- **Finding the way:** Lu says what the box does here and again at the gate in [[Riding the cameras]]. If both feel like too much in play, cut one. Ray already has lines for a player who stops or wanders in [[The quiet walk]].
 - **Built on:** Gameplay Design sections 9 to 15 (guard tiers, a found unconscious guard raises suspicion, a found dead one raises the alarm, bystander orcs flee and report, pinned down forces a swap to Wren, Lu hacks gates, cameras and spotlights, takedowns are lethal or not).
 - **From Jordan, Dec 23:** the five beats of the split; Wren's silenced shot; Lu slowing the light instead of shooting it out, so nobody notices.
 - **Every line is proposed.** Placeholder numbers in the systems, such as the 4-second hack, are not mentioned in any line, so tuning them won't break the script.

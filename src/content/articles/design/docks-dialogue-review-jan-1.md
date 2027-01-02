@@ -249,7 +249,7 @@ Only the lines that change.
 - Lu said "I've checked" about Gate 2 before he had looked at it.
 
 ## New lines that show the way
-These go with the new route that is being planned after the same play notes. Jordan hasn't answered on that plan yet, so these four are not in the scripts.
+These go with the clearer route, which Jordan chose on Jan 1 ("Build all of it"). They are now in [[The docks run: barks]] under Finding the way, for Jordan to edit there.
 
 | Who | Now | New | Line |
 |---|---|---|---|
