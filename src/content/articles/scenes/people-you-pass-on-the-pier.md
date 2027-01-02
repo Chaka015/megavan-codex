@@ -30,6 +30,9 @@ related:
   - Otter forecourt build
 decisions:
   - date: 2027-01-01
+    text: "The first dwarf businessman stays in the coffee cart queue, and the new one is added beside him. The same goes for the shipwright: the new one is an extra dwarf and the old one is kept."
+    quote: i like the dwarf. don't swap. add with the new guy.
+  - date: 2027-01-01
     text: "Four goth punks join the pier with a dog and an 80s stereo: two humans, an orc and a dwarf. They take over the one-eyed dog from the deckhand, by the noodle cart. They get built one at a time, each shown to Jordan."
     quote: sounds good
   - date: 2027-01-01
@@ -209,12 +212,19 @@ In the level since Dec 30, standing still, with no lines. The eighth, the first 
 | Who | Where they stand | Name in Unreal |
 | :-- | :-- | :-- |
 | Orc office man | Coffee cart queue | `PromOffice` |
-| Dwarf businessman | Coffee cart queue | `TownDwarfMan` |
+| Dwarf businessman, the first one | Coffee cart queue | `TownDwarfMan` |
+| Dwarf businessman in a red clan coat, new on Jan 1 | Coffee cart queue, behind the first | `TownDwarfMan2` |
 | Elf ferry steward | Café tables | `PromSteward` |
 | Elf man, made as the tape seller | Café tables | `TownElfMan` |
 | Elf woman in a pale raincoat | The fountain | `TownElfWoman` |
 | Orc fishmonger | The market, by the REPAIRS booth | `TownOrcFishmonger` |
 | Dwarf woman, made as the charm seller | The market, south end | `TownDwarfWoman` |
+
+![The coffee cart queue, with both dwarf businessmen](/images/people-you-pass-on-the-pier/dwarf-businessmen.jpg)
+
+**The two businessmen.** The new one has the carved dwarf face, a dark red clan coat with brass clasps under a camel overcoat, pinstripe trousers and a mobile phone on his belt. Jordan kept the first one beside him. Both wear camel coats; a dark green one for the first is only a suggestion so far. The new one should only stand, because his coat hem folds sharply when he walks. His standing movement and skeleton are temporary, for Tony to check.
+
+**The ground.** The walk is at 12 cm here, and 13 cm by the fountain, not 2 cm. Seven of the townspeople stood with their shoes in the ground until they were raised on Jan 1. Measure the floor before placing anyone.
 
 **The spots.** The coffee cart is on the promenade's south edge, with a Black Seam sign on its back door and five folding café tables. The fountain is the eight-sided one in the middle of the plaza.
 

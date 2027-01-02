@@ -73,7 +73,7 @@ Jordan approved all seven. Six are built and saved in Unreal (`/Game/Megavan/Cha
 | Orc fishmonger, stall | 192 cm | 60,864 | Fixed after the Unreal test (eyes and tusks) |
 | Dwarf charm seller, stall | 137 cm | 59,658 | Fixed after the Unreal test (hair loops, a patch on her neck) |
 | Elf tape seller, stall | 188 cm | 62,170 | Art Director: ready to place behind a stall. Has a ponytail, where the approved picture has loose hair |
-| Dwarf businessman, passer-by | 140 cm | 75,000 | Fixed after the Unreal test (shoes when walking) |
+| Dwarf businessman, passer-by | 140 cm | 75,000 | On the pier since Dec 30. A second, more dwarven one joined him on Jan 1: [[People you pass on the pier]] |
 | Elf woman in a pale raincoat, passer-by | 180 cm | 75,000 | Fixed after the Unreal test (fringe, shoes) |
 | Young orc in a track jacket, passer-by | | | Not made. Gemini and Meshy both declined his picture |
 
