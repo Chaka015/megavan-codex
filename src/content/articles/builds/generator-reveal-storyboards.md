@@ -2,7 +2,7 @@
 title: "Generator reveal storyboards"
 type: "build"
 canon: "Proposed"
-summary: "Fifteen boards for the generator scene before Gate 2: a 44 second cutscene from the dwarf guard's knockout to Lu's hack, which is where Jordan wants play to start again. Jordan approved it on Jan 1. The Unreal package is written and has not run yet."
+summary: "Fifteen boards for the generator scene before Gate 2: a 44 second cutscene from the dwarf guard's knockout to Lu's hack, which is where Jordan wants play to start again. Jordan approved it on Jan 1. It is saved in the docks since Jan 1 and starts by itself after the takedown. The acting is temporary."
 decisions:
   - date: 2027-01-01
     text: "The lines and the cut work. Build the cutscene in Unreal, up to where the hack starts."
@@ -15,9 +15,9 @@ decisions:
     quote: "a dialogue line from him saying something like 'we don't have to solve every problem with a bullet.'"
 aliases: ["Generator boards", "Generator reveal film"]
 tags: ["production", "cinematics", "storyboards", "prologue", "docks"]
-fields: {"area": "Prologue: the docks", "level": "LVL_MV_Prologue_Docks", "status": "Start and end decided by Jordan, Jan 1. Lines and cut approved, Jan 1. Unreal package written, not run yet", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2027-01-01"}
+fields: {"area": "Prologue: the docks", "level": "LVL_MV_Prologue_Docks", "status": "Start and end decided by Jordan, Jan 1. Lines and cut approved, Jan 1. In the docks since Jan 1. Jordan hasn't played it yet", "lead": "Cinematics Lead (Claude); Tony directs the cameras; Jordan frames the final ones", "updated": "2027-01-01"}
 related: ["The generator", "Demo plan: The generator before Gate 2", "Docks cutscene storyboards"]
-gallery: [{"src": "/images/generator-reveal-storyboards/film-or-play.jpg", "caption": "The comparison Jordan was shown. The answer was a cutscene, and a longer one than drawn here.", "kind": "concept", "status": "Superseded", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/"}, {"src": "/images/generator-reveal-storyboards/boards.jpg", "caption": "Fifteen boards: twelve of cutscene, three of play.", "kind": "concept", "status": "Working", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/"}, {"src": "/images/generator-reveal-storyboards/the-torch.jpg", "caption": "Board 006: the cutscene starts on the dwarf's torch.", "kind": "concept", "status": "Working", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/"}, {"src": "/images/generator-reveal-storyboards/the-lit-lane.jpg", "caption": "Board 030: the whole lane runs off one generator.", "kind": "concept", "status": "Working", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/"}]
+gallery: [{"src": "/images/generator-reveal-storyboards/in-the-docks.jpg", "caption": "Six shots from the docks, second run. Temporary acting.", "kind": "capture", "status": "Working", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/unreal/"}, {"src": "/images/generator-reveal-storyboards/film-or-play.jpg", "caption": "The comparison Jordan was shown. The answer was a cutscene, and a longer one than drawn here.", "kind": "concept", "status": "Superseded", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/"}, {"src": "/images/generator-reveal-storyboards/boards.jpg", "caption": "Fifteen boards: twelve of cutscene, three of play.", "kind": "concept", "status": "Working", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/"}, {"src": "/images/generator-reveal-storyboards/the-torch.jpg", "caption": "Board 006: the cutscene starts on the dwarf's torch.", "kind": "concept", "status": "Working", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/"}, {"src": "/images/generator-reveal-storyboards/the-lit-lane.jpg", "caption": "Board 030: the whole lane runs off one generator.", "kind": "concept", "status": "Working", "date": "2027-01-01", "source": "/mnt/project-files/docks-storyboards/generator/"}]
 ---
 ## What this is
 Jordan, Jan 1: "Cutscene from knockout to hack - from the hack and on Should be playable". The player takes the dwarf out, the cutscene takes over as he goes down, and play starts again on Lu's board. Where it starts and ends is settled. How each shot is framed is Claude's proposal, and Jordan frames the final cameras.
@@ -50,13 +50,13 @@ Unreal cm in the docks, where the camera starts. Lens as full-frame mm; multiply
 | 100 | Play | Past all their backs in the dark | As in play |  | (32152, 21875, 105) | (33185, 22240, 112) | 25 |
 
 ## How it hands over
-Agreed on Jan 1 with the thread that built the playable scene. Its part ships inside the cutscene's package. Everything here has been tried outside Unreal only.
+Agreed on Jan 1 with the thread that built the playable scene. Its part ships inside the cutscene's package. It works in the docks since Jan 1.
 
 | | |
 |---|---|
-| Starts | On `Docks.Generator.GuardDown`, within about 0.2 s of the knockout, and only if the new fact `Docks.Generator.Calm` is true: nobody searching, no alarm, camera and generator untouched. Once only |
+| Starts | On `Docks.Generator.GuardDown`, 1.2 s after the knockout, so he is on the ground at the first picture, and only if the fact `Docks.Generator.Calm` is true: no real trouble (see In Unreal), camera and generator untouched. Once only |
 | No calm | No cutscene. Everything stays playable, as now |
-| While it runs | The chart holds `Docks.Generator.Film` true: guards and Camera Four build up no notice, and nobody finds the dwarf |
+| While it runs | The chart holds `Docks.Generator.Film` true: guards, cameras and searchlights build up no notice, and nobody finds the dwarf |
 | Who is on screen | The real crew, not doubles. `BP_MV_GB_GenScene` holds them still, unhurt and without input, and puts them on their marks at the end |
 | Ends | Behind Lu, in the player's camera. The chart sets `Docks.Generator.FilmOver`; the crew is placed on black, the player becomes Lu and `Docks.Generator.CrewSet` is set; then the chart sets `Docks.Generator.PlugIn` and the board opens by itself |
 | Lu stands at | (32489, 23543), yaw -65, facing the box |
@@ -65,8 +65,8 @@ Agreed on Jan 1 with the thread that built the playable scene. Its part ships in
 
 090 repeats 030 exactly, so the only thing that changes is the light.
 
-## The Unreal package
-Written Jan 1, rehearsed outside Unreal, **not run in the docks yet**: `docks-storyboards/generator/unreal/GeneratorFilm.zip`, with a README. The mission chart's part (`docks-goals/generator/DocksGenFilm.zip`, which also gives the first goal new words) and the skip key's (`docks-warps/DocksFilmKeys.zip`) run straight after it.
+## In Unreal
+**Saved in the docks on Jan 1.** In Play it started after a takedown with F, showed its subtitles and ended as Lu with the board open. Skipping with X ends the same way, and Gabe walks again afterwards. Packages: `docks-storyboards/generator/unreal/GeneratorFilm.zip`, then `GeneratorFilm2.zip`. The mission chart's part is `docks-goals/generator/DocksGenFilm.zip`, the skip key's `docks-warps/DocksFilmKeys.zip`. Not in Diversion.
 
 | | |
 |---|---|
@@ -74,10 +74,13 @@ Written Jan 1, rehearsed outside Unreal, **not run in the docks yet**: `docks-st
 | Scene Blueprint | `BP_MV_GB_GenScene`, in the sublevel `LVL_MV_GB_DocksGenFilm` |
 | New in the lane | An orange cable and two work lights, which go dark with the generator |
 | Temporary acting | `DocksGenFilm/TEMP_StandInActing`. `wipe_acting()` in `gen_film.py` takes it out of every shot, for Tony |
-| Also changes in play | A guard who stays at his post, like the dwarf, turns to a sound and no longer walks to it |
+| Also changes in play | A guard who stays at his post, like the dwarf, turns to a sound and no longer walks to it. The dwarf falls when he is knocked out, and never wakes |
+| No film when | A guard is sure of you, shouting or on the radio, a low alert is on, or an alarm is older than 3 seconds. Then the scene stays playable, as before |
+| While it runs | All four security cameras and the searchlights reach nobody, and get their range back at the end |
 
 ## Still to watch
-- The dwarf's body lies where he falls in play, and may slide from where the first two shots expect it.
+- If a camera saw Gabe just before the takedown, the "last seen" shadow shows for the first second or two of the film.
+- In shot 060 a guard on his round can stand in front of the generator.
 - The guards and workers keep walking and digging, so play picks up where the film stops.
 - Body acting for the stop, the pull back and the walk to the box is Tony's. Temporary stand-ins are fine if Tony knows.
 
