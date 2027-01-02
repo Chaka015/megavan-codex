@@ -17,6 +17,7 @@ The Weapons Director looks after what weapons are in this world: who carries wha
 **History** (Jordan, Dec 31)
 - [[Dwarves]] discovered gunpowder. [[Humans]] learned it from them.
 - [[Elves]] excelled at the bow and at flight-based weapons. That means arrows and darts, and elves who fly themselves. See [[Elven flight]].
+- Every people has fought the others in brief skirmishes, more when they were divided. Now they are organized, they need diplomacy (Jordan, Jan 1). So weapons and defences should look like the result of old skirmishes, not of one great war between peoples.
 
 **The crew**
 - **Gabe:** pistol or SMG ([[Gameplay design: Roles]]). The prototype's M1911 is what he fires today.
@@ -43,7 +44,7 @@ The Weapons Director looks after what weapons are in this world: who carries wha
 ## Proposed (Claude, waiting on Jordan)
 > - Every mounted gun has a job: name what it covers, and check that it can swing far enough to reach it.
 > - Guns never cross each other, point at their own side or sit in front of a lit window.
-> - On hold until the history is settled: the last two points here.
+> - Ready to draw as concepts since Jan 1, now the history is clearer: the last two points here.
 > - Giant guns may be far bigger than real ones, but keep real proportions: long and slim, in plain steps.
 > - On the fortress, each harbour tower gets one large turning turret in place of its two rings of fixed guns.
 
@@ -70,7 +71,7 @@ Sheets are in the gallery, with a person for scale. A separate Art Director pass
 > **[[Dwarves]].** Clan hammer, tunnel gun, powder can and drum gun, plus how Crown Mountain defends itself: see [[Dwarf weapons and defences]].
 
 ## Proposed: how weapons developed
-The story from thrown spears to 1989 has its own page: [[The history of weapons]]. In short: humans beat the orcs without guns, the camps gave them forges, dwarves gave them gunpowder, and elves made them look up. Only the facts under Settled are Jordan's; the rest waits on Jordan.
+The story from thrown spears to 1989 has its own page: [[The history of weapons]]. In short: humans beat the orcs without guns, the camps gave them forges, dwarves gave them gunpowder, elves made them look up, and organization turned skirmishes into diplomacy. Only the facts marked with Jordan's name are Jordan's; the rest waits on Jordan.
 
 ## Open
 - How orc rule actually ended.

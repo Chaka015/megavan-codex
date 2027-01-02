@@ -26,7 +26,7 @@ Elves mastered flight in two ways (Jordan, Dec 31): the flight of arrows and dar
 
 > **Weapons:** arrows that glide, darts shaped like spinning maple seeds that fall in silence, and bows short enough to shoot in mid-air.
 >
-> **The answer to it:** humans learn lookouts, nets, searchlights and guns that point up. That could explain the high guns and lights on the [[Point Grey fortress]].
+> **The answer to it:** skirmishes with elves were brief, never one big war (Jordan, Jan 1), but they were enough for humans to learn lookouts, nets, searchlights and guns that point up. That could explain a few high guns and lights on the [[Point Grey fortress]].
 >
 > **By 1989:** an old elven tradition, and a thrill sport for rich young elves.
 

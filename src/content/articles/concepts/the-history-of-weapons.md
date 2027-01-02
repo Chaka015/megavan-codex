@@ -6,7 +6,8 @@ summary: "How each people's weapons grew out of everyone else's, from thrown spe
 aliases: ["Weapons history", "Human weapons history", "History of human weapons", "Gunpowder"]
 tags: ["history", "weapons", "humans", "dwarves", "elves", "orcs"]
 related: ["Weapons direction", "Elven flight", "The fall of orc rule", "The labour camps", "The human-dwarf alliance", "The doctrine of waiting", "Point Grey fortress"]
-source: "Jordan, Dec 31, 2026, with Claude's proposals"
+decisions: [{"date": "2027-01-01", "text": "All the peoples have fought each other at some point, in brief skirmishes, more of them when each people was divided and less organized. Now that they are organized they need diplomacy, and every pair has its own kind of relationship.", "quote": "Everyone has fought at some point. I think there have been brief skirmishes - more when races were more fractional - less organized fully - as they are now. now with that organization comes the need for diplomacy - and these races all have different sort of relationships.", "source": "Project chat, Jan 1, 2027"}]
+source: "Jordan, Dec 31, 2026 and Jan 1, 2027, with Claude's proposals"
 ---
 Jordan asked how human weapons went from sticks and stones to now, and how that shaped, and was shaped by, the other peoples (Dec 31).
 
@@ -16,6 +17,8 @@ Jordan asked how human weapons went from sticks and stones to now, and how that 
 - Humans found the [[Dwarves]] a few hundred years after the orcs lost power ([[The human-dwarf alliance]]).
 - Dwarves discovered gunpowder, and humans learned it from them (Jordan, Dec 31).
 - [[Elves]] excelled at the bow and at weapons that fly, and they fly themselves (Jordan, Dec 31). See [[Elven flight]].
+- Everyone has fought everyone at some point, in brief skirmishes. There were more of them when each people was divided and less organized (Jordan, Jan 1).
+- Now the peoples are organized, so they need diplomacy, and each pair has its own kind of relationship (Jordan, Jan 1).
 
 So **humans beat the orcs without guns**. That follows from the order of events.
 
@@ -37,11 +40,11 @@ Each step is a proposal, apart from the settled facts above.
 >
 > **6. The great guns.** Dwarf powder meets the camps' forges. First come giant cannons, because humans can cast big before they can cast well, and many of them burst. Then dwarf metal makes barrels that last, and guns get smaller until one person can carry one.
 >
-> **7. The sky.** For a long time an elf with a bow beats a human with a gun: faster, silent and farther. Elves come over the walls, not through them. They do not want land. They hit what crosses their border and are gone. Humans answer with lookouts, nets, searchlights and guns that point up.
+> **7. The sky.** For a long time an elf with a bow beats a human with a gun: faster, silent and farther. There is no great war, only brief skirmishes: one elven house against one human port, over a border or a ship, and over within days. Elves come over the walls, not through them, and are gone. Humans answer with lookouts, nets, searchlights and guns that point up.
 >
-> **8. Guns catch up.** Guns become quick and cheap, and any farmhand can be taught one in a week. An elven archer takes a hundred years. Elves stop fighting for the border and start buying what is behind it.
+> **8. Guns catch up.** Guns become quick and cheap, and any farmhand can be taught one in a week. An elven archer takes a hundred years. Skirmishes get too costly for everyone. By then each people is organized enough to speak with one voice, so they start to talk, trade and bargain. Elves stop fighting for the border and start buying what is behind it.
 >
-> **9. 1989.** Everyone carries a human gun, with dwarf metal in it, often patched by an orc. Then the glow comes back. A dosed orc takes hits that would flatten anyone else, so for the first time since the river, distance may not save a human.
+> **9. 1989.** Everyone carries a human gun, with dwarf metal in it, often patched by an orc. The peace is held by deals, not trust, and a weapon on show is part of the bargaining. Then the glow comes back. A dosed orc takes hits that would flatten anyone else, so for the first time since the river, distance may not save a human.
 
 ## What each people took from the others (proposed)
 
@@ -53,12 +56,12 @@ Each step is a proposal, apart from the settled facts above.
 | **Humans** | Making the same thing ten thousand times | They need everyone else's gifts to stay on top. |
 
 ## What it means for the game (proposed)
-> - **[[Point Grey fortress]]:** the walls are older than gunpowder and were built to close the river. The cannons came in step 6, and the high guns and lights in step 7.
+> - **[[Point Grey fortress]]:** the walls are older than gunpowder and were built to close the river. The cannons came in step 6, and a few high guns and lights in step 7, after skirmishes rather than a war.
 > - **Reading a weapon:** plain and boxy is human, bronze and chevrons is dwarf, welded patches is orc, and cloth, wood and cord is elven.
 > - **Old grudges:** an orc may call a gun "camp iron". A dwarf may say humans only borrowed it.
 
 ## Open
 - How orc rule really ended. The river blockade is only a proposal.
-- Whether elves and humans ever fought. The Codex says elves kept the peace inside strong borders and waited ([[The doctrine of waiting]]), so step 7 is written as border raids, not a war.
+- What each pair of peoples is like with each other now. Jordan says they all differ.
 - Whether dwarves gave gunpowder away, sold it or had it stolen.
 - Dates. None of these steps has a year.
