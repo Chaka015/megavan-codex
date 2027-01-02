@@ -57,21 +57,29 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 
 **Tony's pitch.** Tony's staged version, with all 35 lines on the charts, plays where our silent pitch film was. The link opened Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, until Dec 28; now it opens our copy with the recorded voices. It leaves the scene's camera and controls alone. It goes on to the pier when `Conversation.Active` is false again and `Story.took_declans_job` is true. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
 
-**Tony's commit 131 is on Jordan's PC (Jan 1).** It puts a redone pitch, the walk out and a blocked-out meeting into the pier itself, and that scene starts by itself whenever the pier opens. **So keys 1, 2 and 3 can't be trusted right now.** Keys 4 to 6 open the docks and aren't affected.
+**Tony's commit 131 is on Jordan's PC (Jan 1).** It puts a redone pitch, the walk out and a blocked-out meeting into the pier itself, and that scene starts by itself whenever the pier opens. The link has been built for it since version 9, saved the same night, so all six keys work.
 
 Version 7 of the link was built for it and played in Unreal on January 1. Starting at the pub door or the takeoff worked, and so did skipping his opening film. Skipping in the middle of his meeting didn't: the screen stayed black for about 14 seconds and the walk never began, so version 7 was taken out again. Two causes:
 
 - A second, hidden Declan (`HB_Declan_Watching`) has the same class as `PW_Declan`, and the link moved that one.
 - `PW_Door`, the point our walk waits for, was 50 m under the pier. Two of Tony's films bind it and keep its state: `LS_PRO_OTR090_Exit` and `LS_PRO_OUT030_Exit`. Most likely the first takes it down so the walk can't start early, and the second brings it back. A skip between them leaves it down.
 
-Version 9 puts both right after any skip. It is rehearsed outside Unreal only and waits for its Unreal turn (`prologue-chain/PrologueLink_v9.zip`; it replaces versions 7 and 8).
+**Version 9 puts both right and is saved (Jan 1).** In Unreal, X in the meeting, X while Declan walks ahead, X after 20 seconds and key 2 each put Gabe and the crew at the pub door in about 2 seconds, and the walk starts. Key 3 runs both flight films and reaches the docks.
+
+Two leftovers, both answered by version 10, which waits for its Unreal turn (`prologue-chain/PrologueLink_v10.zip`):
+
+- After a skip, the film figures of Declan, Wren and Lu stayed at the meeting spot. They are actors in the pier, parked under the bar, and a film that is cut short doesn't put them back. The link now does. The pub's street door can stay open after such a skip; that is left alone.
+- The docks' own talk began while the flight film was still running, over Wren's and Lu's lines. Now the link sets the fact `Prologue.InFlight` when the docks open on the flight, and clears it when the film is over or skipped. The docks' chart waits for that (a package from the docks goals work). Opened any other way, the docks start talking at once.
+
+How the link treats Tony's scene:
+
 - Key 1: the pier opens once and Tony's scene runs to its end, then the pier walk. Our copy of the pitch and our meeting film come out. Our glow film is out too, because Tony's opening seems to tell the same moment; it is one switch to put back, and Jordan's call.
 - Keys 2 and 3, and X during Tony's scene: our game mode ends the scene on black, in Play only. Tony's actor isn't edited.
 - The scene has no fact of its own for its end, and its chart never finishes. The link waits for `PW.Started`, which the pier walk sets when the crew sets off, right after the meeting's last film.
-- Ending the scene early was tried in Unreal: camera and Gabe come back at once, controls within two seconds. `Conversation.Active` stays on and people stay where the scene had put them, so the link clears the fact and puts Declan, Lu and Wren back by the pub door. The middle of the meeting isn't tried yet.
+- Ending the scene early was tried in Unreal: camera and Gabe come back at once, controls within two seconds. `Conversation.Active` stays on and people stay where the scene had put them, so the link clears the fact and puts Declan, Lu and Wren back by the pub door. 
 - Still open: whether the recorded voices are heard in Tony's version.
 
-**The flight's talk** is in version 9 too. The pilot's first line, Wren's and Lu's show as words over the flight films at 0.3 s of the takeoff, and 20.0 s and 22.6 s of the flight. The voice tool starts the recordings at the same times (`flight_cues.json`). "I don't do pickups" is said at the landing by the docks' own chart. Changed a line or its recording? Run `captions.py` in `source-pier/link/`.
+**The flight's talk** is in version 9. The pilot's first line, Wren's and Lu's show as words over the flight films at 0.3 s of the takeoff, and 20.0 s and 22.6 s of the flight. The voice tool starts the recordings at the same times (`flight_cues.json`). "I don't do pickups" is said at the landing by the docks' own chart. Changed a line or its recording? Run `captions.py` in `source-pier/link/`.
 
 Plan and findings: `/mnt/project-files/prologue-chain/tony-131-plan.md`.
 
