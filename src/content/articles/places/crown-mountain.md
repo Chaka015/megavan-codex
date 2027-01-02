@@ -43,7 +43,7 @@ Version 2 follows the decision that homes face outward. Two large home buildings
 
 Since then the same page has gained [[The dwarf shipyard]], [[Prospect]] (version 3) and [[The dwarf mines]] (version 4). The falls now drop through an opening between the wheels, 700 m down to a black lake. Version 5 fills the inside with [[The halls of Crown Mountain]]: a great forge, an oath hall, ceremony steps and a street of shops.
 
-Version 6 shows the defences on [[Dwarf weapons and defences]], which Jordan has since said yes to in outline. One button shuts the town: three metal gate leaves drop, three hanging stones fall and roll across the stair and the freight line, the sky chains rise over the forecourt, and the cable cars stop. Press it again and everything goes back up. The page also has a lighter setting for laptops. Version 7 has a moving sea, and version 8 uses the names Korund and Prospect.
+Version 6 shows the defences on [[Dwarf weapons and defences]], which Jordan has since said yes to in outline. One button shuts the town: three metal gate leaves drop, three hanging stones fall and roll across the stair and the freight line, the sky chains rise over the forecourt, and the cable cars stop. Press it again and everything goes back up. The page also has a lighter setting for laptops. Version 7 has a moving sea, and version 8 uses the names Korund and Prospect. Version 10 adds the time of day and weather Jordan asked for: day, dusk or night, sunny or cloudy, and rain.
 
 A 26 second film of the same model flies up the inlet, through the shipyard, in at the gate and into the great forge. It is in the project files: `crown-mountain/film/crown-mountain-film.mp4`.
 
