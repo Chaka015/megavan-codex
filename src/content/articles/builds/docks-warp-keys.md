@@ -68,4 +68,6 @@ Only in the real docks, alone or in the linked prologue.
 
 **Held keys:** fixed and saved on Jan 1 (`docks-warps/DocksHeldKey.zip`). A 6 held on the start card until the docks were open was read there as the docks' own 6, and the last run turned into the landing. Seen once with a simulated key; a real one hasn't been tried. With the fix, the test keys count only once they have all been up for a moment after a level opens.
 
-Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the skip Blueprint as saved Dec 28), `source-gen/` (both as in Unreal since Dec 31), `source-held/` (newest, with the held key fix), pictures and logs in `results/`.
+**Waiting to run (Jan 1), rehearsed outside Unreal only:** `docks-warps/DocksFilmKeys.zip`, right after the generator cutscene goes in ([[Demo plan: The generator before Gate 2]]). X in the cutscene ends it, with Lu at the access box. The next X goes on to just before Gate 2. X before the guard is down, and 9, still pass the whole scene, so the cutscene doesn't play.
+
+Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the skip Blueprint as saved Dec 28), `source-gen/` (both as in Unreal since Dec 31), `source-held/` (with the held key fix, as in Unreal since Jan 1), `source-film/` (newest, with the cutscene's rows), pictures and logs in `results/`.
