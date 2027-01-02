@@ -58,7 +58,7 @@ It comes after Lu's gate, on the way to Gate 2. Key 9 skips past it.
 Wren's way, after the still: stand where the dwarf stood, go a little further, and shoot the row of lamps above the generator.
 
 ## Known, no need to report
-- **After the ladder three rough films play:** the boat, the name, and Declan's phone, then black. X skips each one. Now and then a film freezes for about ten seconds as it starts; wait, it plays on ([[Docks rough films]]).
+- **After the ladder three rough films play:** the boat, the name, and Declan's phone, then black. X skips each one. They no longer freeze as they start ([[Docks rough films]]).
 - **Ray's scene and the truck:** the acting is a stand-in. The punch stops short and Ray holds no phone.
 - **Lines** are unreviewed drafts. The generator scene has goals, and its cutscene has stand-in acting and no voices. Jordan said yes to the cutscene's lines on Jan 1.
 - **If all three go down around Gate 1,** the docks start again at the landing, cutscene included. X skips it.
