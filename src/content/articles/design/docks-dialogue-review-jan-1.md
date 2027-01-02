@@ -2,7 +2,7 @@
 title: "Docks dialogue review (Jan 1)"
 type: "gdd"
 canon: "Proposed"
-summary: "A fresh read of every docks script after Jordan played the level on Jan 1, with the proposed new lines beside the old ones. The new lines are in the scripts since Jan 1 and Jordan edits them there; Unreal and the voices wait for the final words."
+summary: "A fresh read of every docks script after Jordan played the level on Jan 1, with the proposed new lines beside the old ones. The new lines are in the scripts since Jan 1 and Jordan edits them there; they are in Unreal with temp voices since that night."
 tags: ["design", "prologue", "docks", "dialogue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 360, "updated": "2027-01-01"}
 related: ["Prologue: the docks", "The secondary gate", "The quiet walk", "The container", "The headlights", "The getaway", "The walk in", "The first gate"]
@@ -262,9 +262,11 @@ These go with the clearer route, which Jordan chose on Jan 1 ("Build all of it")
 | | | *Only if green lamps mark the way* | |
 | Wren | | **See the green lamps? That's the way the workers walk.** | new |
 
-## Next
-1. Jordan edits the scripts on [/dialogue/](/dialogue/), with more passes as needed.
-2. When the words are final, they go into Unreal in one package, and the walk's talk goes into the real docks. A cut line leaves a gap until the shots around it are re-timed.
-3. Temp voices are redone for the changed lines.
+## Where it stands
+In Unreal with temp voices since Jan 1, late evening: Jordan asked for the lines and voices to go in ("please update unreal with the lines and vo"). They are saved in the real docks, landing to boat, and not in Diversion. Checked from the log and pictures only, so nobody has judged the voices by ear. The words are still drafts.
+
+1. Jordan plays from Gate 2 to the boat.
+2. Another writing pass on the notes from that, in the scripts on [/dialogue/](/dialogue/).
+3. Changed lines are recorded again and the scenes re-timed. Ray's scene and the truck re-time from the scripts and the recorded lengths, so a later pass is quick.
 
 How this was checked: one cold read of the scripts in play order, then the new lines were checked against the Voice sections by the same writer, so the second check wasn't a fresh pair of eyes.
