@@ -5,10 +5,10 @@ canon: "Proposed"
 summary: "One page to keep open beside the game: how to start the docks, the keys, what nobody has played yet, and one or two things to judge at each stretch."
 aliases: ["How to play the docks", "Docks checklist", "Play the docks"]
 tags: ["production", "gameplay", "docks", "prologue"]
-fields: {"area": "The docks, landing to boat", "level": "LVL_MV_Prologue_Docks", "status": "Ready to play. Jordan hasn't played this version yet", "lead": "Gameplay Lead", "updated": "2027-01-01"}
+fields: {"area": "The docks, landing to boat", "level": "LVL_MV_Prologue_Docks", "status": "Jordan played it on Jan 1. The clearer route went in that night and hasn't been played by Jordan yet", "lead": "Gameplay Lead", "updated": "2027-01-02"}
 related: ["Moving the docks test work into the docks", "Docks test keys: skip, safe, fast and warp", "Docks greybox build"]
 ---
-**Start:** open `LVL_MV_Prologue_Docks`, press Play and click into the picture. Use the keyboard and mouse. Follow the goal, top left.
+**Start:** open `LVL_MV_Prologue_Docks`, press Play and click into the picture. Use the keyboard and mouse. Follow the goal, top left. Its marker stands at your next turn, and small green lamps mark the turns on the way.
 
 Something wrong? The number of the stretch and a few words are enough.
 
@@ -38,11 +38,11 @@ Tap the number keys. **Leave 4 off when you judge guards:** with it on, nobody n
 |---|---|---|---|
 | 1 | **Landing to the truck lot** (6) | Walk in past the new truck entrance and its sign | Is the way in clear? Do the steps sound right on planks, metal and puddles? |
 | 2 | **Gate 1** (7) | Hear the plan, climb the yellow stairs, watch the 50-second cutscene. Then Lu: hold L at the green light. Or Wren, on the roof: shoot one of the two guards behind the gate. Press 7 again to try the other way | Is the orcs' moment clear now? Do you know what your two choices are? |
-| 3 | **First yard** | Get seen once, then hide. Let a worker reach the intercom; take another down with F | Do the shout, the shadow where you were last seen and the 45-second alert make sense? |
+| 3 | **First yard** | Go in behind the orcs' truck and follow the green lamps to Lu's box. Get seen once, then hide. Let a worker reach the intercom; take another down with F | Do you know where to go and why, and do you still want to run past the orcs? Do the shout, the shadow where you were last seen and the 45-second alert make sense? |
 | 4 | **Wren's roof** (8, then Tab) | At the marker on the wall by Lu's box, hold E to go up. Hold aim for a second until the ring is small, then shoot the guard. E brings her down once he is shot, not before | Is it worth going up? Does any guard notice her? |
 | 5 | **Lu's hack** (8) | Hold L at the box. Q and E tune the picture, Enter goes into a camera or the gate, hold the left mouse button to pull a piece in | Can you read the subtitles? Is the tuning bar fine where it is? |
 | 6 | **The generator** | See below | Is the dwarf hidden enough? Do 40 seconds of dark, or 20 after Wren's shot, feel right? |
-| 7 | **Ray, and the truck** (9) | Walk up to Gate 2; the scene starts by itself. About 150 m to the trucks, hold E at the cut tape, again at the cases, then point at an answer and press E. The headlights film and the last run follow by themselves | Does the long walk hold up? Is it clear which truck? |
+| 7 | **Ray, and the truck** (9) | Walk up to Gate 2; the scene starts by itself. Ray leads the 150 m to the trucks and waits if you stop. Hold E at the cut tape, again at the cases, then point at an answer and press E. The headlights film and the last run follow by themselves | Does the long walk hold up with Ray in front? Run past him once: does he catch up? Is it clear which truck? |
 | 8 | **Pinned behind the cab** | Tab to Wren, shoot the gunner, then climb out through bay 3 with Space. Once, let all three go down | Can you see the gunner? Does starting again there feel fair? It takes about 4 seconds, behind a black screen |
 | 9 | **The quay to the boat** | Run the lit quay, or take the dark rows. Hold L at the red box to kill the big light | Is the light fair? Keep the goblin who runs ahead to cut you off? |
 
