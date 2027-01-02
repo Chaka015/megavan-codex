@@ -51,14 +51,10 @@ EXT. THE NORTH QUAY, THE END OF THE DOCKS - NIGHT
 
 The four of them run the last stretch of the quay, out of breath. Lu has the case under his arm. Behind them the alarm lights turn and the klaxon howls.
 The quay just stops. Black water. Rain on it.
-GABE: Where's the car? # vo: GAB_GET_001
-RAY: What car? # vo: RAY_GET_001
-GABE: Any car! We're at the end of a pier! # vo: GAB_GET_002
 Ray points down the ladder.
 A Pacific Crown Security patrol boat rides at the foot of the quay: low, grey, built to chase. SEA SEC on the side. A light on in the wheelhouse. Nobody aboard.
 WREN: That's a cop boat. # vo: WRN_GET_001
 RAY: That's our best chance. # vo: RAY_GET_002
-LU: Even better. Nobody follows you on water. # vo: LU_GET_001
 They scramble down the ladder.
 INT. THE WHEELHOUSE - CONTINUOUS
 Radar glow. Rain on the glass. Lu sits on the bench with the case on his knees. Wren takes the spot furthest from it. Ray squeezes in behind the wheel.
@@ -77,8 +73,7 @@ Goblin guards run to the edge and stop. A searchlight swings out over the water 
 EXT. THE INLET - MOVING - NIGHT
 The boat cuts across the black inlet. The city wall ahead, all lit windows.
 Ray's hands are tight on the wheel.
-GABE: That was a whole truck. We've got one case. # vo: GAB_GET_007
-LU: It fell off the truck. [trim] # vo: LU_GET_002
+GABE: Anybody hit? # vo: GAB_GET_007
 Lu lays a hand flat on the lid. The glow leaks out around the seal, between his fingers.
 Wren sees it. She turns to the window and stays that way.
 RAY: Somebody want to tell me who you people are? # vo: RAY_GET_005
@@ -96,11 +91,11 @@ SCENES FROM MEGAVAN
 
 ## Writer notes
 
+- **Reworked Jan 1, 2027** after Jordan played the docks. Old and new lines side by side, with the reasons: [[Docks dialogue review (Jan 1)]]. Jordan is editing from here.
 - **Built on:** Jordan's Dec 17 call (the docks are at the end of the pier, so they take a dock boat, not a car; cars get followed by Wardens and boats can't be; down a canal into the city as the camera pans up to the megabuildings; fade to a quick "scenes from" cut, and the demo wraps), the Dec 5 writers session (Ray drives), Jordan's Dec 22 calls (a stolen security boat; the keys are behind the sun visor and Ray knows it), Prologue Story section 8 (the trailer-shot contents), World Bible section 6 (the spire, lightning on the blades).
 - **Canals are new canon (Jordan, Dec 17):** Mega Van gets canals. His reference is Venice's Grand Canal. Everything about how they look here (stone bridges, water taxis, houseboats, a noodle barge) is proposed.
 - **How Ray knows:** his old line "I've only ever washed it" now does that job. He cleans the boat, so he has seen where they leave the keys.
-- **"Where's the car?"** is Gabe saying Jordan's own question out loud, and it lets Ray and Lu explain the boat in two lines.
-- **New in pass 4:** Lu has the case, Gabe's hands are free, and Wren keeps away from it ([[Wren's debt]]). Two new lines on the water say what the night cost them. Lu repeats "It fell off the truck", this time as an answer to Gabe. The rest of the wording is unchanged.
+- **New in pass 4:** Lu has the case, Gabe's hands are free, and Wren keeps away from it ([[Wren's debt]]). Since Jan 1 nobody mentions the case here: the light through Lu's fingers and Wren turning away do it.
 - **Proposed, needs Jordan's yes:** every line, including Wren's "That's a cop boat" and Ray's two new ones, the Wardens arriving too late, the searchlight missing, and the "SCENES FROM MEGAVAN" card wording.
 - **The last spoken line is still a joke on purpose:** Ray, who has just thrown his life away, asking who these people even are.
 

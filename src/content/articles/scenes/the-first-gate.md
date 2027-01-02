@@ -41,7 +41,7 @@ The yard in full, with more of them at work. One container leaves the truck, one
 Gabe passes the rifle to Lu. In the scope, an orc turns toward the light. His eyes glow yellow. # shot: GT1_160
 LU: Look at their eyes. # vo: LU_GT1_001
 WREN: Yellow. All of them. And every one of them looks like he wants to die. # vo: WRN_GT1_004
-LU: Or kill someone. It's hard to tell from here. # vo: LU_GT1_002
+LU: They're hurting. # vo: LU_GT1_002
 Lu hands the rifle back to Wren. # shot: GT1_170
 GABE: Oh, shit. We have to deal with that too. # vo: GAB_GT1_003
 -> plan
@@ -49,7 +49,7 @@ GABE: Oh, shit. We have to deal with that too. # vo: GAB_GT1_003
 == plan ==
 Gabe and Lu head down toward the green light. Wren stays on the roof. # shot: GT1_180
 WREN: I can drop one from up here. The other one's going to see it. # vo: WRN_GT1_005
-LU: Or I open the gate and nobody drops. I'd like to get paid without the shooting. # vo: LU_GT1_003
+LU: Or I open the gate, and nobody drops. # vo: LU_GT1_003
 GABE: Get ready. Both of you. # vo: GAB_GT1_004
 -> END
 
@@ -58,7 +58,7 @@ GABE: Get ready. Both of you. # vo: GAB_GT1_004
 == on_loud ==
 GABE: Wren, take the shot. When he drops, we go. # vo: GAB_GT1_010
 LU: Then let me have their radios first. If they can't call it in, it stays at this gate. # vo: LU_GT1_021
-WREN: Give me a minute. # vo: WRN_GT1_010
+WREN: Say when. # vo: WRN_GT1_010
 Lu thumbs a switch on his rig. Down at the gate, a guard frowns at his radio and shakes it.
 LU: They're talking to nobody. Go. # vo: LU_GT1_022
 -> END
@@ -72,13 +72,14 @@ WREN: I'll watch the camera. Move when I say. # vo: WRN_GT1_020
 
 // Reminder: plays once if the player hasn't picked a way after about 20 seconds.
 == on_waiting ==
-LU: That green light isn't going to open itself. # vo: LU_GT1_024
+LU: I can open it from that green light. # vo: LU_GT1_024
 WREN: I've still got the shot. # vo: WRN_GT1_021
 -> END
 ```
 
 ## Writer notes
 
+- **Reworked Jan 1, 2027** after Jordan played the docks. Old and new lines side by side, with the reasons: [[Docks dialogue review (Jan 1)]]. Jordan is editing from here.
 - **Reworded Dec 28, Proposed:** WRN_GT1_005, LU_GT1_003, GAB_GT1_010 and WRN_GT1_021. Wren's rifle has a silencer (Jordan, Dec 27), so the shot is no longer what makes this way loud: the second guard sees the first one fall. Wren is also already on the roof, so nobody sends her up. No line is new or cut.
 - **Built on:** Prologue Story section 5 and the Nov 26 notes (Wren's scope, the rifle passed around, the orcs carrying containers, the yellow eyes that look sad or angry, "oh shit, we have to deal with that too", nobody explains it), GDD section 2 (companions give advice that serves themselves; the lead makes the decisions), Gameplay Design section 6 (loud is Wren's shot, quiet is Lu hacking the gate while Gabe and Wren cover).
 - **Jordan's line used:** "Oh, shit. We have to deal with that too."

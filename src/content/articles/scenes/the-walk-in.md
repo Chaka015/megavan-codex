@@ -35,43 +35,37 @@ WREN: See the crane, all lit up? The gate's right under it. # vo: WRN_WLK_008
 
 The three of them walk the dark road between the float and the yard. Wet asphalt, sodium lamps, the hum of the cranes.
 WREN: So you two worked together. # vo: WRN_WLK_001
-LU: "Worked" is generous. # vo: LU_WLK_001
+LU: A long time ago. # vo: LU_WLK_001
 GABE: Years. Best decker on the coast. I was the reason he got paid. # vo: GAB_WLK_001
 LU: You were the reason I got shot at. # vo: LU_WLK_002
-GABE: Same thing, back then. # vo: GAB_WLK_002
 WREN: What was the first one? The first job. # vo: WRN_WLK_006
 Neither of them answers for a few steps.
 GABE: It went wrong. # vo: GAB_WLK_014
 LU: Gabriel. # vo: LU_WLK_007
 GABE: That's all I said. It went wrong. # vo: GAB_WLK_015
 Wren looks from one to the other and lets it go. Mostly.
-WREN: So what happened? [trim] # vo: WRN_WLK_002
-GABE: He left. [trim] # vo: GAB_WLK_003
-LU: I was tired, Gabriel. [trim] # vo: LU_WLK_003
-LU: You'd have been tired too, if you'd been sober long enough to notice. [trim] # vo: LU_WLK_004
 GABE (to Wren, changing the subject): How do you know him? # vo: GAB_WLK_004
 WREN: Jobs. He's the only decker who's never got me shot. # vo: WRN_WLK_003
-LU: Low bar. # vo: LU_WLK_005
 GABE: And what's a shooter like you doing on one of Declan's jobs? # vo: GAB_WLK_005
 WREN: Paying something off. # vo: WRN_WLK_004
 GABE: To who? # vo: GAB_WLK_006
 WREN: Walk faster. # vo: WRN_WLK_005
 (The yard opens up ahead: cranes, container stacks, red lights along the fence. Gabe slows. His voice changes.)
 GABE: All right. Listen up. # vo: GAB_WLK_007
-GABE: That's the gate. The truck's a long way behind it. # vo: GAB_WLK_018
-GABE: There's a truck in there, loaded and waiting. We find it, we drive it out, we park it where Declan says. [trim] # vo: GAB_WLK_008
-GABE: Somebody's meeting us at the second gate. It should be open. # vo: GAB_WLK_009
+GABE: That's the first gate. There's a second one, then the trucks. # vo: GAB_WLK_018
+GABE: Somebody's meeting us at the second one. It should be open. # vo: GAB_WLK_009
 GABE: Wren, you're our eyes. High ground first, every time. # vo: GAB_WLK_010
 GABE: Lu, anything with a wire in it is yours. That includes getting the truck past the exit. # vo: GAB_WLK_011
 LU: And you? # vo: LU_WLK_006
 GABE: I drive. # vo: GAB_WLK_012
 LU: Sober. How novel. # vo: LU_WLK_008
-GABE: Nobody dies who doesn't have to. Bodies get found. [trim] # vo: GAB_WLK_013
+GABE: Nobody dies who doesn't have to. Bodies get found. # vo: GAB_WLK_013
 They reach the edge of the yard. A stack of crates looks down on the first gate.
 ```
 
 ## Writer notes
 
+- **Reworked Jan 1, 2027** after Jordan played the docks. Old and new lines side by side, with the reasons: [[Docks dialogue review (Jan 1)]]. Jordan is editing from here.
 - **Built on:** Prologue Story section 4 and the Nov 26 notes (no job explanation, banter then business, Gabe leads it), GDD section 4 (Lu walked away from exhaustion, not disloyalty; Gabe's life fell apart), GDD section 5 (Wren met Lu through jobs and gets along with him; she owes the dragons, which the player learns properly in act two), Gameplay Design section 15 (found bodies start alarms).
 - **Echo:** "All right. Listen up." is Gabe borrowing Declan's line from the bar. That is the moment he becomes the leader again.
 - **Proposed, needs Jordan's yes:** every line.

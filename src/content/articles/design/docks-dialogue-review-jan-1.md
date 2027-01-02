@@ -2,13 +2,17 @@
 title: "Docks dialogue review (Jan 1)"
 type: "gdd"
 canon: "Proposed"
-summary: "A fresh read of every docks script after Jordan played the level on Jan 1, with the proposed new lines beside the old ones. Nothing is changed in the scripts, in Unreal or in the voices until Jordan says yes."
+summary: "A fresh read of every docks script after Jordan played the level on Jan 1, with the proposed new lines beside the old ones. The new lines are in the scripts since Jan 1 and Jordan edits them there; Unreal and the voices wait for the final words."
 tags: ["design", "prologue", "docks", "dialogue"]
 fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan]]", "order": 360, "updated": "2027-01-01"}
 related: ["Prologue: the docks", "The secondary gate", "The quiet walk", "The container", "The headlights", "The getaway", "The walk in", "The first gate"]
+decisions:
+  - date: 2027-01-01
+    text: "Put the reviewed docks lines into the scripts. Jordan edits from there, and a few more passes will follow. The lines are not final."
+    quote: "I'm fine with you turning this into the script and then me editing from there. But it'll need a few more passes."
 source: "Jordan's play notes of Jan 1, 2027"
 ---
-**Waiting for Jordan.** Read the New column straight down and you have the new scene. **Bold** is new or changed, *cut* means the line goes. 40 lines are reworded, 10 are new and 28 are cut. The [[The generator|generator scene]] is approved and isn't touched.
+**In the scripts since Jan 1; Jordan is editing them there.** This page is the record of that first pass, so the scripts win where they differ. Read the New column straight down and you have the new scene. **Bold** is new or changed, *cut* means the line goes. 40 lines are reworded, 10 are new and 28 are cut. The [[The generator|generator scene]] is approved and isn't touched.
 
 Jordan, after playing: "particularly from when they meet Ray to the end. There's some really clunky stuff in there. There's some contradictory stuff".
 
@@ -245,7 +249,7 @@ Only the lines that change.
 - Lu said "I've checked" about Gate 2 before he had looked at it.
 
 ## New lines that show the way
-These go with the new route that is being planned after the same play notes. Jordan hasn't seen that plan yet, so they only go in if it does.
+These go with the new route that is being planned after the same play notes. Jordan hasn't answered on that plan yet, so these four are not in the scripts.
 
 | Who | Now | New | Line |
 |---|---|---|---|
@@ -258,9 +262,9 @@ These go with the new route that is being planned after the same play notes. Jor
 | | | *Only if green lamps mark the way* | |
 | Wren | | **See the green lamps? That's the way the workers walk.** | new |
 
-## If it's a yes
-1. The scripts on /dialogue/ get the new words, and stay unreviewed until Jordan marks them.
-2. The changed lines go into Unreal in one package, and the walk's talk goes into the real docks. A cut line leaves a gap until the shots around it are re-timed, so this waits for the final words.
+## Next
+1. Jordan edits the scripts on [/dialogue/](/dialogue/), with more passes as needed.
+2. When the words are final, they go into Unreal in one package, and the walk's talk goes into the real docks. A cut line leaves a gap until the shots around it are re-timed.
 3. Temp voices are redone for the changed lines.
 
 How this was checked: one cold read of the scripts in play order, then the new lines were checked against the Voice sections by the same writer, so the second check wasn't a fresh pair of eyes.
