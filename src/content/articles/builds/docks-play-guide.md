@@ -50,7 +50,7 @@ Tap the number keys. **Leave 4 off when you judge guards:** with it on, nobody n
 It comes after Lu's gate, on the way to Gate 2. Key 9 skips past it.
 
 1. Wait at the corner until the dwarf's torch turns away. Walk up close behind him, press F.
-2. As Lu, hold L at the access box and pick the camera.
+2. If nobody is searching, a 44-second cutscene plays. It ends with you as Lu, already plugged in, with the board open. Pick the camera. If somebody is searching or an alarm is on, there is no cutscene: swap to Lu and hold L at the access box yourself.
 3. Press F for the still picture. It fools security for 60 seconds.
 4. Find the generator through the camera and hold the left mouse button on it.
 5. Run to Gate 2 behind everybody's backs.
@@ -60,7 +60,7 @@ Wren's way, after the still: stand where the dwarf stood, go a little further, a
 ## Known, no need to report
 - **After the ladder three rough films play:** the boat, the name, and Declan's phone, then black. Pressing X in one of them freezes the picture for about ten seconds before the next. Let them run, or wait ([[Docks rough films]]).
 - **Ray's scene and the truck:** the acting is a stand-in. The punch stops short and Ray holds no phone.
-- **Lines** are unreviewed drafts. The generator scene has goals, but its lines and its short film are only drafted.
+- **Lines** are unreviewed drafts. The generator scene has goals, and its cutscene has stand-in acting and no voices. Jordan said yes to the cutscene's lines on Jan 1.
 - **If all three go down around Gate 1,** the docks start again at the landing, cutscene included. X skips it.
 - **The guard Wren shoots from the roof** is never found by the others. That is Claude's rule, for you to keep or drop.
 - **Sounds** are placeholders.
