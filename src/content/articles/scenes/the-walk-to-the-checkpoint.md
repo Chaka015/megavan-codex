@@ -1,7 +1,18 @@
 ---
 title: The walk to the checkpoint
 type: scene
-voice: {code: WTC, used: {CRW: 1, DEC: 2, FIS: 2, GAB: 9, LU: 16, NOO: 2, PAS: 2, TON: 2, WRN: 14}}
+voice:
+  code: WTC
+  used:
+    CRW: 1
+    DEC: 2
+    FIS: 2
+    GAB: 9
+    LU: 16
+    NOO: 2
+    PAS: 2
+    TON: 2
+    WRN: 14
 canon: Proposed
 summary: "Writer pass 3 (Dec 24): the crew's first conversation is now this walk. Gabe and Lu snipe, it goes quiet, the film argument starts again, and at the security entrance Declan gives Wren the look and says goodbye. Then the player is free to explore."
 tags:
@@ -35,10 +46,11 @@ This is also where the lie is planted. Declan's look is the only tell, and it ha
 EXT. THE OTTER FORECOURT - NIGHT
 
 Wet stone, the fountain, a busker on a keyboard. Four people walking. Gabe keeps as far from Lu as the path allows. Which isn't far.
-LU: You've got old, Gabriel. # vo: LU_OUT_002
-GABE: And you haven't. It's creepy. # vo: GAB_OUT_002
+GABE: Still alive, then. # vo: GAB_OUT_001
+LU: You look older, Gabriel. # vo: LU_OUT_002
+GABE: That'll happen. I don't have what you've got. # vo: GAB_OUT_002
 LU: I moisturise. # vo: LU_FOB_001
-GABE: Still selling people out for a living? # vo: GAB_FOB_005
+GABE: Are we still selling people out for a living? # vo: GAB_FOB_005
 LU: The Information business has been personally profitable, thank you for asking. And yours? How's work? # vo: LU_FOB_002
 GABE: ..never better. # vo: GAB_FOB_006
 LU (to Declan): You said he'd be sober. # vo: LU_OUT_003
