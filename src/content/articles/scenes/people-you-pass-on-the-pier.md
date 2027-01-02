@@ -1,43 +1,58 @@
 ---
-title: "People you pass on the pier"
+title: People you pass on the pier
 type: scene
-voice: {code: PPL, used: {NEW: 2}}
+voice:
+  code: PPL
+  used:
+    NEW: 2
 canon: Proposed
 summary: "The background characters Gabe mildly interacts with, all on one page: who they are, what they do, the spot they're in and how it's built, and every line they say. Starts with the pier; the newsstand man is the first who talks to Gabe directly."
-aliases: ["Background characters", "Environmental characters", "Background people", "Newsstand man"]
-tags: ["prologue", "pier", "characters"]
+aliases:
+  - Background characters
+  - Environmental characters
+  - Background people
+  - Newsstand man
+tags:
+  - prologue
+  - pier
+  - characters
 fields:
   mission: "[[Prologue: the pier]]"
   kind: barks
   location: "[[Victoria harbourfront]]: the forecourt plaza, the promenade and the market row"
-  cast: "The newsstand man, market sellers, passers-by, the busker, the HARBOUR 11 news crew"
+  cast: The newsstand man, market sellers, passers-by, the busker, the HARBOUR 11 news crew
   status: Written
-related: ["The walk to the checkpoint", "Patched jacket man (Shark Cop cap)", "Guards, dock workers and townsfolk (Dec 29)", "HARBOUR 11 news crew build", "Otter forecourt build"]
+related:
+  - The walk to the checkpoint
+  - Patched jacket man (Shark Cop cap)
+  - Guards, dock workers and townsfolk (Dec 29)
+  - HARBOUR 11 news crew build
+  - Otter forecourt build
 decisions:
   - date: 2026-12-31
-    text: "The newsstand man's second line ends with a quiet \"Weirdo...\" It is part of the line."
-    quote: "that's part of the line - it's good. it's a quiet 'weirdo...'"
+    text: The newsstand man's second line ends with a quiet "Weirdo..." It is part of the line.
+    quote: that's part of the line - it's good. it's a quiet 'weirdo...'
   - date: 2026-12-31
     text: "Background characters the player mildly interacts with share one organized page, instead of a page each: what they do, their area and how it's built."
-    quote: "just grouping all of the characters that make up the sort of environmental characters that you mildly interact with should all kind of belong on one page in an organized manner"
+    quote: just grouping all of the characters that make up the sort of environmental characters that you mildly interact with should all kind of belong on one page in an organized manner
   - date: 2026-12-31
-    text: "The newsstand man looks up when Gabe comes close, says his first line and goes back to reading. If Gabe stands there much longer he says his second. Those are his only two lines. Jordan records them."
-    quote: "And those will be the 2 lines. And then after that, it'll just be that."
+    text: The newsstand man looks up when Gabe comes close, says his first line and goes back to reading. If Gabe stands there much longer he says his second. Those are his only two lines. Jordan records them.
+    quote: And those will be the 2 lines. And then after that, it'll just be that.
   - date: 2026-12-31
-    text: "Once the new cat model is ready, it goes where the present cat is, with a lot of purring."
-    quote: "Then once we have the cat model, we'll put the cat where it is now, and a lot of purring sound."
+    text: Once the new cat model is ready, it goes where the present cat is, with a lot of purring.
+    quote: Then once we have the cat model, we'll put the cat where it is now, and a lot of purring sound.
   - date: 2026-12-31
-    text: "Jordan's orange and white cat is asleep at another market stand."
-    quote: "Yeah. Somewhere in there. at another stand."
+    text: Jordan's orange and white cat is asleep at another market stand.
+    quote: Yeah. Somewhere in there. at another stand.
   - date: 2026-12-31
-    text: "Jordan's dog is missing his right eye, and the model has to show it."
-    quote: "he's missing his right eye, so make sure you note that and it's captured - he's a one eyed dog."
+    text: Jordan's dog is missing his right eye, and the model has to show it.
+    quote: he's missing his right eye, so make sure you note that and it's captured - he's a one eyed dog.
   - date: 2026-12-31
-    text: "One of the extras holds the dog on a leash."
-    quote: "I think someone should have him on a leash. one of our extras."
+    text: One of the extras holds the dog on a leash.
+    quote: I think someone should have him on a leash. one of our extras.
   - date: 2026-12-31
-    text: "The orange cat and the dog, with the dwarf deckhand holding the leash, are approved."
-    quote: "these are approved."
+    text: The orange cat and the dog, with the dwarf deckhand holding the leash, are approved.
+    quote: these are approved.
   - date: 2026-12-31
     text: "The four dark figures at the noodle cart make way for the elf ferry steward, the older orc docker and the dwarf charm seller, who serves. Chosen on a card: Yes, swap them."
 gallery:
@@ -59,6 +74,11 @@ gallery:
     status: Working
     date: 2026-12-31
     source: /mnt/project-files/pier-pets/unreal/results/pier_pets_results.zip
+review:
+  state: Reviewed
+  by: jordan
+  on: 2027-01-01
+  hash: w1c3224fc2c14b4c2
 ---
 ## Overview
 
