@@ -8,9 +8,9 @@ tags: ["orcs", "elves", "history", "shorts"]
 fields: {"kind": "Duo and story idea"}
 related: ["World shorts", "Orcs", "Elves", "Faiths", "The elven homeland", "The labour camps", "The doctrine of waiting"]
 source: "Jordan's idea, Jan 1, 2027; the characters and story are Claude's proposals"
-decisions: [{"date": "2027-01-01", "text": "Explore an orc and elf friendship: a hardened, uncomfortable duo. Ray and Lu are not that pair, because both are softer.", "quote": "I'd like to explore the idea of an orc and elf friendship. that sounds interesting to me. the ray/lu dynamic is not the right one due to their characters - they're both a bit softer - i'm thinking more hardened, uncomfortable duo storyline."}]
+decisions: [{"date": "2027-01-01", "text": "Explore an orc and elf friendship: a hardened, uncomfortable duo. Ray and Lu are not that pair, because both are softer.", "quote": "I'd like to explore the idea of an orc and elf friendship. that sounds interesting to me. the ray/lu dynamic is not the right one due to their characters - they're both a bit softer - i'm thinking more hardened, uncomfortable duo storyline."}, {"date": "2027-01-01", "text": "Of the three pairings, develop \"Two who sign the peace\" (Harrow and Ilveth) first. Picked on a decision card."}]
 ---
-Jordan asked for the duo (Jan 1, 2027). **Everything else on this page is Claude's proposal**, waiting on Jordan. The names are placeholders.
+Jordan asked for the duo (Jan 1, 2027). Jordan then picked this pairing to develop first. **The details on this page are still Claude's proposals**, waiting on Jordan. The names are placeholders.
 
 ## The idea in one line
 > The peoples stopped fighting because somebody has to write down what happened, and two people have to sign it.
@@ -104,7 +104,6 @@ It is kept here and not with the game's scenes, so it doesn't enter the game's s
 The ages do some of the worldbuilding: 51 is an elf just past [[The year out]]. Nobody explains why Ilveth wants the name.
 
 ## Open
-- Which pairing, if any.
 - Whether orcs log on or near the elven border. Timber is the homeland's big argument, so it fits, but nobody has settled it.
 - Who sends Harrow. Orcs have no government of their own on the Codex.
 - When the camps ended. That decides what Ilveth could have seen.
