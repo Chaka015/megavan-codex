@@ -2,10 +2,10 @@
 title: "Docks rough films"
 type: "build"
 canon: "Proposed"
-summary: "Four temporary films that stand in for docks scenes nobody has made yet: the headlights, the getaway, the scenes from Mega Van with the name, and Declan's phone. Held poses with moving cameras, subtitles only, 3 minutes 7 seconds in all. Waiting on Jordan."
+summary: "Four temporary films that stand in for docks scenes nobody has made yet: the headlights, the getaway, the scenes from Mega Van with the name, and Declan's phone. Held poses with moving cameras, 3 minutes 7 seconds in all. Waiting on Jordan."
 aliases: ["Docks films", "Rough docks cutscenes", "Headlights film", "Getaway film"]
 tags: ["production", "cinematics", "prologue", "docks"]
-fields: {"area": "Prologue: the docks, the boat and the end of the prologue", "status": "In Unreal and playing on time in a test level, with clear words. Waiting on Jordan", "lead": "Cinematics Lead (Claude); Tony directs the final cameras and all acting", "updated": "2026-12-25"}
+fields: {"area": "Prologue: the docks, the boat and the end of the prologue", "status": "In Unreal and playing on time in a test level, with clear words. Waiting on Jordan", "lead": "Cinematics Lead (Claude); Tony directs the final cameras and all acting", "updated": "2027-01-01"}
 related: ["The headlights", "The getaway", "Declan's phone", "Docks cutscene storyboards", "Prologue link: pier to boat in one Play"]
 gallery: [{"src": "/images/docks-rough-films/the-headlights.jpg", "caption": "The headlights: one frame from each shot. Temporary, held poses.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-films/"}, {"src": "/images/docks-rough-films/the-getaway.jpg", "caption": "The getaway: one frame from each shot. Temporary, held poses.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-films/"}, {"src": "/images/docks-rough-films/scenes-from-mega-van.jpg", "caption": "Scenes from Mega Van, then the name. The lettering and the yellow S mark are stand-ins.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-films/"}, {"src": "/images/docks-rough-films/declans-phone.jpg", "caption": "Declan's phone: one frame from each shot. Temporary, held poses.", "kind": "concept", "status": "Working", "date": "2026-12-25", "source": "/mnt/project-files/docks-films/"}]
 unreal: {"notes": "Test level LVL_MV_DF_Test. The package made /Game/Megavan/Levels/LVL_MV_Prologue_Docks_Content/Missions/PrologueDocks/Sequences/RoughFilms and Content/Movies/DocksFilms, and nothing else."}
@@ -22,19 +22,21 @@ The prologue plays from one press of Play, but some scenes only showed a card sa
 | Scenes from Mega Van, then the name | 25 s | The end scenes of the prologue |
 | Declan's phone | 21 s | [[Declan's phone]], the last scene |
 
+**A new cut of the first two waits for an Unreal turn (Jan 1).** Jordan changed the docks lines that evening and asked for them in Unreal. The words are drawn into these films, so both were cut again and fitted to the new recordings: the headlights to 55.25 s, the getaway to 1 min 13 s. Gabe now stays silent when the soldiers appear, and the talk about a car is one short look at the water. Package: `docks-films/recut-jan1/DocksFilmsRecut.zip`. It goes in with the new voices, because each voice starts at a set time inside a film.
+
 ## What isn't settled
-- **The lines are drafts nobody has reviewed.** They are subtitles only. No voices were made; the sounds are placeholders.
+- **The lines** are Jordan's of Jan 1 in the headlights and the getaway. The scene pages say which are reviewed. The voices are temporary and start from our own voice tool, not from the film; the other sounds are placeholders.
 - **The headlights:** what Duff gives away on the phone, and the key left in the ignition, are Jordan's to decide. The film plays the draft as written. Without "No, I didn't see who" and "Bay four", shots HDL 015 and 017 go or get shorter.
 - **The last run plan** isn't approved, so the place Gabe crouches at the end may move.
 - **Shots that weren't on the boards are Claude's proposals:** Duff's close shots, the crew on the platform and Gabe running in the headlights; the run to the ladder and everything after the boat leaves the quay in the getaway; all of the phone scene; and which pictures the end scenes show.
 - **Stand-ins:** faces and clothes, the lettering of the name, and the yellow S mark. There is no approved wordmark yet.
 
 ## Changing a cut
-The lengths follow the words: each line stays up for a third of a second, plus 0.29 s a word, plus 0.1 s a pause. The words come straight from the scene pages. After a new cut, `words.py` makes the movies with the words in the picture.
+The lengths follow the words: each line stays up for a third of a second, plus 0.29 s a word, plus 0.1 s a pause, or as long as its recording if that is longer. The words come straight from the scene pages. After a new cut, `words.py` makes the movies with the words in the picture.
 
 | Change | What to do |
 |---|---|
-| A line is reworded | Render that film again. A few minutes |
+| A line is reworded or recorded again | Render that film again, about ten minutes, then give the voices their new start times (`film_lines.json`) |
 | Shots shorter, longer, in another order, or gone | One list per film in `cuts.py`, then render |
 | A camera move or a light | The same list |
 | Another pose, place or camera position | `build.py` draws the shot again, three to five minutes a shot |
