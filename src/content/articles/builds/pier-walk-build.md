@@ -16,6 +16,16 @@ A rough version for judging pace and layout. The beats are Jordan's (see Prologu
 
 > [!note] **One line behind the script since Jan 1.** Jordan cut Gabe's "Still alive, then." (`GAB_OUT_001`) from the start of the walk. The level still plays it until `MC_PW_Walk` is updated.
 
+## Version 9, prepared on Jan 1, not in the level
+Tony's commit 131 puts the pitch, a walk outside and a blocked-out meeting with Lu and Wren into the pier. Version 9 fits the walk to that. Everything except the cut line is Claude's proposal, tested outside Unreal only.
+
+- **The start.** The walk begins when Tony's meeting is over, wherever Gabe stands. Until then nobody of ours moves or speaks. The prologue link's jump to the walk sets the fact `PW.SkipMeeting` instead, and then the old rule counts: within 3 m of the pub door.
+- **The cut.** "Still alive, then." is out of the chart, so Lu opens. The walk has 17 lines instead of 18.
+- **Gabe's lines and the hints.** They were spoken from fixed points by the pub door, 57 m from security. Tony's new subtitles show only speakers within 30 m in play, so those points now stay with Gabe (`BP_PW_Near`).
+- **Two sets of people.** If Tony's meeting has its own Declan, Wren and Lu, ours stay unseen until it ends (`BP_PW_Hold`).
+
+It waits for a read-only look at 131: the name of the fact at the end of the meeting, whose people are in it, and what happens if the player turns the job down. It has to go in together with the prologue link's update, or key 2 never starts the walk. Package: `/mnt/project-files/pier-walk/build/PierWalk_v9_HOLD_jan1.zip`.
+
 ## Version 6, the current script, in the level since Dec 29
 Jordan opened the pier on Dec 29: "i believe pier is totally available so make all the updates needed there tonight". Everything here is Proposed. The words are the script's, as Jordan edited it on Dec 28 ([[The walk to the checkpoint]]).
 
