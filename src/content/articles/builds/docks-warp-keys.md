@@ -68,8 +68,8 @@ Only in the real docks, alone or in the linked prologue.
 
 **Held keys:** fixed and saved on Jan 1 (`docks-warps/DocksHeldKey.zip`). A 6 held on the start card until the docks were open was read there as the docks' own 6, and the last run turned into the landing. Seen once with a simulated key; a real one hasn't been tried. With the fix, the test keys count only once they have all been up for a moment after a level opens.
 
-**Waiting to run (Jan 1), rehearsed outside Unreal only:** `docks-warps/DocksFilmKeys.zip`, right after the generator cutscene goes in ([[Demo plan: The generator before Gate 2]]). X in the cutscene ends it, with Lu at the access box. The next X goes on to just before Gate 2. X before the guard is down, and 9, still pass the whole scene, so the cutscene doesn't play.
+**In the generator cutscene, saved Jan 1** ([[Demo plan: The generator before Gate 2]]). X in the cutscene ends it, with Lu at the access box. The next X goes on to just before Gate 2. X before the guard is down, and 9, still pass the whole scene, so the cutscene doesn't play.
 
-**Waiting to run too:** `prologue-chain/DocksBoatScene.zip` gives the three films after the ladder a press of X each, when they move into the docks' chart ([[Docks rough films]]). Its source, now the newest of both tools, is `prologue-chain/source-boat/`. It also holds the two rows of `DocksFilmKeys.zip`.
+**After the ladder, saved Jan 1:** each of the three boat films takes one press of X ([[Docks rough films]]). The same job put in the two rows for the generator cutscene. `prologue-chain/BoatFilmSkip.zip` waits for an Unreal turn: it should take away the ten second freeze after such a press. Newest source of both tools: `prologue-chain/source-boat/`.
 
 Files: `docks-warps/` in the project's files, source in `source/` (warps), `source-skip/` (the skip's rows and scripts) and `source-hush/` (the skip Blueprint as saved Dec 28), `source-gen/` (both as in Unreal since Dec 31), `source-held/` (with the held key fix, as in Unreal since Jan 1), `source-film/` (newest, with the cutscene's rows), pictures and logs in `results/`.
