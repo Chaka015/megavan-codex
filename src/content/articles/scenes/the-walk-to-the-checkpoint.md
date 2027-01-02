@@ -25,7 +25,7 @@ fields:
   status: Written
 decisions:
   - date: 2027-01-01
-    text: Gabe's first line on the walk, "Still alive, then." (GAB_OUT_001), is cut. Tony's meeting outside the Otter now leads straight into the walk, so it was a second hello. Lu opens with "You've got old, Gabriel."
+    text: Gabe's first line on the walk, "Still alive, then." (GAB_OUT_001), is cut. Tony's meeting outside the Otter now leads straight into the walk, so it was a second hello. Lu opens with "You look older, Gabriel."
     quote: Cut only 'Still alive, then.'
 ---
 ## Overview
@@ -46,7 +46,6 @@ This is also where the lie is planted. Declan's look is the only tell, and it ha
 EXT. THE OTTER FORECOURT - NIGHT
 
 Wet stone, the fountain, a busker on a keyboard. Four people walking. Gabe keeps as far from Lu as the path allows. Which isn't far.
-GABE: Still alive, then. # vo: GAB_OUT_001
 LU: You look older, Gabriel. # vo: LU_OUT_002
 GABE: That'll happen. I don't have what you've got. # vo: GAB_OUT_002
 LU: I moisturise. # vo: LU_FOB_001
