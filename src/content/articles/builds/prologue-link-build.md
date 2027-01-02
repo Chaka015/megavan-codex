@@ -57,11 +57,15 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 
 **Tony's pitch.** Tony's staged version, with all 35 lines on the charts, plays where our silent pitch film was. The link opened Tony's test map, `/Game/Developers/tdw12/Megavan_DeclanPitch_Test`, as it is, until Dec 28; now it opens our copy with the recorded voices. It leaves the scene's camera and controls alone. It goes on to the pier when `Conversation.Active` is false again and `Story.took_declans_job` is true. Until the scene moves into the pier, the player goes from Tony's grey bar to our finished one.
 
-**When Tony's commit 131 comes in (proposed, Jan 1, not built).** It is reported to put a redone pitch, the walk out and a blocked-out meeting into the pier itself, started by a volume in the Otter. Keys 1, 2 and 3 all open the pier with Gabe in the bar, so the pitch could start at the wrong moment.
-- Key 1: the pier opens once, the glow film plays, then Tony's pitch and meeting, then the pier walk. Our copy of the pitch and our meeting film come out of the route.
-- Keys 2 and 3: the volume is switched off in Play by our game mode. Tony's actor isn't edited.
-- Still open: what marks the end of Tony's meeting, whether the recorded voices are in it, and how our walk waits for it, because it starts when Gabe nears the pub door.
-- The link's package has to run in the same Unreal turn as the sync. Plan: `/mnt/project-files/prologue-chain/tony-131-plan.md`.
+**Tony's commit 131 is on Jordan's PC (Jan 1).** It puts a redone pitch, the walk out and a blocked-out meeting into the pier itself, and that scene starts by itself whenever the pier opens. **So keys 1, 2 and 3 can't be trusted right now.** Keys 4 to 6 open the docks and aren't affected.
+
+Version 7 of the link is built for it, rehearsed outside Unreal only and on hold (`prologue-chain/PrologueLink_v7_HOLD.zip`). It goes in together with the next pier walk.
+- Key 1: the pier opens once and Tony's scene runs to its end, then the pier walk. Our copy of the pitch and our meeting film come out. Our glow film is out too, because Tony's opening seems to tell the same moment; it is one switch to put back, and Jordan's call.
+- Keys 2 and 3, and X during Tony's scene: our game mode ends the scene on black, in Play only. Tony's actor isn't edited.
+- The scene has no fact of its own for its end. Proposed: a small watcher with the pier walk sets `PW.MeetingOver` until Tony adds one.
+- Still open: whether the recorded voices are in Tony's version, and what is left over when the scene is ended early.
+
+Plan and findings: `/mnt/project-files/prologue-chain/tony-131-plan.md`.
 
 ## How to play it
 Open `/Game/Megavan/Greybox/PlayThrough/LVL_MV_PT_Start`, press Play and click into the picture. It starts by itself after 12 seconds. Allow about 25 minutes; the docks are the guess in that. Use the keyboard and mouse: our own spots in the docks don't listen to a controller yet.
