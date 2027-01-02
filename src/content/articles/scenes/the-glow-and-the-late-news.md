@@ -14,7 +14,7 @@ fields:
   status: Written
 decisions:
   - date: 2027-01-01
-    text: After seeing Tony's version, Jordan opens the bar from a distant building, over the shoulders of two people walking in. They are welcomed with "Welcome to the Flying Otter. Please take a seat anywhere." before we get to Gabe and before Declan arrives.
+    text: After seeing Tony's version, Jordan opens the bar from a distant building, over the shoulders of two people walking in. Carrick puts his arm out and welcomes them: "Welcome to the Flying Otter. Please take a seat anywhere." before we get to Gabe and before Declan arrives.
     quote: the camera starts looking at a distant building and then comes in over the shoulder of two people who walk into the restaurant, or into the bar, rather. And Carrick kind of welcomes them
 review:
   state: Reviewed
@@ -66,7 +66,7 @@ We stay on him longer than is comfortable. His own reflection in the black glass
 
 ## Writer notes
 
-- **Added Jan 1, from Jordan:** the way in over two customers' shoulders, the arm put out, and the welcome, word for word. Jordan dictated it and named Carrick twice and Declan once as the speaker. It is written as Carrick, because the welcome comes before Declan walks in. To be confirmed.
+- **Added Jan 1, from Jordan:** the way in over two customers' shoulders, the arm put out, and the welcome, word for word. Carrick says it (confirmed by Jordan).
 - **Open since Jan 1:** the seafloor still comes first here. Its water hiss used to turn straight into the TV's hiss; with the walk in between, it now turns into rain (Claude's wording). Tony's opening film starts outside the bar and has no seafloor shot.
 - **Built on:** Prologue Story section 1 (the cold open and the TV report), the GDD hub section 6, World Bible section 5 (the glow is visible only from below, sailors hallucinate near it) and the Dec 9 line that the media never call it magic.
 - **Proposed, needs Jordan's yes:** HARBOUR 11 as the channel (it is Victoria's independent TV channel, Dec 9), the underwater footage, and all four anchor lines. The fishing boat comes from the Prologue Story's own caption for this shot. The Pacific Crown line is a small new idea: the Pac is already on the record about the find on the prologue night.
