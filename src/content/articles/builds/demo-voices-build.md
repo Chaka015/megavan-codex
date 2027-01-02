@@ -77,9 +77,9 @@ Dec 29: guards who shout first, 16 of 16 lines match their step (yard level). Lu
 - `LU_CTN_002` isn't recorded, because it says the island's name, which isn't settled.
 - **Sixteen recorded lines were reworded or cut in the scripts on Dec 28**, and the game still shows and says the old words. Seven are in Declan's pitch (`GAB_OTR_004`, `DEC_OTR_005`, `GAB_OTR_011`, `DEC_OTR_011`, `DEC_OTR_020`, `GAB_OTR_030`, `DEC_OTR_074`), which is timed to its recordings, so new takes go in together: see [[Declan's pitch voices build]]. The rest: `WRN_FOB_002`, `WRN_FOB_003`, `DEC_OUT_005`, `LU_FOB_002`, `GAB_FOB_006`, `WRN_WTC_005`, `PIL_FLY_001`, `GAB_FLY_001` (now Wren's line, so it needs Wren's voice) and `GAB_CHK_001` (cut).
 - **Subtitles during Lu's hack:** in the camera view they lie on top of the tuning bar, and in the gate panel they can't be seen. The hack's screen has to make room for them.
-- **Docks subtitles under Tony's rule** (commit 131, a trial of Tony's: in play only speakers within 30 m show, in a cinematic only that scene's words). Found Jan 1 by reading our sources, not in Unreal:
-  - All 78 story lines on `MC_GB_Docks` are spoken by one fixed point, `DG_Voice`, at the landing. The truck lot is 94 m from it and Gate 1 about 140 m, so nearly all their words should be hidden after the first 30 m.
-  - The Gate 1 and generator cutscenes have their words on the chart, beside the film, so those should be hidden too.
-  - The voices should still play, because they read the subtitle lists and not the screen. Guards, workers and the intercom never use those lists.
-  - A fix is ready and on hold until it is compared with Tony's new `BP_PW_Subtitles`: the point follows the played character, or the film's camera in a cutscene. `/mnt/project-files/demo-voices/SubtitleRule/`.
+- **Docks subtitles under Tony's rule** (commit 131, a trial of Tony's: in play only speakers within 30 m show, in a cinematic only that scene's words). Played in the docks on Jan 1:
+  - In normal play the story's words show. Lines that start with GABE, WREN or LU count as near.
+  - The Gate 1 and generator cutscenes play their voices without words. Their lines are on the chart `MC_GB_Docks`, spoken by one fixed point, `DG_Voice`, at the landing, and in a film the rule wants the speaker within 10 m of the camera.
+  - The fix ties that point to the player's camera. `/mnt/project-files/demo-voices/SubtitleRule.zip`, waiting to run.
+  - The voices aren't affected: hidden words stay in the subtitles' list, which is what the voices read.
 - Files: `/mnt/project-files/demo-voices/` (packages, `source/`, `record/` with the recording list, `results/`).
