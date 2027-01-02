@@ -105,6 +105,10 @@ Saved at his post on Dec 25, as Jordan approved ("Yes, swap him in"). He stands 
 
 At a loud shot within 25 m he turns to it, looks for about 4 seconds and turns back, without leaving his post (Jordan, Dec 26). A silenced shot he ignores. The meter over his head now sits just over his cap (`HeadUp` on `BP_MV_GB_Patrol`). Both were saved in the docks on Dec 26, with every docks test passing before and after a reload.
 
+**Knocked out (saved Jan 1).** He now stands hidden at yard (2300, 4460) before Gate 2. A knockout drops him like a death does, and he stays down: `StaysDown` on `BP_MV_GB_Patrol` stops him waking and stops others coming to wake him. Every other guard still wakes. A sound he hears turns him from his post; he doesn't leave it. Camera Four covers the corner at yard (2610, 4460) beside him, so waiting there brings Work A.
+
+**The cutscene after him (saved Jan 1).** `BP_MV_GB_Generator` decides whether there is room for it: no trick running, nobody sure of you or calling, no alarm older than 3 seconds. During it all guards are blind, and every security camera and searchlight reaches nobody. It gets its range back afterwards. Packed, not in Unreal yet (`docks-stealth/GeneratorTidy.zip`): the last-seen shadow is hidden, and both lane guards wait out of the picture. The shots: [[Generator reveal storyboards]].
+
 Still rough: his feet slide a little as he turns, and he has no gun or aiming pose. To undo: `undo()` in `docks_dwarf.py`, then save the stealth sublevel.
 
 ## What is only pretend
