@@ -59,11 +59,12 @@ It is saved on the "full" route, which plays every piece there is. Two shorter r
 
 **Tony's commit 131 is on Jordan's PC (Jan 1).** It puts a redone pitch, the walk out and a blocked-out meeting into the pier itself, and that scene starts by itself whenever the pier opens. **So keys 1, 2 and 3 can't be trusted right now.** Keys 4 to 6 open the docks and aren't affected.
 
-Version 7 of the link is built for it, rehearsed outside Unreal only and on hold (`prologue-chain/PrologueLink_v7_HOLD.zip`). It goes in together with the next pier walk.
+Version 7 of the link is built for it, rehearsed outside Unreal only, and waits for its Unreal turn (`prologue-chain/PrologueLink_v7.zip`). It no longer needs a pier walk package.
 - Key 1: the pier opens once and Tony's scene runs to its end, then the pier walk. Our copy of the pitch and our meeting film come out. Our glow film is out too, because Tony's opening seems to tell the same moment; it is one switch to put back, and Jordan's call.
 - Keys 2 and 3, and X during Tony's scene: our game mode ends the scene on black, in Play only. Tony's actor isn't edited.
-- The scene has no fact of its own for its end. Proposed: a small watcher with the pier walk sets `PW.MeetingOver` until Tony adds one.
-- Still open: whether the recorded voices are in Tony's version, and what is left over when the scene is ended early.
+- The scene has no fact of its own for its end, and its chart never finishes. The link waits for `PW.Started`, which the pier walk sets when the crew sets off, right after the meeting's last film.
+- Ending the scene early was tried in Unreal: camera and Gabe come back at once, controls within two seconds. `Conversation.Active` stays on and people stay where the scene had put them, so the link clears the fact and puts Declan, Lu and Wren back by the pub door. The middle of the meeting isn't tried yet.
+- Still open: whether the recorded voices are heard in Tony's version.
 
 Plan and findings: `/mnt/project-files/prologue-chain/tony-131-plan.md`.
 
