@@ -103,7 +103,7 @@ Once everybody is past the camera, unseen. One pair plays, depending on how the 
 | Goal | Until |
 |---|---|
 | Take out the guard by the cooler | he is down |
-| Get Lu to the box and freeze the camera (once the cutscene is in, Lu is already there, so this needs shorter words) | the still is up |
+| Freeze the camera (after the cutscene, with Lu already at the box) or Get Lu to the box and freeze the camera (when no cutscene played) | the still is up |
 | Kill the generator: Lu or Wren | the lights are out |
 | Run to Gate 2 while they look away | the crew is past the camera |
 | Get to Gate 2 | they are there |
