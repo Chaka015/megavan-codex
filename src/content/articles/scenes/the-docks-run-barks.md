@@ -136,7 +136,7 @@ New on Dec 30, for the security test area only. Jordan asked for the worker to c
 | Near a searchlight | Lu | "That light's on a wire. I can kill it." # vo: LU_BRK_018 / "Give me the light." # vo: LU_BRK_019 |
 | Takedown, non-lethal | Gabe | "Stay down." # vo: GAB_BRK_004 / "Easy." # vo: GAB_BRK_005 / "Sorry, pal." # vo: GAB_BRK_006 |
 | Takedown, lethal | Gabe | (no line, a breath) / "That's it." # vo: GAB_BRK_007 / "Done." # vo: GAB_BRK_008 |
-| Crew objects to a kill | Lu / Wren | "Was that necessary?" # vo: LU_BRK_020 / "He had a family too, probably." # vo: LU_BRK_021 (Lu) · "We said nobody dies." # vo: WRN_BRK_012 / "Jesus, Gabe." # vo: WRN_BRK_013 (Wren) |
+| Crew objects to a kill | Lu / Wren | "Was that necessary?" # vo: LU_BRK_020 / "He had a family too, probably." # vo: LU_BRK_021 (Lu) · "He didn't have to die." # vo: WRN_BRK_012 / "Jesus, Gabe." # vo: WRN_BRK_013 (Wren) |
 | Wren's kill shot | Wren | "Down." # vo: WRN_BRK_014 / "Got him." # vo: WRN_BRK_015 / "Clear." # vo: WRN_BRK_016 |
 | A crew member is downed | any of the three | "Gabe's down!" # vo: CRW_BRK_001 / "Wren's down!" # vo: CRW_BRK_002 / "Lu's down! Get to him!" # vo: CRW_BRK_003 |
 | Revived | Gabe / Wren / Lu | "I'm good. I'm good." # vo: GAB_BRK_009 (Gabe) · "Thanks." # vo: WRN_BRK_017 (Wren) · "That was unpleasant." # vo: LU_BRK_022 (Lu) |
@@ -153,7 +153,7 @@ Wren is up on the containers and the others are on the ground. These follow the 
 | Gabe and Lu reach a guard they can't get around | Lu | "He isn't moving, and there is no way round him." # vo: LU_BRK_023 |
 | Gabe calls for the shot | Gabe | "Wren. The one in the light. Can you see him?" # vo: GAB_BRK_011 |
 | Player is Wren, looking for the angle | Wren | "Not from here. Let me move." # vo: WRN_BRK_019 |
-| After Wren's shot | Wren | "He's asleep. For good. Go." # vo: WRN_BRK_020 |
+| After Wren's shot | Wren | "He's down. Go." # vo: WRN_BRK_020 |
 | Gabe and Lu pass the guard, and see her jump between containers | Lu | "Was that her?" # vo: LU_BRK_024 |
 | Gabe, seeing her too | Gabe | "I didn't see anything. That's the idea." # vo: GAB_BRK_012 |
 | Wren is stuck behind the searchlight | Wren | "There's a light on my way across. I could put it out." # vo: WRN_BRK_021 |
@@ -163,6 +163,7 @@ Wren is up on the containers and the others are on the ground. These follow the 
 
 ## Writer notes
 
+- **Reworked Jan 1, 2027** after Jordan played the docks. Old and new lines side by side, with the reasons: [[Docks dialogue review (Jan 1)]]. Jordan is editing from here.
 - **Built on:** Gameplay Design sections 9 to 15 (guard tiers, a found unconscious guard raises suspicion, a found dead one raises the alarm, bystander orcs flee and report, pinned down forces a swap to Wren, Lu hacks gates, cameras and spotlights, takedowns are lethal or not).
 - **From Jordan, Dec 23:** the five beats of the split; Wren's silenced shot; Lu slowing the light instead of shooting it out, so nobody notices.
 - **Every line is proposed.** Placeholder numbers in the systems, such as the 4-second hack, are not mentioned in any line, so tuning them won't break the script.

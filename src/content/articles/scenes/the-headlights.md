@@ -29,12 +29,10 @@ DUFF is back on his feet, just about, one hand on the shack wall. Hard hat gone,
 DUFF (into the phone): Control, it's Duff. I've been hit. There's people in the yard. # vo: DUF_HDL_001
 DUFF (into the phone): No. No, I didn't see who. # vo: DUF_HDL_002
 He looks at the broken gate. He shuts his eyes.
-DUFF (into the phone): The shed. Bay four. # vo: DUF_HDL_003
+DUFF (into the phone): They went for the trucks. Bay four. # vo: DUF_HDL_003
 EXT. THE LOADING DOCK - CONTINUOUS
 A klaxon. On the platform, four heads turn the same way.
-WREN: That's us. # vo: WRN_HDL_001
-RAY: That's everybody. # vo: RAY_HDL_001
-GABE: Then we're leaving. Wren, watch our backs. The rest of you, be ready to climb on. # vo: GAB_HDL_001
+GABE: That's for us. Wren, watch our backs. Lu, Ray, be ready to climb on. # vo: GAB_HDL_001
 He drops off the end of the platform and runs for the cab.
 INT. THE CAB - CONTINUOUS
 Gabe climbs up behind the wheel. Ahead of the glass, the lane is pure black.
@@ -45,7 +43,6 @@ GABE: There she is. # vo: GAB_HDL_003
 He pulls the lights on.
 A line of soldiers is standing in them. Shoulder to shoulder, rifles up, squinting.
 Nobody moves. The wipers go across once.
-GABE (very quietly): Evening. # vo: GAB_HDL_004
 EXT. THE TRUCK LANE - CONTINUOUS
 Seen from behind the soldiers. Two headlights, one man, and nowhere for him to go.
 SHIFT LEAD: Fire. # vo: SHI_HDL_001
@@ -70,7 +67,6 @@ Playable. The shared pinned-down lines in [[The docks run: barks]] still work he
 | Player waits too long to swap | Gabe | "Any time, Wren!" # vo: GAB_HDL_007 / "I'm running out of truck here!" # vo: GAB_HDL_008 |
 | The gunner drops | Wren | "He's down. Gabe, move!" # vo: WRN_HDL_004 |
 | Gabe climbs into the empty bay | Gabe | "Out the back. Everybody, go!" # vo: GAB_HDL_009 |
-| Lu, with the case | Lu | "I have it. Don't ask, just run." # vo: LU_HDL_001 |
 
 ## The run to the end of the quay
 
@@ -78,24 +74,25 @@ Playable. Ray runs ahead and waits at the corners.
 
 | Trigger | Speaker | Variants |
 |---|---|---|
-| Down the back steps | Ray | "End of the quay! There's a way out!" # vo: RAY_HDL_002 |
-| Answering | Gabe | "There'd better be a car!" # vo: GAB_HDL_010 |
+| Down the back steps | Ray | "End of the quay! Security's got a boat!" # vo: RAY_HDL_002 |
+| Answering | Gabe | "Then that's where we're going! Stay together!" # vo: GAB_HDL_010 |
 | More soldiers come through behind | Wren | "Behind us! Lots of them!" # vo: WRN_HDL_005 / "Don't stop. Don't look." # vo: WRN_HDL_006 |
 | Where the two ways split | Ray | "Quay's quicker, but it's lit up. Or we go through the stacks." # vo: RAY_HDL_003 |
-| Player takes the lit quay | Lu | "I see we're being bold." # vo: LU_HDL_002 |
+| Player takes the lit quay | Lu | "There's a red box under the crane. It kills the light." # vo: LU_HDL_002 |
 | Player takes the dark stacks | Wren | "Two in here somewhere. Goblins." # vo: WRN_HDL_007 |
-| The spotlight finds them | Lu | "It's on us. Get something between you and that light!" # vo: LU_HDL_003 |
+| The spotlight finds them | Lu | "It's on us. Get out of the light!" # vo: LU_HDL_003 |
 | Ray, waiting at a corner | Ray | "Here! Over here!" # vo: RAY_HDL_004 / "Come on, come on!" # vo: RAY_HDL_005 / "This way!" # vo: RAY_HDL_006 |
 | Player stops or falls behind | Wren | "Gabe! Keep up!" # vo: WRN_HDL_008 / "Not here. Go!" # vo: WRN_HDL_009 |
 | The end of the quay in sight | Ray | "That's it! Straight ahead!" # vo: RAY_HDL_007 |
 
 ## Writer notes
 
+- **Reworked Jan 1, 2027** after Jordan played the docks. Old and new lines side by side, with the reasons: [[Docks dialogue review (Jan 1)]]. Jordan is editing from here.
 - **From Jordan, Dec 23:** Duff raises the alarm to save himself; the headlights come on and soldiers are standing there; it is obvious at once that they aren't getting out in the truck; the pinned moment and the swap to Wren; they run back and out.
 - **For Jordan to decide: what Duff gives away.** He saw exactly who hit him and says he didn't, and he knows which bay without being told. An attentive player can work out that something is off, which feeds [[Who loaded the truck]]. It also keeps Ray's name out of it, so the two of them have something to settle later. Recommended. The plain version: cut "No, I didn't see who" and "Bay four" becomes "They're by the trucks."
 - **For Jordan to decide: the key in the ignition.** The truck was "loaded and ready to go", so somebody left it for them. Gabe thanks a man he has just watched get knocked out, and doesn't know it.
-- **Gabe's "Evening."** is the only joke. The silence before it matters more than the word.
-- **Ray doesn't say "boat".** "There'd better be a car" hands over to "Where's the car?" at the top of [[The getaway]].
+- **No joke when the lights land.** Gabe says nothing: his jokes stop when it gets dangerous.
+- **Ray says "boat"**, because the goal on screen does too.
 - **Lu's exit check never happens.** They don't get far enough for it.
 - **Soldiers:** the shift lead is a human guard, the type that gives the orders in [[The docks run: barks]]. The goblin line fits the grey plan in [[Docks last run: truck to boat]].
 

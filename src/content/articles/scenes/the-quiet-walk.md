@@ -1,7 +1,7 @@
 ---
 title: "The quiet walk"
 type: scene
-voice: {code: QUI, used: {GAB: 6, LU: 3, RAY: 16, WRN: 2}}
+voice: {code: QUI, used: {GAB: 7, LU: 3, RAY: 16, WRN: 2}}
 canon: Proposed
 summary: "Writer pass 1 (Dec 24): Ray leads the crew from the broken gate, away from the truck lane and round to the back of the loading dock. He counts up what he has just done, and nobody notices they are talking about different things."
 tags: ["prologue"]
@@ -33,12 +33,14 @@ GABE: You did. # vo: GAB_QUI_001
 RAY: I hit him pretty good. # vo: RAY_QUI_002
 WREN: You really did. # vo: WRN_QUI_001
 RAY: He's gonna be so mad. # vo: RAY_QUI_003
+RAY: You'd better be good for that money, though. # vo: RAY_GT2_012
+GABE: You'll get your money. # vo: GAB_QUI_007
 Ahead, a dark lane runs along the front of the trucks. Gabe starts toward it.
 RAY: Not that way. They shut the lane at night. # vo: RAY_QUI_004
 GABE: Which way's the loading dock? # vo: GAB_QUI_002
 RAY: Round the back. Come on. # vo: RAY_QUI_005
-LU (low, to Gabe): He knows his way around. That's something. # vo: LU_QUI_001
-GABE (low): Told you he was our guy. # vo: GAB_QUI_003
+LU (low, to Gabe): He hasn't asked which truck, Gabriel. # vo: LU_QUI_001
+GABE (low): He opened the gate. He's our guy. # vo: GAB_QUI_003
 They turn away from the lane, along the blind side of the shed. Only the rain, and the cranes.
 RAY: I'm Ray, by the way. # vo: RAY_QUI_006
 GABE: Yeah. We heard. # vo: GAB_QUI_004
@@ -46,7 +48,6 @@ Ray waits for the rest of it. Nobody gives him a name.
 RAY: So what do you people do? [trim] # vo: RAY_QUI_007
 LU: We move things. [trim] # vo: LU_QUI_002
 RAY: I move things. [trim] # vo: RAY_QUI_008
-LU: Then we're practically colleagues. [trim] # vo: LU_QUI_003
 A few steps of nothing.
 RAY: My wife's gonna kill me. # vo: RAY_QUI_009
 WREN: She sounded nice. # vo: WRN_QUI_002
@@ -69,7 +70,9 @@ Steps lead up to the back of the platform. Beyond them, a row of trailers, doors
 
 ## Writer notes
 
-- **The mix-up holds** because Gabe asks for the loading dock and never says "our truck". If a rewrite has him mention the truck here, "Which one's your what?" in [[The container]] stops working.
+- **Reworked Jan 1, 2027** after Jordan played the docks. Old and new lines side by side, with the reasons: [[Docks dialogue review (Jan 1)]]. Jordan is editing from here.
+- **The mix-up holds** because Gabe asks Ray for the loading dock and never mentions a truck to him. Only Lu and Gabe, out of Ray's hearing, say the word. If Ray hears it here, "What truck?" in [[The container]] stops working.
+- **Lu starts to doubt Ray here,** and Gabe doesn't want to hear it.
 - **Nobody gives Ray a name.** That sets up his last line in [[The getaway]]: "Somebody want to tell me who you people are?"
 - **For Jordan to decide: "You got kids?"** The settled moment is only Gabe's face at the gate, and Jordan said the prologue needn't mention his daughter. This goes one step further without saying she exists. Recommended, because Ray is the one person who would ask. To lose it, cut from "You got kids?" to the "Good." after it.
 - **For Jordan to decide: why they don't take the lane.** The story says they are turned away from it, not by what. Here Ray says it is shut at night, which matches the sliding truck gate and needs nothing new built. It also means the soldiers later are somewhere nobody should be.

@@ -26,7 +26,7 @@ Each plays once, in this order.
 
 | Trigger | Speaker | Variants |
 |---|---|---|
-| The crew reaches the gate | Gabe | "No handle. No lock." # vo: GAB_RID_001 |
+| The crew reaches the gate | Gabe | "Ours is further in. This one's got no handle and no lock." # vo: GAB_RID_001 |
 | Straight after | Lu | "It has a motor. I can talk to a motor." # vo: LU_RID_001 |
 | Lu is near the box | Lu | "That box runs the cameras and the gate. I need to be on it." # vo: LU_RID_002 |
 | Before he clips on | Lu | "I'll be in the cameras. I can't see what's behind me out here, so keep them off me." # vo: LU_RID_003 |
@@ -49,14 +49,14 @@ Each plays once, in this order.
 |---|---|---|
 | A guard is near Lu's body, and in the picture | Lu | "There's a guard behind me. I'm watching him do it. Gabriel?" # vo: LU_RID_015 / "He's getting closer. I can see both of us." # vo: LU_RID_016 |
 | A guard is near Lu's body, but not in the picture | Lu | "Footsteps. Not mine. Gabriel?" # vo: LU_RID_026 / "There's somebody near me, and I can't see where." # vo: LU_RID_027 |
-| Player takes too long to swap | Lu | "Any time you like. He isn't slowing down." # vo: LU_RID_017 / "Somebody. Please. My back." # vo: LU_RID_018 |
+| Player takes too long to swap | Lu | "Any time you like. He isn't slowing down." # vo: LU_RID_017 / "Gabriel. Now." # vo: LU_RID_018 |
 | Player swaps to Gabe | Gabe | "I see him. Keep going." # vo: GAB_RID_003 / "He's mine. Don't stop." # vo: GAB_RID_004 |
 | Player swaps to Wren | Wren | "I've got your back, Lu." # vo: WRN_RID_001 / "I see him. Stay in there." # vo: WRN_RID_002 |
 | The guard is dealt with | Gabe / Wren | "Clear. Carry on." # vo: GAB_RID_005 (Gabe) · "He's down. You're fine." # vo: WRN_RID_003 (Wren) |
 | Lu, after the first one | Lu | "I'd rather not watch that again." # vo: LU_RID_019 |
 | A guard reaches Lu | Goblin | "Hey! Hands off the box!" # vo: GOB_RID_001 / "Got one! He's plugged in! He's plugged in!" # vo: GOB_RID_002 |
 | Lu is pulled off the box | Lu | "They've pulled me off it!" # vo: LU_RID_020 / "I had it. I nearly had it." # vo: LU_RID_021 |
-| Lu can start again | Lu | "Once more. And this time, watch the door." # vo: LU_RID_022 |
+| Lu can start again | Lu | "Once more. Stay close this time." # vo: LU_RID_022 |
 
 ## The gate opens
 
@@ -71,6 +71,7 @@ Each plays once.
 
 ## Writer notes
 
+- **Reworked Jan 1, 2027** after Jordan played the docks. Old and new lines side by side, with the reasons: [[Docks dialogue review (Jan 1)]]. Jordan is editing from here.
 - **The rule the player must learn** is said plainly before Lu clips on: he can't see what's behind him, so keep them off him. The first guard then proves it.
 - **"Blue."** The hyperjacking view is blue wireframe (Jordan, Dec 13): see [[Hyperjacking]].
 - **Lu trusting Gabe with his back** is [[The first job]] played without anybody mentioning it. "Nobody touches you" is the closest Gabe gets.
