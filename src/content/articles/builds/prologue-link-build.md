@@ -26,7 +26,7 @@ As of Dec 24, before the docks became one level, from the build pages and the Un
 | 2 | The glow, Declan's pitch, the meeting outside | `LS_PRO_Glow_Master` (31 s), Tony's test map, `LS_PRO_Meeting_Master` (30 s) | The two films by hand, Tony's scene by itself | By hand | Gabe at the pub door with the crew |
 | 3 | Pier walk | `LVL_MV_Prologue_Pier` | Yes, start to end, 2 to 3 minutes | Gabe comes within 3 m of the pub door | The fact `PW.Boarded`, on the plane's float. Then nothing happens |
 | 4 | Takeoff | `LS_PRO_Flight_Pier`, 15 s, pier level | As a film, by hand | By hand | Plane leaves the harbour |
-| 5 | Flight and landing | `LS_PRO_Flight_Docks`, 50 s, docks level | As a film, by hand. Two shots are held for talk that isn't written | By hand | The crew on the landing |
+| 5 | Flight and landing | `LS_PRO_Flight_Docks`, 50 s, docks level | As a film, by hand. Wren and Lu's two lines come on the second cabin shot with version 8 | By hand | The crew on the landing |
 | 6 | Docks to Gate 2 | `LVL_MV_Prologue_Docks` | Yes | As soon as the level opens | Gate 2 opens when Gabe walks up to it. After that nothing leads on |
 | 7 | Ray's scene and the truck | `LVL_MV_GB_RayScene`, a grey test on Tony's mission charts  | Yes, in its test level | Its own start | The fact `Story.docks_moments_done` |
 | 8 | The headlights | `LS_DF_HDL`, a rough film, 55 s: [[Docks rough films]] | As a film, in its test level | | |
@@ -65,6 +65,8 @@ Version 7 of the link is built for it, rehearsed outside Unreal only, and waits 
 - The scene has no fact of its own for its end, and its chart never finishes. The link waits for `PW.Started`, which the pier walk sets when the crew sets off, right after the meeting's last film.
 - Ending the scene early was tried in Unreal: camera and Gabe come back at once, controls within two seconds. `Conversation.Active` stays on and people stay where the scene had put them, so the link clears the fact and puts Declan, Lu and Wren back by the pub door. The middle of the meeting isn't tried yet.
 - Still open: whether the recorded voices are heard in Tony's version.
+
+**The flight's talk** waits for its Unreal turn too, as version 8 (`prologue-chain/PrologueLink_v8.zip`, after version 7). The pilot's first line, Wren's and Lu's show as words over the flight films at 0.3 s of the takeoff, and 20.0 s and 22.6 s of the flight. The voice tool starts the recordings at the same times (`flight_cues.json`). "I don't do pickups" is said at the landing by the docks' own chart. Changed a line or its recording? Run `captions.py` in `source-pier/link/`.
 
 Plan and findings: `/mnt/project-files/prologue-chain/tony-131-plan.md`.
 
