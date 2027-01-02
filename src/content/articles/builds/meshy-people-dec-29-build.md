@@ -18,7 +18,7 @@ The two decisions are Jordan's. The rest is Claude's working state.
 | Group | People | State |
 |---|---|---|
 | Human guards, for the line in the truck's headlights | Shift lead (172 cm), lean man (182 cm), stocky woman (168 cm), gunner (195 cm with his helmet) | Built. Bodies from Meshy; armour, belts, radios, caps and helmet modelled by hand |
-| Orc dock workers, so Gate 1's eight orcs share more than three looks | Older woman in a purple vest (182 cm), very big man in a cream shirt (208 cm), one in a boiler suit | Built: 182, 208 and 194 cm |
+| Orc dock workers, so Gate 1's six orcs share more than three looks | Older woman in a purple vest (182 cm), very big man in a cream shirt (208 cm), one in a boiler suit | Built: 182, 208 and 194 cm |
 | | Young woman in a red parka | Left out: Gemini declined to redraw her twice |
 | Otter regulars | Dwarf shipwright (138 cm), human pilot (178 cm), orc cannery worker (192 cm), elf singer (176 cm) | Built |
 | Promenade | Orc office man (204 cm), dwarf shopkeeper (136 cm), dwarf deckhand (140 cm), elf ferry steward (187 cm) | Built |
