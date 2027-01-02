@@ -22,6 +22,8 @@ All 148 lines of the pier scenes have a temp recording and a Wwise event. In Unr
 
 **Dec 30 and 31.** Nine temp lines for the workers' intercom call went in, with a new stand-in voice for the security desk. So did the newsstand man's two lines, the first voice recordings by Jordan. That makes 748 lines in Wwise and in the SoundBanks. The voices were also moved into new folders: see [below](#folders-in-wwise). All of it went to Diversion on Dec 31 (`dv.commit.129`), without the Wwise project file, which holds the licence key. Nobody has synced it on a second PC yet.
 
+**Jan 1 and 2.** Jordan's new and changed docks lines were recorded: 109 recordings, 61 of them with a new event. The sounds, SoundBanks and events are in Diversion since `dv.commit.134` (Jan 2), again without the Wwise project file.
+
 ## How a line is named
 The permanent voice ID ties everything together. For `WRN_WTC_009`:
 
@@ -150,5 +152,5 @@ The docks lines have not been played in Unreal yet.
 
 ## Open
 - Jordan's verdict on the nine stand-in voices.
-- Tony has everything needed for the pier lines since `dv.commit.113` (Dec 26) and for the docks lines since `dv.commit.129` (Dec 31), without installing Wwise. It hasn't been tried on Tony's PC yet: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
+- Tony has everything needed for the pier lines since `dv.commit.113` (Dec 26) and for the docks lines since `dv.commit.129` (Dec 31; the new ones since `dv.commit.134`, Jan 2), without installing Wwise. It hasn't been tried on Tony's PC yet: see [Giving Tony Wwise](/wiki/wwise-integration-build/#giving-tony-wwise).
 - Declan's pitch as staged in Unreal has older wording in 11 lines. Its new voices are planned on [[Declan's pitch voices build]].
