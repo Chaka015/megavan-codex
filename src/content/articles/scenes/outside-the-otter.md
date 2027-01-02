@@ -22,6 +22,11 @@ decisions:
   - date: 2026-12-24
     text: Gabe meets Wren and Lu outside the Otter, not in a booth. The conversation is a walk and talk to the security entrance, where Declan leaves them. Mostly the same content. The idea was Tony's.
     quote: after talking with declan you go outside and meet wren and lu. your conversation is then a walk and talk to the secutiry entrance where declan leaves you. mostly the same content - but just outside.
+review:
+  state: Reviewed
+  by: jordan
+  on: 2027-01-01
+  hash: w17c9508f584b2f39
 ---
 ## Overview
 
