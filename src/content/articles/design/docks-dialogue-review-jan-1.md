@@ -8,14 +8,14 @@ fields: {"doc": "GDD", "area": "Prologue demo", "part_of": "[[Prologue demo plan
 related: ["Prologue: the docks", "The secondary gate", "The quiet walk", "The container", "The headlights", "The getaway", "The walk in", "The first gate"]
 source: "Jordan's play notes of Jan 1, 2027"
 ---
-**Waiting for Jordan.** Read the New column straight down and you have the new scene. **Bold** is new or changed, *cut* means the line goes. 40 lines are reworded, 6 are new and 28 are cut. The [[The generator|generator scene]] is approved and isn't touched.
+**Waiting for Jordan.** Read the New column straight down and you have the new scene. **Bold** is new or changed, *cut* means the line goes. 40 lines are reworded, 10 are new and 28 are cut. The [[The generator|generator scene]] is approved and isn't touched.
 
 Jordan, after playing: "particularly from when they meet Ray to the end. There's some really clunky stuff in there. There's some contradictory stuff".
 
 ## What was wrong
 1. **Nobody had a reason to think Ray was their man.** Lu says "You were expecting us", then bribes Ray like a stranger. Now Lu thinks their contact has lost his nerve and wants more money. Everything Ray says, truthfully, sounds like that.
 2. **Duff came out of nowhere.** Ray now says who he is before he arrives.
-3. **The walk from Gate 2 to the trucks looks to have been silent when Jordan played.** Ray's lines for it exist, but they were only put into an older test level. Without them, the next thing said is "So which one's ours?"
+3. **Nobody spoke on the walk from Gate 2 to the trucks.** Ray's lines for it exist, but they only ever went into an older test level, not the real docks. Without them, the next thing said is "So which one's ours?"
 4. **The case was argued over too many times.** From Wren's "We should go" to the end it was 17 lines, and it came up twice more on the run and the boat. Now it is 11, counting both answers, and it's settled once.
 5. **Lu talked too much** for the Lu Jordan described on Jan 1, and most exchanges ended on a comeback.
 
@@ -50,7 +50,7 @@ Jordan, after playing: "particularly from when they meet Ray to the end. There's
 | | | *Ray looks at the phone. He doesn't pick it up.* | |
 | Lu | We're not looking for trouble. We just want through. | We're not looking for trouble. We just want through. | LU_GT2_006 |
 | Ray | If I try anything, they'll catch me. I lose this job, I lose everything. | If I try anything, they'll catch me. I lose this job, I lose everything. | RAY_GT2_009 |
-| Wren | Somebody's coming. Behind the stack. Coming fast. | **Somebody's coming. Hard hat, clipboard. He's running.** | WRN_GT2_002 |
+| Wren | Somebody's coming. Behind the stack. Coming fast. | **Somebody's coming. One man. Not a guard.** | WRN_GT2_002 |
 | Ray | | **That's Duff. That's my boss.** | new |
 | | | *Duff comes round the stack.* | |
 | Duff | What the hell is going on here? | What the hell is going on here? | BOS_GT2_001 |
@@ -244,9 +244,23 @@ Only the lines that change.
 - **Who agreed nobody dies?** Wren says "We said nobody dies", but Gabe's line about it was marked as one to trim and isn't in the game. It goes back in, word for word: "Nobody dies who doesn't have to. Bodies get found." Wren also joked that the guard was asleep "for good".
 - Lu said "I've checked" about Gate 2 before he had looked at it.
 
+## New lines that show the way
+These go with the new route that is being planned after the same play notes. Jordan hasn't seen that plan yet, so they only go in if it does.
+
+| Who | Now | New | Line |
+|---|---|---|---|
+| | | *Just inside Gate 1, with the orcs at work ahead* | |
+| Gabe | | **Don't cut across them. We go behind the truck.** | new |
+| | | *The corner, looking along the fence* | |
+| Lu | | **There's a box at the end of this fence. It opens the next gate.** | new |
+| | | *Through Lu's gate* | |
+| Gabe | | **Next one's ours. Our guy should be there.** | new |
+| | | *Only if green lamps mark the way* | |
+| Wren | | **See the green lamps? That's the way the workers walk.** | new |
+
 ## If it's a yes
 1. The scripts on /dialogue/ get the new words, and stay unreviewed until Jordan marks them.
-2. The changed lines go into Unreal, and the walk's talk goes into the real docks.
+2. The changed lines go into Unreal in one package, and the walk's talk goes into the real docks. A cut line leaves a gap until the shots around it are re-timed, so this waits for the final words.
 3. Temp voices are redone for the changed lines.
 
 How this was checked: one cold read of the scripts in play order, then the new lines were checked against the Voice sections by the same writer, so the second check wasn't a fresh pair of eyes.
