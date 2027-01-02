@@ -76,12 +76,11 @@ Agreed on Jan 1 with the thread that built the playable scene. Its part ships in
 | Temporary acting | `DocksGenFilm/TEMP_StandInActing`. `wipe_acting()` in `gen_film.py` takes it out of every shot, for Tony |
 | Also changes in play | A guard who stays at his post, like the dwarf, turns to a sound and no longer walks to it. The dwarf falls when he is knocked out, and never wakes |
 | No film when | A guard is sure of you, shouting or on the radio, a low alert is on, or an alarm is older than 3 seconds. Then the scene stays playable, as before |
-| While it runs | All four security cameras and the searchlights reach nobody, and get their range back at the end |
+| While it runs | All four security cameras and the searchlights reach nobody, and get their range back at the end. The "last seen" shadow is cleared |
 
 ## Still to watch
-- If a camera saw Gabe just before the takedown, the "last seen" shadow shows for the first second or two of the film.
-- In shot 060 a guard on his round can stand in front of the generator.
-- The guards and workers keep walking and digging, so play picks up where the film stops.
+- If Gabe takes the dwarf out quickly, Wren's line before it can still be on screen in the film's first seconds.
+- The workers keep digging during the film. The two lane guards wait at the far end of the lane, out of the way, and go back to their rounds as it ends.
 - Body acting for the stop, the pull back and the walk to the box is Tony's. Temporary stand-ins are fine if Tony knows.
 
 ## Gaps
